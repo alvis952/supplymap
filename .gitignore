@@ -1,0 +1,7 @@
+# Secrets and local clutter
+ships/aisstream_key.txt
+__pycache__/
+*.tmp
+_to_delete/
+# Downloaded filing texts are big and can be re-downloaded; their index (filings.json) is kept
+data/*/filings/

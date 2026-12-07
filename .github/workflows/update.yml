@@ -1,0 +1,63 @@
+# Keeps SupplyMap's data fresh on GitHub's free runners, with no computer of yours switched on.
+# Every 10 minutes: new SEC filings, news for every company, the Baltic tanker snapshot,
+# then the map files. Once a day at 07:05 UTC: a full pass over every company's latest filings.
+# Results are committed back to this repository, which also keeps the schedule active.
+name: Update SupplyMap data
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+    - cron: "5 7 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supplymap-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Daily full pass over filings
+        if: github.event.schedule == '5 7 * * *'
+        run: |
+          python pipeline.py run ai-chips
+          python pipeline.py run oil-gas-shipping
+
+      - name: New SEC filings (last few minutes)
+        run: python pipeline.py watch --once
+
+      - name: News for every company
+        run: python news.py
+
+      - name: Baltic tanker snapshot
+        run: python ships.py
+        continue-on-error: true
+
+      - name: Map files
+        run: |
+          python pipeline.py export ai-chips
+          python pipeline.py export oil-gas-shipping
+
+      - name: Save results
+        run: |
+          git config user.name "supplymap-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data ships
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Data update $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase --autostash
+          git push

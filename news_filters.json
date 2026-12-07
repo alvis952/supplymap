@@ -1,0 +1,42 @@
+{
+ "_about": "Edit freely. Stories from these sources, or whose headline matches a pattern, are dropped as low-value stock chatter.",
+ "skip_sources": [
+  "kalkine.com",
+  "kalkine.ca",
+  "Simply Wall St",
+  "Stock Titan",
+  "Wisevoter",
+  "MarketBeat",
+  "Quiver Quantitative",
+  "AD HOC NEWS",
+  "Crypto Briefing",
+  "Royal Dutch Shell Plc .com",
+  "AInvest",
+  "Investing.com India",
+  "Defense World",
+  "ETF Daily News",
+  "Ticker Report",
+  "The Motley Fool"
+ ],
+ "skip_title_patterns": [
+  "\\bP/E\\b",
+  "fair value",
+  "\\bstock chart\\b",
+  "stocks? to (buy|watch)",
+  "underperforms (the )?market",
+  "outperforms (the )?market",
+  "what'?s going on with",
+  "shares (rise|fall|slip|climb|gain|drop)s? as broader",
+  "\\b(buy|sell|hold) rating\\b",
+  "price target",
+  "stock (falls|rises|drops|jumps|slides) (monday|tuesday|wednesday|thursday|friday)",
+  "should you (buy|sell)",
+  "is it time to",
+  "\\bdividend (yield|stock)s?\\b",
+  "explain today'?s market",
+  "top \\d+ .*stocks",
+  "stock price, news, quote",
+  "\\(\\w+\\) stock price",
+  "moved (up|down) by [\\d.]+%"
+ ]
+}
