@@ -377,9 +377,12 @@ def export(out=None, companies=None):
     facts = [[a["company"], a["detail"], a["source"], a["url"]] for a in approved if a["type"] == "fact"]
     news = [[n["time"], n["title"], n["companies"], n["source"], n["url"], n.get("summary", "")]
             for n in load_json(DATA / "news.json", [])[:400]]
+    fin = load_json(DATA / "financials.json", {})
+    financials = {n[0]: fin[n[0]] for n in nodes if n[0] in fin}
     meta = load_json(INDUSTRIES / INDUSTRY / "industry.json", {})
     save_json(out, {"updated": time.strftime("%Y-%m-%d"), "industry": INDUSTRY,
-                    "title": meta.get("title", INDUSTRY), "columns": meta.get("columns", []), "nodes": nodes, "edges": edges, "facts": facts, "news": news})
+                    "title": meta.get("title", INDUSTRY), "columns": meta.get("columns", []), "nodes": nodes, "edges": edges, "facts": facts, "news": news,
+                    "financials": financials})
     print(f"wrote {len(nodes)} companies, {len(edges)} links, {len(facts)} facts and {len(news)} news stories to {out}")
 
 

@@ -1,0 +1,659 @@
+{
+  "updated": "2026-12-08",
+  "industry": "medicines",
+  "title": "Medicines",
+  "columns": [
+    "Ingredients and contract makers",
+    "Drug makers",
+    "Packaging and devices",
+    "Distributors",
+    "Pharmacies and insurers"
+  ],
+  "nodes": [
+    [
+      "Samsung Biologics",
+      0,
+      "Makes biotech drugs for other companies",
+      "samsungbiologics.com"
+    ],
+    [
+      "Eli Lilly",
+      1,
+      "Maker of Mounjaro and Zepbound",
+      "lilly.com"
+    ],
+    [
+      "Novo Nordisk",
+      1,
+      "Maker of Ozempic and Wegovy",
+      "novonordisk.com"
+    ],
+    [
+      "Pfizer",
+      1,
+      "One of the biggest drug makers",
+      "pfizer.com"
+    ],
+    [
+      "Sanofi",
+      1,
+      "French maker of Dupixent and vaccines",
+      "sanofi.com"
+    ],
+    [
+      "Regeneron",
+      1,
+      "Maker of Eylea and, with Sanofi, Dupixent",
+      "regeneron.com"
+    ],
+    [
+      "West Pharmaceutical",
+      2,
+      "Makes vial stoppers and injector parts",
+      "westpharma.com"
+    ],
+    [
+      "McKesson",
+      3,
+      "Largest US drug wholesaler",
+      "mckesson.com"
+    ],
+    [
+      "Cencora",
+      3,
+      "Drug wholesaler, formerly AmerisourceBergen",
+      "cencora.com"
+    ],
+    [
+      "Cardinal Health",
+      3,
+      "Drug wholesaler and medical supplies",
+      "cardinalhealth.com"
+    ],
+    [
+      "CVS Health",
+      4,
+      "Pharmacies, Aetna insurance and the Caremark drug-benefit manager",
+      "cvshealth.com"
+    ],
+    [
+      "Cigna",
+      4,
+      "Insurer that owns Express Scripts",
+      "thecignagroup.com"
+    ],
+    [
+      "UnitedHealth",
+      4,
+      "Largest US health insurer, owns Optum Rx",
+      "unitedhealthgroup.com"
+    ],
+    [
+      "Walgreens",
+      4,
+      "Pharmacy chain, private since 2025",
+      "walgreens.com"
+    ]
+  ],
+  "edges": [
+    [
+      "McKesson",
+      "CVS Health",
+      "supply",
+      "About 24% of McKesson's fiscal 2026 revenue; contract runs to June 2027",
+      "McKesson 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/0000927653/000092765326000069/mck-20260331.htm",
+      0
+    ],
+    [
+      "Cardinal Health",
+      "CVS Health",
+      "supply",
+      "28% of Cardinal's fiscal 2026 revenue; deal extended to June 2032",
+      "Cardinal Health 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000038/cah-20260630.htm",
+      0
+    ],
+    [
+      "Cardinal Health",
+      "UnitedHealth",
+      "supply",
+      "OptumRx named as a major customer",
+      "Cardinal Health 10-K via Autobound",
+      "https://www.autobound.ai/companies/cardinal-health/10-k/high-revenue-concentration-risk-identified-with-customers-5fd8d75a",
+      0
+    ],
+    [
+      "Cencora",
+      "Walgreens",
+      "supply",
+      "About 23% of Cencora's fiscal 2026 revenue",
+      "Cencora 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
+      0
+    ],
+    [
+      "Cencora",
+      "Cigna",
+      "supply",
+      "Evernorth (Express Scripts) about 11% of fiscal 2026 revenue",
+      "Cencora 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
+      0
+    ],
+    [
+      "Samsung Biologics",
+      "Pfizer",
+      "supply",
+      "Makes Pfizer biosimilars; about $1.08B of orders in 2023 alone",
+      "Reuters via Yahoo Finance",
+      "https://sg.finance.yahoo.com/news/samsung-biologics-unveils-920-million-040453867.html",
+      0
+    ],
+    [
+      "West Pharmaceutical",
+      "Eli Lilly",
+      "supply",
+      "Stoppers, plungers and parts for GLP-1 injection pens",
+      "Reuters, July 2026",
+      "https://kfgo.com/2026/07/23/west-pharmaceutical-raises-annual-profit-forecast-on-strong-demand-for-injectable-drug-components/",
+      0
+    ],
+    [
+      "West Pharmaceutical",
+      "Novo Nordisk",
+      "supply",
+      "Stoppers, plungers and parts for GLP-1 injection pens",
+      "Reuters, July 2026",
+      "https://kfgo.com/2026/07/23/west-pharmaceutical-raises-annual-profit-forecast-on-strong-demand-for-injectable-drug-components/",
+      0
+    ],
+    [
+      "Regeneron",
+      "Sanofi",
+      "supply",
+      "Co-developed Dupixent; Sanofi sells it and the two share profits; Sanofi paid $1B upfront in 2026 to widen the deal",
+      "MedCity News, Oct 2026",
+      "https://medcitynews.com/2026/10/sanofi-regeneron-partnership-next-generation-dupixent-immunology-inflammation-sny-regn/",
+      0
+    ],
+    [
+      "Eli Lilly",
+      "Novo Nordisk",
+      "rival",
+      "GLP-1 drugs: Lilly about 60% of the US market, Novo 39%",
+      "Motley Fool via AOL",
+      "https://www.aol.com/articles/forget-ozempic-obesity-drug-giant-123000647.html",
+      0
+    ]
+  ],
+  "facts": [
+    [
+      "McKesson",
+      "Ten largest customers were about 73% of fiscal 2026 revenue",
+      "McKesson 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/0000927653/000092765326000069/mck-20260331.htm"
+    ],
+    [
+      "Cencora",
+      "Top five customers were about 43% of fiscal 2026 revenue",
+      "Cencora 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm"
+    ],
+    [
+      "Cardinal Health",
+      "Five largest customers were 43% of fiscal 2026 revenue",
+      "Cardinal Health 10-K, fiscal 2026",
+      "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000038/cah-20260630.htm"
+    ],
+    [
+      "Eli Lilly",
+      "Mounjaro $10.7B and Zepbound $5.4B in Q3 2026 sales, up 59% combined",
+      "BioCentury, Nov 2026",
+      "https://www.biocentury.com/article/661453/lilly-extends-glp-1-lead-except-in-orals"
+    ],
+    [
+      "Novo Nordisk",
+      "Expects 2026 sales to fall 5% to 13% on lower prices and patent losses",
+      "Motley Fool via AOL",
+      "https://www.aol.com/articles/eli-lilly-dominating-glp-1-193937051.html"
+    ],
+    [
+      "Catalent",
+      "Taken private by Novo Holdings for $16.5B in Dec 2024; Novo Nordisk bought three of its filling sites for $11B",
+      "Pharma Manufacturing",
+      "https://pharmamanufacturing.com/industry-news/news/55250428/novo-holdings-completes-165b-acquisition-of-catalent"
+    ],
+    [
+      "Samsung Biologics",
+      "Total orders since founding passed $22.3B in Nov 2026",
+      "Korea Herald",
+      "https://mbiz.heraldcorp.com/article/10923501"
+    ],
+    [
+      "Regeneron",
+      "Dupixent sales, booked by Sanofi, hit $6.0B in Q2 2026, up 38%",
+      "Regeneron Q2 2026 results",
+      "https://www.biospace.com/press-releases/regeneron-reports-second-quarter-2026-financial-and-operating-results"
+    ]
+  ],
+  "news": [],
+  "financials": {
+    "Samsung Biologics": {
+      "currency": "KRW",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/207940.KS/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1257483432530.0,
+          "net_income": 574459721020.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 308572500610.0,
+          "net_income": 509952646100.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1257119188890.0,
+          "net_income": 469245424670.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1320910867800.0,
+          "net_income": 430654182170.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1490325390190.0,
+          "net_income": 391102228780.0
+        }
+      ]
+    },
+    "Eli Lilly": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/LLY/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 17601000000.0,
+          "net_income": 5583000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 19292000000.0,
+          "net_income": 6637700000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 19799000000.0,
+          "net_income": 7396000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 22974000000.0,
+          "net_income": 7095000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 24397000000.0,
+          "net_income": 6451000000.0
+        }
+      ]
+    },
+    "Novo Nordisk": {
+      "currency": "DKK",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/NVO/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 74976000000.0,
+          "net_income": 20006000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 79144000000.0,
+          "net_income": 26891000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 96823000000.0,
+          "net_income": 48557000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 78488000000.0,
+          "net_income": 20989000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 79195000000.0,
+          "net_income": 16740000000.0
+        }
+      ]
+    },
+    "Pfizer": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PFE/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 16654000000.0,
+          "net_income": 3541000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 17557000000.0,
+          "net_income": -1648000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 14450000000.0,
+          "net_income": 2687000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 15034000000.0,
+          "net_income": -248000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 16583000000.0,
+          "net_income": 3242000000.0
+        }
+      ]
+    },
+    "Sanofi": {
+      "currency": "EUR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SNY/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 12434000000.0,
+          "net_income": 2802000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 11303000000.0,
+          "net_income": -801000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 10509000000.0,
+          "net_income": 1614000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 11597000000.0,
+          "net_income": 343000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 14444000000.0,
+          "net_income": 3021000000.0
+        }
+      ]
+    },
+    "Regeneron": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/REGN/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 3556100000.0,
+          "net_income": 1460000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3645700000.0,
+          "net_income": 844600000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3434200000.0,
+          "net_income": 727200000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 4097400000.0,
+          "net_income": 1296900000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 4805800000.0,
+          "net_income": 1948700000.0
+        }
+      ]
+    },
+    "West Pharmaceutical": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WST/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 804600000.0,
+          "net_income": 140000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 805000000.0,
+          "net_income": 132100000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 844900000.0,
+          "net_income": 138800000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 872300000.0,
+          "net_income": 154000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 874500000.0,
+          "net_income": 214000000.0
+        }
+      ]
+    },
+    "McKesson": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MCK/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 103150000000.0,
+          "net_income": 1110000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 106158000000.0,
+          "net_income": 1186000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 96295000000.0,
+          "net_income": 1682000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 105380000000.0,
+          "net_income": 614000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 110957000000.0,
+          "net_income": 1218000000.0
+        }
+      ]
+    },
+    "Cencora": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/COR/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 80663532000.0,
+          "net_income": 687402000.0
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 83728554000.0,
+          "net_income": -339704000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 85932016000.0,
+          "net_income": 559647000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 78355916000.0,
+          "net_income": 1641332000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 84754837000.0,
+          "net_income": 763518000.0
+        }
+      ]
+    },
+    "Cardinal Health": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CAH/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 64009000000.0,
+          "net_income": 450000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 65627000000.0,
+          "net_income": 467000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 60940000000.0,
+          "net_income": 399000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 63672000000.0,
+          "net_income": 398000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 67513000000.0,
+          "net_income": 554000000.0
+        }
+      ]
+    },
+    "CVS Health": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CVS/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 102871000000.0,
+          "net_income": -3975000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 105693000000.0,
+          "net_income": 2943000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 100426000000.0,
+          "net_income": 2943000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 106096000000.0,
+          "net_income": 2979000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 108399000000.0,
+          "net_income": 2172000000.0
+        }
+      ]
+    },
+    "Cigna": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CI/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 65135000000.0,
+          "net_income": 1868000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 67624000000.0,
+          "net_income": 1234000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 63849000000.0,
+          "net_income": 1654000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 67031000000.0,
+          "net_income": 1660000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 68867000000.0,
+          "net_income": 1442000000.0
+        }
+      ]
+    },
+    "UnitedHealth": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/UNH/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 113161000000.0,
+          "net_income": 2348000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 113215000000.0,
+          "net_income": 10000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 111721000000.0,
+          "net_income": 6280000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 112032000000.0,
+          "net_income": 5484000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 112694000000.0,
+          "net_income": 4110000000.0
+        }
+      ]
+    }
+  }
+}

@@ -41,6 +41,11 @@ jobs:
         run: |
           for d in industries/*/; do python pipeline.py run "$(basename "$d")"; done
 
+      - name: Quarterly revenue and profit (daily)
+        if: github.event.schedule == '5 7 * * *' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: python financials.py
+
       - name: New SEC filings (last few minutes)
         if: env.SEC_USER_AGENT != ''
         continue-on-error: true
