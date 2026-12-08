@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-02 05:35 UTC",
+ "updated": "2026-12-08 19:52 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 111,
+   "tankers": 107,
    "likely_loaded": 15,
-   "moving": 42
+   "moving": 36
   }
  ],
- "heading_to_russian_oil_ports": 39,
+ "heading_to_russian_oil_ports": 41,
  "by_russian_port": {
   "Ust-Luga": 26,
   "St Petersburg": 3,
-  "Primorsk": 6,
+  "Primorsk": 8,
   "Vysotsk": 4
  },
- "no_declared_destination": 19,
+ "no_declared_destination": 18,
  "tracked_ships": [],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
 }
