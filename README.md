@@ -15,7 +15,7 @@ Without an API key, keyword rules classify the mentions. They're fast and free b
 
 ## Industries
 
-Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are two so far: `ai-chips` (the default) and `oil-gas-shipping`. Add the industry name after any command:
+Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are three so far: `ai-chips` (the default), `oil-gas-shipping` and `ai-power` (the power behind AI data centers: turbines, grid gear, cooling, nuclear and gas producers, and the big buyers). Add the industry name after any command:
 
 ```bash
 python pipeline.py run oil-gas-shipping
@@ -23,7 +23,12 @@ python pipeline.py review oil-gas-shipping
 python pipeline.py export oil-gas-shipping
 ```
 
-To add an industry, make a new folder under `industries/` with a `companies.json`. Each company has a `col` from 0 to 4 (its category on the map) and a one-line `role` in plain words.
+To add an industry, make a new folder under `industries/` with:
+- `companies.json`. Each company has a `col` from 0 to 4 (its category on the map), a one-line `role` in plain words and a `domain` (its website, used for its logo).
+- `industry.json`: its `title` and the names of its five `columns`, which `export` copies into `map_data.json`.
+- Optionally `seed_approved.json`, hand-researched links to start the map with.
+
+The scheduled job picks up every folder on its own, and a company can sit in more than one industry (Microsoft is in AI chips and AI power); new filings then update both.
 
 ## Daily use
 
@@ -67,6 +72,10 @@ New companies get news automatically once they're in a `companies.json`. Optiona
 - `press_feed`: the URL of the company's press-release feed.
 
 `news_filters.json` drops low-value stock chatter (auto-generated "is it a buy?" pieces, quote pages) by source or headline pattern. Edit it freely. With `ANTHROPIC_API_KEY` set, Claude also writes a one-line summary per story and suggests supplier, customer or stake links from headlines for review. The news reader never sends your SEC contact details to news sites.
+
+## Logos
+
+`python logos.py` saves each company's own website icon as `logos/<domain>.png`, trying Google's favicon service, icon.horse and DuckDuckGo and keeping the biggest. It only fetches logos that aren't saved yet (`--refresh` redoes them all) and writes `logos/index.json` with each logo's width, so a page can show initials instead of a tiny or missing one. A few sites block these services (AMD and TSMC, for example); those companies keep their initials. If a service hands back a stand-in letter instead of the real logo, add `"logo": false` to that company in `companies.json` and delete its file. The scheduled job runs it too.
 
 ## Adding companies
 

@@ -372,11 +372,14 @@ def export(out=None, companies=None):
             edges.append([ends[0], ends[1], a["kind"], a["detail"], a["source"], a["url"],
                           1 if a.get("estimate") else 0])
     linked = {n for e in edges for n in e[:2]}
-    nodes = [[c["name"], c.get("col", 0), c.get("role", "")] for c in companies if c["name"] in linked]
+    nodes = [[c["name"], c.get("col", 0), c.get("role", ""), c.get("domain", "")]
+             for c in companies if c["name"] in linked]
     facts = [[a["company"], a["detail"], a["source"], a["url"]] for a in approved if a["type"] == "fact"]
     news = [[n["time"], n["title"], n["companies"], n["source"], n["url"], n.get("summary", "")]
             for n in load_json(DATA / "news.json", [])[:400]]
-    save_json(out, {"updated": time.strftime("%Y-%m-%d"), "nodes": nodes, "edges": edges, "facts": facts, "news": news})
+    meta = load_json(INDUSTRIES / INDUSTRY / "industry.json", {})
+    save_json(out, {"updated": time.strftime("%Y-%m-%d"), "industry": INDUSTRY,
+                    "title": meta.get("title", INDUSTRY), "columns": meta.get("columns", []), "nodes": nodes, "edges": edges, "facts": facts, "news": news})
     print(f"wrote {len(nodes)} companies, {len(edges)} links, {len(facts)} facts and {len(news)} news stories to {out}")
 
 
@@ -388,12 +391,13 @@ def feed_entries(xml):
 
 
 def tracked_ciks():
-    """Every company with an SEC number, across all industries: cik -> (industry, name)."""
+    """Every company with an SEC number, across all industries: cik -> [(industry, name), ...].
+    One company can sit in several industries (Microsoft is in ai-chips and ai-power)."""
     out = {}
     for d in sorted(p for p in INDUSTRIES.iterdir() if p.is_dir()):
         for c in load_json(d / "companies.json", []):
             if c.get("cik"):
-                out[str(int(c["cik"])).zfill(10)] = (d.name, c["name"])
+                out.setdefault(str(int(c["cik"])).zfill(10), []).append((d.name, c["name"]))
     return out
 
 
@@ -407,8 +411,7 @@ def watch(edgar, interval=300, once=False, log=print):
         except Exception as e:
             log(f"! feed check failed: {e}")
             hits = set()
-        for cik in sorted(hits):
-            industry, name = tracked[cik]
+        for industry, name in sorted(e for cik in hits for e in tracked[cik]):
             set_industry(industry)
             companies = load_companies()
             before = set(load_json(DATA / "filings.json", {}))

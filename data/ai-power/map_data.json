@@ -1,0 +1,433 @@
+{
+  "updated": "2026-12-08",
+  "industry": "ai-power",
+  "title": "AI power",
+  "columns": [
+    "Power equipment",
+    "Grid gear",
+    "Cooling and build-out",
+    "Power producers",
+    "Data-center owners"
+  ],
+  "nodes": [
+    [
+      "GE Vernova",
+      0,
+      "Makes gas turbines, grid gear and wind turbines",
+      "gevernova.com"
+    ],
+    [
+      "Siemens Energy",
+      0,
+      "Makes gas turbines and grid equipment",
+      "siemens-energy.com"
+    ],
+    [
+      "Mitsubishi Heavy",
+      0,
+      "Makes large gas turbines",
+      "mhi.com"
+    ],
+    [
+      "Bloom Energy",
+      0,
+      "Makes fuel cells that power data centers on site",
+      "bloomenergy.com"
+    ],
+    [
+      "Westinghouse",
+      0,
+      "Designs and builds large nuclear reactors",
+      "westinghousenuclear.com"
+    ],
+    [
+      "Eaton",
+      1,
+      "Makes switchgear, power distribution and backup power",
+      "eaton.com"
+    ],
+    [
+      "Schneider Electric",
+      1,
+      "Makes electrical gear, backup power and cooling",
+      "se.com"
+    ],
+    [
+      "ABB",
+      1,
+      "Makes transformers, switchgear and electrification gear",
+      "abb.com"
+    ],
+    [
+      "Vertiv",
+      2,
+      "Makes power and cooling for data centers",
+      "vertiv.com"
+    ],
+    [
+      "Constellation",
+      3,
+      "Largest US nuclear power producer",
+      "constellationenergy.com"
+    ],
+    [
+      "Vistra",
+      3,
+      "Runs gas and nuclear power plants",
+      "vistracorp.com"
+    ],
+    [
+      "Talen",
+      3,
+      "Runs the Susquehanna nuclear plant and gas plants",
+      "talenenergy.com"
+    ],
+    [
+      "NextEra",
+      3,
+      "Largest US builder of wind, solar and batteries",
+      "nexteraenergy.com"
+    ],
+    [
+      "Dominion",
+      3,
+      "Utility for Virginia's data-center alley",
+      "dominionenergy.com"
+    ],
+    [
+      "AEP",
+      3,
+      "Utility across 11 states with the biggest US grid",
+      "aep.com"
+    ],
+    [
+      "Entergy",
+      3,
+      "Utility for Louisiana and the Gulf South",
+      "entergy.com"
+    ],
+    [
+      "Oklo",
+      3,
+      "Plans to build and run small nuclear plants",
+      "oklo.com"
+    ],
+    [
+      "TerraPower",
+      3,
+      "Develops Natrium nuclear plants",
+      "terrapower.com"
+    ],
+    [
+      "X-energy",
+      3,
+      "Develops small gas-cooled nuclear reactors",
+      "x-energy.com"
+    ],
+    [
+      "Kairos Power",
+      3,
+      "Develops small molten-salt nuclear reactors",
+      "kairospower.com"
+    ],
+    [
+      "Cameco",
+      3,
+      "Mines uranium and co-owns Westinghouse",
+      "cameco.com"
+    ],
+    [
+      "Microsoft",
+      4,
+      "Cloud giant buying power for AI data centers",
+      "microsoft.com"
+    ],
+    [
+      "Amazon",
+      4,
+      "Biggest corporate buyer of clean power",
+      "amazon.com"
+    ],
+    [
+      "Google",
+      4,
+      "Search and cloud giant buying power for AI",
+      "google.com"
+    ],
+    [
+      "Meta",
+      4,
+      "Facebook's owner, building giant AI campuses",
+      "meta.com"
+    ],
+    [
+      "Oracle",
+      4,
+      "Cloud company building AI data centers",
+      "oracle.com"
+    ],
+    [
+      "Equinix",
+      4,
+      "Largest data-center landlord",
+      "equinix.com"
+    ]
+  ],
+  "edges": [
+    [
+      "Talen",
+      "Amazon",
+      "supply",
+      "Up to 1.92 GW of Susquehanna nuclear power through 2042, about $18B over the contract",
+      "Talen release, June 2025",
+      "https://ir.talenenergy.com/node/8671/pdf",
+      0
+    ],
+    [
+      "Constellation",
+      "Microsoft",
+      "supply",
+      "20-year deal that restarts Three Mile Island Unit 1 as the Crane Clean Energy Center",
+      "Foley, Constellation and Meta PPA",
+      "https://www.foley.com/insights/publications/2025/06/constellation-and-meta-ppa-tech-ai-and-clean-energy-goals-preserve-existing-nucl/",
+      0
+    ],
+    [
+      "Constellation",
+      "Meta",
+      "supply",
+      "All 1.12 GW of the Clinton nuclear plant for 20 years from June 2027",
+      "Constellation release, June 2025",
+      "https://www.constellationenergy.com/news/2025/constellation-meta-sign-20-year-deal-for-clean-reliable-nuclear-energy-in-illinois.html",
+      0
+    ],
+    [
+      "Vistra",
+      "Meta",
+      "supply",
+      "2.1 GW from the Perry and Davis-Besse nuclear plants for 20 years, plus 433 MW of upgrades",
+      "TechCrunch, Jan 2026",
+      "https://techcrunch.com/2026/01/09/meta-signs-deals-with-three-nuclear-companies-for-6-plus-gw-of-power",
+      0
+    ],
+    [
+      "Oklo",
+      "Meta",
+      "supply",
+      "Up to 1.2 GW from an Oklo nuclear campus in Ohio, from about 2030",
+      "ANS Nuclear News, Jan 2026",
+      "https://www.ans.org/news/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower",
+      0
+    ],
+    [
+      "TerraPower",
+      "Meta",
+      "supply",
+      "Funds two Natrium units, up to 690 MW, as early as 2032",
+      "Meta announcement, Jan 2026",
+      "https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/",
+      0
+    ],
+    [
+      "NextEra",
+      "Google",
+      "supply",
+      "25-year deal to restart the 615 MW Duane Arnold nuclear plant in Iowa, back online about 2029",
+      "NextEra release, Oct 2025",
+      "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2025/10-27-2025-203948689",
+      0
+    ],
+    [
+      "Kairos Power",
+      "Google",
+      "supply",
+      "500 MW of small reactors by 2035",
+      "Utility Dive, Oct 2024",
+      "https://utilitydive.com/news/amazon-small-modular-reactor-deals-nuclear-dominion-x-energy-energy-northwest/730022",
+      0
+    ],
+    [
+      "Amazon",
+      "X-energy",
+      "stake",
+      "Anchored a ~$500M funding round; backs 5 GW of X-energy reactors by 2039",
+      "POWER magazine",
+      "https://www.powermag.com/amazon-backs-massive-nuclear-smr-deployment-5-gw-with-x-energy-agreements-with-energy-northwest-dominion",
+      0
+    ],
+    [
+      "Dominion",
+      "Amazon",
+      "supply",
+      "Agreement to explore small nuclear reactors in Virginia",
+      "Hart Energy, Oct 2024",
+      "https://hartenergy.com/exclusives/amazon-dominion-energy-form-small-modular-reactor-pact-210826",
+      0
+    ],
+    [
+      "Entergy",
+      "Meta",
+      "supply",
+      "Gas plants for Meta's Hyperion campus in Louisiana: 3 approved in 2025, 7 more agreed in March 2026",
+      "Fortune, Mar 2026",
+      "https://www.fortune.com/2026/03/27/meta-hyperion-10-gas-power-plants-louisiana-entergy/",
+      0
+    ],
+    [
+      "Bloom Energy",
+      "Oracle",
+      "supply",
+      "Up to 2.8 GW of fuel cells for Oracle's US data centers",
+      "The Register, Apr 2026",
+      "https://www.theregister.com/2026/04/14/oracle_bloom_fuel_cells/",
+      0
+    ],
+    [
+      "Bloom Energy",
+      "AEP",
+      "supply",
+      "Fuel cells AEP deploys for data-center customers",
+      "Bloom Energy release",
+      "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/",
+      0
+    ],
+    [
+      "Bloom Energy",
+      "Equinix",
+      "supply",
+      "Fuel cells at Equinix data centers",
+      "Bloom Energy release",
+      "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/",
+      0
+    ],
+    [
+      "Cameco",
+      "Westinghouse",
+      "stake",
+      "Co-owns Westinghouse with Brookfield; partner in the $80B US reactor program",
+      "World Nuclear News, Oct 2025",
+      "https://world-nuclear-news.org/articles/brookfield-cameco-team-with-us-government-for-ap1000-deployment",
+      0
+    ],
+    [
+      "GE Vernova",
+      "Siemens Energy",
+      "rival",
+      "Large gas turbines: 116 GW vs 69 GW backlog",
+      "Oilprice.com, gas turbine shortage",
+      "https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html",
+      0
+    ],
+    [
+      "GE Vernova",
+      "Mitsubishi Heavy",
+      "rival",
+      "Large gas turbines: 116 GW vs 35 GW backlog",
+      "Oilprice.com, gas turbine shortage",
+      "https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html",
+      0
+    ],
+    [
+      "Mitsubishi Heavy",
+      "Siemens Energy",
+      "rival",
+      "The big three hold about two-thirds of gas turbine capacity",
+      "BloombergNEF",
+      "https://about.bnef.com/insights/industry-and-buildings/global-gas-turbine-manufacturing-outlook-crunch-for-now/",
+      0
+    ],
+    [
+      "Schneider Electric",
+      "Vertiv",
+      "rival",
+      "Data-center power and cooling",
+      "Mordor Intelligence",
+      "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
+      0
+    ],
+    [
+      "Eaton",
+      "Vertiv",
+      "rival",
+      "Data-center power",
+      "Mordor Intelligence",
+      "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
+      0
+    ],
+    [
+      "Eaton",
+      "Schneider Electric",
+      "rival",
+      "Data-center power",
+      "Mordor Intelligence",
+      "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
+      0
+    ],
+    [
+      "ABB",
+      "Schneider Electric",
+      "rival",
+      "Data-center power",
+      "Mordor Intelligence",
+      "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
+      0
+    ]
+  ],
+  "facts": [
+    [
+      "GE Vernova",
+      "Gas turbine backlog plus reserved slots hit 116 GW in Q2 2026, mostly sold out through 2030",
+      "Utility Dive",
+      "https://www.utilitydive.com/news/ge-vernova-gas-turbine-backlog-climbs-to-116-gw/826039/"
+    ],
+    [
+      "Siemens Energy",
+      "Gas turbine backlog of 69 GW at June 30, 2026; lead times three years or more",
+      "Oilprice.com",
+      "https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html"
+    ],
+    [
+      "Vertiv",
+      "Partner on NVIDIA's 800-volt DC rack power; products due in the second half of 2026",
+      "Vertiv",
+      "https://www.vertiv.com/en-us/insights/articles/educational-articles/powering-the-future-of-ai-factories-vertivs-role-in-the-800-vdc-ecosystem/"
+    ],
+    [
+      "Eaton",
+      "Partner on NVIDIA's 800-volt DC data-center power, with Schneider and Vertiv",
+      "NVIDIA developer blog",
+      "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-Generation-of-ai-factories"
+    ],
+    [
+      "Bloom Energy",
+      "Brookfield raised its fuel-cell financing framework from $5B to $25B",
+      "Data Center Dynamics",
+      "https://www.datacenterdynamics.com/en/news/brookfield-expands-partnership-with-bloom-energy-to-support-fuel-cell-deployment-across-ai-data-centers/"
+    ],
+    [
+      "Westinghouse",
+      "US government partnership to build at least $80B of new reactors",
+      "World Nuclear News, Oct 2025",
+      "https://world-nuclear-news.org/articles/brookfield-cameco-team-with-us-government-for-ap1000-deployment"
+    ],
+    [
+      "Meta",
+      "Nuclear deals with Vistra, Oklo, TerraPower and Constellation could add up to 6.6 GW by 2035",
+      "Meta announcement, Jan 2026",
+      "https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/"
+    ],
+    [
+      "Modexus",
+      "Modine renamed itself Modexus Solutions on Nov 16, 2026, to focus on data-center cooling",
+      "Modexus 8-K",
+      "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926128553/tm2629849d1_ex99-1.htm"
+    ],
+    [
+      "Caterpillar",
+      "Supplying 4 GW of gas generator sets for Joule's data-center campus in Utah",
+      "Microgrid Knowledge",
+      "https://www.microgridknowledge.com/data-center-microgrids/news/55308489/cat-commits-to-providing-4-gw-of-chp-power-for-utah-ai-data-center"
+    ]
+  ],
+  "news": []
+}

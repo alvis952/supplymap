@@ -1,6 +1,6 @@
 # Keeps SupplyMap's data fresh on GitHub's free runners, with no computer of yours switched on.
 # Every 10 minutes: new SEC filings, news for every company, the Baltic tanker snapshot,
-# then the map files. One failing source never stops the others. Once a day at 07:05 UTC: a full pass over every company's latest filings.
+# then any missing company logos and the map files. One failing source never stops the others. Once a day at 07:05 UTC: a full pass over every company's latest filings.
 # Results are committed back to this repository, which also keeps the schedule active.
 name: Update SupplyMap data
 
@@ -35,12 +35,11 @@ jobs:
         if: env.SEC_USER_AGENT == ''
         run: echo "::warning::Secret SEC_USER_AGENT is missing, so SEC filings are skipped. Add it under Settings > Secrets and variables > Actions."
 
-      - name: Daily full pass over filings
-        if: github.event.schedule == '5 7 * * *' && env.SEC_USER_AGENT != ''
+      - name: Daily full pass over filings (also on a manual run)
+        if: (github.event.schedule == '5 7 * * *' || github.event_name == 'workflow_dispatch') && env.SEC_USER_AGENT != ''
         continue-on-error: true
         run: |
-          python pipeline.py run ai-chips
-          python pipeline.py run oil-gas-shipping
+          for d in industries/*/; do python pipeline.py run "$(basename "$d")"; done
 
       - name: New SEC filings (last few minutes)
         if: env.SEC_USER_AGENT != ''
@@ -55,16 +54,19 @@ jobs:
         run: python ships.py
         continue-on-error: true
 
+      - name: Company logos (only fetches ones not saved yet)
+        continue-on-error: true
+        run: python logos.py
+
       - name: Map files
         run: |
-          python pipeline.py export ai-chips
-          python pipeline.py export oil-gas-shipping
+          for d in industries/*/; do python pipeline.py export "$(basename "$d")"; done
 
       - name: Save results
         run: |
           git config user.name "supplymap-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data ships
+          git add data ships logos
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -m "Data update $(date -u '+%Y-%m-%d %H:%M') UTC"
           git pull --rebase --autostash
