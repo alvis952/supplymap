@@ -2,14 +2,23 @@
 # Every 10 minutes: new SEC filings, news for every company, the Baltic tanker snapshot,
 # then any missing company logos and the map files. One failing source never stops the others. Once a day at 07:05 UTC: a full pass over every company's latest filings.
 # A push that changes code or a company list also runs the full pass.
-# Results are committed back to this repository, which also keeps the schedule active.
+# Results are committed back to this repository.
+# GitHub often skips schedules on small repositories (on Dec 9 it ran none for 13 hours), so
+# each successful run also starts the next one about 10 minutes later. The schedule stays as
+# a backup that restarts the chain if it ever stops. To pause everything: Actions > Update
+# SupplyMap data > ... > Disable workflow.
 name: Update SupplyMap data
 
 on:
   schedule:
     - cron: "*/10 * * * *"
     - cron: "5 7 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Full pass over every company's filings and results"
+        type: boolean
+        default: true
   # A change to the code or a company list runs the full pass at once, so a new
   # industry fills in without waiting for 07:05. The bot's own data commits don't
   # trigger this (GitHub never starts workflows from GITHUB_TOKEN pushes).
@@ -19,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: supplymap-update
@@ -32,6 +42,9 @@ jobs:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
+      - name: Note the start time
+        run: echo "STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v6
 
       - uses: actions/setup-python@v6
@@ -42,14 +55,26 @@ jobs:
         if: env.SEC_USER_AGENT == ''
         run: echo "::warning::Secret SEC_USER_AGENT is missing, so SEC filings are skipped. Add it under Settings > Secrets and variables > Actions."
 
+      - name: Quick or full pass?
+        id: mode
+        run: |
+          last=$(cat data/last_full_pass.txt 2>/dev/null || echo 0)
+          now=$(date -u +%s)
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event.schedule }}" = "5 7 * * *" ] \
+             || [ "${{ inputs.full }}" = "true" ] || [ $((now - last)) -ge 86400 ]; then
+            echo "full=true" >> "$GITHUB_OUTPUT"; echo "$now" > data/last_full_pass.txt; echo "Full pass"
+          else
+            echo "full=false" >> "$GITHUB_OUTPUT"; echo "Quick pass"
+          fi
+
       - name: Daily full pass over filings (also on a manual run or a code push)
-        if: (github.event.schedule == '5 7 * * *' || github.event_name != 'schedule') && env.SEC_USER_AGENT != ''
+        if: steps.mode.outputs.full == 'true' && env.SEC_USER_AGENT != ''
         continue-on-error: true
         run: |
           for d in industries/*/; do python pipeline.py run "$(basename "$d")"; done
 
       - name: Quarterly revenue and profit (daily)
-        if: github.event.schedule == '5 7 * * *' || github.event_name != 'schedule'
+        if: steps.mode.outputs.full == 'true'
         continue-on-error: true
         run: python financials.py
 
@@ -89,3 +114,17 @@ jobs:
             exit 0
           fi
           git push
+
+      # Only after a clean run, so a broken run sends one email instead of one every 10 minutes.
+      - name: Start the next run in about 10 minutes
+        if: success() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wait=$(( 600 - ($(date +%s) - STARTED) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          # One chain only: if another run is already waiting or running, it carries on.
+          others=$(gh run list --workflow update.yml --limit 20 --json databaseId,status \
+            --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != \"completed\")] | length")
+          if [ "$others" != "0" ]; then echo "Another run is queued, not starting a new one"; exit 0; fi
+          gh workflow run update.yml --ref main -f full=false
