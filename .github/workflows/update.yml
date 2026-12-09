@@ -1,6 +1,7 @@
 # Keeps SupplyMap's data fresh on GitHub's free runners, with no computer of yours switched on.
 # Every 10 minutes: new SEC filings, news for every company, the Baltic tanker snapshot,
 # then any missing company logos and the map files. One failing source never stops the others. Once a day at 07:05 UTC: a full pass over every company's latest filings.
+# A push that changes code or a company list also runs the full pass.
 # Results are committed back to this repository, which also keeps the schedule active.
 name: Update SupplyMap data
 
@@ -9,6 +10,12 @@ on:
     - cron: "*/10 * * * *"
     - cron: "5 7 * * *"
   workflow_dispatch: {}
+  # A change to the code or a company list runs the full pass at once, so a new
+  # industry fills in without waiting for 07:05. The bot's own data commits don't
+  # trigger this (GitHub never starts workflows from GITHUB_TOKEN pushes).
+  push:
+    branches: [main]
+    paths: ["industries/**", "*.py", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
@@ -20,7 +27,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     env:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -35,14 +42,14 @@ jobs:
         if: env.SEC_USER_AGENT == ''
         run: echo "::warning::Secret SEC_USER_AGENT is missing, so SEC filings are skipped. Add it under Settings > Secrets and variables > Actions."
 
-      - name: Daily full pass over filings (also on a manual run)
-        if: (github.event.schedule == '5 7 * * *' || github.event_name == 'workflow_dispatch') && env.SEC_USER_AGENT != ''
+      - name: Daily full pass over filings (also on a manual run or a code push)
+        if: (github.event.schedule == '5 7 * * *' || github.event_name != 'schedule') && env.SEC_USER_AGENT != ''
         continue-on-error: true
         run: |
           for d in industries/*/; do python pipeline.py run "$(basename "$d")"; done
 
       - name: Quarterly revenue and profit (daily)
-        if: github.event.schedule == '5 7 * * *' || github.event_name == 'workflow_dispatch'
+        if: github.event.schedule == '5 7 * * *' || github.event_name != 'schedule'
         continue-on-error: true
         run: python financials.py
 
