@@ -1,6 +1,8 @@
-# SupplyMap: SEC filing pipeline
+# SupplyMap
 
-This reads the latest 10-K, 10-Q and 20-F filings for every company in an industry list. It finds the sentences that name another company on the map and turns each one into a suggested link (supplies, competes or holds a stake), plus customer-concentration facts like NVIDIA's "Customer A: 22% of revenue". Nothing reaches the map until you approve it.
+A free, public-data map of who supplies whom, one industry at a time, with every link traced to its source. The website lives in `site/` (see "The public website" below); everything else here keeps its data fresh.
+
+The SEC pipeline reads the latest 10-K, 10-Q and 20-F filings for every company in an industry list. It finds the sentences that name another company on the map and turns each one into a suggested link (supplies, competes or holds a stake), plus customer-concentration facts like NVIDIA's "Customer A: 22% of revenue". Nothing reaches the map until you approve it.
 
 ## Setup (once)
 
@@ -42,16 +44,12 @@ For AI chips, the first run starts from `industries/ai-chips/seed_approved.json`
 
 ## Updating the map
 
-The map page reads everything from `map_data.json`. After `export`:
-1. Open the map and use **Preview a data file** to check `data/<industry>/map_data.json` before anyone else sees it.
-2. Ask Claude to publish the new `map_data.json` to the map artifact. Only the data file changes, and the page stays the same.
+Nothing to do by hand: the scheduled job exports every industry's `map_data.json` after each run, and the `Publish website` workflow rebuilds the site from it. Filings are cached in `data/<industry>/filings`, so reruns only download what's new. Suggestions you already approved or rejected never come back.
 
-Filings are cached in `data/<industry>/filings`, so reruns only download what's new. Suggestions you already approved or rejected never come back.
-
-To run it every night at 7:00 (macOS or Linux), add this line with `crontab -e`:
+To run it on your own computer every night at 7:00 (macOS or Linux), add this line with `crontab -e`:
 
 ```
-0 7 * * * cd /path/to/chipmap-pipeline && SEC_USER_AGENT="Your Name you@email.com" python3 pipeline.py run ai-chips >> data/run.log 2>&1
+0 7 * * * cd /path/to/supplymap && SEC_USER_AGENT="Your Name you@email.com" python3 pipeline.py run ai-chips >> data/run.log 2>&1
 ```
 
 ## Being first: live filings and live tankers
