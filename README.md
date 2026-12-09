@@ -17,7 +17,7 @@ Without an API key, keyword rules classify the mentions. They're fast and free b
 
 ## Industries
 
-Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are five so far: `ai-chips` (the default), `oil-gas-shipping`, `ev-batteries` (lithium miners, battery makers, car chips and parts, carmakers, charging), `medicines` (ingredient and contract makers, drug makers, packaging, distributors, pharmacies and insurers) and `ai-power` (the power behind AI data centers: turbines, grid gear, cooling, nuclear and gas producers, and the big buyers). Add the industry name after any command:
+Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are five so far: `ai-chips` (the default), `oil-gas-shipping`, `ev-batteries` (lithium miners, battery makers, car chips and parts, carmakers, charging), `medicines` (suppliers to drug makers, drug makers, distributors, pharmacies and insurers) and `energy` (turbines, solar and wind, uranium and new reactors, grid gear, power producers, utilities, and the big power buyers). Each industry has 3 to 7 stages, set in its `industry.json`. Add the industry name after any command:
 
 ```bash
 python pipeline.py run oil-gas-shipping
@@ -30,7 +30,7 @@ To add an industry, make a new folder under `industries/` with:
 - `industry.json`: its `title` and the names of its five `columns`, which `export` copies into `map_data.json`.
 - Optionally `seed_approved.json`, hand-researched links to start the map with.
 
-The scheduled job picks up every folder on its own, and a company can sit in more than one industry (Microsoft is in AI chips and AI power); new filings then update both.
+The scheduled job picks up every folder on its own, and a company can sit in more than one industry (Microsoft is in AI chips and Energy); new filings then update both.
 
 ## Daily use
 

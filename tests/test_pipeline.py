@@ -149,10 +149,10 @@ class FeedTests(unittest.TestCase):
         t = P.tracked_ciks()
         self.assertEqual(t["0001045810"], [("ai-chips", "NVIDIA")])
         self.assertEqual(t["0000093410"], [("oil-gas-shipping", "Chevron")])
-        self.assertIn(("ai-power", "GE Vernova"), t["0001996810"])
+        self.assertIn(("energy", "GE Vernova"), t["0001996810"])
 
     def test_company_in_two_industries_is_tracked_in_both(self):
-        self.assertEqual(sorted(i for i, _ in P.tracked_ciks()["0000789019"]), ["ai-chips", "ai-power"])
+        self.assertEqual(sorted(i for i, _ in P.tracked_ciks()["0000789019"]), ["ai-chips", "energy"])
 
     def test_every_industry_list_is_well_formed(self):
         for d in sorted(p for p in P.INDUSTRIES.iterdir() if p.is_dir()):

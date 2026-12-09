@@ -395,7 +395,7 @@ def feed_entries(xml):
 
 def tracked_ciks():
     """Every company with an SEC number, across all industries: cik -> [(industry, name), ...].
-    One company can sit in several industries (Microsoft is in ai-chips and ai-power)."""
+    One company can sit in several industries (Microsoft is in ai-chips and energy)."""
     out = {}
     for d in sorted(p for p in INDUSTRIES.iterdir() if p.is_dir()):
         for c in load_json(d / "companies.json", []):

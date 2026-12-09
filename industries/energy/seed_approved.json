@@ -253,34 +253,6 @@
  },
  {
   "type": "edge",
-  "from": "Schneider Electric",
-  "to": "Vertiv",
-  "kind": "rival",
-  "detail": "Data-center power and cooling",
-  "source": "Mordor Intelligence",
-  "url": "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
-  "estimate": false,
-  "status": "approved",
-  "confidence": "hand-researched",
-  "evidence": "",
-  "id": "5b38b5c485f3"
- },
- {
-  "type": "edge",
-  "from": "Eaton",
-  "to": "Vertiv",
-  "kind": "rival",
-  "detail": "Data-center power",
-  "source": "Mordor Intelligence",
-  "url": "https://www.mordorintelligence.com/industry-reports/global-data-center-power-market-industry/companies",
-  "estimate": false,
-  "status": "approved",
-  "confidence": "hand-researched",
-  "evidence": "",
-  "id": "07882c047531"
- },
- {
-  "type": "edge",
   "from": "Eaton",
   "to": "Schneider Electric",
   "kind": "rival",
@@ -333,18 +305,6 @@
  },
  {
   "type": "fact",
-  "company": "Vertiv",
-  "detail": "Partner on NVIDIA's 800-volt DC rack power; products due in the second half of 2026",
-  "source": "Vertiv",
-  "url": "https://www.vertiv.com/en-us/insights/articles/educational-articles/powering-the-future-of-ai-factories-vertivs-role-in-the-800-vdc-ecosystem/",
-  "estimate": false,
-  "status": "approved",
-  "confidence": "hand-researched",
-  "evidence": "",
-  "id": "cf4fac95c559"
- },
- {
-  "type": "fact",
   "company": "Eaton",
   "detail": "Partner on NVIDIA's 800-volt DC data-center power, with Schneider and Vertiv",
   "source": "NVIDIA developer blog",
@@ -393,18 +353,6 @@
  },
  {
   "type": "fact",
-  "company": "Modexus",
-  "detail": "Modine renamed itself Modexus Solutions on Nov 16, 2026, to focus on data-center cooling",
-  "source": "Modexus 8-K",
-  "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926128553/tm2629849d1_ex99-1.htm",
-  "estimate": false,
-  "status": "approved",
-  "confidence": "hand-researched",
-  "evidence": "",
-  "id": "fb179ae3b87e"
- },
- {
-  "type": "fact",
   "company": "Caterpillar",
   "detail": "Supplying 4 GW of gas generator sets for Joule's data-center campus in Utah",
   "source": "Microgrid Knowledge",
@@ -414,5 +362,47 @@
   "confidence": "hand-researched",
   "evidence": "",
   "id": "6d3b7e019f5d"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Amazon",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "1a8b25997f19"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Google",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "e23e6924a98b"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Microsoft",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "a3be1b885602"
  }
 ]

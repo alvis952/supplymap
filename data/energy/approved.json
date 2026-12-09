@@ -984,5 +984,47 @@
   "status": "approved",
   "confidence": "keyword rule, checked by Claude",
   "id": "294c9c0270f2"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Amazon",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "1a8b25997f19"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Google",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "e23e6924a98b"
+ },
+ {
+  "type": "edge",
+  "from": "Duke Energy",
+  "to": "Microsoft",
+  "kind": "supply",
+  "detail": "Signed agreements in May 2024 to shape new clean-power tariffs in the Carolinas, including new nuclear and storage",
+  "source": "Duke Energy announcement, May 2024 (via Power Engineering)",
+  "url": "https://www.power-eng.com/news/duke-energy-tech-giants-announce-agreements-to-drive-clean-energy-deployments/",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "a3be1b885602"
  }
 ]
