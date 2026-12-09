@@ -147,6 +147,126 @@
       4,
       "Makes iPhones and Macs",
       "apple.com"
+    ],
+    [
+      "KLA",
+      0,
+      "Makes machines that check chips for flaws",
+      "kla.com"
+    ],
+    [
+      "Tokyo Electron",
+      0,
+      "Makes chipmaking machines",
+      "tel.com"
+    ],
+    [
+      "ASM International",
+      0,
+      "Makes machines that lay down atom-thin layers",
+      "asm.com"
+    ],
+    [
+      "Zeiss",
+      0,
+      "Makes the optics inside ASML's machines",
+      "zeiss.com"
+    ],
+    [
+      "Cadence",
+      0,
+      "Makes software for designing chips",
+      "cadence.com"
+    ],
+    [
+      "Synopsys",
+      0,
+      "Makes software for designing chips",
+      "synopsys.com"
+    ],
+    [
+      "GlobalFoundries",
+      1,
+      "Builds chips for other companies",
+      "gf.com"
+    ],
+    [
+      "SMIC",
+      1,
+      "China's biggest contract chipmaker",
+      "smics.com"
+    ],
+    [
+      "CXMT",
+      1,
+      "Chinese memory maker",
+      "cxmt.com"
+    ],
+    [
+      "ASE",
+      1,
+      "Packages and tests finished chips",
+      "aseglobal.com"
+    ],
+    [
+      "Amkor",
+      1,
+      "Packages and tests finished chips",
+      "amkor.com"
+    ],
+    [
+      "Arm",
+      2,
+      "Designs the chip blueprints most phones use",
+      "arm.com"
+    ],
+    [
+      "Huawei",
+      2,
+      "Designs its own AI and phone chips",
+      "huawei.com"
+    ],
+    [
+      "Wistron",
+      3,
+      "Assembles AI servers",
+      "wistron.com"
+    ],
+    [
+      "Super Micro",
+      3,
+      "Builds AI servers",
+      "supermicro.com"
+    ],
+    [
+      "Dell",
+      3,
+      "Builds servers and PCs",
+      "dell.com"
+    ],
+    [
+      "HPE",
+      3,
+      "Builds servers for businesses",
+      "hpe.com"
+    ],
+    [
+      "Vertiv",
+      3,
+      "Makes power and cooling for data centers",
+      "vertiv.com"
+    ],
+    [
+      "Oracle",
+      4,
+      "Cloud company renting out AI computing",
+      "oracle.com"
+    ],
+    [
+      "CoreWeave",
+      4,
+      "Cloud built on Nvidia chips",
+      "coreweave.com"
     ]
   ],
   "edges": [
@@ -833,6 +953,501 @@
       "Apple 10-K filed 2026-11-03",
       "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
       0
+    ],
+    [
+      "Lam Research",
+      "TSMC",
+      "supply",
+      "Among Lam's most significant customers",
+      "Lam Research 10-K filed 2026-08-07",
+      "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      0
+    ],
+    [
+      "Lam Research",
+      "Samsung",
+      "supply",
+      "Among Lam's most significant customers",
+      "Lam Research 10-K filed 2026-08-07",
+      "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      0
+    ],
+    [
+      "TSMC",
+      "Intel",
+      "supply",
+      "Makes key tiles for Intel's products, and more beyond Intel 18A",
+      "Intel 10-K filed 2026-01-23",
+      "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      0
+    ],
+    [
+      "ASML",
+      "Intel",
+      "supply",
+      "Sole supplier of the EUV machines Intel uses for Intel 4, 3 and 18A",
+      "Intel 10-K filed 2026-01-23",
+      "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      0
+    ],
+    [
+      "TSMC",
+      "NVIDIA",
+      "supply",
+      "Makes NVIDIA's chips",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "Samsung",
+      "NVIDIA",
+      "supply",
+      "A foundry for NVIDIA, and a memory supplier",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "SK hynix",
+      "NVIDIA",
+      "supply",
+      "Memory supplier to NVIDIA",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "Micron",
+      "NVIDIA",
+      "supply",
+      "Memory supplier to NVIDIA",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "NVIDIA",
+      "Intel",
+      "stake",
+      "Holds Intel shares, with gains booked in fiscal 2026",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "TSMC",
+      "AMD",
+      "supply",
+      "Makes all of AMD's processors and GPUs at 7nm or smaller",
+      "AMD 10-Q filed 2026-11-04",
+      "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      0
+    ],
+    [
+      "TSMC",
+      "Broadcom",
+      "supply",
+      "Made about 95% of the wafers for Broadcom's chips in 2025",
+      "Broadcom 10-K filed 2025-12-18",
+      "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      0
+    ],
+    [
+      "TSMC",
+      "Qualcomm",
+      "supply",
+      "One of Qualcomm's main foundries",
+      "Qualcomm 10-K filed 2026-11-04",
+      "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      0
+    ],
+    [
+      "ASML",
+      "Zeiss",
+      "stake",
+      "Owns 24.9% of Carl Zeiss SMT",
+      "ASML 20-F filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      0
+    ],
+    [
+      "Zeiss",
+      "ASML",
+      "supply",
+      "Sole supplier of the optics in ASML's machines; ASML is its only customer",
+      "ASML 20-F filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      0
+    ],
+    [
+      "ASM International",
+      "Lam Research",
+      "rival",
+      "Deposition tools",
+      "Lam Research 10-K filed 2026-08-07",
+      "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      0
+    ],
+    [
+      "Lam Research",
+      "Tokyo Electron",
+      "rival",
+      "Etch tools",
+      "Lam Research 10-K filed 2026-08-07",
+      "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      0
+    ],
+    [
+      "CXMT",
+      "Micron",
+      "rival",
+      "DRAM memory",
+      "Micron 10-K filed 2026-10-09",
+      "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      0
+    ],
+    [
+      "GlobalFoundries",
+      "Intel",
+      "rival",
+      "Contract chipmaking",
+      "Intel 10-K filed 2026-01-23",
+      "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      0
+    ],
+    [
+      "Intel",
+      "SMIC",
+      "rival",
+      "Contract chipmaking",
+      "Intel 10-K filed 2026-01-23",
+      "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      0
+    ],
+    [
+      "Wistron",
+      "NVIDIA",
+      "supply",
+      "Assembly and testing for NVIDIA",
+      "NVIDIA 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      0
+    ],
+    [
+      "GlobalFoundries",
+      "Qualcomm",
+      "supply",
+      "One of Qualcomm's primary foundries",
+      "Qualcomm 10-K filed 2026-11-04",
+      "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      0
+    ],
+    [
+      "KLA",
+      "TSMC",
+      "supply",
+      "Over 10% of KLA's revenue",
+      "KLA 10-K filed 2026-08-06",
+      "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      0
+    ],
+    [
+      "ASML",
+      "KLA",
+      "rival",
+      "Chip inspection and measurement",
+      "KLA 10-K filed 2026-08-06",
+      "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      0
+    ],
+    [
+      "Applied Materials",
+      "KLA",
+      "rival",
+      "Chip inspection and process control",
+      "KLA 10-K filed 2026-08-06",
+      "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      0
+    ],
+    [
+      "Cadence",
+      "Synopsys",
+      "rival",
+      "Chip design software",
+      "Cadence 10-K filed 2026-02-19",
+      "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      0
+    ],
+    [
+      "GlobalFoundries",
+      "TSMC",
+      "rival",
+      "Contract chipmaking",
+      "GlobalFoundries 20-F filed 2026-02-27",
+      "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+      0
+    ],
+    [
+      "GlobalFoundries",
+      "SMIC",
+      "rival",
+      "Contract chipmaking",
+      "GlobalFoundries 20-F filed 2026-02-27",
+      "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+      0
+    ],
+    [
+      "GlobalFoundries",
+      "Samsung",
+      "rival",
+      "Contract chipmaking",
+      "GlobalFoundries 20-F filed 2026-02-27",
+      "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+      0
+    ],
+    [
+      "ASE",
+      "TSMC",
+      "supply",
+      "TSMC's preferred, non-exclusive packaging and test provider since 1997",
+      "ASE 20-F filed 2026-04-01",
+      "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+      0
+    ],
+    [
+      "Amkor",
+      "Qualcomm",
+      "supply",
+      "11.1% of Amkor's 2025 sales",
+      "Amkor 10-K filed 2026-02-20",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+      0
+    ],
+    [
+      "Amkor",
+      "Apple",
+      "supply",
+      "29.8% of Amkor's 2025 sales",
+      "Amkor 10-K filed 2026-02-20",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+      0
+    ],
+    [
+      "ASE",
+      "Amkor",
+      "rival",
+      "Chip packaging and test",
+      "Amkor 10-K filed 2026-02-20",
+      "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+      0
+    ],
+    [
+      "Arm",
+      "Qualcomm",
+      "supply",
+      "Licenses its chip designs to Qualcomm; the two are in court",
+      "Arm 20-F filed 2026-05-26",
+      "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+      0
+    ],
+    [
+      "Foxconn",
+      "Super Micro",
+      "rival",
+      "Servers",
+      "Super Micro 10-K filed 2026-08-31",
+      "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      0
+    ],
+    [
+      "Quanta",
+      "Super Micro",
+      "rival",
+      "Servers",
+      "Super Micro 10-K filed 2026-08-31",
+      "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      0
+    ],
+    [
+      "Dell",
+      "Super Micro",
+      "rival",
+      "Servers",
+      "Super Micro 10-K filed 2026-08-31",
+      "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      0
+    ],
+    [
+      "Oracle",
+      "HPE",
+      "stake",
+      "Got a warrant for HPE shares in July 2026",
+      "HPE 10-Q filed 2026-09-03",
+      "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+      0
+    ],
+    [
+      "HPE",
+      "Super Micro",
+      "rival",
+      "Data-center servers",
+      "HPE 10-K filed 2025-12-18",
+      "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+      0
+    ],
+    [
+      "Dell",
+      "HPE",
+      "rival",
+      "Servers",
+      "HPE 10-K filed 2025-12-18",
+      "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+      0
+    ],
+    [
+      "HPE",
+      "Huawei",
+      "rival",
+      "Networking gear",
+      "HPE 10-K filed 2025-12-18",
+      "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+      0
+    ],
+    [
+      "Huawei",
+      "Vertiv",
+      "rival",
+      "Data-center power",
+      "Vertiv 10-K filed 2026-02-13",
+      "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+      0
+    ],
+    [
+      "Google",
+      "Oracle",
+      "rival",
+      "Cloud computing",
+      "Oracle 10-K filed 2026-06-22",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      0
+    ],
+    [
+      "Microsoft",
+      "Oracle",
+      "rival",
+      "Cloud computing",
+      "Oracle 10-K filed 2026-06-22",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      0
+    ],
+    [
+      "Amazon",
+      "Oracle",
+      "rival",
+      "Cloud computing",
+      "Oracle 10-K filed 2026-06-22",
+      "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      0
+    ],
+    [
+      "NVIDIA",
+      "CoreWeave",
+      "supply",
+      "All the GPUs CoreWeave runs today are NVIDIA's",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "OpenAI",
+      "supply",
+      "Contracts with OpenAI since May 2025",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "Meta",
+      "supply",
+      "Meta committed up to about $21.0B in March 2026, after $14.2B in September 2025",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "Google",
+      "rival",
+      "Cloud computing for AI",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "Microsoft",
+      "rival",
+      "Cloud computing for AI",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "Amazon",
+      "CoreWeave",
+      "rival",
+      "Cloud computing for AI",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "Oracle",
+      "rival",
+      "Cloud computing for AI",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      0
+    ],
+    [
+      "Intel",
+      "CoreWeave",
+      "supply",
+      "CPUs in CoreWeave's clusters",
+      "CoreWeave 10-K filed 2026-03-02",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      0
+    ],
+    [
+      "AMD",
+      "CoreWeave",
+      "supply",
+      "CPUs in CoreWeave's clusters",
+      "CoreWeave 10-K filed 2026-03-02",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      0
+    ],
+    [
+      "CoreWeave",
+      "Microsoft",
+      "supply",
+      "About 67% of CoreWeave's 2025 revenue",
+      "CoreWeave 10-K filed 2026-03-02",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      0
+    ],
+    [
+      "NVIDIA",
+      "CoreWeave",
+      "stake",
+      "Invested $2B in CoreWeave shares in January 2026, at $87.20 each",
+      "CoreWeave 10-K filed 2026-03-02",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+      0
     ]
   ],
   "facts": [
@@ -943,6 +1558,18 @@
       "One direct customer was 14% of FY2026 revenue; one distributor was 37%",
       "Marvell 10-K filed 2026-03-11",
       "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm"
+    ],
+    [
+      "GlobalFoundries",
+      "Its top customer was 16.4% of wafer revenue in 2025",
+      "GlobalFoundries 20-F filed 2026-02-27",
+      "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm"
+    ],
+    [
+      "CoreWeave",
+      "Its two biggest customers were 24% and 30% of revenue in Q3 2026; a year earlier one customer was 67%",
+      "CoreWeave 10-Q filed 2026-11-12",
+      "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
     ]
   ],
   "news": [
@@ -5903,6 +6530,715 @@
           "end": "2026-09-26",
           "revenue": 114477000000,
           "net_income": 30711000000
+        }
+      ]
+    },
+    "KLA": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=319201&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 3076851000,
+          "net_income": 824527000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 3063029000,
+          "net_income": 1088416000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 3174741000,
+          "net_income": 1202849000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3209696000,
+          "net_income": 1121040000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3297146000,
+          "net_income": 1145682000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3415078000,
+          "net_income": 1200990000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3657556000,
+          "net_income": 1363059000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 4136015000,
+          "net_income": 1548588000
+        }
+      ]
+    },
+    "Tokyo Electron": {
+      "currency": "JPY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/8035.T/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 630082000000.0,
+          "net_income": 123825000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 552047000000.0,
+          "net_income": 118538000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 711818000000.0,
+          "net_income": 214290000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 732388000000.0,
+          "net_income": 164341000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 935067000000.0,
+          "net_income": 212588000000.0
+        }
+      ]
+    },
+    "ASM International": {
+      "currency": "EUR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ASM.AS/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 835600000.0,
+          "net_income": 202400000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 698300000.0,
+          "net_income": 166000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 862500000.0,
+          "net_income": 238500000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1003100000.0,
+          "net_income": 285400000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1159400000.0,
+          "net_income": 308100000.0
+        }
+      ]
+    },
+    "Cadence": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=813672&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 1355981000,
+          "net_income": 340210000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 1242366000,
+          "net_income": 273579000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 1275441000,
+          "net_income": 160051000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1338838000,
+          "net_income": 287122000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1440114000,
+          "net_income": 388136000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1474220000,
+          "net_income": 335660000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1584451000,
+          "net_income": 367076000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1633311000,
+          "net_income": 289747000
+        }
+      ]
+    },
+    "Synopsys": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=883241&type=10-",
+      "quarters": [
+        {
+          "end": "2024-10-31",
+          "revenue": 1635986000,
+          "net_income": 1114106000
+        },
+        {
+          "end": "2025-01-31",
+          "revenue": 1455315000,
+          "net_income": 295683000
+        },
+        {
+          "end": "2025-04-30",
+          "revenue": 1604266000,
+          "net_income": 345332000
+        },
+        {
+          "end": "2025-07-31",
+          "revenue": 1739737000,
+          "net_income": 242509000
+        },
+        {
+          "end": "2025-10-31",
+          "revenue": 2254860000,
+          "net_income": 448696000
+        },
+        {
+          "end": "2026-01-31",
+          "revenue": 2408798000,
+          "net_income": 64958000
+        },
+        {
+          "end": "2026-04-30",
+          "revenue": 2275985000,
+          "net_income": 17105000
+        },
+        {
+          "end": "2026-07-31",
+          "revenue": 2476822000,
+          "net_income": 545800000
+        }
+      ]
+    },
+    "GlobalFoundries": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1709048&type=10-",
+      "quarters": [
+        {
+          "end": "2024-03-31",
+          "revenue": 1549000000,
+          "net_income": 133000000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 1632000000,
+          "net_income": 155000000
+        },
+        {
+          "end": "2024-09-30",
+          "revenue": 1739000000,
+          "net_income": 177000000
+        },
+        {
+          "end": "2024-12-31",
+          "revenue": 1830000000,
+          "net_income": -730000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 1585000000,
+          "net_income": 210000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 1688000000,
+          "net_income": 228000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1688000000,
+          "net_income": 248000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1830000000,
+          "net_income": 199000000
+        }
+      ]
+    },
+    "CXMT": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/688825.SS/financials",
+      "quarters": [
+        {
+          "end": "2026-06-30",
+          "revenue": 99509931212.15,
+          "net_income": 52843196053.96
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 118714029752.18,
+          "net_income": 54434826547.23
+        }
+      ]
+    },
+    "ASE": {
+      "currency": "TWD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ASX/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 166631000000.0,
+          "net_income": 10870000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 183835710000.0,
+          "net_income": 14070755000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 173662152000.0,
+          "net_income": 14147537000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 188463000000.0,
+          "net_income": 21068000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 241472000000.0,
+          "net_income": 26996000000.0
+        }
+      ]
+    },
+    "Amkor": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1047127&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 1629118000,
+          "net_income": 105649000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 1321575000,
+          "net_income": 21128000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 1511392000,
+          "net_income": 54417000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1986968000,
+          "net_income": 126589000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1888046000,
+          "net_income": 171761000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1684701000,
+          "net_income": 83351000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1897965000,
+          "net_income": 173753000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1990557000,
+          "net_income": 190613000
+        }
+      ]
+    },
+    "Arm": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973239&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 983000000,
+          "net_income": 252000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 1241000000,
+          "net_income": 210000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 1053000000,
+          "net_income": 130000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1135000000,
+          "net_income": 238000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1242000000,
+          "net_income": 223000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1490000000,
+          "net_income": 313000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1289000000,
+          "net_income": 270000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1443000000,
+          "net_income": 130000000
+        }
+      ]
+    },
+    "Wistron": {
+      "currency": "TWD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/3231.TW/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 567805283000.0,
+          "net_income": 7406242000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 720940833000.0,
+          "net_income": 8166510000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 846303026000.0,
+          "net_income": 9630739000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 895442616000.0,
+          "net_income": 14827483000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1149090429000.0,
+          "net_income": 18401661000.0
+        }
+      ]
+    },
+    "Super Micro": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1375365&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 5677962000,
+          "net_income": 320596000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 4599913000,
+          "net_income": 108777000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 5756911000,
+          "net_income": 195154000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 5017790000,
+          "net_income": 168285000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 12682491000,
+          "net_income": 400564000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 10243014000,
+          "net_income": 483387000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 11119777000,
+          "net_income": 1178217000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 19945832000,
+          "net_income": 1594205000
+        }
+      ]
+    },
+    "Dell": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1571996&type=10-",
+      "quarters": [
+        {
+          "end": "2025-01-31",
+          "revenue": 23931000000,
+          "net_income": 1533000000
+        },
+        {
+          "end": "2025-05-02",
+          "revenue": 23378000000,
+          "net_income": 965000000
+        },
+        {
+          "end": "2025-08-01",
+          "revenue": 29776000000,
+          "net_income": 1164000000
+        },
+        {
+          "end": "2025-10-31",
+          "revenue": 27005000000,
+          "net_income": 1548000000
+        },
+        {
+          "end": "2026-01-30",
+          "revenue": 33379000000,
+          "net_income": 2259000000
+        },
+        {
+          "end": "2026-05-01",
+          "revenue": 43842000000,
+          "net_income": 3438000000
+        },
+        {
+          "end": "2026-07-31",
+          "revenue": 46971000000,
+          "net_income": 4133000000
+        },
+        {
+          "end": "2026-10-30",
+          "revenue": 54937000000,
+          "net_income": 5673000000
+        }
+      ]
+    },
+    "HPE": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1645590&type=10-",
+      "quarters": [
+        {
+          "end": "2024-10-31",
+          "revenue": 8458000000,
+          "net_income": 1366000000
+        },
+        {
+          "end": "2025-01-31",
+          "revenue": 7854000000,
+          "net_income": 627000000
+        },
+        {
+          "end": "2025-04-30",
+          "revenue": 7627000000,
+          "net_income": -1050000000
+        },
+        {
+          "end": "2025-07-31",
+          "revenue": 9136000000,
+          "net_income": 305000000
+        },
+        {
+          "end": "2025-10-31",
+          "revenue": 9679000000,
+          "net_income": 175000000
+        },
+        {
+          "end": "2026-01-31",
+          "revenue": 9301000000,
+          "net_income": 452000000
+        },
+        {
+          "end": "2026-04-30",
+          "revenue": 10678000000,
+          "net_income": 624000000
+        },
+        {
+          "end": "2026-07-31",
+          "revenue": 12213000000,
+          "net_income": 1540000000
+        }
+      ]
+    },
+    "Vertiv": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674101&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 2346400000,
+          "net_income": 147000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 2036000000,
+          "net_income": 164500000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 2638100000,
+          "net_income": 324200000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 2675800000,
+          "net_income": 398500000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 2880000000,
+          "net_income": 445600000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 2649500000,
+          "net_income": 390100000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3274300000,
+          "net_income": 497800000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 4312800000,
+          "net_income": 764500000
+        }
+      ]
+    },
+    "Oracle": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439&type=10-",
+      "quarters": [
+        {
+          "end": "2024-11-30",
+          "revenue": 14059000000,
+          "net_income": 3151000000
+        },
+        {
+          "end": "2025-02-28",
+          "revenue": 14130000000,
+          "net_income": 2936000000
+        },
+        {
+          "end": "2025-05-31",
+          "revenue": 15903000000,
+          "net_income": 3427000000
+        },
+        {
+          "end": "2025-08-31",
+          "revenue": 14926000000,
+          "net_income": 2927000000
+        },
+        {
+          "end": "2025-11-30",
+          "revenue": 16058000000,
+          "net_income": 6135000000
+        },
+        {
+          "end": "2026-02-28",
+          "revenue": 17190000000,
+          "net_income": 3721000000
+        },
+        {
+          "end": "2026-05-31",
+          "revenue": 19183000000,
+          "net_income": 4201000000
+        },
+        {
+          "end": "2026-08-31",
+          "revenue": 19345000000,
+          "net_income": 4760000000
+        }
+      ]
+    },
+    "CoreWeave": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1769628&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 747004000,
+          "net_income": -50924000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 982000000,
+          "net_income": -315000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 1212000000,
+          "net_income": -290000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1365000000,
+          "net_income": -110000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1572000000,
+          "net_income": -453000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 2078000000,
+          "net_income": -740000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 2575000000,
+          "net_income": -626000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 3661000000,
+          "net_income": -709000000
         }
       ]
     }
