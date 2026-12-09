@@ -31,6 +31,8 @@ function badge(c, size) {
                 : `<span class="mono" style="${st};background:${COLORS[c.col]}" aria-hidden="true">${esc(initials(c.name))}</span>`;
 }
 const symbolText = c => c.ticker ? 'Stock symbol: ' + esc(c.ticker) : 'Private, no stock symbol';
+// map label: US ticker as is; otherwise the name if short, else the ticker without its exchange suffix
+const label = c => !c.ticker ? c.name : !c.ticker.includes('.') ? c.ticker : c.name.length <= 12 ? c.name : c.ticker.split('.')[0];
 function tvSymbol(t) { const m = /^(.+)\.([A-Z]+)$/.exec(t); return m && TV[m[2]] ? TV[m[2]] + ':' + m[1] : t; }
 
 // ---------- layout of the mind map: at most 6 a row ----------
@@ -52,7 +54,12 @@ function groups(I, X) {
   add('Sells to', E.filter(e => e[2] === 'supply' && e[0] === X).map(e => [e[1], 'buys from ' + X, e]));
   add('Competes with', E.filter(e => e[2] === 'rival' && (e[0] === X || e[1] === X)).map(e => [e[0] === X ? e[1] : e[0], 'competes with ' + X, e]));
   add('Money ties', E.filter(e => e[2] === 'stake' && (e[0] === X || e[1] === X)).map(e => e[0] === X ? [e[1], 'has ' + X + ' as an owner', e] : [e[0], 'owns a piece of ' + X, e]));
-  return out;
+  // one row per company, however many sources back the link
+  return out.map(([t, list]) => {
+    const by = new Map();
+    list.forEach(([o, verb, e]) => { if (!by.has(o)) by.set(o, [o, verb, []]); by.get(o)[2].push(e); });
+    return [t, [...by.values()]];
+  });
 }
 
 // ---------- views ----------
@@ -75,8 +82,8 @@ function viewMap(I) {
     if (e[2] === 'supply') sup += d; else if (e[2] === 'rival') riv += d; else stake += d;
   });
   const c = byName[S], G = groups(I, S), cnt = t => (G.find(g => g[0] === t) || [0, []])[1].length;
-  const lines = I.edges.filter(e => e[0] === S || e[1] === S).map(e =>
-    `<p><b>${esc(e[0])}</b> ${e[2] === 'supply' ? 'supplies' : e[2] === 'rival' ? 'competes with' : 'owns a piece of'} <b>${esc(e[1])}</b></p>`);
+  const lines = [...new Set(I.edges.filter(e => e[0] === S || e[1] === S).map(e =>
+    `<p><b>${esc(e[0])}</b> ${e[2] === 'supply' ? 'supplies' : e[2] === 'rival' ? 'competes with' : 'owns a piece of'} <b>${esc(e[1])}</b></p>`))];
   app.innerHTML = `${industryChips(I, '')}
   <h1>Who supplies whom in ${esc(I.title)}</h1>
   <p class="muted" style="margin:8px 0 20px;font-size:18px">Tap a company to light up its suppliers, customers and rivals. ${I.companies.length} companies, ${I.edges.length} checked links.</p>
@@ -92,7 +99,7 @@ function viewMap(I) {
       ${I.columns.map((t, i) => `<div class="cat" style="top:${(64 + i * 128) / 6.4}%;background:${COLORS[i]}">${i + 1}. ${esc(t)}</div>`).join('')}
       ${I.companies.map(x => { const p = pos[x.name], on = x.name === S, near = nb.has(x.name);
         return `<button class="node${x.logo ? ' logo' : ''}${x.ticker ? '' : ' priv'}${near ? '' : ' far'}" data-sel="${esc(x.name)}" aria-label="${esc(x.name)}${x.ticker ? ' (' + esc(x.ticker) + ')' : ' (private)'}"
-          style="left:${p[0] / 10}%;top:${p[1] / 6.4}%;${on ? `background:${COLORS[x.col]};color:#fff;border-color:${COLORS[x.col]}` : near ? `border-color:${COLORS[x.col]}` : ''}">${x.logo ? `<img src="${esc(x.logo)}" alt="">` : ''}${esc(x.ticker || x.name)}</button>`; }).join('')}
+          style="left:${p[0] / 10}%;top:${p[1] / 6.4}%;${on ? `background:${COLORS[x.col]};color:#fff;border-color:${COLORS[x.col]}` : near ? `border-color:${COLORS[x.col]}` : ''}">${x.logo ? `<img src="${esc(x.logo)}" alt="">` : ''}${esc(label(x))}</button>`; }).join('')}
     </div></div>
     <aside class="panel">
       <div style="display:flex;align-items:center;gap:12px">${badge(c, 48)}<div><p class="muted" style="margin:0;font-size:14px;font-weight:800">${c.ticker ? esc(c.ticker) : 'Private company'}</p><h2 style="font-size:28px">${esc(c.name)}</h2></div></div>
@@ -174,7 +181,7 @@ function viewCompany(I, name) {
   <section class="box" id="chart"></section>
   ${finBox(I.financials[name])}
   ${facts.length ? `<section class="box"><h2>Key facts</h2>${facts.map(f => `<p style="margin:10px 0 0">${esc(f[1])}. <a href="${safeUrl(f[3])}" target="_blank" rel="noopener" style="font-size:13px">${esc(f[2])}</a></p>`).join('')}</section>` : ''}
-  <div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, e]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p><p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p></div>`).join('')}`).join('')
+  <div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
     || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>
   <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news)}</div>`;
   chart(app.querySelector('#chart'), c);
