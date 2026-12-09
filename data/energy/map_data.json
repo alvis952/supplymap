@@ -6,6 +6,7 @@
     "Power equipment",
     "Grid gear",
     "Cooling and build-out",
+    "Uranium and new reactors",
     "Power producers",
     "Data-center owners"
   ],
@@ -126,55 +127,55 @@
     ],
     [
       "Constellation",
-      3,
+      4,
       "Largest US nuclear power producer",
       "constellationenergy.com"
     ],
     [
       "Vistra",
-      3,
+      4,
       "Runs gas and nuclear power plants",
       "vistracorp.com"
     ],
     [
       "Talen",
-      3,
+      4,
       "Runs the Susquehanna nuclear plant and gas plants",
       "talenenergy.com"
     ],
     [
       "NRG",
-      3,
+      4,
       "Power producer and electricity retailer",
       "nrg.com"
     ],
     [
       "NextEra",
-      3,
+      4,
       "Largest US builder of wind, solar and batteries",
       "nexteraenergy.com"
     ],
     [
       "Dominion",
-      3,
+      4,
       "Utility for Virginia's data-center alley",
       "dominionenergy.com"
     ],
     [
       "Southern Company",
-      3,
+      4,
       "Utility for Georgia and the Southeast",
       "southerncompany.com"
     ],
     [
       "AEP",
-      3,
+      4,
       "Utility across 11 states with the biggest US grid",
       "aep.com"
     ],
     [
       "Entergy",
-      3,
+      4,
       "Utility for Louisiana and the Gulf South",
       "entergy.com"
     ],
@@ -210,49 +211,49 @@
     ],
     [
       "Microsoft",
-      4,
+      5,
       "Cloud giant buying power for AI data centers",
       "microsoft.com"
     ],
     [
       "Amazon",
-      4,
+      5,
       "Biggest corporate buyer of clean power",
       "amazon.com"
     ],
     [
       "Google",
-      4,
+      5,
       "Search and cloud giant buying power for AI",
       "google.com"
     ],
     [
       "Meta",
-      4,
+      5,
       "Facebook's owner, building giant AI campuses",
       "meta.com"
     ],
     [
       "Oracle",
-      4,
+      5,
       "Cloud company building AI data centers",
       "oracle.com"
     ],
     [
       "Equinix",
-      4,
+      5,
       "Largest data-center landlord",
       "equinix.com"
     ],
     [
       "Digital Realty",
-      4,
+      5,
       "Data-center landlord",
       "digitalrealty.com"
     ],
     [
       "CoreWeave",
-      4,
+      5,
       "Cloud built on Nvidia chips",
       "coreweave.com"
     ]
@@ -908,6 +909,96 @@
   ],
   "news": [
     [
+      "2026-12-09T21:25Z",
+      "XE: X-Energy Inc. filed SEC Form 8-K: Leadership Update",
+      [
+        "X-energy"
+      ],
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVdqMzFlZS1LSXcyM214aUJYMXlxcmlqcjhsaTFDX0dtMUlLU0RwQlpSMU8xLUNzazNndnBycVNsZ0JuUTlneXVqLTJEN2lLUDlYelVTbWczY2ZPa2JndXo1NmNjbGwzU1pwZDh3c1hjMkxfLWo1Q09Gd2VPVUxJMkdXRzRscW9rcDVYYXBrOG1aQnlrYUR3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:22Z",
+      "Form 4 Oklo Inc. For: Dec 07 Filed by: Narayanadas Vivek",
+      [
+        "Oklo"
+      ],
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGJhdEw5dXpXVnhSQ21BT1lvNzdIWi1acWIxVVF5ajdBb3pWZVloc0E3cHNNV1AxVnJwRm1fTTkyekMzVmE2UmpZM2ZyUzR5bzdJNFBrWGJkNHZjYzRRdTFHNUk2OUhYb1RENU9INzZUbjhlbXkyZUtHeVZvNXJ1Skl3Sm9zTUJCSENtT0JMYXVOTThHcnRwMWFVdXA2WERWNEp5dVgtY2swcTRZTG9Ea0taNU5MWEE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:21Z",
+      "Healy speaks on 'un-Australian' booing of Pat Cummins",
+      [
+        "Cummins"
+      ],
+      "Fox Sports",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1hHLTlKVW9XWUpfWEtoS1JQbjNTdG9Bd2Yxck5ma0JmX1d3TV9mdWphX0JONGdSaHNfaHlTQU85V2VzSVZlTFgwRXFRSVdtZ193bHV6aXdreGZ6VnhZUXhEdDVQRFRMOGJGNU5zQVFuMUpyU0lvblBqV2ZmQ1dGUE91SE5fUFRYYXVlSmlyT3pWVnN1SHYtRlBuZzRTaWMweGxnSVVuX0NpeUw1bGdjbGdHck9sU0laQmktUDFFMDAyV0E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:18Z",
+      "Form 8-K X-Energy, Inc. For: Dec 08",
+      [
+        "X-energy"
+      ],
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnFjQzRJN2gzLWtTb0Vud1M1VWpocS1TNHlRSU92clh0c1JhamRHa0tnZzdibW1wLW01a3RRUmxvaWJlUUozT211cmVJSWw4c1U4SktRdXdBMldXNTJnZDZJSXBOMlYzaG4wZU5QUGNOcXpyT1pvTHpVVkxaNEw2NjZyOXpBQ2RXcTBVZm9YRVNYUkxKam1fVUs5SQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:15Z",
+      "Johnson Controls Announces $9 Billion Share Repurchase Program",
+      [
+        "Johnson Controls"
+      ],
+      "PR Newswire",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzg1U3NCbFpTaVhja0VDT1BpZ2JVRFVxTDNJbHR5dUFlMktISTg3MmFHZF9Xa2F6d18wNmVsTXhVQ3Izb093dEJvUUdlTlU2dG9GaHhteFduV3U1VDVBbVZLMC1oRDh4aUI0b3AxZGJDR1lWeFJjM3NVcnl4c3BoRnVzM1NuQ21pX1lPd2FKQjdfNzRZbEw2YlViNVg3RFlqX1puQTRHazBCNWd2ekg4cFIzSnNkUE9j?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:12Z",
+      "Cameco (TSX:CCO) on S&P/TSX Composite Index Partner Global Laser Enrichment Receives an NRC Licence",
+      [
+        "Cameco"
+      ],
+      "Kalkine Media",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUdrcjYzVWJIVmNNNDdqeDVVbUhlTHFWVk5wVURDU3NxN1N0VmVsa3V5NDlQY21HR0d6dlBHTlhoOGtENktyNTVXLUFUVTg4QTlyQ3VWVnVoa1pPZVpxV1l6NEJTaXBvSmZEVHppemxIbWxYOFBDWGJ3d0hBX1ZrYkFWZFBmcUNBMHRZaHNBU2tsaWJ0dW5Sa0VMdXBGbHZMM2lhakthS1pQNUhvUXJtekZsY3dpeDRnODZmU1BvSmVIU3NvcXY0X1Y0dUVsOFlwdXNBY2I1TG0wc2VyUnM4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:12Z",
+      "Form 8K CoreWeave Inc For: 9 December By Investing.com",
+      [
+        "CoreWeave"
+      ],
+      "Investing.com UK",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDhGeEZNQTg2Tkdmc2tnZm1sMHo5M1g4cmhKeW1vQ2lWQjVoaGFaSUt5Y2VfNk9MRGx4dzNjVUxHaUsxV285c2ppSUZnWm8tZm56T3JjTDM5THpSYlg2eEpmVkhZRERqdnVGZXFvcGFhdE9odGx6TjhiM0tWX0tkbUc4OU4tY2htS1psNXJycUswMzVJam0tNlRJQWlGZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:09Z",
+      "Digital Realty Trust, Inc. Operating Partnership Guarantees R19.506 billion Teraco Credit Facilities",
+      [
+        "Digital Realty"
+      ],
+      "Nasdaq",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzNranp4V1VxdEI5WFhfVGVDU2ExdlM2UkNNM3lHTk1Cdk4xVjJDSzR5YmcwUTFBSzdXZXdiNFUxNUh6eEJMUzRTZ2tuYmNZTmR6QkxwVzlVUlJxdnd4ZkFTa1RoU0NFMDdjVzE2bVRheWhHc0Z4dU5CUG9IeEN5Y2U4WXVTNzY5SFVCM2VLQWZCbE5odk5FVnltTTdmRWF1aVM4QldfUHB1STBhSTM5dXk2OXJLdXgxOFE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:05Z",
+      "'Doesn't deserve that': Aussie greats left outraged over 'un-Australian' act towards Cummins",
+      [
+        "Cummins"
+      ],
+      "Fox Sports",
+      "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTk9pdnNTbzJpSDdRR2s3UnpmdXR4RmdSZExTOTQzU3M4d1IwNHpLaENUWVRIS2ZwaldZMEhGVWZaeC1IRlpKZThOVzVKdW40elNuZ2Q3OWJoZjlReXVLQXlxUVpFa0pDRjROaWk2eVhueG11MnZNSC1Da1F1Zl91a2RXbkVWMDdzMFA1N2VkR2xROHV0aGtkY0VUQjZaWGpNRDFCdGl2dFpycDYzQ1JZNUFTVE9VNVFPYkFLVWNWMTJwSG9jbklscjlaT25LYW9KX2toT1BjZGhsS3pOc09PMmhiVlU3NEtkMmtWRnJDVi1tNkpTd3lKTkRn?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T21:04Z",
       "Digital Realty filed a 8-K with the SEC",
       [
@@ -915,6 +1006,16 @@
       ],
       "SEC EDGAR",
       "https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm",
+      ""
+    ],
+    [
+      "2026-12-09T21:02Z",
+      "Microsoft Wants Your Existing Gaming PC To Run Games Faster In 2027, Promising Less Stuttering, Faster Load Times & More",
+      [
+        "Microsoft"
+      ],
+      "Wccftech",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckZRTFVNY0ZIZzJZVWRmZUNKV2UzZm9LdzhoME1pc3ZkTTBLS2NIRHo4N1pUa2RnODJWa0dYQ2hFOVota0cxMWRTQ2h3Y09FQWJaTG1fYUMyM2ZUNVpDcWVMMHJaNVJoUmJ2QTFHNnRHRzNVckdyR3VxSE9SQ2Q3YlVRVzRLeFVWa3REWV9uQUJxT1FsYmYyY1p0VDdmZGc5ZmhCNDlHcnBwbU42bXNlbnlHOFZnYVZjV3NMU1J3VmlEWlYzQmlEZWZYMnUzbEZmaFN6V9IB2gFBVV95cUxNTlBFVTMzV2NXM3F6eUpjemkxM3ZzcmRBdWJ3cFBNd3BxSGJ0N2E1OGd3OVVoei1ucEZYbThxaUtsNFZSOF9LWDlQRzBtX2ExRGp3ZThQbkJRdG9TN3F4MFVIeGt1UGszNVZiSTRsTGZXZzQ4T1NzMEtDVEgxNGZiUGE3TUJ2My1kR2VCVlVNbUZ3SDhEVUFQOGQ3MjJlX1J3QjJmaE52c3NNbG5rRnVrTjNmQmRybjhybjVXdUNFVHFHTHR2a2UycThwTzJUd1J4eDdRbzV6alRHdw?oc=5",
       ""
     ],
     [
@@ -1058,6 +1159,16 @@
       ""
     ],
     [
+      "2026-12-09T20:07Z",
+      "Take ‘immediate action’ as huge Microsoft problem found, experts say",
+      [
+        "Microsoft"
+      ],
+      "The Independent",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1pCTGFBRW9VRnlSNExjRUFRcUpZYVJMT2dTbDJEY2tmRnBPMFVCQS12Smd6VDlLekt1SUxqdk5KWlN0VnBXMkc1dEZhSlFnR0hyRFZLZC1IU2FMVVJEa2hmZGdueUUtN3llOEs3Q01RNVFFOGd5ZU5nQzZfVUQ2eUNjQVJEUHptMTQ4RGhrdWVBbzFuOXVFb3NhaWwxOE5ON09FaEZJcjJQZWM?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T20:02Z",
       "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
       [
@@ -1165,6 +1276,16 @@
       ],
       "ABC News & Headlines – Australian Broadcasting Corporation",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxOTW5rd2FHRHVYd2FIM0FqMWI0WGFYZ2hTbkQ5Sm1majN1MFc4bFg1OWVKaGxuOHVDXzJXYTFBOVpMYlhSX09BQkotbGtMS2lKZFRzblRTU1o0TEtaUkszTTJHVnNhZGdteWJnNVZEQ3BrN2R2R0F1OWFnV3JfTjRFUHhXZHZORHNXekhtVVkxMzVWYU0wNWhtblBJVTB6dw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T19:39Z",
+      "Samsung to acquire datacenter cooling company Modexus for $14.5 billion",
+      [
+        "Modexus"
+      ],
+      "Mezha.net",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUpTcDdONG9qTzZ2NlJQX2lrUjJ5WTk5bWhfazVWb0l0TzlhV0tWX1RVd2JPWjlvejZrWTFkeU8zeXNNY3pNcjF2amRnbTNxbGZmd3dyZTljTnNxblltOFFpVk5yc3JlQWo4US1pWWlPbkhtb0xmQVYwbDRXd01ZclhGVQ?oc=5",
       ""
     ],
     [
@@ -1507,6 +1628,16 @@
       ],
       "StreetInsider",
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMmI3d2N0bThpTERRQWdvZGtDVFhBMDd0S3V0VS1Hc1REQmRxcWpsUnBPVzdDTUZKekVhZ1AxT1JZVXN6QU5WSjlMQjlKM09XUS1Zek5pY3kwWUR0RjI4NlhjUmxPdHhjRVNRZFhGbDFzN2JiVU9xczUwSktuazQ1ZHFycDVDeXd2bVlCZ1o2TkV2VXlkU3dTM092VlhaWXhnN2hyNHk5ZF9iLUVFYW90b2lWQTJkc0dNODFnZXYzTEMwc0pWdEw0cHFJY2w?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T18:33Z",
+      "Microsoft Warns AI Agents Are Talking In ‘Neuralese’",
+      [
+        "Microsoft"
+      ],
+      "tovima.com",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0cyX0xnVi1rVXFHMURuME1Jb0FldFpzcDItbFlwQWtMRXlQd19DRWpDQTd4TDd3WXBYZ1V2ejJGQ0cyTWxDYklyWFotTDFQVGlGcGhaQndkZkxubmdjOUxnVGc3RVUyLTg3ME5ZYW15Q1JJNXhWSXA3LWl3R0V0TzJEdm9fS3c?oc=5",
       ""
     ],
     [
@@ -1910,6 +2041,16 @@
       ""
     ],
     [
+      "2026-12-09T17:37Z",
+      "Cyber chiefs issue urgent warning over ‘critical’ Microsoft flaw",
+      [
+        "Microsoft"
+      ],
+      "The Telegraph",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUlwb182N0FpNVdQV3lITl82MUpvVExjR29DZXRNRzFpWjFxYVRyV1JKclpPUDFDQ0JGM1FnSGRkQmhaSjBJSmQzSE1ET0FDSFlMb3VCaE15dlBiSnpqS3VXOEdkUmFMMElSdHZPUDZuSzhJaVhPak1QYlQxcThCQ0txWEY3TXBRUUVzNFZiblctX3ZtbDlwYkRULXF3UG83ekZNZmVGc0NHZw?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T17:34Z",
       "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition",
       [
@@ -1970,16 +2111,6 @@
       ""
     ],
     [
-      "2026-12-09T17:26Z",
-      "CVE-2026-145705: IIS2Bleed Vulnerability in Microsoft IIS",
-      [
-        "Microsoft"
-      ],
-      "SOC Prime",
-      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMTBhbnJmTEVIMjVMRHhmbXhUSzBESlZxeWJuTEgxQXhHYnBHbEU4WlNqVTlhTkJvcVI1QVZrNU1lYXBvSW9rZngydjJmcmU4N2RzU3JMcmZTUlNQNWdpTHAxNHM0dUNoMlVEYkh1dkRjaUt3c3ZVS0xDVmptbEo3dEs1RVk0M1RLd1NSV0pFV2htdlZLczljV3J3UE1iZy1tRi04Mkp0Y01KS1R0ZGdZeUFmY2dESlA1X0NOM1lZYlpCbFoyaUthVEZQbkFncDFaOVR2QWZuUjlMMHNOemlnU0ZR?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T17:23Z",
       "Cameco (TSX:CCO) Contract Strategy Draws Fresh Attention In Uranium Market",
       [
@@ -1987,16 +2118,6 @@
       ],
       "Kalkine Media",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkJ3ajQyTnFaUU1HU2twbWZPNkRJQzRFM3Q5cG93OF8yeVRxWWZiUDR5eVJoVW14Y1o2VGY3MkJEOU5VSDNURVdvVEh4ZWxfT2NlQWljemxIaXRHMjNkaEJmUHpINWtwX3Vtb2NhN0pzQXdxZU9TTkxwTWRuMmxvSEN2eXZLc1h1dFZjeXdaTnk3SGJtQUdIUjh4RHNYM19yRkp3WjBuM0Z2TXNWZ0k3TjBKTQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T17:21Z",
-      "UK warns of active exploitation of critical Microsoft software flaw",
-      [
-        "Microsoft"
-      ],
-      "Reuters",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHpsYjdMMm1KSGplUmtKUUZ6a2JkeUkzSWM4b3Y1UXBlU3hKcDQwOWRKazFxNTh5WWpCb05IU2cxaDQ5VGcxOU9YSkRNN09NWjVQU1h2MkFmQ1NydkZYejcxb3dFS0xBM0hOM19qTGFHb0hVLVFQM0hHQ0E2S1FWZTd6WDJLTmFyXzlOeHgwSXd0NkZwS29wZ19YZlRnSlRvdzNrcXdn?oc=5",
       ""
     ],
     [
@@ -2030,16 +2151,6 @@
       ""
     ],
     [
-      "2026-12-09T17:08Z",
-      "Microsoft Outlook Outage: Users hit with NDR email errors",
-      [
-        "Microsoft"
-      ],
-      "Mashable",
-      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T17:07Z",
       "Vertiv Takes AI Roadshow Online for Data Centre Operators",
       [
@@ -2067,16 +2178,6 @@
       ],
       "BigGo Finance",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJcnp4S3RsbDFDdVdGM3lXaGU2cUdNbzRoWEpCdDcxQnZGREx0N1NTUGI0bEsxdXRsa3FGQ2dEX0tTRUNIc2xiMHRxWkVEZGd0UkRkM0R2dzRmZzI2WUhGekRBeFk5R2F1SU5XdzUxbHFvOUVsMEE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T17:00Z",
-      "Microsoft Promises More Gaming Performance \"From the PCs People Already Own\" in 2027",
-      [
-        "Microsoft"
-      ],
-      "Digital Foundry",
-      "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXlZcG1WRUFsc25MNzhUZGlXMk9Sd1ZQYU5hYnBiaWxFT0poSm1HczdDTXcta0xLV3FITkJsRjBrRzBXaWlOM24wZ0ZSLUo4RXlyWk5iZFZiWW81cDB2TUtWNHliVm1WS2FMbGw3a19fUGcyXzdQZ1QyejZNSW1vOVRFTEhLc0pOSmlabXBiOFUtOU9jU253ZjkxWFVEZ1RTVzJEcXlncGx1V2dicEVhbXY3SS1LcGVESDdlbklXMHNQQ1ox?oc=5",
       ""
     ],
     [
@@ -3470,16 +3571,6 @@
       ""
     ],
     [
-      "2026-12-09T12:21Z",
-      "Pat Cummins wins 10th straight toss as Test captain, first in 149 years",
-      [
-        "Cummins"
-      ],
-      "懂球帝",
-      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VRXItSGd3SFBiRHpnZkdMZVZFY2pZcXdzbE1wOGN1NERTTFpWME5CVFFoZjVyZFBMUE11TmhQZEp5Y1UtNlpzX2JvLU5QS1k?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T12:20Z",
       "Samsung Electronics to buy Modexus Solutions for $14.5 bn",
       [
@@ -3487,16 +3578,6 @@
       ],
       "KED Global",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCOGVDZTNUSzhBQmhmZi1GWHV4THhTNzVMQnpJZ1NDOVdPbURmVTBSMVQ0MnQzR3VDTWlMVVZVTVlWQWRwVUJnaF9mQW1pLTd6ZWxQVzBtN3J3MzFJd3BpRUFHVG0tU2VxaUQxUW1DLTllZnVrQmRoSHRxVQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T12:16Z",
-      "Cummins booed by Perth crowd during New Zealand Test opener",
-      [
-        "Cummins"
-      ],
-      "Cricfrenzy",
-      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OZG41Wmx2Q3lxcFYtSHRHT2o3SE1MWXF4Yzd3bF9EVUQ1bnBnQkxFQWVWdUZQb2NPQkxQZ1FJekpuem9oYzZ2NnJwWUFDWEdyZy1n?oc=5",
       ""
     ],
     [
@@ -3607,6 +3688,16 @@
       ],
       "Utilities Middle East",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SZTlTd09veHIzdTdwTURJQWw5d0VQSm42b2hfMm1HMjFzTXlZR1BHTjRPakJ0RUQtZk5kQTRDTjM5TFdpdW41U2tvMk5aMldCQktXd2tIczlYNUY3ZC1oM0lTM0d6UmVJS0N1MFlEdUQ2TERHZmJGcGoyMjZoUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T12:00Z",
+      "Landowner groups ask judge to halt PSC vote on Meta power plants",
+      [
+        "Meta"
+      ],
+      "The Jena Times",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1Z5QUtXUk9aNVVEdFNOZ0NXZENJb2htSkdMdFFqM0drQ2wxdzZVd1pmWFh1clBDRVhXXzlUblBRUGNHME9IZi1rT2pJMlZDT3lJOFdJdG5tbFFDa3N3Z2YtaHpFWVY4VlhfVGNvT3hKR0wwajRxUHl4YmRDZWpkM1MwOFdlTVMyX3RPcG9adVlhdFdqbl9wX3pNQm9hOFJvN0poV2tzN0xndw?oc=5",
       ""
     ],
     [
@@ -4233,16 +4324,6 @@
       ""
     ],
     [
-      "2026-12-09T08:08Z",
-      "Samsung's record $14.5 billion acquisition of Modexus Solutions and expansion into data center cooling technology",
-      [
-        "Modexus"
-      ],
-      "KarloBag.eu",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOTRjWUNsMWhtemJnRjVDQnZCWEx2NG5Tc1c0TmFvOWF4Xy1mSHpWX2xNdFVaVnZqdTg2OVBuVmRoMG1id180a011YktKQmtOdHlTUlpxRXY4RTVTWTZxdXFFbWhUX2Z3OE1VTnVIc2NoVjgzT2hqLUNSSTJVNVFXdzZhZUg1U2pVcHMtSFU1dXRsV1Z1YUJOV2RHUzZqMWtnbVlQUC1IOE40TldPaEFsWjFlOXNKZHVCaVpzVDhR?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T08:06Z",
       "Schneider Electric brings smart technology to Cucina Lenta factory in landmark food industry project (P)",
       [
@@ -4841,86 +4922,6 @@
       ],
       "WSBT",
       "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNcTJWb3VsWEFnRXU1VnZ3ZjRMNDg1S09PS2Z6M25mRUNSYVA0N3VXM3hqRVRjdkNXbnJ6aC03V0lyNFQ1WUNuQXlKbDI1UlVHeURfV085b0wxTDl2Z0hBOEZMazNySWZ6WHE2NndWTkdncGtnVnNGZzRuWU1FMWxEODUwOURSc2QzLXAyMlB0US1YXzcxOWNOQXE1QlRYRktKZ3B1ZHRPX0Y0TU5GYVA1REdrUGhLY3NIallKUTNMZkFtcW1DQU1ROXMwMmFhUmZEUndBNHBVNlhBU3g0RlNSRVNGOXh0TXllRDUzQktqZmR5NHpmV0FZNndCYUROWTg1NmZJcHZkYlgtU1V4endtOXY2dzFud255LURjMExiMWgzMG1aQ2ltdA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T23:04Z",
-      "Protest against data center proposal held in Eaton County",
-      [
-        "Eaton"
-      ],
-      "WLNS 6 News",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3pXRkNPNEI3YVBYS0RPQTB4VGpLcTJjdmNoUFdaQ0NzYW9ITDl1ekFqU3VHemlpQlcyLXdjS1lSM1p6dlZWenhuMmZQWnlYZFhDczVqSmxqLVFjdW1CNndEUkt6OWNRNDFRRDM5MmN1RTN0SU1DLVFqeWV0ZUVteVFsUmIyOC16TVF2LW9DbmJCaUkwbXVXSFVn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:54Z",
-      "Comfort Systems USA (FIX) CEO Brian Lane Sells 5,000 Shares",
-      [
-        "Comfort Systems USA"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTRBRHQyeU53emxtZm1BT0lZSVg2UnRjMUlyR3Rfd05PTXBOTXJHVTk5VHo3aGY3UTd6ZkoxQmlBOEtvTWtTYVRRal9hdUtuaTJGaUk1MmhWYmt2T0psSUxHeE0xblkwaGVFSy1QMG1zTFktSG1ab3NWNGx5dE42S0hYSnNqUDFvRS1HeWNuUVdjemZjZFZRMDgzNA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:48Z",
-      "Vistra Energy: Buy by Jefferies Financial (Dec 8, 2026)",
-      [
-        "Vistra"
-      ],
-      "www.sharewise.com",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1R1WU5hSU9tbzNVVVZRdW1SMTZUcUZGaWRWUDItM0VLbTN5bG9HbHZYeWptLXQ3aHhQYVkyQThuM28zOTVwaGtyRldFdHlLY3RYVURIQ2x6V05OYTJDbHJQZzAySmdSSGNXS0NSaGtZUzNMeGNXMEZqclFSM1VaN0tOeHZWZ1pHMFRDZEUzTQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:44Z",
-      "Bloom Energy Corp (BE) Shares Fall 3.3% -- What GF Score of 69 Tells Investors",
-      [
-        "Bloom Energy"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHlwbkJEMTNCUjQxVElRVEdiT2dwc1R2TWl4Y2tGdUZMSXBKWHVRQVdBcDY5ZWtFUHNLMUk2Wl9lUUs1UXJHV3FmQmtWUHFaRGhUOWpSTTVqWk1HbWx1eXp6TC1nWHlfTHlNM0JKX0pOYi1SMzVrT1BnbTBCb2VER1FvNXB2UXVnU21iUGNpVnRLXzVUeWdvNHpNZXRWWXJJOFV4a3BMOUY3ZjBRd2Yw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:40Z",
-      "GE Vernova's Innovators Play Land Hits Boston Museum of Science",
-      [
-        "GE Vernova"
-      ],
-      "Hoodline",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlRSUTZnd0hXcHV3TEZSWHpqN1V1dl9RdU5iR1BpTzZ2eUd3NVZ6QXFsZVlaMV9EQVVoYUVfTVBXM253aTNrT0dkcDVRS05UMDZjUkstUi1VVjR6ZzN3QWRGV3RYYlU5Z1VERjBkZG9oNGpEMjcxeV9oVjA5Y0NTazFrQk4taHZtd2RlcDRCMjFtSVNnUkVXckxqckNuUTUwOV9yVjR2N1Y?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:32Z",
-      "NextEra and Dominion propose ending V.C. Summer nuclear surcharge earlier",
-      [
-        "NextEra"
-      ],
-      "energynews.pro",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxNNms2VkN4eDI0UFdoSlBOWlVQb1JVRFNjc0xzTDJnbUR4MmxWa3dPb2tiazc0TnNuMlUtdzRKNVM4RE9ldW5YU3l4RnBIbEpZTWotczlCeklWT2UwQjIwVi1YS0c4SUVscXB2QzFBYmhTLVZTcFFaR0lQTE9ra3k0TExZdEliaEZQTjNwdURXMXpteDZINDZac2xuLTRDQQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:29Z",
-      "St. Joseph County approves funding for State Road 2 improvements near Amazon data center",
-      [
-        "Amazon"
-      ],
-      "WNDU",
-      "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTExfbjdOVHFJbzIwTmhYeVZaZTN5WWRyakFvemwtbldXVEp5YXdtUEtjS3pSY01uX3BVNlNYUGxyLWNvT1ZVSmxpTHd3OFBUcmNaam1RVzVUV09raVJJMzNLc29SVTJuY29lVngwU0tzUExfYllrWG93WjNyNzRHaERfd0VVT2NZUHBMaU9wN1M1NW1tMUhac0RFMlpfWnNMeGFCM3NHTWtGbDZKNHhnQkU1V0lOU03SAcsBQVVfeXFMTVhrWTdpYjFCOVZPTlQ5eWN1bWNJdWJ3dXZ4SGVLWTZQNzBTQjJUUG8yZ0g0czJtRl9nYmZoWHZhSmotMW50VlJJU09zeXlwMnk2Y2tZVUVIWXFraWgxUmxoaG1ZLTFFaTc3S0E0MU5JLW42MUxHeFhDbkQ4X0VtTVNMTVpQeEVBb2JZbG13ZTRha0dHc3Z2aDg1c3RPUUViMHByNzRGZTFCcUkxQzQ4SS11a2Y1LVFQVEwwcTR4enN5OXhJbTV4YjZ3RkU?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T22:28Z",
-      "Amazon breaks ground on Skill Yard Indiana at New Carlisle data center campus",
-      [
-        "Amazon"
-      ],
-      "WNDU",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZfZllnd3lvaE9XaTAweFdXUXlpQzM2SlZNaTlSeVpfOVpoOTlXLWNiZ3VlelFJTEJpOE5lUTJFdVFzQzJ4Nkk4MmM4R0lnMndoUzJ3UDhNb0ZQeTNiMUQxZGhETExDQ2hwOXVnaTNNTmd4QV9ySjFkUF9FWlF4RHYzZ2h3MzVKWWx6aGtaMW9VUnJkdDVkb2VoYl9hbTVKSXpqc25MVdIBuwFBVV95cUxPNktfRkFGS2wtbGMyaElWVFk5MmtuanU3bk8yMTFoUkZWVzZQQndWUE5hVTJpZ0JCTUlBRXBzeG52UkhORlRlRW90Tnp6NzIzaENjV3VjbWRmQTVlNzhmZzhGMF9sb1Z6alR3MDZSb0c4cGRmUGtLZy11MjUteEFWYzVjNl9pMVZheTJ2NGNPUjdyaEJQNXYtb2UwVmNXa19qdFRTbmk5WUc3WVJyN290TEFfRkZWNmhuOEdR?oc=5",
       ""
     ]
   ],
@@ -6100,6 +6101,11 @@
       "url": "https://finance.yahoo.com/quote/CCJ/financials",
       "quarters": [
         {
+          "end": "2025-06-30",
+          "revenue": 877016000.0,
+          "net_income": 320888000.0
+        },
+        {
           "end": "2025-09-30",
           "revenue": 614555000.0,
           "net_income": -141000.0
@@ -6113,11 +6119,6 @@
           "end": "2026-03-31",
           "revenue": 845365000.0,
           "net_income": 130751000.0
-        },
-        {
-          "end": "2026-06-30",
-          "revenue": 813772000.0,
-          "net_income": 25219000.0
         },
         {
           "end": "2026-09-30",

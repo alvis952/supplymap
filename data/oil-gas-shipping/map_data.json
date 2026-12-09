@@ -7,7 +7,8 @@
     "Producers",
     "Pipelines and LNG plants",
     "Tankers and ships",
-    "Refiners and buyers"
+    "Refiners",
+    "Traders and LNG buyers"
   ],
   "nodes": [
     [
@@ -174,13 +175,13 @@
     ],
     [
       "Vitol",
-      4,
+      5,
       "World's biggest independent oil trader",
       "vitol.com"
     ],
     [
       "Trafigura",
-      4,
+      5,
       "Big commodity trader",
       "trafigura.com"
     ]
@@ -464,11 +465,21 @@
   ],
   "news": [
     [
+      "2026-12-09T21:18Z",
+      "Marathon Petroleum Rises 1.1% Against S&P 500 Drop After TD Cowen Investor Meetings",
+      [
+        "Marathon Petroleum"
+      ],
+      "JournalArta",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzJtV1FHLXI3MGlDaXdyMnlXV1d0NUlfeG1QbmNMWkNTMXpkZTJyNmpyUzdxaUlGWjNQN3lBZlhaM3VjaFo0ZmExRVlEZEZsY2pCTkRZVXFjMGRiOXpubXctN1BmSmE2bkZWOC1IMWVzNE82bmtXcmloeFN3c0FVS3pCT0VfM0RHdHpZSXVlUWNHT3NWR0pQanMwSmx0eUtnNjVRVlM0ZVFySzJQanpxTXBBRWh6WUpsUEQ3ZQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T21:04Z",
       "SLB, Petrobras deploy electric reservoir control technology offshore Brazil",
       [
-        "SLB",
-        "Petrobras"
+        "Petrobras",
+        "SLB"
       ],
       "Offshore Magazine",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUMwUE1JbzE4LVZCaUdJWDV6TWM4LVl4aTNobWd5Uk1OZmgzQnFiSDN4OFBnMWxsU09hcVAyUUEtd3J5Z0tYaUY4c2dvQkdEbGZrNGtwbkJ3NUpNUUtfVVE4UmpUeXNxVWhlV05NVWJFMEpXbF9TNi1KdkZsd0VPOWJ0WThoaWhCM0pINnJHYW5EcFFnbWpvV3g3N2JJRlFCcE9fc05JUlBISjl0VWIwR0l4YktqeGx0VjhCMWFRU3pFMzRIVUVB?oc=5",
@@ -988,6 +999,16 @@
       ""
     ],
     [
+      "2026-12-09T15:32Z",
+      "Scorpio Tankers options imply 1.8% move on earnings",
+      [
+        "Scorpio Tankers"
+      ],
+      "Investing.com",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBwUk54dEpZTEY5S2lYQ1J6aWtPT0VZY2RoNGF0WUJYTEV1YXFIZTZKajE5RmpQN2FQTEMwLXoySjR5ckRzVFp0aXJxLVM4M1Z6UzlQLTNTdDVXSzFVa0RhTzBYOEpJTzl6ZnY3LURrYjdJSE9QNmdmYjQ0VFBHVFBvcHhxQVZjbTJWcHl3VG9pdUdIU2wtNXZ6cGsyR0MyOGtreGRscDdQOTZWQXdTRw?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T15:30Z",
       "Occidental (OXY) Down 4.4% Since Last Earnings Report: Can It Rebound?",
       [
@@ -1055,6 +1076,17 @@
       ],
       "SaudiGulf Projects",
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbmE3UnlGa1cxWkRvOHMyQmNiSWJRaXpUWUd6eXNnbnE4blRWYWpSaU9MS1ZWYUgxb1BNUUZDZ0gxQUJ5SzhLYjRYLVJ1LWF3eThpTE11UzlQaDRoUXNHM2FWeFVWZS1kMnBaOVV6cjlORzNuTVcwbjZKblA2UDVuTmJLQXI4dWNRcUgzNjROeURvVU5CR2Q3cW9la09sSDllcElVWFBsMHhJZEVjUkZsdm9HVGNsdUFSZVNady1Wemg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T15:05Z",
+      "SLB secures new drilling contracts for Chevron in Venezuela",
+      [
+        "SLB",
+        "Chevron"
+      ],
+      "Inspenet",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kUlYxYmlDZDVXX3RGVFZobTc0WUw1ZmZKMkhHLWpFS1dGeFBMQTM1RjBoaW5iSjhBSHg0b2dkZHQ1aFFNa3I5bHc3ZHlWU1U0Zk81cDZ5ZTFwckF3eDl0Uk9jNTdST0xnUmNKMTBJNTJxRU9HbkVzOHF3?oc=5",
       ""
     ],
     [
@@ -3868,16 +3900,6 @@
       ""
     ],
     [
-      "2026-12-08T16:08Z",
-      "Chevron (CVX) Joins Iraq Oil Export Pipeline Push Through Turkey",
-      [
-        "Chevron"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd291ekR2LW5OWjVWMTRQT0tRMUNDdV9INnc5N0dLYTRDWm1ISmVPeHI3cDFwNndiSVJ6V2dtQjhibm5EYzJlTkJvUzJNcXcyeHJiQ05odFUycENWcGdVYU5JTGhUUVVHNFFGRmJCTzR2TnBjSm5OZktueHpJQ1BPYU5idGUxSjVLWXRZ?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T16:01Z",
       "Petrobras stock: P-80 arrives at Búzios offshore field",
       [
@@ -4479,26 +4501,6 @@
       ],
       "https://houseofsaud.com/",
       "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55ZW9YSlBOcTdXVjVveFdmek9rS1kySEN0OW42MExuMFdlZnI1NFgwZ1RBblYzeUFUR1VCZmtJMHFVTGVBbXE0VE5tdEQxVjBmQUQ1RGJtLUZtdF9nRFRmaF9XQmRoQlFR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T14:12Z",
-      "DHT Holdings Acquires 10 VLCCs in $991.3 Million Deal",
-      [
-        "DHT"
-      ],
-      "grafa.com",
-      "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY1EtTzVJaEQtN2hNM0lIa2tzLXgtd1ZrMi1OcE5LbG4tNUxUdTItTWlHeUM1N1hiT1JyQ241YU52TTBOWDM4bXN2eTJJOUNLQVBrcDdBSERYX2hhUE5YOHJUQzZDQ2tkZ0RENTdVQVBZUDRNLUNYaktidDBDWDd0UkZ3MGxuZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T14:06Z",
-      "DHT to buy 10 VLCC newbuilding resales in deal valued at $1.83B (DHT:NYSE)",
-      [
-        "DHT"
-      ],
-      "Seeking Alpha",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGlWYlJINEhiWDNMdDJtWDBjWnVDQ0JYVmlldEtJQ3JjOVBoNG9tejJPYk5VTzVwUnNxaFJVZXFuT0lmaHBMUzlwdWVaX2tLeWs5X1ozdnpNZ1RqQUVxaHF1NmQ3ZmhDUmtjam82QXl3QUZWRGZ6cVVDMTJ0bmxkOWFfSWJubW9zT3Z3aklZQlRRNEpQZUtjdVU1OW80SVlEa3c?oc=5",
       ""
     ]
   ],

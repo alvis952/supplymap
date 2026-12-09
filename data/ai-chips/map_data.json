@@ -5,6 +5,7 @@
   "columns": [
     "Tools and materials",
     "Chip factories",
+    "Packaging and testing",
     "Chip designers",
     "Server builders",
     "AI companies"
@@ -60,91 +61,91 @@
     ],
     [
       "NVIDIA",
-      2,
+      3,
       "Designs the chips most AI runs on",
       "nvidia.com"
     ],
     [
       "AMD",
-      2,
+      3,
       "Designs processors and AI chips",
       "amd.com"
     ],
     [
       "Broadcom",
-      2,
+      3,
       "Designs custom AI chips for big tech",
       "broadcom.com"
     ],
     [
       "Marvell",
-      2,
+      3,
       "Designs custom AI and network chips",
       "marvell.com"
     ],
     [
       "Qualcomm",
-      2,
+      3,
       "Designs phone and laptop chips",
       "qualcomm.com"
     ],
     [
       "MediaTek",
-      2,
+      3,
       "Designs phone and device chips",
       "mediatek.com"
     ],
     [
       "Foxconn",
-      3,
+      4,
       "Assembles AI servers and iPhones",
       "foxconn.com"
     ],
     [
       "Quanta",
-      3,
+      4,
       "Assembles AI servers",
       "quantatw.com"
     ],
     [
       "OpenAI",
-      4,
+      5,
       "AI lab behind ChatGPT",
       "openai.com"
     ],
     [
       "Anthropic",
-      4,
+      5,
       "AI lab behind Claude",
       "anthropic.com"
     ],
     [
       "Google",
-      4,
+      5,
       "Search and cloud giant building AI",
       "google.com"
     ],
     [
       "Microsoft",
-      4,
+      5,
       "Software and cloud giant building AI",
       "microsoft.com"
     ],
     [
       "Meta",
-      4,
+      5,
       "Facebook and Instagram, building AI",
       "meta.com"
     ],
     [
       "Amazon",
-      4,
+      5,
       "Shopping and cloud giant building AI",
       "amazon.com"
     ],
     [
       "Apple",
-      4,
+      5,
       "Makes iPhones and Macs",
       "apple.com"
     ],
@@ -204,67 +205,67 @@
     ],
     [
       "ASE",
-      1,
+      2,
       "Packages and tests finished chips",
       "aseglobal.com"
     ],
     [
       "Amkor",
-      1,
+      2,
       "Packages and tests finished chips",
       "amkor.com"
     ],
     [
       "Arm",
-      2,
+      3,
       "Designs the chip blueprints most phones use",
       "arm.com"
     ],
     [
       "Huawei",
-      2,
+      3,
       "Designs its own AI and phone chips",
       "huawei.com"
     ],
     [
       "Wistron",
-      3,
+      4,
       "Assembles AI servers",
       "wistron.com"
     ],
     [
       "Super Micro",
-      3,
+      4,
       "Builds AI servers",
       "supermicro.com"
     ],
     [
       "Dell",
-      3,
+      4,
       "Builds servers and PCs",
       "dell.com"
     ],
     [
       "HPE",
-      3,
+      4,
       "Builds servers for businesses",
       "hpe.com"
     ],
     [
       "Vertiv",
-      3,
+      4,
       "Makes power and cooling for data centers",
       "vertiv.com"
     ],
     [
       "Oracle",
-      4,
+      5,
       "Cloud company renting out AI computing",
       "oracle.com"
     ],
     [
       "CoreWeave",
-      4,
+      5,
       "Cloud built on Nvidia chips",
       "coreweave.com"
     ]
@@ -1574,6 +1575,178 @@
   ],
   "news": [
     [
+      "2026-12-09T21:23Z",
+      "Broadcom filed a 8-K with the SEC",
+      [
+        "Broadcom"
+      ],
+      "SEC EDGAR",
+      "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+      ""
+    ],
+    [
+      "2026-12-09T21:20Z",
+      "Broadcom perks up as semiconductor strength aids Q4 results, guidance (AVGO:NASDAQ)",
+      [
+        "Broadcom"
+      ],
+      "Seeking Alpha",
+      "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWmxuYkY3WHNFRHRtcFFpLURfcV9LTmExdUFFRmdfVWdqVkRjMDQzVzdHX3podTVlalRFQXd0aFE5ZGZYbjR0cXJYRnp6bWpHZUVqSjQ1bHNxbFVXT2M5UVpVTGs2S0NwV280UnZlbDBvRG84Q1NRNmVJaDNaVVV5LVlpb0hsWm9wdG1PRmlnYzcyQ3AxNGlVdlR6RXppajl1Q3AybUtBVk5hcGZSMF8xMmlWdlEtcHBEckZ6Zzh5YTg3S2xWR3N4aGdVOFctR0dsSEV0NGdPSmNPcW9RY1NFVmlidjc2MG5rNEVGUDVXR0RTZFVHMHo3US1nb2thSVFP?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:20Z",
+      "Broadcom forecasts first-quarter revenue of about $38.7 billion, above estimates, and raises its quarterly dividend by 11% to $0.72",
+      [
+        "Broadcom"
+      ],
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQjRwZ2FpS3NnOHZUQzRPTHNHejdXbjdsdlJoYjNuNlJUc0hzMmFoUWFhRlhHVEtRYXJxV0dRaTNvZlZaejdWM3ZKUG5ka2YydUMyQ3MtS0JheDhiMVZXaXpQdXJTQUEyMDNXdjlueTA4ME1RWVFzRFE1emVTc01uVVNIZUo3YTBkOTNNNVp0d216NXlJRVd3VnlSTTc1WkwyYlFENko4VjNlLWJxQTU4ZjMxejNkWXVnem5PRlQ2MUFaNUM3dko3cGdKVFlDUE1jSTlxQWgxdHAxeU56SGFXVHVWaEk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:20Z",
+      "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      [
+        "Broadcom"
+      ],
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmlWNkpDWHBDLWw4elJZSzhjbXYtMTloMnNTaFh0SnJTN21pU0pENHlmTERaWGFYekRJQ2lURDRlM3ZwMU1wN0ZlaVVSb19YenRuOFh5ellxZFg0UlY2Z1NIWW5DUDR3WGFZVDBmVzVSeEhzbk5WbDAtMmpRdElsNEdpWWI3WU1Ia3VHN21ST0dJUGJXT0Z4aVhPOVFRc244MC1tY1V4amNLMVRIZnloR29yd3ZiY0VTZ0hvOEpNbw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:19Z",
+      "Broadcom reports fourth-quarter revenue of $35.44 billion and EPS of $3.91, above estimates of $34.89 billion and $3.83",
+      [
+        "Broadcom"
+      ],
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ01iV0l2LUZTT0VfdzNtY1M0V2xzbTNMb3VKaEZKV2Y5QXYxLWVaZkpkWGI4THNMbmxoVTJDcG9SMWRzaDRISEUxZ3g5R1ctSFI5S1lhR2hxQXJHQnpfdFhFRzNEanNoaU03MjdraTJLNFc5RlFlWG1jT3p3QVFncDF5ZlVoWURpYVFqY0ZUNFkxQjNpQUE5eXRWN0RTZkJJaTdTYVdWMmRCbDFVMlRYXzBXYS1wZXJhZnlrZmpjS2VVRlZHZDhBc2xtTGJGOUQ4c3h6OTh2NGJTeEc1TkhrUURaNA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:19Z",
+      "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
+      [
+        "OpenAI"
+      ],
+      "The Defiant",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVEM1MTJiM083dVM5S3dpSUhCeXB1SWdNQWlUb1dKaE9VRnVHb1EtMWNWeXhmT0l2ZndKVzF4SDE3bG5zVkVFMHVxUkswY3VIVGM0bnJMYVRIcDQwaTlWMVZXc25zVEpDTXdTd0ZhMThQM2RYdmI4dV85eU9lWno0Ym01dlRJSlh4S080WmFWRjVZanN6cmVMaQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:18Z",
+      "Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads",
+      [
+        "Broadcom"
+      ],
+      "Bloomberg",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:18Z",
+      "AI chip revenue jumped 245% as Broadcom (AVGO) wrapped up fiscal 2026.",
+      [
+        "Broadcom"
+      ],
+      "StockTitan",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNE42WWNsaWFZdk93MzRvU1gxSmtWTDYyblhCbHZwNUV5NjNqWjZJUVBCZnpCc1VnQ2JZd0NqN2FDUk1KWEMwY3l1NlBFbG5aQkowZ3ZaVXY2dnF4QzRwZXJpODhzU0wyZlJBbHFnOWE2UnNNYmRxanFEdTBMN0pTR1VjNjZuX2RRcGFkdnZYamZ1bElaaDBPZExDSkh2R3JvR3F3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:17Z",
+      "Broadcom (AVGO) Tops Q4 EPS by 8c, Offers Guidance",
+      [
+        "Broadcom"
+      ],
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSzNxdU1XenRqUHQ1Wnh6N2R2aXhDYlItWldaeVZTc2wyOW1LdTFNcURuQVhiV3NpNVFXVGJoSlNZMGF4c3ZQc2cyU0RiZkZhZUZZWnZQcWpPQXZHUllFOXh4TnNMX3JDenVGanJtY21wcnJIMV85aVdlVDM1LUVwWUJNTUdzM01tNl9fNjMxX1R4cWFzSGxCaEFKSDktZHFhdHA5N2NaUkhTY25XWVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:17Z",
+      "Broadcom (AVGO) Declares $0.72 Quarterly Dividend; 0.9% Yield",
+      [
+        "Broadcom"
+      ],
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjdNbWQ1bmtESlo0Q0puanpMZU1LNjlQb2hmRTVjLXhBNWVDVHlPa2c2M0xDTFdFdGdSTE8wenIyU0huUS1UTmd1MmhYOHQzcVlXT1k4NGRCMlplaDB3ZmJ3ZlBCdGhrWFNhWnB1TE1WODZZMnJNY3FMSXlQSVA4UnVkeFFDQ0lLR3FHdDVVU0pZX05GU3FsLXBBUzB1a2I3RnAtWF83QkhiQkM1Y1VkWUFQVUFZZzNZaXRVa1VDS2MxRWM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:16Z",
+      "Anthropic CEO 'Personally' Approved Book Torrenting, UMPG Says",
+      [
+        "Anthropic"
+      ],
+      "Digital Music News",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS1F6emEtU1BDSllOZkpFOFI3alZGM19kYVcyZFFKTFozeG4xd1k5eHNFMWhpSGpoME01MjdBZlBlNGtPUmQ5bF9OcWtyTl9KM2xpYV83SjVlUk5NalVzSFB4OXlucHFiWUo5aWhaLXFrVFNxMkRpMmZGdlhKZW5ZanBKTFdxUTlkMjRlRXJB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:15Z",
+      "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      [
+        "NVIDIA"
+      ],
+      "Ars Technica",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzQzaERYSTM2amtaVGlUWmZnREk2SXBuU01FVDBKLXpWdmRTN0ZWMm12WF9wT19lZFcyMVNMNGpva2Q1bVVYVXNoU2h3c3Y3U3pRdnBUelNZMWlIbloxTjJwcTBtTE9zcldrbjhXcXhhVlFTYzg3RzdZemY4d3QzZ3o0NmxfdzNxVFJtU0F3Tm0yMG1lMjFSZ2xHemtjdTVsb2c4QU41QWZEN0M3b0dGd083ZDYybnpzTjVYZGdTcXhfOXc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:15Z",
+      "AI chip revenue reached $22.3 billion at Broadcom. The company expects $26 billion next quarter.",
+      [
+        "Broadcom"
+      ],
+      "StockTitan",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUMtcnhEbGlhNUJJUVRySk1hNXhxQU02VzJZTVZPQl9oMnp4MmJHZ08tZ2t6RkxwQlRzLWNmbmNQQmRUcDBLQWQwNDNkdnZWU2JSdXlMaDBtVDV5LUFrOVg2d19DZzgxRENHQjd5WHVmQlNVQVAyUjFIOWdSTjFNNzdTWGh0VnMwdFZPbnB3cnBkN1ZGcU1hYmV3T3I3emJpZnRpcDNXWDVJWG8zZzZxVmFZZUd1MzhzcEdINWo3WFE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:12Z",
+      "Hey Siri Not Working? Apple’s Fixes for iPhone and iPad",
+      [
+        "Apple"
+      ],
+      "Digital Boom",
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91amk4S21LNzRnSjRGVXkzR24xZzZ0c1MtR19xTURIdjZiaGdvbmZNX2lXejkzZ1pnSHh4WmxCVFo1akhaWUZQT1d5S01tTHNTUG1lV2ZxWlpSNmRZVUdnNTJrWQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:12Z",
+      "Form 8K CoreWeave Inc For: 9 December By Investing.com",
+      [
+        "CoreWeave"
+      ],
+      "Investing.com UK",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDhGeEZNQTg2Tkdmc2tnZm1sMHo5M1g4cmhKeW1vQ2lWQjVoaGFaSUt5Y2VfNk9MRGx4dzNjVUxHaUsxV285c2ppSUZnWm8tZm56T3JjTDM5THpSYlg2eEpmVkhZRERqdnVGZXFvcGFhdE9odGx6TjhiM0tWX0tkbUc4OU4tY2htS1psNXJycUswMzVJam0tNlRJQWlGZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:10Z",
+      "Anthropic bans use of Claude to break cryptography",
+      [
+        "Anthropic"
+      ],
+      "Computer Weekly",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:08Z",
+      "Nvidia, AMD and Intel target Middle East AI data center boom",
+      [
+        "Intel",
+        "NVIDIA",
+        "AMD"
+      ],
+      "Chosunbiz",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MVy1lRzYzSHJ4SlFTbU1MOTRHRWFEbnNtaXFBaVlSdWVEcndpSWMxSXJod2h0Y2tCSWVEaGdLMmJvWWV3ZGhNc3p3YzVfcmJzSjdaS1JDYlVkejJxaGoydDZTc1o1dV9qcnM5RFRIa3kzbTYyd1RjeDR30gGOAUFVX3lxTE9zN2tGb2tpTGZkeTJ5S25PUU40VUFoSGFyWG1yblRVUFhZeDFPUlR1aTVDZ3gtMGp2SnZtdEt1U2dHSkNtMnhUM195ZnpOb0hvLTU1bGtkVEpaQmpvT0RnVzdZcVpxb285NGIyeld6VnBtbVVYaGJWY3pMdGJFcThNZ09DMnpweFQ4RE1pQ0E?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T21:03Z",
       "Labcorp links lab results to ChatGPT via OpenAI collaboration",
       [
@@ -1594,6 +1767,36 @@
       ""
     ],
     [
+      "2026-12-09T21:02Z",
+      "Intel Runs Out of Finished CPUs as AI Demand Surges, Plans to Double Granite Rapids Output",
+      [
+        "Intel"
+      ],
+      "PrimeXBT",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1lhamxuZU1wNFBsMEdONXJUS2FkNnJ0YnVaVndNQ2dhVWQ3OHA5ZUhsWTUwcWdaZ24yUHZhbi1LUnBwZ2Zwc01Tdmx4b2wwVUFUdHJHeXhMRTdyY1BaZzJuWDE1TGNCdV9JR2l6Z3lvUkNKMUxOMVV3MlEyWXRoa21uXzVDSzVucDJaaU9ZcTBJNTkxOHVwaWlqb0ZEejB6ZnNTWUcxbWt5dE0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:02Z",
+      "Microsoft Wants Your Existing Gaming PC To Run Games Faster In 2027, Promising Less Stuttering, Faster Load Times & More",
+      [
+        "Microsoft"
+      ],
+      "Wccftech",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckZRTFVNY0ZIZzJZVWRmZUNKV2UzZm9LdzhoME1pc3ZkTTBLS2NIRHo4N1pUa2RnODJWa0dYQ2hFOVota0cxMWRTQ2h3Y09FQWJaTG1fYUMyM2ZUNVpDcWVMMHJaNVJoUmJ2QTFHNnRHRzNVckdyR3VxSE9SQ2Q3YlVRVzRLeFVWa3REWV9uQUJxT1FsYmYyY1p0VDdmZGc5ZmhCNDlHcnBwbU42bXNlbnlHOFZnYVZjV3NMU1J3VmlEWlYzQmlEZWZYMnUzbEZmaFN6V9IB2gFBVV95cUxNTlBFVTMzV2NXM3F6eUpjemkxM3ZzcmRBdWJ3cFBNd3BxSGJ0N2E1OGd3OVVoei1ucEZYbThxaUtsNFZSOF9LWDlQRzBtX2ExRGp3ZThQbkJRdG9TN3F4MFVIeGt1UGszNVZiSTRsTGZXZzQ4T1NzMEtDVEgxNGZiUGE3TUJ2My1kR2VCVlVNbUZ3SDhEVUFQOGQ3MjJlX1J3QjJmaE52c3NNbG5rRnVrTjNmQmRybjhybjVXdUNFVHFHTHR2a2UycThwTzJUd1J4eDdRbzV6alRHdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:01Z",
+      "Nvidia's $236 Billion Backstop: JPMorgan Maps the Financial Plumbing of the AI Trade",
+      [
+        "NVIDIA"
+      ],
+      "The Dark Side Of The Boom",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY05JcFYydVJRelpDTFBvN2hwV28ydVRLcU5EVjZwOFAweGtMWGE1YVBYQTZ0elRIZ1Q5MDlvdDJyX1V4cndmZjdlZktiME1DN29ENmhoX3lfT3ZWdEpYekhjWVlZTEZBeGwzbTc2azBXQzZLa2pFNHhvYzREX0o1TEtmeHFFeWk2?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T21:00Z",
       "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
       [
@@ -1604,6 +1807,16 @@
       ""
     ],
     [
+      "2026-12-09T21:00Z",
+      "New Criminal Charges in Investigation Into Alleged Smuggling of Nvidia AI Chips to China",
+      [
+        "NVIDIA"
+      ],
+      "NBC Palm Springs",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTzFBRFp6RENKX2RnT0poWW5sVnU1ZnEtS0VxRGxEWThycVE5X2pER3V2YzJtcG5ZM1p5Q1QtbWtzWE05WkU5anZHUVRyZi1zcDBpR0Q1Z3BQR2NVZFdNbXhmNG5ma29DT1V2M1hlSzVZUUJzWXpYdk16SWNTbWZYbE81VDZwWjRFVGJWbjQxSmQzZzlRd1lVdjQ0ZHpKeXB4cVpOLTV4c3dURnFOdjZ0SG1aYmZ6ekhfMk14dWozaERHemhscS1za05xQmNWUUhJY20teGJEazJ4RGxDZ0ZV?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T20:55Z",
       "Details revealed on Microsoft's Sturtevant data center development",
       [
@@ -1611,6 +1824,16 @@
       ],
       "The Business Journals",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1ROb2ZEOVRmWlBvR2VQOS0yNW8xUkFiRXVxR0E0YlJ5MURBYjFtMWNlWllBcEprVk5QRDY2OU8wVUNJOWtLMGdwOHdxdVBlWkRFMEo4UHNtMzEyOXFsV1BhQzROUU1qZG82NU1mQUdMMEZPcGtsN3l6eG53V2ZTel83cHpHcUF2RUdXc1hSQ1J5RHhkYUQwQTdNOVZzZXpFSVJrWHZHZ3Y?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T20:55Z",
+      "OpenAI Adds ChatGPT Warnings, Chat Shutdowns and 24-Hour Account Pauses in Violence-Prevention Push",
+      [
+        "OpenAI"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE40c0FvTFFmLVN6UDhWZ2lXRUxiNmpQQlhjd1NtN0h5MVpHbzlsdWFDdGw5RG0yUlAyTXlvSUdlVzcxR2dCQm8zbjN5cXFhVVZiNlRDZXd4d2FTb0RGZWw4RmVwMDhLeEpBVG9HUXdsUVhUZDhoelE?oc=5",
       ""
     ],
     [
@@ -1637,9 +1860,9 @@
       "2026-12-09T20:52Z",
       "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
       [
-        "NVIDIA",
         "AMD",
-        "Broadcom"
+        "Broadcom",
+        "NVIDIA"
       ],
       "The Globe and Mail",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSW1YU2ZnMVBqbGR3eUh6YWswejFZR3k3TE5FbnVnXzhHd3hOZXkwQkdnVnJvZTluTHJ1R2o4Q2pFSXQ1emdzemZnLWRvWnE1OXFVNldtckJuS2R6eF9FdWdTWkxVTWZhWkk4aEdxQm1NR1hJY2dTaUlweG8wM1VaWXEyN2FJd2VMelVOdjduSmg2WXMyU2NpaDlic1AwSk1vSzk2LVRJQXJ2c1R2TVBwZ0ZGeWpBeVhrT0RzZjU5Q0ZMbnRDam93dmgxT0VjR1N2RGxkNnktSUpVOTQ0Z1FJajdCdXY3NVg5bV80?oc=5",
@@ -1676,6 +1899,16 @@
       ""
     ],
     [
+      "2026-12-09T20:42Z",
+      "Is Super Micro Computer Stock Too Cheap? Heavy SMCI Put Volume Today May Indicate This - TalkMarkets",
+      [
+        "Super Micro"
+      ],
+      "Howl.Link",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NWmQxSV9xWmNfbHBkYTRiaC1qUnhQRmFsTHEzM1JwRU1PU3pnTXhZZ0JrTU1XNzZUdC00?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T20:40Z",
       "OpenAI Backs Axios Local Expansion to 57 Markets, Creating More Than 20 Reporting Jobs",
       [
@@ -1703,6 +1936,16 @@
       ],
       "KRON4",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUl6bjk0UFJCSk9nMlY3ZGZoR2VYQzdYa1RPRzlOdUlQdmF3Ynl2VERKcUVSbko1UFM2MEFBTnBqUEN2MlM2alVXRWlJYk4tcGo2QktDdGJLV3p1b1NXN0lPQ0pHeEM1dHkwX3JjaXcwOWlCM3JkX1k5Q3B4YVpvdktSTm5jcnNKZUZlOUxpa1lzQUEzR0VnVEdWSQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T20:40Z",
+      "Microsoft .NET Framework Flaw NemesIIS Exploited to Run Code on IIS Servers: Patch and Restart Now",
+      [
+        "Microsoft"
+      ],
+      "Rescana",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDVpTk5iMlBTMkZxaHlWSDhoRXVBNl9ZY1BjNWxObFRhdlRnVnhscmJxa2RUdmRsdlplRnBzWFJOWjF0bTRFUUkzZXZnM1ZLZDUxME9ybU5CY21GR3FYd0xINjZGOHNtUnV2YWtWa2xFYld4N0YxYU1zSjBHUkhEcHpxTEZRVVZtYzN1c0ZVQU0tQUtad2M5N3NWTlZkTDZ4MDl4NHU5dFZQd2h2ai11MkFaRGFmZjVuaGp4YlhkTFVndkVjN2ktLTZ3Q081YWZMQlE?oc=5",
       ""
     ],
     [
@@ -1784,6 +2027,16 @@
       ],
       "Kalkine Media",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnFfckdQM1pUZ01NOXNmVkpwR0RhUGJ2QnY4TkRScW9KZ1kwdWNiZWN6R2lleTRoS1Uzb051dnVRN3Nlc0hiRlF1eHFuU2NYYlFaS09uczlxRjk3OXBsa3hSZlZ6TG9vdk8wR09ENmJuWnRsNzFqRHEzN1pwNTd1ZTh5TXptX0lCSXRhS25fRm9JMnRIZVk2b1dpTkduczhOTVpPR0o0RHVCNkdiSE9IY3ZHLS1INzl3SzIyTQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T20:29Z",
+      "Google wants Gemini to do your office work with new AI agents",
+      [
+        "Google"
+      ],
+      "Android Central",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHlxT1dRaEVaSWRVUGh5Qk1ocTR3XzM5ZGxMLTd4X3ZYeFRDcmdGbGFJcFNQZWpUbnhCSVp5akJaaURpb2MzUXdiNmNrMDA4NDI4SFQxS2htM2psUzViekFieGJjdkhIR1pMSzFyZzJXOExfYzBZQlJBNWtXOXZZSjZmUDRDY3lHU3dPdlRvalFnZ05Ea0RGUDlqOXpEeUdFRS1r?oc=5",
       ""
     ],
     [
@@ -2157,6 +2410,16 @@
       ],
       "TeslaNorth.com",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhIQy1qSzQ1TWtsVU9DQzQtaDhOeElzY1BOODVtandMZjBWMmdZUUFzSnJoV0YxMzh2ZzhPVWVEeklNMjM2ZFZJekJGaTZheTlWVW9yak5KNTR5dEduWjBobnZOZWRrM25yYXRkdTl6bk9KdlpMejd2MDdIdmN1Nw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T19:48Z",
+      "Profile: Huawei speeds up chip launches to protect its position in Chinese AI",
+      [
+        "Huawei"
+      ],
+      "Mercator Institute for China Studies",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkxwTWhjbmV3SFFUYUNpNXFiWWFmaFJvYUNrWVVCQ0wzTnhyTDMzVlN4dWJra2JtcGtLNnpGRHdkMHM5Z0tTUnROMEsya0FRR1Bhc2VTN094RU5tSkZjZm1PajlYVndYR1o2ZFR2ZzNrYzZOeDktQUJUYi1NOUJVUjBSUFMtQlZHOGxjdXhEaHZKaW8?oc=5",
       ""
     ],
     [
@@ -2678,6 +2941,16 @@
       ""
     ],
     [
+      "2026-12-09T19:00Z",
+      "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
+      [
+        "Micron"
+      ],
+      "TradingView",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmJUMHYyVzFybUFFN0RwbmNQYVV6RVkzVkFWNTVHanVJZFlyUDcxMlFiWHhvLVdLTGhxY1lEdUpSdUY0bmtZTTJ1ejEwMWQ1Ykd6Rk9RZHA3bmtuZmJxdzVZdGZ3dmFKcEhwZ3FydVVCaUxVQmVzdDNzTWgtWmRDeVFOS0Z2WnY4akpCNHRPRXI0YVhJbjkySWNZNm80a1hLal9HazNENEdQdlVFQjMxaUVIMGpnT1J6OERoTA?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T18:57Z",
       "Why Nvidia delayed release of its latest quarterly report",
       [
@@ -2951,6 +3224,16 @@
       ],
       "Yahoo Finance",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWThBY05fbWV6ZnhJNmxFWGJIWFF0dVVjTmlic1VmdklXS0Y1UGJwR3RwRmdzbmtuNU1hYWFiM1VKdTM2LURrNVBzR0laNzhlOXN2Y0EzSzFiR3hoMTlTTVZlc3NZUFc5bi1ma0JXbnZRZVEtZndNMHhaQktlWlprZDNpSWdfaXF1c05PRDdyMVM0QVJ6RGpoT2lUeExwbmItOGxhdEtZZHlGMnpLaE5SWU93YTA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T18:33Z",
+      "Microsoft Warns AI Agents Are Talking In ‘Neuralese’",
+      [
+        "Microsoft"
+      ],
+      "tovima.com",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0cyX0xnVi1rVXFHMURuME1Jb0FldFpzcDItbFlwQWtMRXlQd19DRWpDQTd4TDd3WXBYZ1V2ejJGQ0cyTWxDYklyWFotTDFQVGlGcGhaQndkZkxubmdjOUxnVGc3RVUyLTg3ME5ZYW15Q1JJNXhWSXA3LWl3R0V0TzJEdm9fS3c?oc=5",
       ""
     ],
     [
@@ -3498,16 +3781,6 @@
       ""
     ],
     [
-      "2026-12-09T18:01Z",
-      "Jim Cramer, Who Named His Dog After Nvidia, Has Full-On Nuclear Meltdown Over Jensen Huang",
-      [
-        "NVIDIA"
-      ],
-      "Yahoo News New Zealand",
-      "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzLUlkb2JVaXY2WjByaHRRX0xUN0MySDhUdzlqZ09od2MtY2RmVGJ6XzhYaTBpMjg4MlVnNFREQnBUZjNYQlhPV1hObGRrd1RyVXE5SFBXOTh1a3NUT1dZbVpDYzRrTmRDalJDb1BaenczeFNraEpn?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T18:00Z",
       "DirectX 12 Neural Rendering Delivers Up to 9.6X Faster AI Inference Across NVIDIA, AMD & Intel GPUs in New Evolve Benchmarks",
       [
@@ -3517,16 +3790,6 @@
       ],
       "Wccftech",
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3hBc1daakMwVUt2N2ZjOFNBOVhiRUZwNGxvdTc2Uy1lbG45R2dFTmFSNkNSeWFZS1FlbHVYbElzMGlmNUl2bU9jUU01X1dsYmNzMUxKRkFWRDdiSTNsbjk0V0dqNW9KREdIUFVxb2JxNGdEcFEzR19IWGhtRlNPRDRRajlXZ3QyM0tYMlBYOWxNanZWRFVxZDcxVXdmdlRzRkRpQUpzUWg3SGhXTnhYOWhObkdCd3JyUERHOENuN3pUeHFXSUJWQmxyY0N0TlNTVV9kV3lVZ0lUUlHSAeABQVVfeXFMUEpZLWZJUEtnZWFXQkwyMHg2ZzhlTGs1QmQ2QzBxQnJnWjQ0YkhGZmQ1WGVldVVadUkxU0FFRDFXd3hHbncxdk9SZUFqSDk4NDNyM1hCX3RHUjdVNC1jVy1qMEhuTG1meGdYQWhFMzg5ZzdRZmkxOWo4MV9tb1dBRE9Dd0prbmF1Z3N0U0JlZW9Cd1YwNEx1X3d2cThBdk0wbzFld3k2VDloLUVMSnpvZmFleTFWaGZ0bEExSEE5bHc4dkF5U2IxOUJndmRkQm1Xb29IZDQxcEJ2d1hkMllWTTk?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T18:00Z",
-      "Nvidia prioritized growth over governance. Now it's paying the price",
-      [
-        "NVIDIA"
-      ],
-      "CNBC",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5",
       ""
     ],
     [
@@ -3557,16 +3820,6 @@
       ],
       "Yahoo Tech",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFZJX1VDZU1yckhWVEFRUW1sRUVOZ05mSmdVektCNjVzamJ1THliby1kTEdqX05QS2FOanc3OHJkSU0xRVpMQTVTZXVPLXlIQi0tcnJoNHJhSnhMZlZ2d1VWQUJIT2FCQUxZOFI3SExLU3c3aUg0aFhFajdGaFVqc0dIcGh2aFZUNm9aV0RJQkM0d0h5?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T18:00Z",
-      "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
-      [
-        "NVIDIA"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZzZTY0dDNWxxSVllV3NNVFVOQUZncWhzb1BQOGU4X0swS0QwQkhoN2JsNGRGd0RaZDliQ1h0bHBaeW5Icy1xOHEtWWdMdUtPYnAxS2xfcG15cjJ2ZzBvSDRKYl8xLU9PeHYwQ3ZkZHBDSXVUWXpFSm9WRTM2bzdES09icHRjd1Q3V3lPNk5aZms3TFRCc3JJRTd4LVJYWU5LSlZVdHFaV2thN3VRVm1NMUgtZWhoek5rM2ZuVVFOOUc5WkdmMUw4TTNkWEJxUVloaTNZbjk2WlktdjRQcXN6cXpSaHhtbjJ0RmdIdDVHTVM?oc=5",
       ""
     ],
     [
@@ -3872,16 +4125,6 @@
       ""
     ],
     [
-      "2026-12-09T17:34Z",
-      "Businesses told to patch systems over vulnerability in Microsoft software",
-      [
-        "Microsoft"
-      ],
-      "BBC",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T17:33Z",
       "Super Micro Stock Jumps 7% After Company Says It Is Not a Target of Nvidia Chip Smuggling Probe",
       [
@@ -3961,16 +4204,6 @@
       ],
       "Seeking Alpha",
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUVrZml2S0tUaXVXeTRJa1QtblY2VVBNN1lwM0FWOG1BUlpUX2steVBBXzN2Y2YwRGtONWNuYWNlVU5EeEFqRUdhWTJQVHN4X2RZcF9JLThfSTU2dzZrV2lSOTNPZVBydkRjWEJwLUlEYjdPeDEtVmU3VjFsOTMweklXVmp4UVRMVVFYSWtWc3E5cXhVWUZwWGMtQXlkeml3YlQ1czUtX011TWZNajE4?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T17:27Z",
-      "Microsoft Outlook isn’t letting users send emails right now",
-      [
-        "Microsoft"
-      ],
-      "Android Authority",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEozdW1FVmVrbmswRE5mY3VJQXlRS2k4REdZZzJRb1VqVXdGVkNYaHdNY0ZxYmp3Vkk5TWl3bUhyUDE3QS1BdzBuZndYNjd1NFctRzlUX2c3MXFrVUZiOU5TZDdqeEFoRFNVSUR3SmtwUHp5WXRsZUJiWWdYeUhqbA?oc=5",
       ""
     ],
     [
@@ -4565,16 +4798,6 @@
       ""
     ],
     [
-      "2026-12-09T16:40Z",
-      "I asked Google Maps’ AI to plan my 9-hour road trip home – its route tips were solid",
-      [
-        "Google"
-      ],
-      "ZDNET",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KSWd1b1R2dzBYdEczOGQxc1A4ZFl3MGZyd3dZQlEwSldyUE1tR0MxM3pXRTRLQW5WLTN0dGxTM3ZESk1KbHlBeUxJSkt1RHhEMElfcnpaamFHdHloU21JV0NBdlBUckw1Vl8xOTh6cklWT0FJWlJaaHFB?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T16:39Z",
       "iPhone Duo now available for pickup at nearly every US Apple Store",
       [
@@ -4897,6 +5120,16 @@
       ""
     ],
     [
+      "2026-12-09T16:01Z",
+      "Dell Has a $5.8 Billion IREN Order as Bloomberg Sees Neoclouds “Taper Off Sharply”",
+      [
+        "Dell"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEZ1MGhBMW5EWmwzc0lYNDFYSVhfLWUzdjJGbmEtUXZockJocmNsVEZ1cVl6dnZ1NHltUzU3T0lTLUxvR2N5cmVCd0ZPZl9xYUdmaDI5cEhhSjIxUDVvS0FQUm5OWHNrQURvdkRkTkZtXzRoVklELWN5U2pkdldFWmRfbUNidXd4aURCMTI2VVhubTFlLWZ3ZGhsZ1ZpMFI0WHp0TFVPb1A?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T16:00Z",
       "ASML expresses anxieties about US export controls",
       [
@@ -5112,26 +5345,6 @@
       ""
     ],
     [
-      "2026-12-09T15:45Z",
-      "OpenAI Brings ChatGPT to Real Estate With AI-Powered Staging and Closing Tools",
-      [
-        "OpenAI"
-      ],
-      "Gadget Review",
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2NQcW0xRVFETnEtNVpjNGlhVmFBcXFZTmt1RXpNRGROUm14MG04ckdmdjNxSmtjbzh5bkFnVDJNT1dZZjVDTk5TbHdmdEJrR1BmRGw0VU1idXRMUkVVREtCY0NtUE00R3AtZlZiMlZINlY4UXUxVkZYUktBUU9hZU5yb0Z2NFhzXy1pdHpjaElNREtQbHo1WlE5dkpGMXNUWG9VQ1Atck1pWUE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:44Z",
-      "Anthropic Bans Claude From Breaking Widely Used Cryptography",
-      [
-        "Anthropic"
-      ],
-      "oodaloop.com",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3R4Z01NZHdYRVpHVEZ3ei1RUnYzT3ZnUWMySE1HaUtRQ0FWcTR5cjZqUkVscnNTcDJkc01aWmZFZ1BxcHFQajhYODVxTXBIVGFKVU5RN284MUxUN3U2OUp4Q0E3OU9na1psNjhOQldsZzJSWUFzSm9FbzJhckpSbXJzcG1zSG4yN1lsWFZFTzlWRnBJWmlFUmI1dFpLZ0c3bUE?oc=5",
-      ""
-    ],
-    [
       "2026-12-09T15:44Z",
       "French Apple R&D facilities are at the heart of iPhone's optical magic",
       [
@@ -5149,17 +5362,6 @@
       ],
       "Moomoo",
       "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2N5UnpjZnJJbFdzVXBDeTVLX0tLYXJCQlJ0RjNJVmc5QWsxUXpHSUhDLVd4V2NiWmJLV2FTNjl3SG04clhmYVh6NVVPOExSb09FYzRPcFJfUHBDbUhtZ3pzOXdpQ0J3RnN5WEhRMVpqVVV5M3UyZVBsYVd4S21Hb2RkUnJfenZQSktrRE4xUjI5Umk5eGdfZG84OW82MlJuRHFNcHcwSFpocG9VR0p1UA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:41Z",
-      "Google “Doubled the Price of Its Top Model,” Matching Anthropic. That’s Pricing Power for Alphabet",
-      [
-        "Anthropic",
-        "Google"
-      ],
-      "TIKR.com",
-      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVzVoamZMcFFBUUp1bUFDU3B5dlZrN3VqWlV3SUZhbjZucnplS290ZWFXZ3gyQkpkOGRpR0lHWldPT1BQTnB3b2kzNGltazVIRHFSV21CWVJfUGlvR1lnX0FUMXJpYzZaMXdfb29vc09kdFBPRkJibEIydTdmSU9xUGdVUllETEZIT18tZ0dQblJNTll4SWQxVkFlSGVpNXo5UmZjdEp4MFBkRWFBWV9BZHpyLWVmanhRNlpBaVd3bjFyRHRyRE9pRUhTZTlhWm02Y3RyYWtFd0hiWE9rLVFhVW5mNGp1T1JBVmNfRTlvR01xUQ?oc=5",
       ""
     ],
     [
@@ -5425,208 +5627,6 @@
       ],
       "eTeknix",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE13YVJwRzJXdkVPYS15QjF5ZXU4ZDctdTNoWk42clI0Q1l5a2RkSll0SkdURWtnZGtNNG9weHZxVDNxckZDTGdkU1lYc1p3X3JudGRhT2tDcjRCTHE0ZXl1akxKc3Q2LVZ6MUYxZnhINmFxaUJnTE1GZF96VQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:15Z",
-      "Michigan Recruiting Intel: Updates on several Wolverine signees",
-      [
-        "Intel"
-      ],
-      "On3",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUhqWkpRM1d0OENsVEpidUV5SnJCNHFyZmlfYkNUdW12c0s1VlZHMU9IbEZuWG80U3AyV2szemxJVjZPeW05ZUIxQUJNU1NXTEhaNTQ4NTR5LVU4X2VRZDcwbFFVbERaVVMzazBESjQzSmp3SDFuNHNsZHdlYVhTZ0xKanZHYTN4NUVvRHFKM0ZzdTJXWERoN1g1a09SOUsyNENtYUxHTEs2THE5V2labnlJS2o?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:15Z",
-      "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
-      [
-        "Apple",
-        "Synopsys"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelplOWd0bGV0SFA0RndsaG5MX0dzY2lIV2dQSDJqS09fNWdESU50YzEwN1Q4NE91UUZsZzJvQjByT0tDQjV1dzNwSHFsbUg4cTdsX2NJZ28yUTdGVXkwVG56cF9md25Kd0V1b1ZWNVNHbjB2dXBURVppSDd0aFZJUnBlZVFoUnNqSmdQYlJLV21aeUlIRS1tQXlLQQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:14Z",
-      "Strip the warrant before you quote the premium: CoreWeave's 2031 $95s",
-      [
-        "CoreWeave"
-      ],
-      "Quantisnow",
-      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHR0T2R2MEs0WUNXYWdkTWtSRGRyRVBBbDlKUUpWTTBnay1BakFYc2NQcEZmVGtHYWZKSDZZZDZyWHZYQlBFb01relNpRDJRMmwtLUxiemhRcG9TaFZVZTBwS0xTOEJJVzJlalh4WnlBSEQwNXpBTzR4Mkd1Q0FFdHVwcDlWY042X19pVVF5M3UyZ0ZHUVJlUWhSZW5IV21HR1FvTldXRGE0LU52UkRaNG9DZ0pjZFZLczlTWHlJdmE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:14Z",
-      "What changed for the customers of VMware after Broadcom bought it?",
-      [
-        "Broadcom"
-      ],
-      "HackerNoon",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazdiOVdDdDNLVTBpMlNWaHVxWW1FWC1xa2NpTWFuaUpHRFlGQXRLVUtKQkxNNEt6dlpmcVlFSXpkWWtIaUV3OEdsTE9yZFZfZ3QxUGd3OEVkNmdvUHNOdVVQQTNTQjZFSUZNNGpQUnVVeVZhZWljbWNuSXh5SER6dXo1MU92Vl9MWVBhVUtXZXZxQQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:12Z",
-      "Dell Technologies stock rises amid Barclays conference comments",
-      [
-        "Dell"
-      ],
-      "StreetInsider",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXlLNFp1QXlqcXJXMnVGY0FpaVZtODNLR1o1Y2FlYUFLdmU1VEVESm5zTWhnRmhNX0stUUk5cnRUci1uNmNKWExkcGI1bVhCa1NaaGJxeDJuOEVWQTVzd1h1U01uRWZwMlBSMWxGRzBuaDN5emU0OTRzQ3J5MUF3cXVqVUtrcnFUbU9RaUtWM3U0VnRmZnN3XzY2dUMzNlM2cHBCU3RrWjg2azZoeFV6MWRXcEVsM2Z3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:11Z",
-      "What’s Driving Micron Stock’s Surge Today — and What Wall Street Sees Next",
-      [
-        "Micron"
-      ],
-      "TipRanks",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRzFTRmEwVk5tUHlTVUZWZlZmSEtienE0UzltOWpMWGtxVTBPVThOVk1ybVhfTVp6Qm5pMlVpS090NXFzT1gyNE9nNTl5R0k4cFBObXlLZlhnQS1OZ0xzSHdvRzMtYWpYRExpV0tLakxibHA2TmlwM0FpOUZQYWx2RHRfckd2NzhHUFFOdUg5YmpIZmJuVFJvNU90UUs2c3JmLWc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:10Z",
-      "Down More Than 30% in 3 Months, Here’s How You Should Play the SK Hynix Stock Dip",
-      [
-        "SK hynix"
-      ],
-      "Barchart.com",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcFhiSTF4U0lycVcza1VzMGd5SnNTcW9pVTYzRXF3ZUR6ZHoycDE0ZlJLamE1MkY1djJjMVVLVUp5U2ZhYm90SG1qX1pxT3FyTS1BNUlIcDhjaDVhQklQUndvWFV4WDJwQ09hcmhIUTYtYXZzdVZaalFQZkg1blY4bmkzMFJ4V0ZSZzJkR21XQi1KQ184UW8tZlczRFUyemhvNVF1VmFoZVdNbm9rWHBHeVBFekNoTVFCc01aVzJiRQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:09Z",
-      "Marvell Technology CEO Strongly Supports Acquisition of Lumentum: Post-Merger Revenue Outlook Doubles to $33 Billion, with Cost Savings Expected to Boost EPS",
-      [
-        "Marvell"
-      ],
-      "富途牛牛",
-      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbERpaGhLTURjOHdHTGpPd1pPNE8xUDc5TTVqQmxjYmx0bXRodzJCRUFPS1JzTmZBejI1SnVIbkdOTzBIYkUteUtzY0dQRi1LSGNNUTdzdFdpbDRtWEJ0bG5GYko0NU9LZDdMTFdsMGRSY0JnS05NTnFrYlFhQlI0NDVYVEpPU0dObzJxS0hpV2o1STBscERCMVJGRi1oNVAxM2FfY1BRel9FU3d6S2t1YmtTcVZfZUN0TEFJ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:08Z",
-      "Synopsys Stock Is Still 31% Below Its Record After a Blowout Quarter. Is It a Buy?",
-      [
-        "Synopsys"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDR0TkhCVnp6RkMxZW9RNThXdm1UTl94NUN1b3VKdm9wX1ZNQXhNTGk3LVBQZ1Y2NGFWYm11MHUybC02Q2lCRXRucmNqc0hUbkV2YzZkc0VMdGNOdnBTY0VYeVN0LXllTGJwQ3JsbHdpcVk4alFwUVk4NnVXX0V2VFl0ckZpdVdERk8tLXd0dnNQVl9xQW1BT2FR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:08Z",
-      "Why is Dell Technologies stock climbing today?",
-      [
-        "Dell"
-      ],
-      "Investing.com",
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0lrYmFGTDJPd2VucldDdHNwaFlPTVZIS3dGeENQNHU5MEpCcWVMZzg4X3FwbXdQb0NzVVh0a0RPYko2d0VXdU8zSUJWX1BfbjRMOUhZSWV6dmwwVTNTNVNrSlBqLWxCR3M1WTJCWDFZck1fN28tbzBBeWc5OG0zUlY1c21YWHR0djRfOW9PQUY0dkg0bGg0NV94MUJ2ZU15VThKbG92c05kS0E?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:07Z",
-      "Already cut from Galaxy S25, Samsung’s unsuccessful chip now faces a US patent lawsuit",
-      [
-        "Samsung"
-      ],
-      "Sammy Fans",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUlBdFgyQnI0OUMzc1BoeVh1MlNmY2RVeEpYeDZCbXl0RE56NVVMajJpbmpKYnVNYXQxT1RuRkd0TFhTUVdnVzhPdTlzdC1PZzZOMmJicm9LN0RHRjJ3cDU1bVFpX1c2aWh5THlZc3IzLXR3bEdCWXJ0Q3lTaENtd2FjN3Zab2t1YmN4aEVnMHV6QWNfaHfSAZsBQVVfeXFMUExjdGtfZDFGak51NkJCT1pwMHNDazY1bnB6aWhzYkVHZlppYXB2YmZwSVVGeFNlRGFfR25Rajk2MEFxY1llU25hdUk2RXdIU25BMnpnTmhURG1Ic2FXcy13MFNWbE11eU1HckR5OTlKTTNtRDgzN1VZTkhyaXVYcXNTUzRaMTUtUWtzQ015c0VRZjlRanpCVFBrZzQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:04Z",
-      "Why is SK hynix ADR stock rallying today?",
-      [
-        "SK hynix"
-      ],
-      "Investing.com",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0dlT2dLRnlvSUdTTWs0MFdFLVktanFSbjdOVk5KU2tsMVFPQ2poV1RZbGdQWllVcHhUU09sX2tkR05uV0lweWRWMl90aGZsMmRUcFdLY1NGTUJkYUx4TG1aT1FYYjluNjB5djF3amdoMTdENHBlaV9RR1l0VWQxWWp4RFNtc2JUYlJsV2RRcjdmbERndnZyeVdNbHVBd3FYaWxncg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:03Z",
-      "Intel Expects Rivals Like NVIDIA to Take Its AI Server Chip Share, but It's Betting on AI Agents. Can the Stock Get Back to $100 by 2028?",
-      [
-        "Intel",
-        "NVIDIA"
-      ],
-      "24/7 Wall St.",
-      "https://news.google.com/rss/articles/CBMihwJBVV95cUxNazZrbU5PUWVDUHhvU0NIMHpDbVJEdUhrZzRhaS1qR3ZmMm1ETU5EVkZNZTZ5LVMzdUg5NUpPcnBDRTh5d2xTRG0wd1pZQ1I2MkwwNldocGQzN3JpVlg2ajdpUnBHRENJSFR3N3hjNFNoelVvZkx5U1Nid2hmbVNORGN6Q3YtM2s4cXlTellYZFRybHNueDBhN2hlbWZCUlNpX1FTbmN4UHlmbWpWOEJmTFctdENwRjBVdHhhTUNUWkZncHQ1dFFJazZsbjVwbldkOG8xWm5jOVBEVnVSR1VmZ1NBcjh2QXJKWUQ0bElSNHRrTHhaMTFqOUtFXzl5MEFjVTJxSnhOZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:02Z",
-      "post 8 moomoo ai... Broadcom earning..",
-      [
-        "Broadcom"
-      ],
-      "Moomoo",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkRTVzRQZjFWWmhTamdaTElqck9pMWUxSDZTUTMybmFwOURzbmRHSDBQSnVZZ0FZM3p4UVRMOThvdTVxXzMtT0R1NFNGQ2FPalhqUHNGdUV5NlNQQnczTWtnbDB4SmhQOHNxc1F3TEFiQmo1NnNKNmgwSmNpWGY3VTFmRDR2REMzdnR2WE1lUnA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:01Z",
-      "Samsung's Record 19 Trillion Won Deal Must Build Growth Beyond Chips",
-      [
-        "Samsung"
-      ],
-      "Seoul Economic Daily",
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEkwSEw5YlR6czQxYUJRb2tRTUxrcmUyVXhEUE1NLWR4aHR2dmFrRnVacUtTbmdrY0daWlMtYTFkTGE4c0FIVHgzNDUwMVFyTi1COHFEWm1ybGhBcDN0RlhVV2JJd1BwWjZTYVRHVmZDZkRjRl84dEx4ek5tWFFZaFZ0QTFWM204bXZwM3BLeS1OSzRTNm9JeWhwRzA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:01Z",
-      "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States",
-      [
-        "Apple"
-      ],
-      "MacRumors",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2kzZHhrNXRLSi1ydXhKcGpkSzRTWkNyMjB2aU1SUDB0bVFxSXRnUTRPQ3NaZzFvb0VWd0dka25DbzBDQ2F3ZWZ6NDV5RlM1cUhJM185dElwc0ZNaGVfbGVCWE1TWE5qb19RYzVodTByZjY2Nkl2amdlTm41eGN1akZvY3N1a0Jn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:00Z",
-      "ASRock updates Z790 BIOS for Intel Core 2000 \"Raptor Lake-S Next\"",
-      [
-        "Intel"
-      ],
-      "VideoCardz.com",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzN2RlNCaUtzRjJtSzJESHVzc0hVLXZsajhXT3VRNHJvNkZnbUduR295NUl5UkFCZU5fVjZRUS0yVmd6MDJpQ3BvbWtRTjhzUjhHTzZqQU1FbUJfZktnZEFxd0VJZ2xfTWdEeVdadkpYaVNpdUJyTWpfVk5ZSXZzRnFLY19uLW9kMFkxSzJpZTA4OUVwRmc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:00Z",
-      "AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law",
-      [
-        "AMD"
-      ],
-      "GlobeNewswire",
-      "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEI2UXpuQmlhRDN2QjRBQWtGNU5LaUtCTUg1dC1JQVBTRE12TG5rWFJOR3BfVXZqZWJaWjJaMzdxcXlDWUdVZzJDWDIyakt4R1VyLUpheXVIa05qVGtkRWRzZDFmU001NVRTdjVkeTFBd21DUHhxTTFLVkw1YUtXYllfOHoxdVdoaGstN3hNbkJ3dVUtNlJ3U292WkY0UE5LbTBHcFkxT3FYVVI5RmZET0lqbldHSHFRWUF1eGRia2kyejFaay1UV2tMZXpZdExGMEk1M19yNjh4dGd6NE9lb1RvZ0FnaUFMVnNSQXlyWVdRT0FIbHlUV2FtNnZfWFU?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:00Z",
-      "Synopsys analysts bullish after Q4 beat on record backlog, AI push",
-      [
-        "Synopsys"
-      ],
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRXAyUWcydU02cGZfQl9ZOHAyZ1ZXRXVwajFBYmVzR01TU2h4dWtfLWZZaFR6QmI5bW1fSXpoUVRqOFJia3RQbVpzV21UOVhKWTBuUWNTLWtldFdxV09MQkN6UHk1di1YRnFjU3BSM2Qta0xRYXRBVnFsWDhQbWc5bGY0MDZ5WEdTTGJjaGlQSTlzMHB5d1EzWWN2ckdSVVRESkM3ZUtfWTdGRXR4dnJoNmZTV3ZmY2hmWkREVmZCbnVqRG9iakVF?oc=5",
-      ""
-    ],
-    [
-      "2026-12-09T15:00Z",
-      "Why Is Super Micro Computer Stock Surging Wednesday?",
-      [
-        "Super Micro"
-      ],
-      "Benzinga",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXdLNnVnU2hUaFA1WDdoNzBXOUVKZ3N6dWQ0SVc0MWZxOVFPLTNKOWRjMFQxTEhYclVsM2k2cEtGT1Nua3VhVGZVQzFiUTBhMVlnQldvT2xLLU1Nd0hDZ2VHTGRlNGJ2UzhuVWVPbF9zM2w5UTkxWEJvdVUyQTdaZ2FBV3Q4Qk5UUWJ3LWRyNjdmbHRha1BTWWRZczNjbHFhTFFvYWkwYw?oc=5",
       ""
     ]
   ],
@@ -6792,6 +6792,21 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/688825.SS/financials",
       "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 16645743488.49,
+          "net_income": -2947916714.35
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 29715653446.81,
+          "net_income": 7154834279.01
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 50800145545.85,
+          "net_income": 24762031466.04
+        },
         {
           "end": "2026-06-30",
           "revenue": 99509931212.15,

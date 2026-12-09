@@ -1300,6 +1300,11 @@
   "url": "https://finance.yahoo.com/quote/CCJ/financials",
   "quarters": [
    {
+    "end": "2025-06-30",
+    "revenue": 877016000.0,
+    "net_income": 320888000.0
+   },
+   {
     "end": "2025-09-30",
     "revenue": 614555000.0,
     "net_income": -141000.0
@@ -1313,11 +1318,6 @@
     "end": "2026-03-31",
     "revenue": 845365000.0,
     "net_income": 130751000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 813772000.0,
-    "net_income": 25219000.0
    },
    {
     "end": "2026-09-30",

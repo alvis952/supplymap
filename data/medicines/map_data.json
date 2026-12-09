@@ -3,9 +3,8 @@
   "industry": "medicines",
   "title": "Medicines",
   "columns": [
-    "Ingredients and contract makers",
+    "Suppliers to drug makers",
     "Drug makers",
-    "Packaging and devices",
     "Distributors",
     "Pharmacies and insurers"
   ],
@@ -126,73 +125,73 @@
     ],
     [
       "West Pharmaceutical",
-      2,
+      0,
       "Makes vial stoppers and injector parts",
       "westpharma.com"
     ],
     [
       "Becton Dickinson",
-      2,
+      0,
       "Makes syringes, needles and lab gear",
       "bd.com"
     ],
     [
       "Stevanato",
-      2,
+      0,
       "Makes glass vials and injector parts",
       "stevanatogroup.com"
     ],
     [
       "Gerresheimer",
-      2,
+      0,
       "Makes glass and plastic drug packaging",
       "gerresheimer.com"
     ],
     [
       "McKesson",
-      3,
+      2,
       "Largest US drug wholesaler",
       "mckesson.com"
     ],
     [
       "Cencora",
-      3,
+      2,
       "Drug wholesaler, formerly AmerisourceBergen",
       "cencora.com"
     ],
     [
       "Cardinal Health",
-      3,
+      2,
       "Drug wholesaler and medical supplies",
       "cardinalhealth.com"
     ],
     [
       "CVS Health",
-      4,
+      3,
       "Pharmacies, Aetna insurance and the Caremark drug-benefit manager",
       "cvshealth.com"
     ],
     [
       "Cigna",
-      4,
+      3,
       "Insurer that owns Express Scripts",
       "thecignagroup.com"
     ],
     [
       "UnitedHealth",
-      4,
+      3,
       "Largest US health insurer, owns Optum Rx",
       "unitedhealthgroup.com"
     ],
     [
       "Elevance",
-      4,
+      3,
       "Health insurer, formerly Anthem",
       "elevancehealth.com"
     ],
     [
       "Walgreens",
-      4,
+      3,
       "Pharmacy chain, private since 2025",
       "walgreens.com"
     ]
@@ -788,6 +787,26 @@
   ],
   "news": [
     [
+      "2026-12-09T21:22Z",
+      "Viking Therapeutics (VKTX) Jumps 10% on AbbVie Takeover Speculation",
+      [
+        "AbbVie"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkt5MG1sTThYd3NPLWdha3k1WVR2X19VNHFxM3JSam9pUHdscHNNZVVmVWxoT3g1cFJlNURkcktUVmtzVnJJRm5CQ1hRaFBwSmVxYS1sNG5Hc3Ixc2VjSV8yOWltendyZVNGek9wUmFCUEpWX1NHd0xDSWc4RU1aeVRPd1lpLUpnLTJQaHU1dUhpb3ZCLTlaWmFqZ25hQmJja0hKZy1n?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T21:22Z",
+      "Aaron Carter wrongful death lawsuit: Walgreens, 2 others agree to $850,000 deal",
+      [
+        "Walgreens"
+      ],
+      "Inquisitr",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1ZCSHRNYVVsbnA4dzBaTmdDaGV2UUdnQlhGLThYNEl5Qkl6Q2ZMZGx4anl5YVVVNXZsa2VsaC1aTVBtVnliWmhsdFdpb0N6TDdmOTUyTlhXZ05ZYXp5U3Z5ZWJPS2s5RXNqMVhKS1lLLWZjSUV5aDZsUm5mMktFeA?oc=5",
+      ""
+    ],
+    [
       "2026-12-09T21:05Z",
       "Johnson & Johnson to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
       [
@@ -845,6 +864,16 @@
       ],
       "Seeking Alpha",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3M5MjZmUUN4c2JHZkN2QngzLUY0U2xfNEpTeEJtbFlad1JNTV9TZ1B0MjF5ZXREQmVWdkRJS09wYVNsZ3k5X1RSX2FLS0w4X1F1VVplc3diQ2lFV0RrOGpobWc3WEsxckJVVWNsQnVXM2JnMDIyZTlHazlReVJ4UkJtYml6b0NhQWotRXVfMDVkbjFtWEc4Rk5SOW0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T20:12Z",
+      "Albertsons sues McKesson over generic drug delivery failures",
+      [
+        "McKesson"
+      ],
+      "Chain Drug Review",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXBhYTM3ZTBaekVZUVVZMDZ4bVdsWWJRVkFjRHh5dFJrWG5oOFFNRHdHMWJHcjlvbVYzR2JnUWd5NGE2ZXBYMG1rQzFqTllRZWZZd2RWR1VSVko5cGI3SzQ2T3ZBNUFwZ3g4aFI3R1M1X19NdDRqSFRBVlJ3a0tKZTlqOFRiOHE3bk5LblBRNkV1NUk?oc=5",
       ""
     ],
     [
@@ -4768,36 +4797,6 @@
       ],
       "ad-hoc-news.de",
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaHJaUGc5WWRDY3czTTc2VjJKcF9Tc0tDcm1rNFhYY1kwX1g0blpXRDl1NmZSM1JtS3RFZlV3ckxDZkJ6QVZoZVNTRS0zemUwRmN5T3F1cFBSSlRUWmtTR0taazZhelQwaFZkR1NfdXdKajFvVlZBSFZ0Q2J6X0xaWEJ3M3NVcjQ0NWotQ2lqemhONnFoaWY4S0x2b19iS196M2Y0SHR6YVFiZktfckZ6MUhHLTB6dUVXb0tVZkNtWkhqNUtKbnh2MWlkV3NjZzFlQXRodXVBeFFOUThMSUdOMEFPRGtmMUxEV2c?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T15:33Z",
-      "Ablation Technology Market Forecast to Grow from $16.18 Billion (2026) to $27.56 Billion by 2031, Profiling Johnson & Johnson, Medtronic, Boston Scientific, Abbott & Other Key Players",
-      [
-        "Johnson & Johnson"
-      ],
-      "Yahoo Finance UK",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFo0dXlOT0VSMHJoakZhVXBsaU1kdXUtZWRSbWFiZi1iTm9ZVHRoN2w1SUZXbnN6VS1ESDBQWWc5OVlPQmRnRDk0WDN1NWpXZ2dWU0VuSnRnWEhidUxfbkJrV0lnWEZXRzVOOFFoOWhJejM3RlMwbkd4eTNKX1lvNVUwX0UwQlRWeHhiUmJYVnlia3c?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T15:32Z",
-      "AbbVie delivers promising news for millions of migraine sufferers",
-      [
-        "AbbVie"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJLa0Q4TnNzLVIwZWl0cWlkTWVmN0VISGdJSjVEWHkwZl85RFY3eXpybVR1ZVBkUDZqakhnX2RJOTFrdHdDdTEyektkWEVydGYweHpZWkNqM3c1N3VrY1BJQzhUaFN5YjJXa2M5a2NmNlFaZEFuNUlCLWNQOXMzWVRDcUdONVgtVGt3N3Y5VXVlU0JlTWFVYXY3TXJvREVpTUJHZlA1RQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T15:32Z",
-      "Gilead Sciences to Deploy Chai Discovery AI Across Early Research",
-      [
-        "Gilead"
-      ],
-      "Securities.io",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUGwzd3ZFaFpHY0JOWmVFZE9aMG56eFNkd0VuS0IzU3lfTHVLMUltSGZfMndEUHhrSHZxdklyYU93TlRBYkRGQmFwZEpHNFlkWW5fY01rSV85MEV5OFh1NnFXSmdRUjY3WW5uTUp3bnY2cnNuMEtJQno5S1F5aUQtM04xNGJtemwzNEI3TmdYcWZLMXlsSU1N?oc=5",
       ""
     ]
   ],
