@@ -59,7 +59,7 @@ function groups(I, X) {
 function industryChips(I, sub) {
   return `<div class="chips"><span class="muted" style="font-size:14px;font-weight:700;margin-right:4px">Industry</span>${
     menu.map(m => `<button class="chip" aria-pressed="${m.id === I.id}" data-go="#${esc(m.id)}${sub ? '/' + sub : ''}">${esc(m.title)}</button>`).join('')
-  }<span class="chip soon">Electric cars and batteries · soon</span></div>`;
+  }</div>`;
 }
 
 function viewMap(I) {

@@ -1,0 +1,1075 @@
+{
+ "Albemarle": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ALB/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1307829000.0,
+    "net_income": -160694000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1428031000.0,
+    "net_income": -414179000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1428731000.0,
+    "net_income": 319091000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1743313000.0,
+    "net_income": 479959000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1553097000.0,
+    "net_income": 296755000.0
+   }
+  ]
+ },
+ "SQM": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/SQM/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1161000000.0,
+    "net_income": 178400000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1347428000.0,
+    "net_income": 183770000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1753700000.0,
+    "net_income": 364700000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 2465000000.0,
+    "net_income": 660000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 2101306000.0,
+    "net_income": 544233000.0
+   }
+  ]
+ },
+ "Ganfeng": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/1772.HK/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 4604296086.54,
+    "net_income": -175409736.66
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 8456934242.98,
+    "net_income": 1587460976.02
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 9196158318.22,
+    "net_income": 1837274971.24
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 13900787106.83,
+    "net_income": 2419889870.86
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 13061786733.24,
+    "net_income": 755094599.37
+   }
+  ]
+ },
+ "MP Materials": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/MP/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 52823000.0,
+    "net_income": -41780000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 55208000.0,
+    "net_income": 9426000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 92214000.0,
+    "net_income": -7968000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 108490000.0,
+    "net_income": -20296000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 119584000.0,
+    "net_income": -20710000.0
+   }
+  ]
+ },
+ "CATL": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/300750.SZ/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 94181664000.0,
+    "net_income": 16522581000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 140629847000.0,
+    "net_income": 23167173000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 129131041000.0,
+    "net_income": 20737710000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 147785539000.0,
+    "net_income": 22546292000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 165220844000.0,
+    "net_income": 21246061000.0
+   }
+  ]
+ },
+ "LG Energy Solution": {
+  "currency": "KRW",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/373220.KS/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 6065369000000.0,
+    "net_income": 247180000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 6141483000000.0,
+    "net_income": -876804000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 6554967000000.0,
+    "net_income": -675980000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 7560249000000.0,
+    "net_income": -377455000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 9643433000000.0,
+    "net_income": -481531000000.0
+   }
+  ]
+ },
+ "Panasonic": {
+  "currency": "JPY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/6752.T/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1923785000000.0,
+    "net_income": 70941000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 2063304000000.0,
+    "net_income": -17107000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 2164942000000.0,
+    "net_income": 64243000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 2018914000000.0,
+    "net_income": 135173000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 2073606000000.0,
+    "net_income": 141780000000.0
+   }
+  ]
+ },
+ "Samsung SDI": {
+  "currency": "KRW",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/006400.KS/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 3051820635180.0,
+    "net_income": 47869982830.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3858686247390.0,
+    "net_income": -324275193000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3576353183420.0,
+    "net_income": -28140410800.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3768808123250.0,
+    "net_income": 342191504720.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 4685585759000.0,
+    "net_income": 600405963000.0
+   }
+  ]
+ },
+ "Sunwoda": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/300207.SZ/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 14696488856.83,
+    "net_income": 469528754.13
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 19712504413.4,
+    "net_income": -348182224.58
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 16115885089.82,
+    "net_income": 114013776.16
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 22062683395.73,
+    "net_income": 488601737.3
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 25283712802.2,
+    "net_income": 10567141.02
+   }
+  ]
+ },
+ "QuantumScape": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/QS/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 0.0,
+    "net_income": -105824000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 0.0,
+    "net_income": -100105000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 0.0,
+    "net_income": -100799000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 0.0,
+    "net_income": -98240000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 0.0,
+    "net_income": -84477000.0
+   }
+  ]
+ },
+ "Infineon": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/IFX.DE/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 3704000000.0,
+    "net_income": 305000000.0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 3944000000.0,
+    "net_income": 232000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3662000000.0,
+    "net_income": 256000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3813000000.0,
+    "net_income": 301000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 4172000000.0,
+    "net_income": 423000000.0
+   }
+  ]
+ },
+ "NXP": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/NXPI/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 3135000000.0,
+    "net_income": 631000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3433000000.0,
+    "net_income": 455000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3144000000.0,
+    "net_income": 1122000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3447000000.0,
+    "net_income": 767000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 3742000000.0,
+    "net_income": 884000000.0
+   }
+  ]
+ },
+ "onsemi": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ON/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1550900000.0,
+    "net_income": 255000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1530100000.0,
+    "net_income": 181800000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1513300000.0,
+    "net_income": -33400000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1603500000.0,
+    "net_income": 226800000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1722300000.0,
+    "net_income": 313900000.0
+   }
+  ]
+ },
+ "STMicro": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/STM/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 3183000000.0,
+    "net_income": 237000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3314000000.0,
+    "net_income": -30000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3089000000.0,
+    "net_income": 37000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3481000000.0,
+    "net_income": -208000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 3748000000.0,
+    "net_income": 291000000.0
+   }
+  ]
+ },
+ "Wolfspeed": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/WOLF/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 196800000.0,
+    "net_income": -643600000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 168500000.0,
+    "net_income": -150600000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 150200000.0,
+    "net_income": -119900000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 149600000.0,
+    "net_income": -145300000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 155000000.0,
+    "net_income": -143800000.0
+   }
+  ]
+ },
+ "Aptiv": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/APTV/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 3127000000.0,
+    "net_income": -355000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 5153000000.0,
+    "net_income": 138000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 5086000000.0,
+    "net_income": 189000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3274000000.0,
+    "net_income": 248000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 3199000000.0,
+    "net_income": 194000000.0
+   }
+  ]
+ },
+ "BorgWarner": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BWA/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 3591000000.0,
+    "net_income": 158000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3572000000.0,
+    "net_income": -262000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3533000000.0,
+    "net_income": 242000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3648000000.0,
+    "net_income": 277000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 3487000000.0,
+    "net_income": 221000000.0
+   }
+  ]
+ },
+ "Tesla": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/TSLA/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 28095000000.0,
+    "net_income": 1373000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 24901000000.0,
+    "net_income": 840000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 22387000000.0,
+    "net_income": 477000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 28236000000.0,
+    "net_income": 1114000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 28046000000.0,
+    "net_income": 787000000.0
+   }
+  ]
+ },
+ "BYD": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/1211.HK/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 200920500000.0,
+    "net_income": 6355548000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 237699412000.0,
+    "net_income": 9285849000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 150225314000.0,
+    "net_income": 4084551000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 194590107000.0,
+    "net_income": 8240857000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 221488251000.0,
+    "net_income": 10019570000.0
+   }
+  ]
+ },
+ "General Motors": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GM/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 48591000000.0,
+    "net_income": 1327000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 45286000000.0,
+    "net_income": -3310000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 43624000000.0,
+    "net_income": 2627000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 48026000000.0,
+    "net_income": 1305000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 50015000000.0,
+    "net_income": 3335000000.0
+   }
+  ]
+ },
+ "Ford": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/F/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 50534000000.0,
+    "net_income": 2447000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 45890000000.0,
+    "net_income": -11064000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 43253000000.0,
+    "net_income": 2548000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 48296000000.0,
+    "net_income": -1327000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 49526000000.0,
+    "net_income": 2049000000.0
+   }
+  ]
+ },
+ "Toyota": {
+  "currency": "JPY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/TM/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 12377427000000.0,
+    "net_income": 932081000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 13456852000000.0,
+    "net_income": 1257465000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 12597347000000.0,
+    "net_income": 817207000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 13525400000000.0,
+    "net_income": 1477044000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 13437063000000.0,
+    "net_income": 759402000000.0
+   }
+  ]
+ },
+ "Volkswagen": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VOW3.DE/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 80806000000.0,
+    "net_income": 2335000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 83245000000.0,
+    "net_income": 3319000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 75657000000.0,
+    "net_income": 1443000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 82444000000.0,
+    "net_income": 1342000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 75277000000.0,
+    "net_income": -4410000000.0
+   }
+  ]
+ },
+ "Stellantis": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/STLA/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 35987000000.0,
+    "net_income": -4542000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 42008000000.0,
+    "net_income": null
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 36825000000.0,
+    "net_income": 390000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 42084000000.0,
+    "net_income": 266000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 36142000000.0,
+    "net_income": -470000000.0
+   }
+  ]
+ },
+ "Hyundai": {
+  "currency": "KRW",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/005380.KS/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 48286677000000.0,
+    "net_income": 2998299000000.0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 46721448000000.0,
+    "net_income": 2261353000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 46838586000000.0,
+    "net_income": 1029037000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 45938886000000.0,
+    "net_income": 2335346000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 49215328000000.0,
+    "net_income": 2520851000000.0
+   }
+  ]
+ },
+ "Xiaomi": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/1810.HK/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 115956091000.0,
+    "net_income": 11904405000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 108921609000.0,
+    "net_income": 9462405000.0
+   }
+  ]
+ },
+ "Rivian": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/RIVN/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1558000000.0,
+    "net_income": -1173000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1286000000.0,
+    "net_income": -811000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1381000000.0,
+    "net_income": -416000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1658000000.0,
+    "net_income": -833000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 2155000000.0,
+    "net_income": -913000000.0
+   }
+  ]
+ },
+ "Lucid": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/LCID/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 336580000.0,
+    "net_income": -978428000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 522730000.0,
+    "net_income": -814020000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 282465000.0,
+    "net_income": -1028344000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 405347000.0,
+    "net_income": -1034851000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 350319000.0,
+    "net_income": -830859000.0
+   }
+  ]
+ },
+ "NIO": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/NIO/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 16136114000.0,
+    "net_income": -5141307000.0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 19202278000.0,
+    "net_income": -3660753000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 31606179000.0,
+    "net_income": 122443000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 22783708000.0,
+    "net_income": -496008000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 29058229000.0,
+    "net_income": -721591000.0
+   }
+  ]
+ },
+ "Li Auto": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/LI/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 28885133000.0,
+    "net_income": 1092571000.0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 25867091000.0,
+    "net_income": -624976000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 27252291000.0,
+    "net_income": 6519000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 21533182000.0,
+    "net_income": -2289531000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 24066488000.0,
+    "net_income": -1704181000.0
+   }
+  ]
+ },
+ "XPeng": {
+  "currency": "CNY",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/XPEV/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 20380950000.0,
+    "net_income": -380868000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 22253759000.0,
+    "net_income": 383208000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 13033781000.0,
+    "net_income": -1784100000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 19743593000.0,
+    "net_income": -1337064000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 24276048000.0,
+    "net_income": -867975000.0
+   }
+  ]
+ },
+ "ChargePoint": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/CHPT/financials",
+  "quarters": [
+   {
+    "end": "2025-07-31",
+    "revenue": 90317000.0,
+    "net_income": -66179000.0
+   },
+   {
+    "end": "2025-10-31",
+    "revenue": 98393000.0,
+    "net_income": -52479000.0
+   },
+   {
+    "end": "2026-01-31",
+    "revenue": 100112000.0,
+    "net_income": -44418000.0
+   },
+   {
+    "end": "2026-04-30",
+    "revenue": 94082000.0,
+    "net_income": -43204000.0
+   },
+   {
+    "end": "2026-07-31",
+    "revenue": 106615000.0,
+    "net_income": -35624000.0
+   }
+  ]
+ },
+ "EVgo": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/EVGO/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 92299000.0,
+    "net_income": -12385000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 118470000.0,
+    "net_income": -4829000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 109531000.0,
+    "net_income": -16420000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 82648000.0,
+    "net_income": -20773000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 91417000.0,
+    "net_income": -20263000.0
+   }
+  ]
+ },
+ "Fluence": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/FLNC/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 602533000.0,
+    "net_income": 6252000.0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 1041891000.0,
+    "net_income": 17946000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 475234000.0,
+    "net_income": -45070000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 464891000.0,
+    "net_income": -20927000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 649848000.0,
+    "net_income": -32817000.0
+   }
+  ]
+ }
+}

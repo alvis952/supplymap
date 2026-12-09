@@ -14,7 +14,7 @@ class SiteTests(unittest.TestCase):
                 B.main()
                 out = Path(tmp) / "_site"
                 menu = json.loads((out / "data" / "industries.json").read_text())
-                self.assertEqual([m["id"] for m in menu][:4], ["ai-chips", "ai-power", "medicines", "oil-gas-shipping"])
+                self.assertEqual([m["id"] for m in menu][:5], ["ai-chips", "ai-power", "medicines", "ev-batteries", "oil-gas-shipping"])
                 for m in menu:
                     d = json.loads((out / "data" / f"{m['id']}.json").read_text())
                     names = {c["name"] for c in d["companies"]}

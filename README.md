@@ -15,7 +15,7 @@ Without an API key, keyword rules classify the mentions. They're fast and free b
 
 ## Industries
 
-Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are four so far: `ai-chips` (the default), `oil-gas-shipping`, `medicines` (ingredient and contract makers, drug makers, packaging, distributors, pharmacies and insurers) and `ai-power` (the power behind AI data centers: turbines, grid gear, cooling, nuclear and gas producers, and the big buyers). Add the industry name after any command:
+Each industry has its own company list in `industries/<name>/companies.json` and its own results in `data/<name>/`. There are five so far: `ai-chips` (the default), `oil-gas-shipping`, `ev-batteries` (lithium miners, battery makers, car chips and parts, carmakers, charging), `medicines` (ingredient and contract makers, drug makers, packaging, distributors, pharmacies and insurers) and `ai-power` (the power behind AI data centers: turbines, grid gear, cooling, nuclear and gas producers, and the big buyers). Add the industry name after any command:
 
 ```bash
 python pipeline.py run oil-gas-shipping

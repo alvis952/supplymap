@@ -1,0 +1,559 @@
+{
+  "updated": "2026-12-09",
+  "industry": "ev-batteries",
+  "title": "Electric cars and batteries",
+  "columns": [
+    "Mining and materials",
+    "Battery makers",
+    "Chips and parts",
+    "Carmakers",
+    "Charging and storage"
+  ],
+  "nodes": [
+    [
+      "Albemarle",
+      0,
+      "Largest lithium producer outside China",
+      "albemarle.com"
+    ],
+    [
+      "CATL",
+      1,
+      "World's biggest battery maker",
+      "catl.com"
+    ],
+    [
+      "LG Energy Solution",
+      1,
+      "Korean battery maker",
+      "lgensol.com"
+    ],
+    [
+      "Panasonic",
+      1,
+      "Japanese battery maker, Tesla's oldest supplier",
+      "panasonic.com"
+    ],
+    [
+      "SK On",
+      1,
+      "Korean battery maker, part of SK Innovation",
+      "sk-on.com"
+    ],
+    [
+      "Sunwoda",
+      1,
+      "Chinese battery maker",
+      "sunwoda.com"
+    ],
+    [
+      "Tesla",
+      3,
+      "US electric carmaker",
+      "tesla.com"
+    ],
+    [
+      "BYD",
+      3,
+      "World's biggest EV seller since 2025",
+      "byd.com"
+    ],
+    [
+      "General Motors",
+      3,
+      "Largest US carmaker",
+      "gm.com"
+    ],
+    [
+      "Ford",
+      3,
+      "US carmaker",
+      "ford.com"
+    ],
+    [
+      "Volkswagen",
+      3,
+      "German carmaker",
+      "volkswagen-group.com"
+    ],
+    [
+      "Rivian",
+      3,
+      "US electric trucks and SUVs",
+      "rivian.com"
+    ]
+  ],
+  "edges": [
+    [
+      "CATL",
+      "Tesla",
+      "supply",
+      "Cells and modules for Shanghai-built cars",
+      "Electrek, Apr 2026",
+      "https://electrek.co/2026/04/10/tesla-adds-sunwoda-fifth-global-battery-supplier-cost-pressure/",
+      0
+    ],
+    [
+      "Panasonic",
+      "Tesla",
+      "supply",
+      "2170 cells made in the US and 18650 cells from Japan",
+      "BGR",
+      "https://www.bgr.com/2311832/tesla-batteries-who-makes-them-where-are-they-produced/",
+      0
+    ],
+    [
+      "LG Energy Solution",
+      "Tesla",
+      "supply",
+      "$4.3B deal for LFP cells for Megapack 3, from a Michigan plant starting 2027",
+      "Energy-Storage.news, Mar 2026",
+      "https://www.energy-storage.news/?p=97295",
+      0
+    ],
+    [
+      "BYD",
+      "Tesla",
+      "supply",
+      "Battery cells",
+      "Electrek, Apr 2026",
+      "https://electrek.co/2026/04/10/tesla-adds-sunwoda-fifth-global-battery-supplier-cost-pressure/",
+      0
+    ],
+    [
+      "Sunwoda",
+      "Tesla",
+      "supply",
+      "LFP cells for Shanghai-built export cars, added in 2026",
+      "Electrek, Apr 2026",
+      "https://electrek.co/2026/04/10/tesla-adds-sunwoda-fifth-global-battery-supplier-cost-pressure/",
+      0
+    ],
+    [
+      "LG Energy Solution",
+      "General Motors",
+      "supply",
+      "Makes GM's EV cells through their Ultium Cells venture; bought GM's share of the Lansing plant",
+      "S&P Global Mobility, Mar 2026",
+      "https://www.spglobal.com/automotive-insights/en/blogs/2026/03/capacity-pivot-to-energy-storage-systems",
+      0
+    ],
+    [
+      "SK On",
+      "Ford",
+      "supply",
+      "Still supplies Ford's EV batteries after their BlueOval SK venture split in Dec 2025",
+      "WardsAuto",
+      "https://www.wardsauto.com/news/ford-skon-dissolving-blueoval-sk-ev-battery-joint-venture/807726/",
+      0
+    ],
+    [
+      "Albemarle",
+      "Ford",
+      "supply",
+      "Over 100,000 tonnes of lithium hydroxide, 2026 to 2030",
+      "Aftermarket News",
+      "https://www.aftermarketnews.com/albemarle-ford-form-strategic-ev-production-agreement/",
+      0
+    ],
+    [
+      "Volkswagen",
+      "Rivian",
+      "stake",
+      "Up to $5.8B deal; bought $1B of shares on Apr 30, 2026, becoming the largest shareholder at about 15%",
+      "Electrek, May 2026",
+      "https://electrek.co/2026/05/05/volkswagen-rivian-stake-15-percent-largest-shareholder/",
+      0
+    ],
+    [
+      "BYD",
+      "Tesla",
+      "rival",
+      "BYD sold 2.26M battery EVs in 2025 to Tesla's 1.64M",
+      "Fortune, Jan 2026",
+      "https://fortune.com/2026/01/02/tesla-deliveries-electric-vehicles-falling-sales-2-straight-years-smaller-than-byd/",
+      0
+    ]
+  ],
+  "facts": [
+    [
+      "Tesla",
+      "Deliveries fell 9% in 2025 to 1.64M, a second yearly drop",
+      "Car and Driver via AOL",
+      "https://www.aol.com/articles/tesla-no-longer-leader-global-140000516.html"
+    ],
+    [
+      "CATL",
+      "About 49% of China's EV battery market in Feb 2026; BYD about 14%",
+      "Electrek, Apr 2026",
+      "https://electrek.co/2026/04/10/tesla-adds-sunwoda-fifth-global-battery-supplier-cost-pressure/"
+    ],
+    [
+      "BYD",
+      "4.6M vehicles sold in 2025 including plug-in hybrids",
+      "Car and Driver via AOL",
+      "https://www.aol.com/articles/tesla-no-longer-leader-global-140000516.html"
+    ],
+    [
+      "Rivian",
+      "Volkswagen's investments reached just over $3B by spring 2026, plus a $1B loan in Oct 2026",
+      "Automotive World",
+      "https://www.automotiveworld.com/news/rivian-unlocks-latest-us1bn-lifeline-from-volkswagen-jv/"
+    ]
+  ],
+  "news": [],
+  "financials": {
+    "Albemarle": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ALB/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1307829000.0,
+          "net_income": -160694000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1428031000.0,
+          "net_income": -414179000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1428731000.0,
+          "net_income": 319091000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1743313000.0,
+          "net_income": 479959000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1553097000.0,
+          "net_income": 296755000.0
+        }
+      ]
+    },
+    "CATL": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/300750.SZ/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 94181664000.0,
+          "net_income": 16522581000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 140629847000.0,
+          "net_income": 23167173000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 129131041000.0,
+          "net_income": 20737710000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 147785539000.0,
+          "net_income": 22546292000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 165220844000.0,
+          "net_income": 21246061000.0
+        }
+      ]
+    },
+    "LG Energy Solution": {
+      "currency": "KRW",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/373220.KS/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 6065369000000.0,
+          "net_income": 247180000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 6141483000000.0,
+          "net_income": -876804000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 6554967000000.0,
+          "net_income": -675980000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 7560249000000.0,
+          "net_income": -377455000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 9643433000000.0,
+          "net_income": -481531000000.0
+        }
+      ]
+    },
+    "Panasonic": {
+      "currency": "JPY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/6752.T/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1923785000000.0,
+          "net_income": 70941000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 2063304000000.0,
+          "net_income": -17107000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 2164942000000.0,
+          "net_income": 64243000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 2018914000000.0,
+          "net_income": 135173000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 2073606000000.0,
+          "net_income": 141780000000.0
+        }
+      ]
+    },
+    "Sunwoda": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/300207.SZ/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 14696488856.83,
+          "net_income": 469528754.13
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 19712504413.4,
+          "net_income": -348182224.58
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 16115885089.82,
+          "net_income": 114013776.16
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 22062683395.73,
+          "net_income": 488601737.3
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 25283712802.2,
+          "net_income": 10567141.02
+        }
+      ]
+    },
+    "Tesla": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/TSLA/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 28095000000.0,
+          "net_income": 1373000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 24901000000.0,
+          "net_income": 840000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 22387000000.0,
+          "net_income": 477000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 28236000000.0,
+          "net_income": 1114000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 28046000000.0,
+          "net_income": 787000000.0
+        }
+      ]
+    },
+    "BYD": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/1211.HK/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 200920500000.0,
+          "net_income": 6355548000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 237699412000.0,
+          "net_income": 9285849000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 150225314000.0,
+          "net_income": 4084551000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 194590107000.0,
+          "net_income": 8240857000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 221488251000.0,
+          "net_income": 10019570000.0
+        }
+      ]
+    },
+    "General Motors": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GM/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 48591000000.0,
+          "net_income": 1327000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 45286000000.0,
+          "net_income": -3310000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 43624000000.0,
+          "net_income": 2627000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 48026000000.0,
+          "net_income": 1305000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 50015000000.0,
+          "net_income": 3335000000.0
+        }
+      ]
+    },
+    "Ford": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/F/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 50534000000.0,
+          "net_income": 2447000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 45890000000.0,
+          "net_income": -11064000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 43253000000.0,
+          "net_income": 2548000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 48296000000.0,
+          "net_income": -1327000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 49526000000.0,
+          "net_income": 2049000000.0
+        }
+      ]
+    },
+    "Volkswagen": {
+      "currency": "EUR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VOW3.DE/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 80806000000.0,
+          "net_income": 2335000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 83245000000.0,
+          "net_income": 3319000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 75657000000.0,
+          "net_income": 1443000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 82444000000.0,
+          "net_income": 1342000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 75277000000.0,
+          "net_income": -4410000000.0
+        }
+      ]
+    },
+    "Rivian": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/RIVN/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1558000000.0,
+          "net_income": -1173000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1286000000.0,
+          "net_income": -811000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1381000000.0,
+          "net_income": -416000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 1658000000.0,
+          "net_income": -833000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 2155000000.0,
+          "net_income": -913000000.0
+        }
+      ]
+    }
+  }
+}
