@@ -33,6 +33,57 @@ function badge(c, size) {
 const symbolText = c => c.ticker ? 'Stock symbol: ' + esc(c.ticker) : 'Private, no stock symbol';
 // map label: US ticker as is; otherwise the name if short, else the ticker without its exchange suffix
 const label = c => !c.ticker ? c.name : !c.ticker.includes('.') ? c.ticker : c.name.length <= 12 ? c.name : c.ticker.split('.')[0];
+
+// ---------- prices: shown in US dollars, with the home-exchange price underneath ----------
+const usd = (v, cur, fx) => v === null || v === undefined ? null : cur === 'USD' ? v : fx && fx[cur] ? v * fx[cur] : null;
+function fmtPrice(v, cur) {
+  if (cur === 'GBp') return Math.round(v).toLocaleString('en-US') + 'p';
+  const d = Math.abs(v) >= 1000 ? 0 : 2;
+  return (CUR[cur] || cur + ' ') + v.toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
+}
+function priceOf(I, c) {
+  const q = c.ticker && I.quotes && I.quotes[c.ticker];
+  if (!q) return null;
+  const u = usd(q.price, q.currency, I.fx);
+  return {big: u !== null ? fmtPrice(u, 'USD') : fmtPrice(q.price, q.currency),
+          small: q.currency !== 'USD' && u !== null ? fmtPrice(q.price, q.currency) + ' on its home exchange' : ''};
+}
+function dayOf(I, c) {
+  if (!c.ticker) return {txt: 'Private company', cls: 'flat-t'};
+  const q = I.quotes && I.quotes[c.ticker];
+  if (!q || q.change_pct === null || q.change_pct === undefined) return {txt: 'No price today', cls: 'flat-t'};
+  const up = q.change_pct >= 0;
+  return {txt: (up ? '▲ ' : '▼ ') + Math.abs(q.change_pct).toFixed(2) + '% today', cls: up ? 'up-t' : 'down-t'};
+}
+
+// ---------- watchlist: saved in this browser until accounts arrive ----------
+const WKEY = 'supplymap.watch';
+const watchList = () => { try { return JSON.parse(localStorage.getItem(WKEY)) || []; } catch (e) { return []; } };
+const saveWatch = l => { try { localStorage.setItem(WKEY, JSON.stringify(l)); } catch (e) { /* private mode: not saved */ } };
+const isWatched = (id, name) => watchList().some(w => w.id === id && w.name === name);
+function toggleWatch(id, name) {
+  const l = watchList(), on = l.some(w => w.id === id && w.name === name);
+  saveWatch(on ? l.filter(w => !(w.id === id && w.name === name)) : l.concat([{id, name}]));
+  return !on;
+}
+async function drawWatch(el) {
+  const L = watchList();
+  const head = `<div class="row"><h2>Your watchlist</h2>${L.length ? `<span class="muted" style="font-size:14px;font-weight:700">${L.length} ${L.length === 1 ? 'company' : 'companies'}, across all industries</span>` : ''}</div>`;
+  if (!L.length) { el.innerHTML = head + `<p class="empty">Open any company and tap <b>Watch</b>. It shows up here with its industry, price and today's move. Saved on this device for now.</p>`; return; }
+  const cards = [];
+  for (const w of L) {
+    const I = await get(`data/${w.id}.json`).catch(() => null), c = I && I.companies.find(x => x.name === w.name);
+    if (!c) continue;
+    const p = priceOf(I, c), d = dayOf(I, c);
+    cards.push(`<div class="wcard"><a class="wn" href="#${esc(w.id)}/c/${encodeURIComponent(c.name)}">${badge(c, 36)}${esc(c.name)}</a>
+      <span class="itag">${esc(I.title)}</span>
+      <p style="margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px">${p ? `<b>${esc(p.big)}</b>` : ''}<span class="${d.cls}" style="font-size:13px">${esc(d.txt)}</span></p>
+      ${p && p.small ? `<p class="loc">${esc(p.small)}</p>` : ''}
+      <button class="x" data-unwatch="${esc(w.id)}|${esc(c.name)}" aria-label="Stop watching ${esc(c.name)}">×</button></div>`);
+  }
+  el.innerHTML = head + `<div class="wgrid">${cards.join('')}</div>`;
+  el.querySelectorAll('[data-unwatch]').forEach(b => b.onclick = () => { const [id, ...n] = b.dataset.unwatch.split('|'); toggleWatch(id, n.join('|')); drawWatch(el); });
+}
 function tvSymbol(t) { const m = /^(.+)\.([A-Z]+)$/.exec(t); return m && TV[m[2]] ? TV[m[2]] + ':' + m[1] : t; }
 
 // ---------- layout of the mind map: one band per stage (3 to 7), at most 6 a row ----------
@@ -71,50 +122,18 @@ function industryChips(I, sub) {
 }
 
 function viewMap(I) {
-  const pos = layout(I), byName = Object.fromEntries(I.companies.map(c => [c.name, c]));
-  const S = byName[sel[I.id]] ? sel[I.id] : (I.edges[0] ? I.edges[0][0] : I.companies[0].name);
-  const nb = new Set([S]); let sup = '', riv = '', stake = '', tree = '';
-  const H = mapH(I), mid = H / 2;
-  for (let i = 0; i < I.columns.length; i++) { const cy = 64 + i * 128; tree += `M60 ${mid} C 150 ${mid}, 150 ${cy}, 215 ${cy} `; }
-  I.companies.forEach(c => { const p = pos[c.name], cy = 64 + c.col * 128; tree += `M285 ${cy} C 310 ${cy}, 300 ${p[1]}, ${p[0] - 34} ${p[1]} `; });
-  I.edges.forEach(e => {
-    if (e[0] !== S && e[1] !== S) return; nb.add(e[0]); nb.add(e[1]);
-    const a = pos[e[0]], b = pos[e[1]];
-    const d = `M${a[0]} ${a[1]} Q ${(a[0]+b[0])/2 + (a[1] === b[1] ? 0 : -60)} ${(a[1]+b[1])/2 + (a[1] === b[1] ? -40 : 0)} ${b[0]} ${b[1]} `;
-    if (e[2] === 'supply') sup += d; else if (e[2] === 'rival') riv += d; else stake += d;
-  });
-  const c = byName[S], G = groups(I, S), cnt = t => (G.find(g => g[0] === t) || [0, []])[1].length;
-  const lines = [...new Set(I.edges.filter(e => e[0] === S || e[1] === S).map(e =>
-    `<p><b>${esc(e[0])}</b> ${e[2] === 'supply' ? 'supplies' : e[2] === 'rival' ? 'competes with' : 'owns a piece of'} <b>${esc(e[1])}</b></p>`))];
-  app.innerHTML = `${industryChips(I, '')}
-  <h1>Who supplies whom in ${esc(I.title)}</h1>
-  <p class="muted" style="margin:8px 0 20px;font-size:18px">Tap a company to light up its suppliers, customers and rivals. ${I.companies.length} companies, ${I.edges.length} checked links.</p>
-  <div class="mapwrap">
-    <div class="mapbox"><div class="map" style="aspect-ratio:1000/${H}">
-      <svg viewBox="0 0 1000 ${H}" preserveAspectRatio="none" aria-hidden="true">
-        <path d="${tree}" fill="none" stroke="#e1e5ec" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
-        <path d="${riv}" fill="none" stroke="#8a93a6" stroke-width="1.8" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
-        <path d="${stake}" fill="none" stroke="#e4634a" stroke-width="2.2" stroke-dasharray="1 5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-        <path d="${sup}" fill="none" stroke="#3d6fd8" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
-      </svg>
-      <div class="root">${esc(I.title)}</div>
-      ${I.columns.map((t, i) => `<div class="cat" style="top:${(64 + i * 128) / H * 100}%;background:${COLORS[i]}">${i + 1}. ${esc(t)}</div>`).join('')}
-      ${I.companies.map(x => { const p = pos[x.name], on = x.name === S, near = nb.has(x.name);
-        return `<button class="node${x.logo ? ' logo' : ''}${x.ticker ? '' : ' priv'}${near ? '' : ' far'}" data-sel="${esc(x.name)}" aria-label="${esc(x.name)}${x.ticker ? ' (' + esc(x.ticker) + ')' : ' (private)'}"
-          style="left:${p[0] / 10}%;top:${p[1] / H * 100}%;${on ? `background:${COLORS[x.col]};color:#fff;border-color:${COLORS[x.col]}` : near ? `border-color:${COLORS[x.col]}` : ''}">${x.logo ? `<img src="${esc(x.logo)}" alt="">` : ''}${esc(label(x))}</button>`; }).join('')}
-    </div></div>
-    <aside class="panel">
-      <div style="display:flex;align-items:center;gap:12px">${badge(c, 48)}<div><p class="muted" style="margin:0;font-size:14px;font-weight:800">${c.ticker ? esc(c.ticker) : 'Private company'}</p><h2 style="font-size:28px">${esc(c.name)}</h2></div></div>
-      <p style="margin:6px 0 0">${esc(c.role)}</p>
-      <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px"><span class="tag" style="background:${COLORS[c.col]}">${esc(I.columns[c.col])}</span><span class="sym">${symbolText(c)}</span></p>
-      <div class="stats"><div class="stat"><b>${cnt('Gets from')}</b><span>suppliers</span></div><div class="stat"><b>${cnt('Sells to')}</b><span>customers</span></div><div class="stat"><b>${cnt('Competes with')}</b><span>rivals</span></div></div>
-      <div class="lines">${lines.slice(0, 7).join('') || '<p class="muted">No checked links yet.</p>'}</div>
-      ${lines.length > 7 ? `<p class="muted" style="font-size:13px;margin:6px 0 0">+ ${lines.length - 7} more on the company page</p>` : ''}
-      <p style="margin:16px 0 0"><a class="btn" href="#${esc(I.id)}/c/${encodeURIComponent(S)}">Open ${esc(S)}'s page</a></p>
-    </aside>
-  </div>
-  <div class="legend"><span><i style="border-color:#3d6fd8"></i>supplies</span><span><i style="border-color:#8a93a6;border-top-style:dashed"></i>competes</span><span><i style="border-color:#e4634a;border-top-style:dotted"></i>owns a piece of</span><span>Dashed outline = private company, no stock symbol</span></div>`;
-  app.querySelectorAll('[data-sel]').forEach(b => b.onclick = () => { sel[I.id] = b.dataset.sel; viewMap(I); });
+  const i = menu.findIndex(m => m.id === I.id), prev = menu[(i - 1 + menu.length) % menu.length], next = menu[(i + 1) % menu.length];
+  app.innerHTML = `<div class="carousel">
+      <button class="side" data-go="#${esc(prev.id)}">${esc(prev.title)}</button>
+      <button class="arrow" data-go="#${esc(prev.id)}" aria-label="Previous industry: ${esc(prev.title)}">‹</button>
+      <h1>${esc(I.title)}</h1>
+      <button class="arrow" data-go="#${esc(next.id)}" aria-label="Next industry: ${esc(next.title)}">›</button>
+      <button class="side" data-go="#${esc(next.id)}">${esc(next.title)}</button></div>
+    <p class="car-sub">${I.companies.length} companies in ${I.columns.length} stages, ${I.edges.length} checked links${I.prices_updated ? `. Prices from ${esc(I.prices_updated)}` : ''}</p>
+    <div class="bmhost" id="bm"></div>
+    <section class="watch" id="watch"></section>`;
+  SMBubbles.mount(app.querySelector('#bm'), I, {dayOf: c => dayOf(I, c), priceOf: c => priceOf(I, c), badge});
+  drawWatch(app.querySelector('#watch'));
 }
 
 function viewList(I, q = '') {
@@ -129,8 +148,11 @@ function viewList(I, q = '') {
   draw();
 }
 
-function finBox(F) {
+function finBox(F, fx) {
   if (!F || !F.quarters || !F.quarters.length) return `<section class="box"><h2>Revenue and profit</h2><p class="muted" style="margin:8px 0 0">No quarterly numbers for this company yet.</p></section>`;
+  const rate = F.currency !== 'USD' && fx && fx[F.currency] ? fx[F.currency] : null;
+  const rcur = F.currency, loc = v => rate && v !== null && v !== undefined ? `<p class="loc">${esc(money(v, rcur))} reported</p>` : '';
+  if (rate) F = Object.assign({}, F, {currency: 'USD', reported: F.currency, quarters: F.quarters.map(q => ({end: q.end, revenue: q.revenue === null ? null : q.revenue * rate, net_income: q.net_income === null ? null : q.net_income * rate, raw: q}))});
   const Q = F.quarters, L = Q[Q.length - 1], cur = F.currency, yo = Q.length >= 5 ? Q[Q.length - 5] : null, pr = Q.length >= 2 ? Q[Q.length - 2] : null;
   const ref = yo || pr, refName = yo ? 'same quarter last year' : 'previous quarter';
   const rc = ref ? pct(L.revenue, ref.revenue) : null, ni = L.net_income, m = ni !== null && L.revenue ? ni / L.revenue * 100 : null;
@@ -146,15 +168,32 @@ function finBox(F) {
   const tone = x => x === null ? '' : x >= 0 ? 'good-t' : 'bad-t';
   return `<section class="box"><div class="row"><h2>Revenue and profit</h2><span class="muted" style="font-size:14px;font-weight:700">Latest quarter ended ${esc(endLabel(L.end, true))}</span></div>
     <div class="tiles">
-      <div class="tile"><p class="k">Revenue</p><p class="v">${esc(money(L.revenue, cur))}</p><p class="n ${tone(rc)}">${rc === null ? '' : pctText(rc) + ' vs ' + refName}</p></div>
-      <div class="tile ${ni === null ? '' : ni >= 0 ? 'good' : 'bad'}"><p class="k">${ni === null ? 'Net income' : ni >= 0 ? 'Profit' : 'Loss'}</p><p class="v ${tone(ni)}">${esc(money(ni, cur))}</p><p class="n muted" style="font-weight:600">${esc(note)}</p></div>
+      <div class="tile"><p class="k">Revenue</p><p class="v">${esc(money(L.revenue, cur))}</p>${L.raw ? loc(L.raw.revenue) : ''}<p class="n ${tone(rc)}">${rc === null ? '' : pctText(rc) + ' vs ' + refName}</p></div>
+      <div class="tile ${ni === null ? '' : ni >= 0 ? 'good' : 'bad'}"><p class="k">${ni === null ? 'Net income' : ni >= 0 ? 'Profit' : 'Loss'}</p><p class="v ${tone(ni)}">${esc(money(ni, cur))}</p>${L.raw ? loc(L.raw.net_income) : ''}<p class="n muted" style="font-weight:600">${esc(note)}</p></div>
       <div class="tile"><p class="k">Profit margin</p><p class="v ${tone(m)}">${m === null ? 'n/a' : (m < 0 ? '−' : '') + Math.abs(m).toFixed(1) + '%'}</p><p class="n muted" style="font-weight:600">kept from each dollar of sales</p></div>
     </div>
     <div class="bars">${bars}</div>
-    <div class="key"><span><i style="background:var(--rev)"></i>Revenue</span><span><i style="background:var(--good-bar)"></i>Profit</span><span><i style="background:var(--bad-bar)"></i>Loss</span><span>Quarters are named by the month they ended. Source: <a href="${safeUrl(F.url)}" target="_blank" rel="noopener">${esc(F.source)}</a></span></div></section>`;
+    <div class="key"><span><i style="background:var(--rev)"></i>Revenue</span><span><i style="background:var(--good-bar)"></i>Profit</span><span><i style="background:var(--bad-bar)"></i>Loss</span><span>Quarters are named by the month they ended. Source: <a href="${safeUrl(F.url)}" target="_blank" rel="noopener">${esc(F.source)}</a>${F.reported ? `. Shown in US dollars at today's rate; reported in ${esc(F.reported)}` : ''}</span></div></section>`;
 }
 
-function chart(el, c) {
+// our own one-year chart, for exchanges TradingView's free widget won't show (Korea, Taiwan, ...)
+function ownChart(el, c, h, fx) {
+  const v = h.c, n = v.length, lo = Math.min(...v), hi = Math.max(...v), W = 600, H = 170, pad = (hi - lo) * 0.08 || 1;
+  const x = i => (i / (n - 1) * W).toFixed(1), y = p => (H - (p - lo + pad) / (hi - lo + 2 * pad) * H).toFixed(1);
+  const line = v.map((p, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(p)).join(' '), up = v[n - 1] >= v[0], col = up ? '#1f9d55' : '#d64541';
+  const chg = (v[n - 1] / v[0] - 1) * 100, r = h.currency !== 'USD' && fx && fx[h.currency];
+  const d0 = new Date(h.t0 * 1000), from = MON[d0.getUTCMonth()] + ' ' + d0.getUTCFullYear();
+  el.innerHTML = `<div class="row"><h2>Share price, last 12 months</h2><span class="muted" style="font-size:14px;font-weight:700">${esc(c.ticker)}</span></div>
+    <p style="margin:8px 0 0" class="${up ? 'up-t' : 'down-t'}">${up ? '▲' : '▼'} ${Math.abs(chg).toFixed(1)}% in 12 months</p>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(c.name)} share price over the last 12 months, ${up ? 'up' : 'down'} ${Math.abs(chg).toFixed(0)}%" style="display:block;width:100%;height:220px;margin-top:10px">
+      <path d="${line} L${W} ${H} L0 ${H} Z" fill="${col}" fill-opacity=".1"/><path d="${line}" fill="none" stroke="${col}" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>
+    <div style="display:flex;justify-content:space-between;font-size:13px" class="muted"><span>${from}</span><span>Now</span></div>
+    <p class="muted" style="font-size:13px;margin:6px 0 0">Weekly closes in ${esc(h.currency)}${r ? `: low ${esc(fmtPrice(lo, h.currency))} (${esc(fmtPrice(lo * r, 'USD'))}), high ${esc(fmtPrice(hi, h.currency))} (${esc(fmtPrice(hi * r, 'USD'))})` : `: low ${esc(fmtPrice(lo, h.currency))}, high ${esc(fmtPrice(hi, h.currency))}`}. Source: Yahoo Finance.</p>`;
+}
+
+function chart(el, c, I) {
+  const h = I && I.history && I.history[c.ticker];
+  if (c.ticker && c.ticker.includes('.') && h) { ownChart(el, c, h, I.fx); return; }
   if (!c.ticker) { el.innerHTML = `<h2>Share price</h2><p class="muted" style="margin:8px 0 0">${esc(c.name)} has no stock symbol, so there is no share price to chart.</p>`; return; }
   el.innerHTML = `<div class="row"><h2>Share price</h2><span class="muted" style="font-size:14px;font-weight:700">${esc(c.ticker)}</span></div><div class="tv"><div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div></div>`;
   const s = document.createElement('script');
@@ -179,14 +218,17 @@ function viewCompany(I, name) {
   <div class="head"><div><div style="display:flex;align-items:center;gap:14px">${badge(c, 56)}<h1>${esc(c.name)}</h1></div>
     <p style="margin:6px 0 0;font-size:18px">${esc(c.role)}</p>
     <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px"><span class="tag" style="background:${COLORS[c.col]}">${esc(I.columns[c.col])}</span><span class="sym">${symbolText(c)}</span></p></div>
-    <a class="btn ghost" href="#${esc(I.id)}">See it on the map</a></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn ${isWatched(I.id, name) ? 'watching' : ''}" id="watchbtn" aria-pressed="${isWatched(I.id, name)}">${isWatched(I.id, name) ? 'Watching ✓' : 'Watch'}</button><a class="btn ghost" href="#${esc(I.id)}">See it on the map</a></div></div>
+  ${(() => { const p = priceOf(I, c), d = dayOf(I, c); return p ? `<div class="quote"><b>${esc(p.big)}</b><span class="${d.cls}">${esc(d.txt)}</span>${p.small ? `<span class="loc">${esc(p.small)}</span>` : ''}</div>` : ''; })()}
   <section class="box" id="chart"></section>
-  ${finBox(I.financials[name])}
+  ${finBox(I.financials[name], I.fx)}
   ${facts.length ? `<section class="box"><h2>Key facts</h2>${facts.map(f => `<p style="margin:10px 0 0">${esc(f[1])}. <a href="${safeUrl(f[3])}" target="_blank" rel="noopener" style="font-size:13px">${esc(f[2])}</a></p>`).join('')}</section>` : ''}
   <div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
     || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>
   <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news)}</div>`;
-  chart(app.querySelector('#chart'), c);
+  chart(app.querySelector('#chart'), c, I);
+  const wb = app.querySelector('#watchbtn');
+  wb.onclick = () => { const on = toggleWatch(I.id, name); wb.textContent = on ? 'Watching ✓' : 'Watch'; wb.classList.toggle('watching', on); wb.setAttribute('aria-pressed', on); };
 }
 
 function viewNews(I) {
@@ -204,14 +246,47 @@ async function viewTankers() {
   <p class="muted" style="font-size:14px;margin-top:14px">${esc(T.note)} Source: ${esc(T.source)}. Why it matters: these ports ship much of Russia's seaborne crude and fuel, so the count is an early, rough signal of export volumes under sanctions.</p>`;
 }
 
+// ---------- plans and legal pages ----------
+async function viewPricing() {
+  const C = await get('config.json').catch(() => ({}));
+  const pro = C.pro_checkout_url ? `<a class="btn" href="${safeUrl(C.pro_checkout_url)}" rel="noopener">Get Pro</a>` : `<span class="btn" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Opens soon</span>`;
+  const team = C.contact_email ? `<a class="btn gold" href="mailto:${esc(C.contact_email)}?subject=SupplyMap%20Team">Book a call</a>` : `<span class="btn gold" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Book a call (opens soon)</span>`;
+  app.innerHTML = `<h1>Plans</h1><p class="muted" style="font-size:18px;margin:8px 0 0">Open beta: everything below is free while we build accounts. Prices start when Pro opens.</p>
+  <div class="plans">
+    <section class="plan"><h2>Free</h2><p class="price">$0<small>forever</small></p><ul><li>The core of the AI chips map</li><li>Share price and quarterly results for every company</li><li>Latest headlines</li><li>Baltic tanker tracker</li></ul><a class="btn ghost" href="#">Open the map</a></section>
+    <section class="plan pro"><h2>Pro</h2><p class="price">$19<small>a month, or $180 a year ($15 a month). 14-day free trial.</small></p><ul><li>All 5 industries and every company</li><li>Every connection, with its source</li><li>News for every company</li><li>Watchlist with email alerts</li><li>Spreadsheet download of any map</li></ul>${pro}</section>
+    <section class="plan team"><h2>Team</h2><p class="price">Let's talk<small>a yearly contract for funds, banks and research desks</small></p><ul><li>Everything in Pro, for your whole team</li><li>Portfolio exposure: the suppliers your holdings share</li><li>Alerts when a company gains or loses a supplier or customer</li><li>Full link history, Slack and Teams alerts, a data feed</li><li>Shared watchlists and notes, priority support</li></ul>${team}</section>
+  </div>`;
+}
+function viewLegal(kind) {
+  const T = {
+    terms: ['Terms of use', `<p>Last updated December 9, 2026. SupplyMap is in open beta and free to use.</p>
+      <h2>Not investment advice</h2><p>SupplyMap shows public information: who supplies whom, taken from company filings and public reporting, plus share prices, results and news from free public sources. Nothing here is a recommendation to buy, sell or hold anything. Do your own research and, if you need advice, ask a licensed adviser.</p>
+      <h2>Accuracy</h2><p>We check every connection and show its source, but filings and news can be incomplete, out of date or wrong, and prices can be delayed. We don't promise the data is complete or correct, and we aren't liable for decisions made with it.</p>
+      <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>
+      <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>`],
+    privacy: ['Privacy', `<p>Last updated December 9, 2026.</p>
+      <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
+      <h2>Others who see your visit</h2><p>The site is hosted on GitHub Pages, which keeps standard server logs such as IP addresses. Fonts load from Google Fonts and share price charts from TradingView; those services receive your request when the page loads. Their own privacy policies apply.</p>
+      <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>`]
+  }[kind];
+  app.innerHTML = `<div class="legal"><h1>${T[0]}</h1>${T[1]}</div>`;
+}
+
 // ---------- router ----------
 async function route() {
   if (!menu.length) menu = await get('data/industries.json');
   const parts = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (['pricing', 'terms', 'privacy'].includes(parts[0])) {
+    tabsEl.innerHTML = `<a class="tab" href="#">Map</a><a class="tab" href="#pricing" ${parts[0] === 'pricing' ? 'aria-current="page"' : ''}>Pricing</a>`;
+    if (parts[0] === 'pricing') await viewPricing(); else viewLegal(parts[0]);
+    document.title = 'SupplyMap: ' + {pricing: 'Plans', terms: 'Terms of use', privacy: 'Privacy'}[parts[0]];
+    scrollTo(0, 0); return;
+  }
   const id = menu.some(m => m.id === parts[0]) ? parts[0] : menu[0].id, sub = parts[1] || '';
   const I = await get(`data/${id}.json`);
   const views = [['', 'Map'], ['companies', 'Companies'], ['news', 'News']].concat(id === 'oil-gas-shipping' ? [['tankers', 'Tankers']] : []);
-  tabsEl.innerHTML = views.map(([k, l]) => `<a class="tab" href="#${esc(id)}${k ? '/' + k : ''}" ${(sub === k || (k === 'companies' && sub === 'c')) ? 'aria-current="page"' : ''}>${l}</a>`).join('');
+  tabsEl.innerHTML = views.map(([k, l]) => `<a class="tab" href="#${esc(id)}${k ? '/' + k : ''}" ${(sub === k || (k === 'companies' && sub === 'c')) ? 'aria-current="page"' : ''}>${l}</a>`).join('') + '<a class="tab" href="#pricing">Pricing</a>';
   document.title = `SupplyMap: ${I.title}`;
   if (sub === 'companies') viewList(I);
   else if (sub === 'c') viewCompany(I, parts.slice(2).join('/'));

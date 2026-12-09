@@ -87,6 +87,10 @@ jobs:
         continue-on-error: true
         run: python news.py
 
+      - name: Share prices and today's moves (every 20 minutes)
+        continue-on-error: true
+        run: python prices.py
+
       - name: Baltic tanker snapshot
         run: python ships.py
         continue-on-error: true

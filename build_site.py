@@ -10,6 +10,7 @@ and writes, for the page to read:
   _site/data/<industry>.json        every company (with its logo, if saved), every
                                     approved link and fact, news and quarterly results
   _site/data/ships.json             the latest Baltic tanker snapshot
+  (each industry file also carries the latest prices from data/prices.json)
   _site/logos/<domain>.png          company logos
 The pages workflow (.github/workflows/pages.yml) runs this and publishes _site/.
 """
@@ -29,7 +30,8 @@ def load(path, default):
         return default
 
 
-def industry(name, logos):
+def industry(name, logos, prices=None, hist=None):
+    prices, hist = prices or {}, hist or {}
     companies = load(ROOT / "industries" / name / "companies.json", [])
     meta = load(ROOT / "industries" / name / "industry.json", {})
     m = load(ROOT / "data" / name / "map_data.json", {})
@@ -51,6 +53,12 @@ def industry(name, logos):
         "facts": [f for f in m.get("facts", []) if f[0] in names],
         "news": m.get("news", [])[:400],
         "financials": {k: v for k, v in fin.items() if k in names},
+        # latest price and today's move per ticker, and US dollars per unit of each currency
+        "quotes": {c["ticker"]: prices.get("quotes", {})[c["ticker"]] for c in companies
+                   if c.get("ticker") and c["ticker"] in prices.get("quotes", {})},
+        "fx": prices.get("fx", {"USD": 1.0}),
+        "prices_updated": prices.get("updated", ""),
+        "history": {c["ticker"]: hist[c["ticker"]] for c in companies if c.get("ticker") and c["ticker"] in hist},
     }
 
 
@@ -66,8 +74,10 @@ def main():
     found = [p.name for p in (ROOT / "industries").iterdir() if (p / "companies.json").exists()]
     names = [n for n in ORDER if n in found] + sorted(n for n in found if n not in ORDER)
     menu = []
+    prices = load(ROOT / "data" / "prices.json", {})
+    hist = load(ROOT / "data" / "price_history.json", {}).get("series", {})
     for n in names:
-        data = industry(n, logos)
+        data = industry(n, logos, prices, hist)
         (OUT / "data" / f"{n}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
         menu.append({"id": n, "title": data["title"], "companies": len(data["companies"])})
     (OUT / "data" / "industries.json").write_text(json.dumps(menu, ensure_ascii=False))
