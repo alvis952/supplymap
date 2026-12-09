@@ -73,6 +73,12 @@ New companies get news automatically once they're in a `companies.json`. Optiona
 
 `news_filters.json` drops low-value stock chatter (auto-generated "is it a buy?" pieces, quote pages) by source or headline pattern. Edit it freely. With `ANTHROPIC_API_KEY` set, Claude also writes a one-line summary per story and suggests supplier, customer or stake links from headlines for review. The news reader never sends your SEC contact details to news sites.
 
+## The public website
+
+`site/` holds the website: one page (`index.html`, `app.js`, `style.css`) with the map, a company list, company pages and news for every industry, plus the tanker tracker under oil. Company pages show the TradingView share-price chart, quarterly revenue and profit (green for profit, red for loss), key facts, every connection with its source, and news.
+
+`python build_site.py` builds it into `_site/` with all the data and logos it needs; try it locally with `python -m http.server -d _site 8000`. The `Publish website` workflow rebuilds and publishes it to GitHub Pages after every data update. One-time setup: in the repository's Settings > Pages, set Source to "GitHub Actions". It's an open beta for now: everything is visible, with no accounts or Pro plan yet.
+
 ## Revenue and profit
 
 `python financials.py` saves the last quarters of revenue and net income for every company to `data/<industry>/financials.json`, and `export` copies them into `map_data.json`. Numbers come from the SEC's XBRL data (the companies' own 10-Q, 10-K and 20-F filings) when the company files with the SEC and `SEC_USER_AGENT` is set, otherwise from Yahoo Finance's public fundamentals feed. Fourth quarters, which only appear inside the full-year 10-K, are worked out as the year minus the first three quarters. Quarters are named by the day they ended, since fiscal years differ. The scheduled job runs it once a day.

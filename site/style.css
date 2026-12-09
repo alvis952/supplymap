@@ -1,0 +1,94 @@
+/* SupplyMap public site. Calm, simple, quick to read. */
+:root{--ink:#1d2433;--muted:#5a6478;--line:#e3e7ee;--soft:#f6f7fb;--accent:#6b55d6;--accent-ink:#5a45c4;
+  --good:#11704e;--good-bar:#1f9d55;--good-bg:#e8f5ef;--bad:#b42318;--bad-bar:#d64541;--bad-bg:#fdecea;--rev:#b9c8ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.55 'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:var(--muted)}a:hover{color:#3d6fd8}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #3d6fd8;outline-offset:2px;border-radius:8px}
+h1,h2,h3{font-family:Nunito,sans-serif;font-weight:800;margin:0;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,44px)}h2{font-size:21px}
+.muted{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(6px);z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px Nunito,sans-serif;color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;flex:1 1 auto}
+.tab{all:unset;cursor:pointer;font-weight:700;padding:10px 14px;border-radius:999px;min-height:24px}
+.tab[aria-current=page]{background:#f1effc;color:var(--accent-ink)}
+.beta{font-size:13px;font-weight:700;color:var(--accent-ink);background:#f3f0fd;border-radius:999px;padding:6px 12px}
+
+main{padding:24px max(4vw,16px) 48px;max-width:1240px;margin:0 auto;min-height:70vh}
+footer{border-top:1px solid var(--line);padding:22px max(4vw,16px);font-size:13px;color:var(--muted);max-width:1240px;margin:0 auto}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:18px}
+.chip{cursor:pointer;font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;border:2px solid #d5dbe6;background:#fff;min-height:36px}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.chip.soon{border-style:dashed;color:var(--muted);cursor:default}
+
+/* map */
+.mapwrap{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+.mapbox{flex:999 1 640px;overflow-x:auto;background:#fafbfd;border-radius:24px}
+.map{position:relative;min-width:820px;aspect-ratio:1000/640}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.root{position:absolute;left:6%;top:50%;transform:translate(-50%,-50%);font:800 16px Nunito,sans-serif;background:var(--ink);color:#fff;border-radius:16px;padding:10px 14px;text-align:center;max-width:100px}
+.cat{position:absolute;left:23%;transform:translate(-50%,-50%);max-width:118px;text-align:center;font:800 14px/1.15 Nunito,sans-serif;color:#fff;border-radius:14px;padding:8px 10px}
+.node{position:absolute;transform:translate(-50%,-50%);cursor:pointer;display:inline-flex;align-items:center;gap:5px;font:800 13px 'Nunito Sans',sans-serif;padding:5px 10px;border-radius:999px;white-space:nowrap;min-height:32px;border:2px solid #d5dbe6;background:#fff;transition:opacity .15s}
+.node.logo{padding-left:5px}.node.priv{border-style:dashed}.node.far{opacity:.45}
+.node img{width:18px;height:18px;object-fit:contain;border-radius:4px;background:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:22px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+aside.panel{flex:1 1 280px;background:var(--soft);border-radius:24px;padding:22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.stat{background:#fff;border-radius:14px;padding:10px 12px}.stat b{display:block;font:800 22px Nunito,sans-serif}.stat span{font-size:13px;color:var(--muted)}
+.lines p{margin:0;padding:8px 0;border-top:1px solid #e3e7ef;font-size:15px}
+.btn{display:inline-block;cursor:pointer;text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:0;background:var(--accent);color:#fff;min-height:44px}
+.btn.ghost{background:#fff;border:2px solid var(--ink);color:var(--ink)}
+
+/* badges */
+.mono{display:inline-grid;place-items:center;flex:none;overflow:hidden;border-radius:30%;font:800 15px Nunito,sans-serif;color:#fff}
+.mono.img{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}.mono img{width:74%;height:74%;object-fit:contain}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;color:#fff}
+.sym{display:inline-block;font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px;background:#eef1f6}
+
+/* list */
+.search{width:100%;max-width:460px;font:16px 'Nunito Sans',sans-serif;padding:12px 16px;border-radius:14px;border:2px solid #d5dbe6;min-height:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:10px;margin-top:18px}
+.card{all:unset;cursor:pointer;display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:18px;padding:14px 16px}
+.card:hover{background:#eef1f8}.card b{display:block;font:800 17px Nunito,sans-serif}.card small{display:block;color:var(--muted);font-size:14px;line-height:1.35}
+
+/* company */
+.head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-top:6px}
+.head h1{font-size:clamp(34px,4.6vw,50px)}
+.box{border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px}
+.tv{height:420px;margin-top:12px;border-radius:12px;overflow:hidden}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0 18px}
+.tile{background:var(--soft);border-radius:16px;padding:14px 16px}.tile p{margin:0}
+.tile .k{font-size:14px;font-weight:700;color:var(--muted)}.tile .v{font:800 28px Nunito,sans-serif;margin-top:2px}.tile .n{font-size:14px;font-weight:800;margin-top:2px}
+.tile.good{background:var(--good-bg)}.tile.bad{background:var(--bad-bg)}
+.good-t{color:var(--good)}.bad-t{color:var(--bad)}
+.bars{display:flex;gap:8px}
+.bar{flex:1 1 0;display:flex;flex-direction:column;align-items:center}
+.bar .up{height:150px;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:4px}
+.bar .down{width:100%;display:flex;justify-content:center;gap:4px;align-items:flex-start}
+.bar span{display:block;width:34%;max-width:26px}
+.bar .r{background:var(--rev);border-radius:5px 5px 0 0}.bar .p{background:var(--good-bar);border-radius:5px 5px 0 0}.bar .l{background:var(--bad-bar);border-radius:0 0 5px 5px}
+.bar .base{height:2px;width:100%;background:#c9cfdb}
+.bar .lab{margin:6px 0 0;font-size:13px;font-weight:700;white-space:nowrap}.bar .ni{margin:0;font-size:12px;font-weight:800;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--muted)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.conn h2{margin:26px 0 10px}
+.item{background:var(--soft);border-radius:16px;padding:12px 16px;margin-bottom:8px}
+.item p{margin:0}.item .d{font-size:14px;color:var(--muted);margin-top:2px}
+.link{all:unset;cursor:pointer;font-weight:800;text-decoration:underline;text-decoration-color:#c9cfdb;text-underline-offset:3px}
+.news article{background:var(--soft);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+.news article p{margin:0}.news .t{font:800 18px/1.3 Nunito,sans-serif;margin:3px 0}
+.news .t a{color:var(--ink);text-decoration:none}.news .t a:hover{text-decoration:underline}
+.date{font-size:13px;font-weight:700;color:var(--muted)}
+.ntags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ntag{all:unset;cursor:pointer;font:700 13px 'Nunito Sans',sans-serif;padding:3px 10px;border-radius:999px;background:#eef1f6}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:18px 0}
+.big div{background:var(--soft);border-radius:18px;padding:16px 18px}.big b{display:block;font:800 40px Nunito,sans-serif}
+
+@media (max-width:600px){.beta{display:none}.tv{height:320px}.tile .v{font-size:24px}}

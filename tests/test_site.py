@@ -1,0 +1,33 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import build_site as B
+
+
+class SiteTests(unittest.TestCase):
+    def test_build_writes_every_industry_with_companies_and_logos(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with mock.patch.object(B, "OUT", Path(tmp) / "_site"):
+                B.main()
+                out = Path(tmp) / "_site"
+                menu = json.loads((out / "data" / "industries.json").read_text())
+                self.assertEqual([m["id"] for m in menu][:4], ["ai-chips", "ai-power", "medicines", "oil-gas-shipping"])
+                for m in menu:
+                    d = json.loads((out / "data" / f"{m['id']}.json").read_text())
+                    names = {c["name"] for c in d["companies"]}
+                    self.assertEqual(len(d["columns"]), 5)
+                    for e in d["edges"]:  # every link points at companies on the page
+                        self.assertIn(e[0], names)
+                        self.assertIn(e[1], names)
+                    for c in d["companies"]:
+                        if c["logo"]:
+                            self.assertTrue((out / c["logo"]).exists(), c["logo"])
+                self.assertTrue((out / "index.html").exists())
+                self.assertTrue((out / "app.js").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()
