@@ -404,5 +404,19 @@
   "confidence": "hand-researched",
   "evidence": "",
   "id": "a3be1b885602"
+ },
+ {
+  "type": "edge",
+  "from": "Brookfield Renewable",
+  "to": "Microsoft",
+  "kind": "supply",
+  "detail": "Framework deal for more than 10.5 GW of new wind and solar for Microsoft, 2026 to 2030, in the US and Europe",
+  "source": "Brookfield Renewable release, May 2024",
+  "url": "https://bep.brookfield.com/press-releases/bep/brookfield-and-microsoft-collaborating-deliver-over-105-gw-new-renewable-power",
+  "estimate": false,
+  "status": "approved",
+  "confidence": "hand-researched",
+  "evidence": "",
+  "id": "5b503e7714fd"
  }
 ]
