@@ -17,6 +17,36 @@
       "albemarle.com"
     ],
     [
+      "SQM",
+      0,
+      "Chilean lithium producer",
+      "sqm.com"
+    ],
+    [
+      "Rio Tinto",
+      0,
+      "Miner that bought lithium producer Arcadium",
+      "riotinto.com"
+    ],
+    [
+      "Ganfeng",
+      0,
+      "Chinese lithium producer",
+      "ganfenglithium.com"
+    ],
+    [
+      "Pilbara Minerals",
+      0,
+      "Australian lithium miner",
+      "pls.com"
+    ],
+    [
+      "MP Materials",
+      0,
+      "US rare-earth magnet supplier",
+      "mpmaterials.com"
+    ],
+    [
       "CATL",
       1,
       "World's biggest battery maker",
@@ -47,6 +77,54 @@
       "sunwoda.com"
     ],
     [
+      "QuantumScape",
+      1,
+      "Developing solid-state batteries",
+      "quantumscape.com"
+    ],
+    [
+      "Infineon",
+      2,
+      "Largest maker of car chips",
+      "infineon.com"
+    ],
+    [
+      "NXP",
+      2,
+      "Car chips and processors",
+      "nxp.com"
+    ],
+    [
+      "onsemi",
+      2,
+      "Power chips for EVs",
+      "onsemi.com"
+    ],
+    [
+      "STMicro",
+      2,
+      "Power and car chips",
+      "st.com"
+    ],
+    [
+      "Wolfspeed",
+      2,
+      "Silicon-carbide wafers and chips",
+      "wolfspeed.com"
+    ],
+    [
+      "Aptiv",
+      2,
+      "Car wiring and electronics",
+      "aptiv.com"
+    ],
+    [
+      "BorgWarner",
+      2,
+      "Electric motors and drive parts",
+      "borgwarner.com"
+    ],
+    [
       "Tesla",
       3,
       "US electric carmaker",
@@ -71,16 +149,76 @@
       "ford.com"
     ],
     [
+      "Toyota",
+      3,
+      "World's biggest carmaker",
+      "toyota.com"
+    ],
+    [
       "Volkswagen",
       3,
       "German carmaker",
       "volkswagen-group.com"
     ],
     [
+      "Stellantis",
+      3,
+      "Maker of Jeep, Peugeot and Fiat",
+      "stellantis.com"
+    ],
+    [
+      "Hyundai",
+      3,
+      "Korean carmaker, with Kia",
+      "hyundai.com"
+    ],
+    [
       "Rivian",
       3,
       "US electric trucks and SUVs",
       "rivian.com"
+    ],
+    [
+      "Lucid",
+      3,
+      "US electric luxury cars",
+      "lucidmotors.com"
+    ],
+    [
+      "Li Auto",
+      3,
+      "Chinese maker of hybrid and electric SUVs",
+      "lixiang.com"
+    ],
+    [
+      "XPeng",
+      3,
+      "Chinese EV maker",
+      "xpeng.com"
+    ],
+    [
+      "ChargePoint",
+      4,
+      "EV charging network",
+      "chargepoint.com"
+    ],
+    [
+      "EVgo",
+      4,
+      "Fast-charging network",
+      "evgo.com"
+    ],
+    [
+      "Fluence",
+      4,
+      "Grid battery systems",
+      "fluenceenergy.com"
+    ],
+    [
+      "Ionna",
+      4,
+      "Charging network owned by eight carmakers",
+      "ionna.com"
     ]
   ],
   "edges": [
@@ -173,6 +311,420 @@
       "Fortune, Jan 2026",
       "https://fortune.com/2026/01/02/tesla-deliveries-electric-vehicles-falling-sales-2-straight-years-smaller-than-byd/",
       0
+    ],
+    [
+      "Albemarle",
+      "Rio Tinto",
+      "rival",
+      "Lithium",
+      "Albemarle 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+      0
+    ],
+    [
+      "Albemarle",
+      "Ganfeng",
+      "rival",
+      "Lithium",
+      "Albemarle 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+      0
+    ],
+    [
+      "Albemarle",
+      "Pilbara Minerals",
+      "rival",
+      "Lithium",
+      "Albemarle 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+      0
+    ],
+    [
+      "Albemarle",
+      "Tesla",
+      "rival",
+      "Lithium refining (Tesla refines its own)",
+      "Albemarle 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+      0
+    ],
+    [
+      "Albemarle",
+      "SQM",
+      "rival",
+      "Lithium: Albemarle about 12% market share per SQM",
+      "SQM 20-F filed 2026-04-22",
+      "https://www.sec.gov/Archives/edgar/data/909037/000090903726000023/sqm-20251231.htm",
+      0
+    ],
+    [
+      "MP Materials",
+      "General Motors",
+      "supply",
+      "Magnet materials since early 2025; finished magnets from Q4 2026, GM is the foundational customer",
+      "MP Materials 10-Q filed 2026-11-06",
+      "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+      0
+    ],
+    [
+      "QuantumScape",
+      "Volkswagen",
+      "supply",
+      "PowerCo, VW's battery company, licenses QuantumScape's solid-state cell technology (amended July 2026)",
+      "QuantumScape 10-Q filed 2026-10-23",
+      "https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm",
+      0
+    ],
+    [
+      "Volkswagen",
+      "QuantumScape",
+      "stake",
+      "Has invested about $380M in QuantumScape since 2012",
+      "QuantumScape 10-K filed 2026-02-25",
+      "https://www.sec.gov/Archives/edgar/data/1811414/000119312526071556/qs-20251231.htm",
+      0
+    ],
+    [
+      "NXP",
+      "Aptiv",
+      "supply",
+      "Among NXP's 10 largest end customers",
+      "NXP 10-K filed 2026-02-19",
+      "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+      0
+    ],
+    [
+      "NXP",
+      "Hyundai",
+      "supply",
+      "Among NXP's 10 largest end customers",
+      "NXP 10-K filed 2026-02-19",
+      "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+      0
+    ],
+    [
+      "Infineon",
+      "NXP",
+      "rival",
+      "Car and industrial chips",
+      "NXP 10-K filed 2026-02-19",
+      "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+      0
+    ],
+    [
+      "NXP",
+      "STMicro",
+      "rival",
+      "Car and industrial chips",
+      "NXP 10-K filed 2026-02-19",
+      "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
+      0
+    ],
+    [
+      "Infineon",
+      "onsemi",
+      "rival",
+      "Power chips",
+      "onsemi 10-K filed 2026-02-09",
+      "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
+      0
+    ],
+    [
+      "STMicro",
+      "onsemi",
+      "rival",
+      "Power chips",
+      "onsemi 10-K filed 2026-02-09",
+      "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
+      0
+    ],
+    [
+      "NXP",
+      "onsemi",
+      "rival",
+      "Analog and car chips",
+      "onsemi 10-K filed 2026-02-09",
+      "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
+      0
+    ],
+    [
+      "STMicro",
+      "Tesla",
+      "supply",
+      "Named among STMicro's major customers",
+      "STMicro 20-F filed 2026-02-26",
+      "https://www.sec.gov/Archives/edgar/data/932787/000093278726000009/stm-20251231.htm",
+      0
+    ],
+    [
+      "Infineon",
+      "Wolfspeed",
+      "rival",
+      "Silicon-carbide power chips",
+      "Wolfspeed 10-K filed 2026-08-20",
+      "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+      0
+    ],
+    [
+      "Wolfspeed",
+      "onsemi",
+      "rival",
+      "Silicon-carbide power chips",
+      "Wolfspeed 10-K filed 2026-08-20",
+      "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+      0
+    ],
+    [
+      "Aptiv",
+      "General Motors",
+      "supply",
+      "One of Aptiv's largest customers",
+      "Aptiv 10-K filed 2026-02-06",
+      "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm",
+      0
+    ],
+    [
+      "Aptiv",
+      "Ford",
+      "supply",
+      "One of Aptiv's largest customers",
+      "Aptiv 10-K filed 2026-02-06",
+      "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm",
+      0
+    ],
+    [
+      "Aptiv",
+      "Stellantis",
+      "supply",
+      "One of Aptiv's largest customers",
+      "Aptiv 10-K filed 2026-02-06",
+      "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm",
+      0
+    ],
+    [
+      "BorgWarner",
+      "General Motors",
+      "supply",
+      "One of BorgWarner's three main North American customers",
+      "BorgWarner 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      0
+    ],
+    [
+      "BorgWarner",
+      "Stellantis",
+      "supply",
+      "One of BorgWarner's three main North American customers",
+      "BorgWarner 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      0
+    ],
+    [
+      "BorgWarner",
+      "Wolfspeed",
+      "stake",
+      "Invested $500M in Wolfspeed convertible debt in 2022",
+      "BorgWarner 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      0
+    ],
+    [
+      "BorgWarner",
+      "Ford",
+      "supply",
+      "About 12% of BorgWarner's 2025 sales",
+      "BorgWarner 10-K filed 2026-02-11",
+      "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      0
+    ],
+    [
+      "CATL",
+      "Tesla",
+      "supply",
+      "Battery cells (Tesla 10-K)",
+      "Tesla 10-K filed 2026-01-29",
+      "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      0
+    ],
+    [
+      "Panasonic",
+      "Tesla",
+      "supply",
+      "Battery cells (Tesla 10-K)",
+      "Tesla 10-K filed 2026-01-29",
+      "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      0
+    ],
+    [
+      "LG Energy Solution",
+      "General Motors",
+      "supply",
+      "Battery cells (GM 10-K)",
+      "General Motors 10-K filed 2026-01-27",
+      "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+      0
+    ],
+    [
+      "Ford",
+      "Stellantis",
+      "rival",
+      "Carmakers",
+      "Stellantis 20-F filed 2026-02-26",
+      "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      0
+    ],
+    [
+      "Stellantis",
+      "Toyota",
+      "rival",
+      "Carmakers",
+      "Stellantis 20-F filed 2026-02-26",
+      "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      0
+    ],
+    [
+      "Stellantis",
+      "Volkswagen",
+      "rival",
+      "Carmakers",
+      "Stellantis 20-F filed 2026-02-26",
+      "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      0
+    ],
+    [
+      "Hyundai",
+      "Stellantis",
+      "rival",
+      "Carmakers",
+      "Stellantis 20-F filed 2026-02-26",
+      "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      0
+    ],
+    [
+      "Rivian",
+      "Volkswagen",
+      "supply",
+      "Paid by Volkswagen for engineering services through their joint venture",
+      "Rivian 10-K filed 2026-02-12",
+      "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm",
+      0
+    ],
+    [
+      "Tesla",
+      "Lucid",
+      "supply",
+      "Lucid owners can charge on Tesla's Supercharger network",
+      "Lucid 10-Q filed 2026-11-09",
+      "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm",
+      0
+    ],
+    [
+      "Lucid",
+      "Tesla",
+      "rival",
+      "Electric cars",
+      "Lucid 10-Q filed 2026-11-09",
+      "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm",
+      0
+    ],
+    [
+      "Lucid",
+      "Rivian",
+      "rival",
+      "Electric cars",
+      "Lucid 10-Q filed 2026-11-09",
+      "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm",
+      0
+    ],
+    [
+      "CATL",
+      "Li Auto",
+      "supply",
+      "Supplies most of Li Auto's battery packs",
+      "Li Auto 20-F filed 2026-04-10",
+      "https://www.sec.gov/Archives/edgar/data/1791706/000110465926041705/li-20251231x20f.htm",
+      0
+    ],
+    [
+      "XPeng",
+      "Volkswagen",
+      "supply",
+      "XPeng co-develops models and tech with Volkswagen in China",
+      "XPeng 20-F filed 2026-04-16",
+      "https://www.sec.gov/Archives/edgar/data/1810997/000119312526157849/d36361d20f.htm",
+      0
+    ],
+    [
+      "EVgo",
+      "General Motors",
+      "supply",
+      "Building 2,850 fast-charging stalls under the GM agreement",
+      "EVgo 10-Q filed 2026-11-09",
+      "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
+      0
+    ],
+    [
+      "EVgo",
+      "Tesla",
+      "rival",
+      "Fast charging",
+      "EVgo 10-K filed 2026-03-09",
+      "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm",
+      0
+    ],
+    [
+      "ChargePoint",
+      "EVgo",
+      "rival",
+      "Fast charging",
+      "EVgo 10-K filed 2026-03-09",
+      "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm",
+      0
+    ],
+    [
+      "EVgo",
+      "Ionna",
+      "rival",
+      "Fast charging",
+      "EVgo 10-K filed 2026-03-09",
+      "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm",
+      0
+    ],
+    [
+      "EVgo",
+      "Toyota",
+      "supply",
+      "OEM partner",
+      "EVgo 10-K filed 2026-03-09",
+      "https://www.sec.gov/Archives/edgar/data/1821159/000110465926024827/evgo-20251231x10k.htm",
+      0
+    ],
+    [
+      "CATL",
+      "Fluence",
+      "rival",
+      "Grid battery systems",
+      "Fluence 10-K filed 2026-11-23",
+      "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+      0
+    ],
+    [
+      "Fluence",
+      "Tesla",
+      "rival",
+      "Grid battery systems",
+      "Fluence 10-K filed 2026-11-23",
+      "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+      0
+    ],
+    [
+      "BYD",
+      "Fluence",
+      "rival",
+      "Grid battery systems",
+      "Fluence 10-K filed 2026-11-23",
+      "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+      0
     ]
   ],
   "facts": [
@@ -199,6 +751,12 @@
       "Volkswagen's investments reached just over $3B by spring 2026, plus a $1B loan in Oct 2026",
       "Automotive World",
       "https://www.automotiveworld.com/news/rivian-unlocks-latest-us1bn-lifeline-from-volkswagen-jv/"
+    ],
+    [
+      "MP Materials",
+      "Its two biggest unnamed customers were 33% and 23% of Q3 2026 revenue",
+      "MP Materials 10-Q filed 2026-11-06",
+      "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
     ]
   ],
   "news": [
@@ -4283,6 +4841,117 @@
         }
       ]
     },
+    "SQM": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SQM/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1161000000.0,
+          "net_income": 178400000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1347428000.0,
+          "net_income": 183770000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1753700000.0,
+          "net_income": 364700000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 2465000000.0,
+          "net_income": 660000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 2101306000.0,
+          "net_income": 544233000.0
+        }
+      ]
+    },
+    "Ganfeng": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/1772.HK/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 4604296086.54,
+          "net_income": -175409736.66
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 8456934242.98,
+          "net_income": 1587460976.02
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 9196158318.22,
+          "net_income": 1837274971.24
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 13900787106.83,
+          "net_income": 2419889870.86
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 13061786733.24,
+          "net_income": 755094599.37
+        }
+      ]
+    },
+    "MP Materials": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1801368&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 60986000,
+          "net_income": -22342000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 60810000,
+          "net_income": -22648000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 57393000,
+          "net_income": -30872000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 53553000,
+          "net_income": -41780000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 52685000,
+          "net_income": 9426000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 90649000,
+          "net_income": -7968000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 108490000,
+          "net_income": -20296000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 147655000,
+          "net_income": -20710000
+        }
+      ]
+    },
     "CATL": {
       "currency": "CNY",
       "source": "Yahoo Finance",
@@ -4408,6 +5077,337 @@
           "end": "2026-09-30",
           "revenue": 25283712802.2,
           "net_income": 10567141.02
+        }
+      ]
+    },
+    "QuantumScape": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/QS/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 0.0,
+          "net_income": -105824000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 0.0,
+          "net_income": -100105000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 0.0,
+          "net_income": -100799000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 0.0,
+          "net_income": -98240000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 0.0,
+          "net_income": -84477000.0
+        }
+      ]
+    },
+    "Infineon": {
+      "currency": "EUR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IFX.DE/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 3704000000.0,
+          "net_income": 305000000.0
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3944000000.0,
+          "net_income": 232000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3662000000.0,
+          "net_income": 256000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3813000000.0,
+          "net_income": 301000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 4172000000.0,
+          "net_income": 423000000.0
+        }
+      ]
+    },
+    "NXP": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413447&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 3111000000,
+          "net_income": 495000000
+        },
+        {
+          "end": "2025-03-30",
+          "revenue": 2835000000,
+          "net_income": 490000000
+        },
+        {
+          "end": "2025-06-29",
+          "revenue": 2926000000,
+          "net_income": 445000000
+        },
+        {
+          "end": "2025-09-28",
+          "revenue": 3173000000,
+          "net_income": 631000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3335000000,
+          "net_income": 455000000
+        },
+        {
+          "end": "2026-03-29",
+          "revenue": 3181000000,
+          "net_income": 1122000000
+        },
+        {
+          "end": "2026-06-28",
+          "revenue": 3496000000,
+          "net_income": 767000000
+        },
+        {
+          "end": "2026-09-27",
+          "revenue": 3786000000,
+          "net_income": 884000000
+        }
+      ]
+    },
+    "onsemi": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1097864&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 1722500000,
+          "net_income": 379900000
+        },
+        {
+          "end": "2025-04-04",
+          "revenue": 1445700000,
+          "net_income": -486100000
+        },
+        {
+          "end": "2025-07-04",
+          "revenue": 1468700000,
+          "net_income": 170300000
+        },
+        {
+          "end": "2025-10-03",
+          "revenue": 1550900000,
+          "net_income": 255000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1530100000,
+          "net_income": 181800000
+        },
+        {
+          "end": "2026-04-03",
+          "revenue": 1513300000,
+          "net_income": -33400000
+        },
+        {
+          "end": "2026-07-03",
+          "revenue": 1603500000,
+          "net_income": 226800000
+        },
+        {
+          "end": "2026-10-02",
+          "revenue": 1722300000,
+          "net_income": 313900000
+        }
+      ]
+    },
+    "STMicro": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/STM/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 3183000000.0,
+          "net_income": 237000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3314000000.0,
+          "net_income": -30000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3089000000.0,
+          "net_income": 37000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3481000000.0,
+          "net_income": -208000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 3748000000.0,
+          "net_income": 291000000.0
+        }
+      ]
+    },
+    "Wolfspeed": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=895419&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-29",
+          "revenue": 180500000,
+          "net_income": -372200000
+        },
+        {
+          "end": "2025-03-30",
+          "revenue": 185400000,
+          "net_income": -285500000
+        },
+        {
+          "end": "2025-06-29",
+          "revenue": 197000000,
+          "net_income": -669300000
+        },
+        {
+          "end": "2025-09-28",
+          "revenue": 196800000,
+          "net_income": -643600000
+        },
+        {
+          "end": "2025-09-29",
+          "revenue": 196800000,
+          "net_income": 420200000
+        },
+        {
+          "end": "2025-12-28",
+          "revenue": 168500000,
+          "net_income": -150600000
+        },
+        {
+          "end": "2026-03-29",
+          "revenue": 150200000,
+          "net_income": -119900000
+        },
+        {
+          "end": "2026-09-27",
+          "revenue": 155000000,
+          "net_income": -143800000
+        }
+      ]
+    },
+    "Aptiv": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1521332&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 4907000000,
+          "net_income": 268000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 4825000000,
+          "net_income": -11000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 3199000000,
+          "net_income": 393000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3127000000,
+          "net_income": -355000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 5153000000,
+          "net_income": 138000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 5086000000,
+          "net_income": 189000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3274000000,
+          "net_income": 248000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 3199000000,
+          "net_income": 194000000
+        }
+      ]
+    },
+    "BorgWarner": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=908255&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 3439000000,
+          "net_income": -405000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 3515000000,
+          "net_income": 157000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 3638000000,
+          "net_income": 224000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3591000000,
+          "net_income": 158000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3572000000,
+          "net_income": -262000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3533000000,
+          "net_income": 242000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3648000000,
+          "net_income": 277000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 3487000000,
+          "net_income": 221000000
         }
       ]
     },
@@ -4584,6 +5584,23 @@
         }
       ]
     },
+    "Toyota": {
+      "currency": "JPY",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1094517&type=10-",
+      "quarters": [
+        {
+          "end": "2019-12-31",
+          "revenue": 7608931000000,
+          "net_income": 559298000000
+        },
+        {
+          "end": "2020-12-31",
+          "revenue": 8150032000000,
+          "net_income": 838696000000
+        }
+      ]
+    },
     "Volkswagen": {
       "currency": "EUR",
       "source": "Yahoo Finance",
@@ -4613,6 +5630,55 @@
           "end": "2026-09-30",
           "revenue": 75277000000.0,
           "net_income": -4410000000.0
+        }
+      ]
+    },
+    "Stellantis": {
+      "currency": "EUR",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1605484&type=10-",
+      "quarters": [
+        {
+          "end": "2019-06-30",
+          "revenue": 26741000000,
+          "net_income": 4652000000
+        },
+        {
+          "end": "2020-06-30",
+          "revenue": 11707000000,
+          "net_income": -1048000000
+        }
+      ]
+    },
+    "Hyundai": {
+      "currency": "KRW",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/005380.KS/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 48286677000000.0,
+          "net_income": 2998299000000.0
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 46721448000000.0,
+          "net_income": 2261353000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 46838586000000.0,
+          "net_income": 1029037000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 45938886000000.0,
+          "net_income": 2335346000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 49215328000000.0,
+          "net_income": 2520851000000.0
         }
       ]
     },
@@ -4660,6 +5726,258 @@
           "end": "2026-09-30",
           "revenue": 2155000000,
           "net_income": -913000000
+        }
+      ]
+    },
+    "Lucid": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1811210&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 234473000,
+          "net_income": -397218000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 235048000,
+          "net_income": -366171000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 259432000,
+          "net_income": -539432000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 336580000,
+          "net_income": -978428000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 522730000,
+          "net_income": -814020000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 282465000,
+          "net_income": -1028344000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 405347000,
+          "net_income": -1034851000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 350319000,
+          "net_income": -830859000
+        }
+      ]
+    },
+    "Li Auto": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/LI/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 28885133000.0,
+          "net_income": 1092571000.0
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 25867091000.0,
+          "net_income": -624976000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 27252291000.0,
+          "net_income": 6519000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 21533182000.0,
+          "net_income": -2289531000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 24066488000.0,
+          "net_income": -1704181000.0
+        }
+      ]
+    },
+    "XPeng": {
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/XPEV/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 20380950000.0,
+          "net_income": -380868000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 22253759000.0,
+          "net_income": 383208000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 13033781000.0,
+          "net_income": -1784100000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 19743593000.0,
+          "net_income": -1337064000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 24276048000.0,
+          "net_income": -867975000.0
+        }
+      ]
+    },
+    "ChargePoint": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1777393&type=10-",
+      "quarters": [
+        {
+          "end": "2025-01-31",
+          "revenue": 101890000,
+          "net_income": -58837000
+        },
+        {
+          "end": "2025-04-30",
+          "revenue": 97640000,
+          "net_income": -57121000
+        },
+        {
+          "end": "2025-07-31",
+          "revenue": 98590000,
+          "net_income": -66179000
+        },
+        {
+          "end": "2025-10-31",
+          "revenue": 105674000,
+          "net_income": -52479000
+        },
+        {
+          "end": "2026-01-31",
+          "revenue": 109320000,
+          "net_income": -44421000
+        },
+        {
+          "end": "2026-04-30",
+          "revenue": 101819000,
+          "net_income": -43204000
+        },
+        {
+          "end": "2026-07-31",
+          "revenue": 116075000,
+          "net_income": -35624000
+        },
+        {
+          "end": "2026-10-31",
+          "revenue": 120735000,
+          "net_income": -25204000
+        }
+      ]
+    },
+    "EVgo": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1821159&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 67513000,
+          "net_income": -12415000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 75287000,
+          "net_income": -11362000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 98030000,
+          "net_income": -12998000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 92299000,
+          "net_income": -12385000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 118470000,
+          "net_income": -4829000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 109531000,
+          "net_income": -16420000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 82648000,
+          "net_income": -20773000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 91417000,
+          "net_income": -20263000
+        }
+      ]
+    },
+    "Fluence": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 186788000,
+          "net_income": -41466000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 431618000,
+          "net_income": -31046000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 602533000,
+          "net_income": 6252000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1041891000,
+          "net_income": 17946000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 475234000,
+          "net_income": -45070000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 464891000,
+          "net_income": -20927000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 649848000,
+          "net_income": -32817000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 744091000,
+          "net_income": -106840000
         }
       ]
     }
