@@ -1,0 +1,569 @@
+{
+  "Thermo_Fisher_0000097745-26-000181.txt": {
+    "form": "8-K",
+    "date": "2026-10-30",
+    "accession": "0000097745-26-000181",
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000181/tmo-20261027.htm",
+    "company": "Thermo Fisher"
+  },
+  "Thermo_Fisher_0000097745-26-000179.txt": {
+    "form": "10-Q",
+    "date": "2026-10-30",
+    "accession": "0000097745-26-000179",
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+    "company": "Thermo Fisher"
+  },
+  "Thermo_Fisher_0000097745-26-000018.txt": {
+    "form": "10-K",
+    "date": "2026-02-26",
+    "accession": "0000097745-26-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+    "company": "Thermo Fisher"
+  },
+  "Danaher_0000313616-26-000201.txt": {
+    "form": "8-K",
+    "date": "2026-10-21",
+    "accession": "0000313616-26-000201",
+    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021.htm",
+    "company": "Danaher"
+  },
+  "Danaher_0000313616-26-000199.txt": {
+    "form": "10-Q",
+    "date": "2026-10-21",
+    "accession": "0000313616-26-000199",
+    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+    "company": "Danaher"
+  },
+  "Danaher_0000313616-26-000062.txt": {
+    "form": "10-K",
+    "date": "2026-02-24",
+    "accession": "0000313616-26-000062",
+    "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
+    "company": "Danaher"
+  },
+  "Eli_Lilly_0000059478-26-000127.txt": {
+    "form": "8-K",
+    "date": "2026-12-07",
+    "accession": "0000059478-26-000127",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "company": "Eli Lilly"
+  },
+  "Eli_Lilly_0000059478-26-000108.txt": {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "accession": "0000059478-26-000108",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm",
+    "company": "Eli Lilly"
+  },
+  "Eli_Lilly_0000059478-26-000013.txt": {
+    "form": "10-K",
+    "date": "2026-02-12",
+    "accession": "0000059478-26-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+    "company": "Eli Lilly"
+  },
+  "Novo_Nordisk_0001171843-26-007931.txt": {
+    "form": "6-K",
+    "date": "2026-12-07",
+    "accession": "0001171843-26-007931",
+    "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm",
+    "company": "Novo Nordisk"
+  },
+  "Novo_Nordisk_0000353278-26-000012.txt": {
+    "form": "20-F",
+    "date": "2026-02-04",
+    "accession": "0000353278-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm",
+    "company": "Novo Nordisk"
+  },
+  "Pfizer_0000078003-26-000132.txt": {
+    "form": "8-K",
+    "date": "2026-11-03",
+    "accession": "0000078003-26-000132",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfe-20261030.htm",
+    "company": "Pfizer"
+  },
+  "Pfizer_0000078003-26-000127.txt": {
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accession": "0000078003-26-000127",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+    "company": "Pfizer"
+  },
+  "Pfizer_0000078003-26-000026.txt": {
+    "form": "10-K",
+    "date": "2026-02-26",
+    "accession": "0000078003-26-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+    "company": "Pfizer"
+  },
+  "Johnson_&_Johnson_0000200406-26-000207.txt": {
+    "form": "8-K",
+    "date": "2026-12-08",
+    "accession": "0000200406-26-000207",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+    "company": "Johnson & Johnson"
+  },
+  "Johnson_&_Johnson_0000200406-26-000197.txt": {
+    "form": "10-Q",
+    "date": "2026-10-21",
+    "accession": "0000200406-26-000197",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm",
+    "company": "Johnson & Johnson"
+  },
+  "Johnson_&_Johnson_0000200406-26-000016.txt": {
+    "form": "10-K",
+    "date": "2026-02-11",
+    "accession": "0000200406-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+    "company": "Johnson & Johnson"
+  },
+  "Merck_0000310158-26-000257.txt": {
+    "form": "8-K",
+    "date": "2026-12-04",
+    "accession": "0000310158-26-000257",
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+    "company": "Merck"
+  },
+  "Merck_0000310158-26-000248.txt": {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "accession": "0000310158-26-000248",
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm",
+    "company": "Merck"
+  },
+  "Merck_0000310158-26-000063.txt": {
+    "form": "10-K",
+    "date": "2026-02-24",
+    "accession": "0000310158-26-000063",
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+    "company": "Merck"
+  },
+  "AbbVie_0001551152-26-000037.txt": {
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accession": "0001551152-26-000037",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
+    "company": "AbbVie"
+  },
+  "AbbVie_0001104659-26-121322.txt": {
+    "form": "8-K",
+    "date": "2026-11-02",
+    "accession": "0001104659-26-121322",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926121322/tm2628215d1_8k.htm",
+    "company": "AbbVie"
+  },
+  "AbbVie_0001551152-26-000008.txt": {
+    "form": "10-K",
+    "date": "2026-02-20",
+    "accession": "0001551152-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+    "company": "AbbVie"
+  },
+  "AstraZeneca_0001654954-26-010269.txt": {
+    "form": "6-K",
+    "date": "2026-12-01",
+    "accession": "0001654954-26-010269",
+    "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010269/a2870f.htm",
+    "company": "AstraZeneca"
+  },
+  "AstraZeneca_0001104659-26-019130.txt": {
+    "form": "20-F",
+    "date": "2026-02-24",
+    "accession": "0001104659-26-019130",
+    "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231x20f.htm",
+    "company": "AstraZeneca"
+  },
+  "Novartis_0001171843-26-007768.txt": {
+    "form": "6-K",
+    "date": "2026-11-30",
+    "accession": "0001171843-26-007768",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+    "company": "Novartis"
+  },
+  "Novartis_0001114448-26-000004.txt": {
+    "form": "20-F",
+    "date": "2026-02-04",
+    "accession": "0001114448-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+    "company": "Novartis"
+  },
+  "Sanofi_0001193125-26-479101.txt": {
+    "form": "6-K",
+    "date": "2026-11-27",
+    "accession": "0001193125-26-479101",
+    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526479101/d168002d6k.htm",
+    "company": "Sanofi"
+  },
+  "Sanofi_0001628280-26-008403.txt": {
+    "form": "20-F",
+    "date": "2026-02-17",
+    "accession": "0001628280-26-008403",
+    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026008403/sny-20251231.htm",
+    "company": "Sanofi"
+  },
+  "GSK_0001654954-26-010394.txt": {
+    "form": "6-K",
+    "date": "2026-12-07",
+    "accession": "0001654954-26-010394",
+    "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010394/a2364g.htm",
+    "company": "GSK"
+  },
+  "GSK_0001131399-26-000004.txt": {
+    "form": "20-F",
+    "date": "2026-03-06",
+    "accession": "0001131399-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
+    "company": "GSK"
+  },
+  "Bristol_Myers_0001140361-26-047053.txt": {
+    "form": "8-K",
+    "date": "2026-12-04",
+    "accession": "0001140361-26-047053",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm",
+    "company": "Bristol Myers"
+  },
+  "Bristol_Myers_0000014272-26-000024.txt": {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "accession": "0000014272-26-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm",
+    "company": "Bristol Myers"
+  },
+  "Bristol_Myers_0000014272-26-000004.txt": {
+    "form": "10-K",
+    "date": "2026-02-11",
+    "accession": "0000014272-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+    "company": "Bristol Myers"
+  },
+  "Amgen_0001193125-26-475833.txt": {
+    "form": "8-K",
+    "date": "2026-11-24",
+    "accession": "0001193125-26-475833",
+    "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-20261124.htm",
+    "company": "Amgen"
+  },
+  "Amgen_0000318154-26-000155.txt": {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "accession": "0000318154-26-000155",
+    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+    "company": "Amgen"
+  },
+  "Amgen_0000318154-26-000010.txt": {
+    "form": "10-K",
+    "date": "2026-02-13",
+    "accession": "0000318154-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+    "company": "Amgen"
+  },
+  "Gilead_0000882095-26-000039.txt": {
+    "form": "10-Q",
+    "date": "2026-10-30",
+    "accession": "0000882095-26-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm",
+    "company": "Gilead"
+  },
+  "Gilead_0000882095-26-000037.txt": {
+    "form": "8-K",
+    "date": "2026-10-29",
+    "accession": "0000882095-26-000037",
+    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/gild-20261029.htm",
+    "company": "Gilead"
+  },
+  "Gilead_0000882095-26-000006.txt": {
+    "form": "10-K",
+    "date": "2026-02-24",
+    "accession": "0000882095-26-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+    "company": "Gilead"
+  },
+  "Regeneron_0000872589-26-000034.txt": {
+    "form": "10-Q",
+    "date": "2026-10-30",
+    "accession": "0000872589-26-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm",
+    "company": "Regeneron"
+  },
+  "Regeneron_0000872589-26-000032.txt": {
+    "form": "8-K",
+    "date": "2026-10-30",
+    "accession": "0000872589-26-000032",
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/regn-20261030.htm",
+    "company": "Regeneron"
+  },
+  "Regeneron_0000872589-26-000008.txt": {
+    "form": "10-K",
+    "date": "2026-02-04",
+    "accession": "0000872589-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm",
+    "company": "Regeneron"
+  },
+  "Vertex_0000875320-26-000291.txt": {
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accession": "0000875320-26-000291",
+    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm",
+    "company": "Vertex"
+  },
+  "Vertex_0000875320-26-000287.txt": {
+    "form": "8-K",
+    "date": "2026-11-02",
+    "accession": "0000875320-26-000287",
+    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/vrtx-20261102.htm",
+    "company": "Vertex"
+  },
+  "Vertex_0000875320-26-000056.txt": {
+    "form": "10-K",
+    "date": "2026-02-13",
+    "accession": "0000875320-26-000056",
+    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm",
+    "company": "Vertex"
+  },
+  "Moderna_0001682852-26-000208.txt": {
+    "form": "8-K",
+    "date": "2026-11-16",
+    "accession": "0001682852-26-000208",
+    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm",
+    "company": "Moderna"
+  },
+  "Moderna_0001682852-26-000197.txt": {
+    "form": "10-Q",
+    "date": "2026-11-06",
+    "accession": "0001682852-26-000197",
+    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm",
+    "company": "Moderna"
+  },
+  "Moderna_0001682852-26-000033.txt": {
+    "form": "10-K",
+    "date": "2026-02-20",
+    "accession": "0001682852-26-000033",
+    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
+    "company": "Moderna"
+  },
+  "Teva_0001193125-26-467276.txt": {
+    "form": "8-K",
+    "date": "2026-11-18",
+    "accession": "0001193125-26-467276",
+    "url": "https://www.sec.gov/Archives/edgar/data/818686/000119312526467276/teva-20261117.htm",
+    "company": "Teva"
+  },
+  "Teva_0000818686-26-000006.txt": {
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accession": "0000818686-26-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/818686/000081868626000006/teva-20260930.htm",
+    "company": "Teva"
+  },
+  "Teva_0001193125-26-034532.txt": {
+    "form": "10-K",
+    "date": "2026-02-03",
+    "accession": "0001193125-26-034532",
+    "url": "https://www.sec.gov/Archives/edgar/data/818686/000119312526034532/d93612d10k.htm",
+    "company": "Teva"
+  },
+  "West_Pharmaceutical_0000105770-26-000121.txt": {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "accession": "0000105770-26-000121",
+    "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000121/wst-20260930.htm",
+    "company": "West Pharmaceutical"
+  },
+  "West_Pharmaceutical_0000105770-26-000118.txt": {
+    "form": "8-K",
+    "date": "2026-10-29",
+    "accession": "0000105770-26-000118",
+    "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000118/wst-20261029.htm",
+    "company": "West Pharmaceutical"
+  },
+  "West_Pharmaceutical_0000105770-26-000010.txt": {
+    "form": "10-K",
+    "date": "2026-02-17",
+    "accession": "0000105770-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm",
+    "company": "West Pharmaceutical"
+  },
+  "Becton_Dickinson_0001140361-26-046120.txt": {
+    "form": "8-K",
+    "date": "2026-12-01",
+    "accession": "0001140361-26-046120",
+    "url": "https://www.sec.gov/Archives/edgar/data/10795/000114036126046120/ef20086557_8k.htm",
+    "company": "Becton Dickinson"
+  },
+  "Becton_Dickinson_0000010795-26-000039.txt": {
+    "form": "10-K",
+    "date": "2026-11-24",
+    "accession": "0000010795-26-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm",
+    "company": "Becton Dickinson"
+  },
+  "Becton_Dickinson_0000010795-26-000035.txt": {
+    "form": "10-Q",
+    "date": "2026-08-06",
+    "accession": "0000010795-26-000035",
+    "url": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000035/bdx-20260630.htm",
+    "company": "Becton Dickinson"
+  },
+  "Stevanato_0001193125-26-458313.txt": {
+    "form": "6-K",
+    "date": "2026-11-12",
+    "accession": "0001193125-26-458313",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849853/000119312526458313/transcript_nov_3_2026.htm",
+    "company": "Stevanato"
+  },
+  "Stevanato_0001193125-26-091540.txt": {
+    "form": "20-F",
+    "date": "2026-03-04",
+    "accession": "0001193125-26-091540",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849853/000119312526091540/stvn-20251231.htm",
+    "company": "Stevanato"
+  },
+  "McKesson_0000927653-26-000295.txt": {
+    "form": "8-K",
+    "date": "2026-12-03",
+    "accession": "0000927653-26-000295",
+    "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/mck-20261130.htm",
+    "company": "McKesson"
+  },
+  "McKesson_0000927653-26-000281.txt": {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "accession": "0000927653-26-000281",
+    "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000281/mck-20260930.htm",
+    "company": "McKesson"
+  },
+  "McKesson_0000927653-26-000069.txt": {
+    "form": "10-K",
+    "date": "2026-05-08",
+    "accession": "0000927653-26-000069",
+    "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm",
+    "company": "McKesson"
+  },
+  "Cencora_0001140859-26-000044.txt": {
+    "form": "10-K",
+    "date": "2026-11-24",
+    "accession": "0001140859-26-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
+    "company": "Cencora"
+  },
+  "Cencora_0001140859-26-000040.txt": {
+    "form": "8-K",
+    "date": "2026-11-04",
+    "accession": "0001140859-26-000040",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000040/abc-20261104.htm",
+    "company": "Cencora"
+  },
+  "Cencora_0001140859-26-000034.txt": {
+    "form": "10-Q",
+    "date": "2026-08-05",
+    "accession": "0001140859-26-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000034/cor-20260630.htm",
+    "company": "Cencora"
+  },
+  "Cardinal_Health_0000721371-26-000047.txt": {
+    "form": "8-K",
+    "date": "2026-11-16",
+    "accession": "0000721371-26-000047",
+    "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000047/cah-20261112.htm",
+    "company": "Cardinal Health"
+  },
+  "Cardinal_Health_0000721371-26-000043.txt": {
+    "form": "10-Q",
+    "date": "2026-11-05",
+    "accession": "0000721371-26-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000043/cah-20260930.htm",
+    "company": "Cardinal Health"
+  },
+  "Cardinal_Health_0000721371-26-000038.txt": {
+    "form": "10-K",
+    "date": "2026-08-11",
+    "accession": "0000721371-26-000038",
+    "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000038/cah-20260630.htm",
+    "company": "Cardinal Health"
+  },
+  "CVS_Health_0000064803-26-000108.txt": {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "accession": "0000064803-26-000108",
+    "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000108/cvs-20260930.htm",
+    "company": "CVS Health"
+  },
+  "CVS_Health_0001193125-26-446150.txt": {
+    "form": "8-K",
+    "date": "2026-11-04",
+    "accession": "0001193125-26-446150",
+    "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312526446150/d148827d8k.htm",
+    "company": "CVS Health"
+  },
+  "CVS_Health_0000064803-26-000010.txt": {
+    "form": "10-K",
+    "date": "2026-02-10",
+    "accession": "0000064803-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+    "company": "CVS Health"
+  },
+  "Cigna_0001140361-26-047210.txt": {
+    "form": "8-K",
+    "date": "2026-12-07",
+    "accession": "0001140361-26-047210",
+    "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm",
+    "company": "Cigna"
+  },
+  "Cigna_0001739940-26-000071.txt": {
+    "form": "10-Q",
+    "date": "2026-11-05",
+    "accession": "0001739940-26-000071",
+    "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000071/ci-20260930.htm",
+    "company": "Cigna"
+  },
+  "Cigna_0001739940-26-000006.txt": {
+    "form": "10-K",
+    "date": "2026-02-26",
+    "accession": "0001739940-26-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
+    "company": "Cigna"
+  },
+  "UnitedHealth_0000731766-26-000274.txt": {
+    "form": "8-K",
+    "date": "2026-11-09",
+    "accession": "0000731766-26-000274",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000274/unh-20261103.htm",
+    "company": "UnitedHealth"
+  },
+  "UnitedHealth_0000731766-26-000266.txt": {
+    "form": "10-Q",
+    "date": "2026-11-03",
+    "accession": "0000731766-26-000266",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm",
+    "company": "UnitedHealth"
+  },
+  "UnitedHealth_0000731766-26-000062.txt": {
+    "form": "10-K",
+    "date": "2026-03-02",
+    "accession": "0000731766-26-000062",
+    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+    "company": "UnitedHealth"
+  },
+  "Elevance_0001156039-26-000074.txt": {
+    "form": "8-K",
+    "date": "2026-11-10",
+    "accession": "0001156039-26-000074",
+    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000074/elv-20261110.htm",
+    "company": "Elevance"
+  },
+  "Elevance_0001156039-26-000071.txt": {
+    "form": "10-Q",
+    "date": "2026-10-21",
+    "accession": "0001156039-26-000071",
+    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
+    "company": "Elevance"
+  },
+  "Elevance_0001156039-26-000013.txt": {
+    "form": "10-K",
+    "date": "2026-02-06",
+    "accession": "0001156039-26-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
+    "company": "Elevance"
+  }
+}

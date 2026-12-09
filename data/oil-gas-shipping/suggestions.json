@@ -709,5 +709,18 @@
     "status": "approved",
     "confidence": "keyword rule, checked by Claude",
     "id": "0b7a2ec81c57"
+  },
+  {
+    "type": "edge",
+    "from": "Petrobras",
+    "to": "BP",
+    "kind": "supply",
+    "detail": "70% mentioned",
+    "evidence": "Results › We supply all distributors in the integrated network › Free-market sales growth of around 70% * › We doubled our customer base, serving the free market in segments such as steel, metallurgy, pulp and paper, ceramics, glass, petrochemicals and specialty gases 105 G&P portfolio remains resilient BP 2027-31 • Total portfolio of G&P 0.5 0.6 1.9 3.0 1.1 US$ billion 0.2 Evaluation Implementation 1.8 Current Investments New Thermal Adjustments of Natural Gas Processing Units Power Plants Others 106 Note: Projections subject to +/- 5% variation.",
+    "source": "Petrobras 6-K filed 2026-11-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005388/pbr20261123_6k4.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "470bde36cad7"
   }
 ]

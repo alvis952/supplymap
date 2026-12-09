@@ -1,129 +1,189 @@
 {
  "SLB": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/SLB/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=87347&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 9284000000,
+    "net_income": 1095000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 8490000000,
+    "net_income": 797000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 8546000000,
+    "net_income": 1014000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 8928000000.0,
-    "net_income": 739000000.0
+    "revenue": 8928000000,
+    "net_income": 739000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 9745000000.0,
-    "net_income": 824000000.0
+    "revenue": 9744000000,
+    "net_income": 824000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 8721000000.0,
-    "net_income": 752000000.0
+    "revenue": 8721000000,
+    "net_income": 752000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 8972000000.0,
-    "net_income": 786000000.0
+    "revenue": 8972000000,
+    "net_income": 786000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 9449000000.0,
-    "net_income": 735000000.0
+    "revenue": 9449000000,
+    "net_income": 735000000
    }
   ]
  },
  "Halliburton": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/HAL/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=45012&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 5600000000.0,
-    "net_income": 18000000.0
+    "end": "2016-09-30",
+    "revenue": 3833000000,
+    "net_income": 6000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 5657000000.0,
-    "net_income": 589000000.0
+    "end": "2016-12-31",
+    "revenue": 4021000000,
+    "net_income": -149000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 5402000000.0,
-    "net_income": 461000000.0
+    "end": "2017-03-31",
+    "revenue": 4279000000,
+    "net_income": -32000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 5714000000.0,
-    "net_income": 534000000.0
+    "end": "2017-06-30",
+    "revenue": 4957000000,
+    "net_income": 28000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 5703000000.0,
-    "net_income": 417000000.0
+    "end": "2017-09-30",
+    "revenue": 5444000000,
+    "net_income": 365000000
+   },
+   {
+    "end": "2017-12-31",
+    "revenue": 5940000000,
+    "net_income": -824000000
+   },
+   {
+    "end": "2018-03-31",
+    "revenue": 5740000000,
+    "net_income": 46000000
+   },
+   {
+    "end": "2018-06-30",
+    "revenue": 6147000000,
+    "net_income": 511000000
    }
   ]
  },
  "Baker Hughes": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BKR/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1701605&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 7364000000,
+    "net_income": 1179000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 6427000000,
+    "net_income": 402000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 6910000000,
+    "net_income": 701000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 7010000000.0,
-    "net_income": 609000000.0
+    "revenue": 7010000000,
+    "net_income": 609000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 7386000000.0,
-    "net_income": 876000000.0
+    "revenue": 7386000000,
+    "net_income": 876000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 6587000000.0,
-    "net_income": 930000000.0
+    "revenue": 6587000000,
+    "net_income": 930000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 6742000000.0,
-    "net_income": 681000000.0
+    "revenue": 6742000000,
+    "net_income": 681000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 8025000000.0,
-    "net_income": 411000000.0
+    "revenue": 8025000000,
+    "net_income": 411000000
    }
   ]
  },
  "Transocean": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/RIG/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1451505&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 952000000,
+    "net_income": 7000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 906000000,
+    "net_income": -79000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 988000000,
+    "net_income": -938000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 1028000000.0,
-    "net_income": -1923000000.0
+    "revenue": 1028000000,
+    "net_income": -1923000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 1043000000.0,
-    "net_income": 25000000.0
+    "revenue": 1043000000,
+    "net_income": 25000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 1081000000.0,
-    "net_income": 71000000.0
+    "revenue": 1081000000,
+    "net_income": 71000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 966000000.0,
-    "net_income": 170000000.0
+    "revenue": 966000000,
+    "net_income": 170000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 937000000.0,
-    "net_income": 26000000.0
+    "revenue": 937000000,
+    "net_income": 26000000
    }
   ]
  },
@@ -161,545 +221,765 @@
  },
  "ExxonMobil": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/XOM/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2115436&type=10-",
   "quarters": [
    {
+    "end": "2025-06-30",
+    "revenue": 81506000000,
+    "net_income": 7082000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 83331000000.0,
-    "net_income": 7548000000.0
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": 80039000000.0,
-    "net_income": 6501000000.0
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 83161000000.0,
-    "net_income": 4183000000.0
+    "revenue": 85294000000,
+    "net_income": 7548000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 114529000000.0,
-    "net_income": 14525000000.0
+    "revenue": 116017000000,
+    "net_income": 14525000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 110503000000.0,
-    "net_income": 15413000000.0
+    "revenue": 113164000000,
+    "net_income": 15413000000
    }
   ]
  },
  "Chevron": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/CVX/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=93410&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 52226000000,
+    "net_income": 3278000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 47610000000,
+    "net_income": 3500000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 44822000000,
+    "net_income": 2490000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 48169000000.0,
-    "net_income": 3539000000.0
+    "revenue": 49726000000,
+    "net_income": 3539000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 45787000000.0,
-    "net_income": 2770000000.0
+    "revenue": 46873000000,
+    "net_income": 2771000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 47556000000.0,
-    "net_income": 2210000000.0
+    "revenue": 48607000000,
+    "net_income": 2210000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 67199000000.0,
-    "net_income": 12072000000.0
+    "revenue": 70055000000,
+    "net_income": 12072000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 65237000000.0,
-    "net_income": 9924000000.0
+    "revenue": 67798000000,
+    "net_income": 9924000000
    }
   ]
  },
  "Shell": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/SHEL/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1306965&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 68153000000.0,
-    "net_income": 5322000000.0
+    "end": "2022-03-31",
+    "revenue": 84204000000,
+    "net_income": 7116000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 64093000000.0,
-    "net_income": 4134000000.0
+    "end": "2022-06-30",
+    "revenue": 100059000000,
+    "net_income": 18040000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 69691000000.0,
-    "net_income": 5694000000.0
+    "end": "2023-03-31",
+    "revenue": 86959000000,
+    "net_income": 8709000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 94664000000.0,
-    "net_income": 10821000000.0
+    "end": "2023-06-30",
+    "revenue": 74578000000,
+    "net_income": 3134000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 92848000000.0,
-    "net_income": 12057000000.0
+    "end": "2024-03-31",
+    "revenue": 72478000000,
+    "net_income": 7358000000
+   },
+   {
+    "end": "2024-06-30",
+    "revenue": 74463000000,
+    "net_income": 3517000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 69234000000,
+    "net_income": 4780000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 65406000000,
+    "net_income": 3601000000
    }
   ]
  },
  "BP": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BP/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=313807&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 48420000000.0,
-    "net_income": 1161000000.0
+    "end": "2018-06-30",
+    "revenue": 76907000000,
+    "net_income": 2799000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 47383000000.0,
-    "net_income": -3422000000.0
+    "end": "2019-06-30",
+    "revenue": 73747000000,
+    "net_income": 1822000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 52255000000.0,
-    "net_income": 3842000000.0
+    "end": "2020-06-30",
+    "revenue": 20776000000,
+    "net_income": -16848000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 69105000000.0,
-    "net_income": 3911000000.0
+    "end": "2021-06-30",
+    "revenue": 37598000000,
+    "net_income": 3116000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 68399000000.0,
-    "net_income": 4696000000.0
+    "end": "2022-06-30",
+    "revenue": 69506000000,
+    "net_income": 9257000000
+   },
+   {
+    "end": "2023-06-30",
+    "revenue": 49479000000,
+    "net_income": 1792000000
+   },
+   {
+    "end": "2024-06-30",
+    "revenue": 48250000000,
+    "net_income": -129000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 47677000000,
+    "net_income": 1629000000
    }
   ]
  },
  "TotalEnergies": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/TTE/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=879764&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 48691000000.0,
-    "net_income": 3683000000.0
+    "end": "2022-03-31",
+    "revenue": 68606000000,
+    "net_income": 4944000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 50624000000.0,
-    "net_income": 2906000000.0
+    "end": "2022-06-30",
+    "revenue": 74774000000,
+    "net_income": 5692000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 54163000000.0,
-    "net_income": 5810000000.0
+    "end": "2023-03-31",
+    "revenue": 62603000000,
+    "net_income": 5557000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 61771000000.0,
-    "net_income": 5438000000.0
+    "end": "2023-06-30",
+    "revenue": 56271000000,
+    "net_income": 4088000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 66819000000.0,
-    "net_income": 8263000000.0
+    "end": "2024-03-31",
+    "revenue": 56278000000,
+    "net_income": 5721000000
+   },
+   {
+    "end": "2024-06-30",
+    "revenue": 53743000000,
+    "net_income": 3787000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 52254000000,
+    "net_income": 3851000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 49627000000,
+    "net_income": 2687000000
    }
   ]
  },
  "ConocoPhillips": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/COP/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1163165&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 14236000000,
+    "net_income": 2306000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 16517000000,
+    "net_income": 2849000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 14004000000,
+    "net_income": 1971000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 15031000000.0,
-    "net_income": 1726000000.0
+    "revenue": 15031000000,
+    "net_income": 1726000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 13392000000.0,
-    "net_income": 1442000000.0
+    "revenue": 13392000000,
+    "net_income": 1442000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 15761000000.0,
-    "net_income": 2183000000.0
+    "revenue": 15761000000,
+    "net_income": 2183000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 19161000000.0,
-    "net_income": 3931000000.0
+    "revenue": 19161000000,
+    "net_income": 3931000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 19435000000.0,
-    "net_income": 4001000000.0
+    "revenue": 19435000000,
+    "net_income": 4001000000
    }
   ]
  },
  "Occidental": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/OXY/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=797468&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 2054000000,
+    "net_income": -120000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 5704000000,
+    "net_income": 945000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 5258000000,
+    "net_income": 468000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 5578000000.0,
-    "net_income": 830000000.0
+    "revenue": 5519000000,
+    "net_income": 842000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 1658000000.0,
-    "net_income": 102000000.0
+    "revenue": 5112000000,
+    "net_income": 114000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 5569000000.0,
-    "net_income": 3345000000.0
+    "revenue": 5230000000,
+    "net_income": 3359000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 7053000000.0,
-    "net_income": 2977000000.0
+    "revenue": 8065000000,
+    "net_income": 2996000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 7079000000.0,
-    "net_income": 1806000000.0
+    "revenue": 6567000000,
+    "net_income": 1821000000
    }
   ]
  },
  "Equinor": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/EQNR/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1140625&type=10-",
   "quarters": [
    {
+    "end": "2020-06-30",
+    "revenue": 7603000000,
+    "net_income": -254000000
+   },
+   {
+    "end": "2021-03-31",
+    "revenue": 17589000000,
+    "net_income": 1851000000
+   },
+   {
+    "end": "2021-06-30",
+    "revenue": 17462000000,
+    "net_income": 1938000000
+   },
+   {
+    "end": "2022-03-31",
+    "revenue": 36393000000,
+    "net_income": 4710000000
+   },
+   {
+    "end": "2022-06-30",
+    "revenue": 36459000000,
+    "net_income": 6757000000
+   },
+   {
+    "end": "2024-09-30",
+    "revenue": 25446000000,
+    "net_income": 2282000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 25145000000,
+    "net_income": 1313000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 25998000000.0,
-    "net_income": -210000000.0
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": 25117000000.0,
-    "net_income": 1314000000.0
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 28509000000.0,
-    "net_income": 3106000000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 33810000000.0,
-    "net_income": 4848000000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 33357000000.0,
-    "net_income": 2536000000.0
+    "revenue": 26049000000,
+    "net_income": -210000000
    }
   ]
  },
  "Petrobras": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/PBR/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1119639&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 22237000000.0,
-    "net_income": 6027000000.0
+    "end": "2018-06-30",
+    "revenue": 20753000000,
+    "net_income": 2794000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 27259000000.0,
-    "net_income": 2899000000.0
+    "end": "2019-06-30",
+    "revenue": 18502000000,
+    "net_income": 4811000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 23483197265.995823,
-    "net_income": 6201442946.648946
+    "end": "2020-06-30",
+    "revenue": 9481000000,
+    "net_income": -417000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 33607000000.0,
-    "net_income": 10428000000.0
+    "end": "2021-06-30",
+    "revenue": 20982000000,
+    "net_income": 8121000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 31063000000.0,
-    "net_income": 7740000000.0
+    "end": "2022-06-30",
+    "revenue": 34703000000,
+    "net_income": 11010000000
+   },
+   {
+    "end": "2023-06-30",
+    "revenue": 22979000000,
+    "net_income": 5828000000
+   },
+   {
+    "end": "2024-06-30",
+    "revenue": 23467000000,
+    "net_income": -344000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 21037000000,
+    "net_income": 4734000000
    }
   ]
  },
  "Cheniere": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/LNG/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=3570&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 4436000000,
+    "net_income": 2217000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 5444000000,
+    "net_income": 353000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 4641000000,
+    "net_income": 1626000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 4336000000.0,
-    "net_income": 1049000000.0
+    "revenue": 4441000000,
+    "net_income": 1049000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 5347000000.0,
-    "net_income": 2302000000.0
+    "revenue": 5450000000,
+    "net_income": 3766000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 5756000000.0,
-    "net_income": -3502000000.0
+    "revenue": 5868000000,
+    "net_income": -3502000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 5674000000.0,
-    "net_income": 3068000000.0
+    "revenue": 5732000000,
+    "net_income": 3068000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 6133000000.0,
-    "net_income": 1170000000.0
+    "revenue": 6173000000,
+    "net_income": 1170000000
    }
   ]
  },
  "Venture Global": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/VG/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2007855&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 1524000000,
+    "net_income": 990000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 2894000000,
+    "net_income": 517000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 3101000000,
+    "net_income": 475000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 3309000000.0,
-    "net_income": 496000000.0
+    "revenue": 3329000000,
+    "net_income": 550000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 4418000000.0,
-    "net_income": 1135000000.0
+    "revenue": 4445000000,
+    "net_income": 1191000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 4575000000.0,
-    "net_income": 556000000.0
+    "revenue": 4599000000,
+    "net_income": 625000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 4556000000.0,
-    "net_income": 1414000000.0
+    "revenue": 4578000000,
+    "net_income": 1417000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 4734000000.0,
-    "net_income": 2613000000.0
+    "revenue": 4756000000,
+    "net_income": 2628000000
    }
   ]
  },
  "Kinder Morgan": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/KMI/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1506307&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 3987000000,
+    "net_income": 667000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 4241000000,
+    "net_income": 717000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 4042000000,
+    "net_income": 715000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 4098000000.0,
-    "net_income": 628000000.0
+    "revenue": 4146000000,
+    "net_income": 628000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 4457000000.0,
-    "net_income": 996000000.0
+    "revenue": 4508000000,
+    "net_income": 996000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 4770000000.0,
-    "net_income": 976000000.0
+    "revenue": 4828000000,
+    "net_income": 976000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 4434000000.0,
-    "net_income": 867000000.0
+    "revenue": 4477000000,
+    "net_income": 867000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 4481000000.0,
-    "net_income": 764000000.0
+    "revenue": 4531000000,
+    "net_income": 764000000
    }
   ]
  },
  "Enterprise Products": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/EPD/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1061219&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 14201000000,
+    "net_income": 1619000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 15417000000,
+    "net_income": 1393000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 11363000000,
+    "net_income": 1435000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 12023000000.0,
-    "net_income": 1339000000.0
+    "revenue": 12023000000,
+    "net_income": 1338000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 13793000000.0,
-    "net_income": 1645000000.0
+    "revenue": 13793000000,
+    "net_income": 1644000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 14386000000.0,
-    "net_income": 1483000000.0
+    "revenue": 14386000000,
+    "net_income": 1482000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 18269000000.0,
-    "net_income": 1841000000.0
+    "revenue": 18269000000,
+    "net_income": 1840000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 17948000000.0,
-    "net_income": 1625000000.0
+    "revenue": 17948000000,
+    "net_income": 1624000000
    }
   ]
  },
  "Energy Transfer": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ET/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1276187&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 19541000000,
+    "net_income": 1077000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 21020000000,
+    "net_income": 1323000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 19242000000,
+    "net_income": 1163000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 19571000000.0,
-    "net_income": 1019000000.0
+    "revenue": 19954000000,
+    "net_income": 1019000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 24766000000.0,
-    "net_income": 928000000.0
+    "revenue": 25320000000,
+    "net_income": 928000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 27133000000.0,
-    "net_income": 1254000000.0
+    "revenue": 27771000000,
+    "net_income": 1254000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 33575000000.0,
-    "net_income": 2088000000.0
+    "revenue": 34334000000,
+    "net_income": 2088000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 36468000000.0,
-    "net_income": 1207000000.0
+    "revenue": 37103000000,
+    "net_income": 1207000000
    }
   ]
  },
  "Williams": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/WMB/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=107263&type=10-",
   "quarters": [
    {
+    "end": "2024-09-30",
+    "revenue": 2653000000,
+    "net_income": 706000000
+   },
+   {
+    "end": "2024-12-31",
+    "revenue": 2743000000,
+    "net_income": 486000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 3048000000,
+    "net_income": 691000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 2781000000,
+    "net_income": 546000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 2867000000.0,
-    "net_income": 647000000.0
+    "revenue": 2923000000,
+    "net_income": 647000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 3108000000.0,
-    "net_income": 734000000.0
+    "revenue": 3198000000,
+    "net_income": 734000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 3389000000.0,
-    "net_income": 865000000.0
+    "revenue": 3030000000,
+    "net_income": 865000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 2959000000.0,
-    "net_income": 827000000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 3221000000.0,
-    "net_income": 700000000.0
+    "revenue": 3053000000,
+    "net_income": 827000000
    }
   ]
  },
  "Frontline": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/FRO/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=913290&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 432654000.0,
-    "net_income": 40319000.0
+    "end": "2011-09-30",
+    "revenue": 173914000,
+    "net_income": -166156000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 624507000.0,
-    "net_income": 227932000.0
+    "end": "2012-03-31",
+    "revenue": 149253000,
+    "net_income": 7175000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 714242000.0,
-    "net_income": 559120000.0
+    "end": "2012-09-30",
+    "revenue": 126809000,
+    "net_income": -49017000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 943299000.0,
-    "net_income": 659172000.0
+    "end": "2013-03-31",
+    "revenue": 125903000,
+    "net_income": -18755000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 921260000.0,
-    "net_income": 641365000.0
+    "end": "2013-06-30",
+    "revenue": 121222000,
+    "net_income": -120277000
+   },
+   {
+    "end": "2014-06-30",
+    "revenue": 118972000,
+    "net_income": -78230000
    }
   ]
  },
  "DHT": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/DHT/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1331284&type=10-",
   "quarters": [
    {
+    "end": "2019-09-30",
+    "revenue": 104740000,
+    "net_income": -9387000
+   },
+   {
+    "end": "2020-09-30",
+    "revenue": 142196000,
+    "net_income": 50669000
+   },
+   {
+    "end": "2021-09-30",
+    "revenue": 59095000,
+    "net_income": -21035000
+   },
+   {
+    "end": "2022-09-30",
+    "revenue": 109938000,
+    "net_income": 7031000
+   },
+   {
+    "end": "2023-09-30",
+    "revenue": 131565000,
+    "net_income": 30759000
+   },
+   {
+    "end": "2024-09-30",
+    "revenue": 142107000,
+    "net_income": 35206000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 107151000.0,
-    "net_income": 44803000.0
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": 143931000.0,
-    "net_income": 66068000.0
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 186285000.0,
-    "net_income": 164525000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 284819000.0,
-    "net_income": 198337000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 332126000.0,
-    "net_income": 270866000.0
+    "revenue": 107348000,
+    "net_income": 44803000
    }
   ]
  },
@@ -737,65 +1017,95 @@
  },
  "International Seaways": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/INSW/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1679049&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 194613000,
+    "net_income": 35819000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 183394000,
+    "net_income": 49565000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 195641000,
+    "net_income": 61646000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 196388000.0,
-    "net_income": 70546000.0
+    "revenue": 196388000,
+    "net_income": 70546000
    },
    {
     "end": "2025-12-31",
-    "revenue": 267879000.0,
-    "net_income": 127504000.0
+    "revenue": 267879000,
+    "net_income": 127503000
    },
    {
     "end": "2026-03-31",
-    "revenue": 325476000.0,
-    "net_income": 286143000.0
+    "revenue": 325476000,
+    "net_income": 286143000
    },
    {
     "end": "2026-06-30",
-    "revenue": 467287000.0,
-    "net_income": 294925000.0
+    "revenue": 467287000,
+    "net_income": 294925000
    },
    {
     "end": "2026-09-30",
-    "revenue": 483202000.0,
-    "net_income": 344238000.0
+    "revenue": 483202000,
+    "net_income": 344238000
    }
   ]
  },
  "Teekay Tankers": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/TNK/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1419945&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 191248000.0,
-    "net_income": 92079000.0
+    "end": "2018-06-30",
+    "revenue": 171659000,
+    "net_income": -27413000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 227196000.0,
-    "net_income": 120461000.0
+    "end": "2018-09-30",
+    "revenue": 175915000,
+    "net_income": -17484000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 247725000.0,
-    "net_income": 153551000.0
+    "end": "2019-06-30",
+    "revenue": 207007000,
+    "net_income": -14307000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 330260000.0,
-    "net_income": 225913000.0
+    "end": "2019-09-30",
+    "revenue": 187444000,
+    "net_income": -19850000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 329832000.0,
-    "net_income": 195221000.0
+    "end": "2020-06-30",
+    "revenue": 246492000,
+    "net_income": 98198000
+   },
+   {
+    "end": "2020-09-30",
+    "revenue": 170240000,
+    "net_income": -44434000
+   },
+   {
+    "end": "2021-06-30",
+    "revenue": 123420000,
+    "net_income": -129144000
+   },
+   {
+    "end": "2021-09-30",
+    "revenue": 115890000,
+    "net_income": -52055000
    }
   ]
  },
@@ -929,65 +1239,65 @@
  },
  "Golar LNG": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GLNG/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1207179&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 131070000.0,
-    "net_income": null
+    "end": "2014-06-30",
+    "revenue": 21084000,
+    "net_income": -24230000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 132812000.0,
-    "net_income": 10358000.0
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 137271000.0,
-    "net_income": 83578000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 130540000.0,
-    "net_income": 38265000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 83950000.0,
-    "net_income": 22615000.0
+    "end": "2015-06-30",
+    "revenue": 20144000,
+    "net_income": -2563000
    }
   ]
  },
  "Marathon Petroleum": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/MPC/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1510295&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 33137000000,
+    "net_income": 371000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 31517000000,
+    "net_income": -74000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 33799000000,
+    "net_income": 1216000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 34809000000.0,
-    "net_income": 1370000000.0
+    "revenue": 34809000000,
+    "net_income": 1370000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 32574000000.0,
-    "net_income": 1535000000.0
+    "revenue": 32574000000,
+    "net_income": 1535000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 34200000000.0,
-    "net_income": 511000000.0
+    "revenue": 34200000000,
+    "net_income": 511000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 51994000000.0,
-    "net_income": 5138000000.0
+    "revenue": 51994000000,
+    "net_income": 5138000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 56032000000.0,
-    "net_income": 7447000000.0
+    "revenue": 56032000000,
+    "net_income": 7447000000
    }
   ]
  },
@@ -1025,33 +1335,48 @@
  },
  "Phillips 66": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/PSX/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1534701&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 33685000000,
+    "net_income": 8000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 30430000000,
+    "net_income": 487000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 33323000000,
+    "net_income": 877000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 34515000000.0,
-    "net_income": 133000000.0
+    "revenue": 34515000000,
+    "net_income": 133000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 34108000000.0,
-    "net_income": 2906000000.0
+    "revenue": 34108000000,
+    "net_income": 2906000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 32540000000.0,
-    "net_income": 207000000.0
+    "revenue": 32540000000,
+    "net_income": 207000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 51004000000.0,
-    "net_income": 3847000000.0
+    "revenue": 51004000000,
+    "net_income": 3847000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 50540000000.0,
-    "net_income": 5616000000.0
+    "revenue": 50540000000,
+    "net_income": 5616000000
    }
   ]
  },

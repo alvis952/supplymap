@@ -208,5 +208,376 @@
     "accession": "0000320193-26-000020",
     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
     "company": "Apple"
+  },
+  "ASML_0001628280-26-065813.txt": {
+    "form": "6-K",
+    "date": "2026-10-14",
+    "accession": "0001628280-26-065813",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+    "company": "ASML"
+  },
+  "Lam_Research_0000707549-26-000057.txt": {
+    "form": "8-K",
+    "date": "2026-11-05",
+    "accession": "0000707549-26-000057",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm",
+    "company": "Lam Research"
+  },
+  "Applied_Materials_0001628280-26-073360.txt": {
+    "form": "8-K",
+    "date": "2026-11-12",
+    "accession": "0001628280-26-073360",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
+    "company": "Applied Materials"
+  },
+  "TSMC_0001046179-26-000807.txt": {
+    "form": "6-K",
+    "date": "2026-11-25",
+    "accession": "0001046179-26-000807",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
+    "company": "TSMC"
+  },
+  "Micron_0001104659-26-123389.txt": {
+    "form": "8-K",
+    "date": "2026-11-05",
+    "accession": "0001104659-26-123389",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm",
+    "company": "Micron"
+  },
+  "Intel_0000050863-26-000188.txt": {
+    "form": "8-K",
+    "date": "2026-10-29",
+    "accession": "0000050863-26-000188",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+    "company": "Intel"
+  },
+  "NVIDIA_0001045810-26-000090.txt": {
+    "form": "8-K",
+    "date": "2026-11-23",
+    "accession": "0001045810-26-000090",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "company": "NVIDIA"
+  },
+  "AMD_0000002488-26-000223.txt": {
+    "form": "8-K",
+    "date": "2026-12-08",
+    "accession": "0000002488-26-000223",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+    "company": "AMD"
+  },
+  "Broadcom_0001193125-26-434271.txt": {
+    "form": "8-K",
+    "date": "2026-10-27",
+    "accession": "0001193125-26-434271",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+    "company": "Broadcom"
+  },
+  "Marvell_0001104659-26-133339.txt": {
+    "form": "8-K",
+    "date": "2026-12-01",
+    "accession": "0001104659-26-133339",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+    "company": "Marvell"
+  },
+  "Qualcomm_0000804328-26-000138.txt": {
+    "form": "8-K",
+    "date": "2026-11-24",
+    "accession": "0000804328-26-000138",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/qcom-20261120.htm",
+    "company": "Qualcomm"
+  },
+  "Anthropic_0001628280-26-075973.txt": {
+    "form": "8-K",
+    "date": "2026-11-25",
+    "accession": "0001628280-26-075973",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+    "company": "Anthropic"
+  },
+  "Google_0001193125-26-475973.txt": {
+    "form": "8-K",
+    "date": "2026-11-24",
+    "accession": "0001193125-26-475973",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
+    "company": "Google"
+  },
+  "Microsoft_0001193125-26-448357.txt": {
+    "form": "8-K",
+    "date": "2026-11-05",
+    "accession": "0001193125-26-448357",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
+    "company": "Microsoft"
+  },
+  "Meta_0001628280-26-077948.txt": {
+    "form": "8-K",
+    "date": "2026-12-08",
+    "accession": "0001628280-26-077948",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+    "company": "Meta"
+  },
+  "Amazon_0001104659-26-134848.txt": {
+    "form": "8-K",
+    "date": "2026-12-04",
+    "accession": "0001104659-26-134848",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+    "company": "Amazon"
+  },
+  "Apple_0001140361-26-042798.txt": {
+    "form": "8-K",
+    "date": "2026-11-09",
+    "accession": "0001140361-26-042798",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
+    "company": "Apple"
+  },
+  "KLA_0001193125-26-451824.txt": {
+    "form": "8-K",
+    "date": "2026-11-06",
+    "accession": "0001193125-26-451824",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/d76372d8k.htm",
+    "company": "KLA"
+  },
+  "KLA_0000319201-26-000034.txt": {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "accession": "0000319201-26-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+    "company": "KLA"
+  },
+  "KLA_0000319201-26-000027.txt": {
+    "form": "10-K",
+    "date": "2026-08-06",
+    "accession": "0000319201-26-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+    "company": "KLA"
+  },
+  "Cadence_0000813672-26-000121.txt": {
+    "form": "10-Q",
+    "date": "2026-10-28",
+    "accession": "0000813672-26-000121",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+    "company": "Cadence"
+  },
+  "Cadence_0000813672-26-000116.txt": {
+    "form": "8-K",
+    "date": "2026-10-26",
+    "accession": "0000813672-26-000116",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm",
+    "company": "Cadence"
+  },
+  "Cadence_0000813672-26-000016.txt": {
+    "form": "10-K",
+    "date": "2026-02-19",
+    "accession": "0000813672-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+    "company": "Cadence"
+  },
+  "Synopsys_0001193125-26-491035.txt": {
+    "form": "8-K",
+    "date": "2026-12-08",
+    "accession": "0001193125-26-491035",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+    "company": "Synopsys"
+  },
+  "Synopsys_0000883241-26-000025.txt": {
+    "form": "10-Q",
+    "date": "2026-08-26",
+    "accession": "0000883241-26-000025",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+    "company": "Synopsys"
+  },
+  "Synopsys_0000883241-25-000028.txt": {
+    "form": "10-K",
+    "date": "2025-12-22",
+    "accession": "0000883241-25-000028",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+    "company": "Synopsys"
+  },
+  "GlobalFoundries_0001709048-26-000261.txt": {
+    "form": "6-K",
+    "date": "2026-11-04",
+    "accession": "0001709048-26-000261",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/gfs-20260930.htm",
+    "company": "GlobalFoundries"
+  },
+  "GlobalFoundries_0001709048-26-000022.txt": {
+    "form": "20-F",
+    "date": "2026-02-27",
+    "accession": "0001709048-26-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-20251231.htm",
+    "company": "GlobalFoundries"
+  },
+  "ASE_0000950103-26-017186.txt": {
+    "form": "6-K",
+    "date": "2026-11-10",
+    "accession": "0000950103-26-017186",
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326017186/dp256592_6k.htm",
+    "company": "ASE"
+  },
+  "ASE_0001193125-26-135585.txt": {
+    "form": "20-F",
+    "date": "2026-04-01",
+    "accession": "0001193125-26-135585",
+    "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+    "company": "ASE"
+  },
+  "Amkor_0001047127-26-000052.txt": {
+    "form": "10-Q",
+    "date": "2026-10-27",
+    "accession": "0001047127-26-000052",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm",
+    "company": "Amkor"
+  },
+  "Amkor_0001047127-26-000049.txt": {
+    "form": "8-K",
+    "date": "2026-10-26",
+    "accession": "0001047127-26-000049",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/amkr-20261026.htm",
+    "company": "Amkor"
+  },
+  "Amkor_0001047127-26-000014.txt": {
+    "form": "10-K",
+    "date": "2026-02-20",
+    "accession": "0001047127-26-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+    "company": "Amkor"
+  },
+  "Arm_0001973239-26-000155.txt": {
+    "form": "6-K",
+    "date": "2026-11-23",
+    "accession": "0001973239-26-000155",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
+    "company": "Arm"
+  },
+  "Arm_0001973239-26-000097.txt": {
+    "form": "20-F",
+    "date": "2026-05-26",
+    "accession": "0001973239-26-000097",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+    "company": "Arm"
+  },
+  "Super_Micro_0001375365-26-000027.txt": {
+    "form": "10-Q",
+    "date": "2026-11-06",
+    "accession": "0001375365-26-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+    "company": "Super Micro"
+  },
+  "Super_Micro_0001375365-26-000026.txt": {
+    "form": "8-K",
+    "date": "2026-11-03",
+    "accession": "0001375365-26-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+    "company": "Super Micro"
+  },
+  "Super_Micro_0001375365-26-000022.txt": {
+    "form": "10-K",
+    "date": "2026-08-31",
+    "accession": "0001375365-26-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+    "company": "Super Micro"
+  },
+  "Dell_0001571996-26-000054.txt": {
+    "form": "10-Q",
+    "date": "2026-12-08",
+    "accession": "0001571996-26-000054",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+    "company": "Dell"
+  },
+  "Dell_0001571996-26-000050.txt": {
+    "form": "8-K",
+    "date": "2026-11-24",
+    "accession": "0001571996-26-000050",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
+    "company": "Dell"
+  },
+  "Dell_0001571996-26-000008.txt": {
+    "form": "10-K",
+    "date": "2026-03-16",
+    "accession": "0001571996-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+    "company": "Dell"
+  },
+  "HPE_0001645590-26-000097.txt": {
+    "form": "8-K",
+    "date": "2026-11-23",
+    "accession": "0001645590-26-000097",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm",
+    "company": "HPE"
+  },
+  "HPE_0001645590-26-000080.txt": {
+    "form": "10-Q",
+    "date": "2026-09-03",
+    "accession": "0001645590-26-000080",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+    "company": "HPE"
+  },
+  "HPE_0001645590-25-000130.txt": {
+    "form": "10-K",
+    "date": "2025-12-18",
+    "accession": "0001645590-25-000130",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+    "company": "HPE"
+  },
+  "Vertiv_0001628280-26-073564.txt": {
+    "form": "8-K",
+    "date": "2026-11-13",
+    "accession": "0001628280-26-073564",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+    "company": "Vertiv"
+  },
+  "Vertiv_0001628280-26-067893.txt": {
+    "form": "10-Q",
+    "date": "2026-10-28",
+    "accession": "0001628280-26-067893",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+    "company": "Vertiv"
+  },
+  "Vertiv_0001674101-26-000008.txt": {
+    "form": "10-K",
+    "date": "2026-02-13",
+    "accession": "0001674101-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+    "company": "Vertiv"
+  },
+  "Oracle_0001193125-26-470351.txt": {
+    "form": "8-K",
+    "date": "2026-11-20",
+    "accession": "0001193125-26-470351",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
+    "company": "Oracle"
+  },
+  "Oracle_0001193125-26-389274.txt": {
+    "form": "10-Q",
+    "date": "2026-09-11",
+    "accession": "0001193125-26-389274",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+    "company": "Oracle"
+  },
+  "Oracle_0001193125-26-277521.txt": {
+    "form": "10-K",
+    "date": "2026-06-22",
+    "accession": "0001193125-26-277521",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+    "company": "Oracle"
+  },
+  "CoreWeave_0001769628-26-000465.txt": {
+    "form": "10-Q",
+    "date": "2026-11-12",
+    "accession": "0001769628-26-000465",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+    "company": "CoreWeave"
+  },
+  "CoreWeave_0001769628-26-000461.txt": {
+    "form": "8-K",
+    "date": "2026-11-10",
+    "accession": "0001769628-26-000461",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/crwv-20261110.htm",
+    "company": "CoreWeave"
+  },
+  "CoreWeave_0001769628-26-000104.txt": {
+    "form": "10-K",
+    "date": "2026-03-02",
+    "accession": "0001769628-26-000104",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+    "company": "CoreWeave"
   }
 }

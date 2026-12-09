@@ -1,150 +1,188 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
+  "industry": "oil-gas-shipping",
+  "title": "Oil, gas and shipping",
+  "columns": [
+    "Oilfield services",
+    "Producers",
+    "Pipelines and LNG plants",
+    "Tankers and ships",
+    "Refiners and buyers"
+  ],
   "nodes": [
     [
       "SLB",
       0,
-      "Biggest oilfield services company"
+      "Biggest oilfield services company",
+      "slb.com"
     ],
     [
       "Halliburton",
       0,
-      "Fracking and drilling services"
+      "Fracking and drilling services",
+      "halliburton.com"
     ],
     [
       "Baker Hughes",
       0,
-      "Oilfield and LNG equipment"
+      "Oilfield and LNG equipment",
+      "bakerhughes.com"
     ],
     [
       "Transocean",
       0,
-      "Rents out deepwater drilling rigs"
+      "Rents out deepwater drilling rigs",
+      "deepwater.com"
     ],
     [
       "ExxonMobil",
       1,
-      "Biggest US oil and gas producer"
+      "Biggest US oil and gas producer",
+      "exxonmobil.com"
     ],
     [
       "Chevron",
       1,
-      "Second-biggest US oil producer"
+      "Second-biggest US oil producer",
+      "chevron.com"
     ],
     [
       "Shell",
       1,
-      "Oil major and top LNG trader"
+      "Oil major and top LNG trader",
+      "shell.com"
     ],
     [
       "BP",
       1,
-      "British oil major"
+      "British oil major",
+      "bp.com"
     ],
     [
       "TotalEnergies",
       1,
-      "French oil major, big in LNG"
+      "French oil major, big in LNG",
+      "totalenergies.com"
     ],
     [
       "Occidental",
       1,
-      "US shale and Permian producer"
+      "US shale and Permian producer",
+      "oxy.com"
     ],
     [
       "Equinor",
       1,
-      "Norway's state-backed producer"
+      "Norway's state-backed producer",
+      "equinor.com"
     ],
     [
       "Petrobras",
       1,
-      "Brazil's state-backed producer"
+      "Brazil's state-backed producer",
+      "petrobras.com.br"
     ],
     [
       "QatarEnergy",
       1,
-      "Qatar's state LNG giant"
+      "Qatar's state LNG giant",
+      "qatarenergy.qa"
     ],
     [
       "ADNOC",
       1,
-      "Abu Dhabi's state oil company"
+      "Abu Dhabi's state oil company",
+      "adnoc.ae"
     ],
     [
       "Cheniere",
       2,
-      "Biggest US LNG exporter"
+      "Biggest US LNG exporter",
+      "cheniere.com"
     ],
     [
       "Venture Global",
       2,
-      "Fast-growing US LNG exporter"
+      "Fast-growing US LNG exporter",
+      "venturegloballng.com"
     ],
     [
       "Kinder Morgan",
       2,
-      "Biggest US gas pipeline owner"
+      "Biggest US gas pipeline owner",
+      "kindermorgan.com"
     ],
     [
       "Enterprise Products",
       2,
-      "Pipelines and export docks"
+      "Pipelines and export docks",
+      "enterpriseproducts.com"
     ],
     [
       "Energy Transfer",
       2,
-      "Pipelines across the US"
+      "Pipelines across the US",
+      "energytransfer.com"
     ],
     [
       "Williams",
       2,
-      "Moves a third of US natural gas"
+      "Moves a third of US natural gas",
+      "williams.com"
     ],
     [
       "Frontline",
       3,
-      "One of the biggest oil tanker fleets"
+      "One of the biggest oil tanker fleets",
+      "frontline.bm"
     ],
     [
       "DHT",
       3,
-      "Supertanker owner"
+      "Supertanker owner",
+      "dhtankers.com"
     ],
     [
       "Scorpio Tankers",
       3,
-      "Product tankers for fuels"
+      "Product tankers for fuels",
+      "scorpiotankers.com"
     ],
     [
       "CMB.TECH",
       3,
-      "Shipping group that took over Euronav"
+      "Shipping group that took over Euronav",
+      "cmb.tech"
     ],
     [
       "Flex LNG",
       3,
-      "Carries LNG by ship"
+      "Carries LNG by ship",
+      "flexlng.com"
     ],
     [
       "Phillips 66",
       4,
-      "US refiner and chemicals"
+      "US refiner and chemicals",
+      "phillips66.com"
     ],
     [
       "Reliance",
       4,
-      "Runs the world's biggest refinery"
+      "Runs the world's biggest refinery",
+      "ril.com"
     ],
     [
       "Vitol",
       4,
-      "World's biggest independent oil trader"
+      "World's biggest independent oil trader",
+      "vitol.com"
     ],
     [
       "Trafigura",
       4,
-      "Big commodity trader"
+      "Big commodity trader",
+      "trafigura.com"
     ]
   ],
   "edges": [
@@ -426,6 +464,726 @@
   ],
   "news": [
     [
+      "2026-12-09T04:39Z",
+      "Form 4 Kinder Morgan Inc: John W. Schlosser (V.P. (President, Terminals)) For: 7 December",
+      [
+        "Kinder Morgan"
+      ],
+      "Investing.com Canada",
+      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLU5NWnlIbDJCcU1VYVZHeEZkY3ZRLU04ODJQZHNGcm54cmhIX25CN1JqTHgtQXhGN1BGeEdpc25FRE1ETUN4N2ZvSU90WURJODJCMUNsTDYxemJDRl9YanROM21OaDlSS1lPeEM4ZDZWT3o1dUJ4V0lfTW9Sb2lXckpMdGVjVjM5b3NnbldYOWE3VjBvV2lJVXlSUVlIS01VMnREWVYzUHRvTEN2TXlwQVZxMGM2SW9FeEV1cFprcTBEOGtJQTNCa1FRTkthMUZiM3dqZk11UQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T04:32Z",
+      "Kinder Morgan VP John W. Schlosser sells $205,796 in company stock",
+      [
+        "Kinder Morgan"
+      ],
+      "Investing.com UK",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObFZ1SUI5Ty1jQ3NLTWxLZ1FfZmZ1Y211eVZRY2FqaHNRb0I0a0ROaUtBLTVEeU5LdG5BWTNZQzZZUGdTaXZyZWhfQm5UckhzeUc1MEtwUFo0T0g0UUtXTWRlMy1DWk5tRU9qbGZ0QURLQzBZMmxYUFJUMmlZTm84cm90Zkp1UkRvdlNEdlJYTXR0UHBPd0EyS3JlQlctdUk0NTRHalA5Skd3RE5XNWtRX3BUYzdFSGd0WXlkUW8wV1ljdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T04:01Z",
+      "Trafigura Values Australian Smelter Assets at Nil",
+      [
+        "Trafigura"
+      ],
+      "Oz Arab Media",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE44RzNVdDdjbGM0LTdwZVNMeXVrcnFmdmV4bl96MnlsdjlFdXhJNTI1V25ubC1qNjIxUUVFSldoekFVYm10T3BIR19SWktmQ3hpWndnZFU5VTJpbUdFbGxVVmg1MmxiQ3llczQwWEk2TVphVUxCel9ERTJJSQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T03:55Z",
+      "Trafigura values Nyrstar Australia smelter assets at nil in 2026 report",
+      [
+        "Trafigura"
+      ],
+      "Traders Union",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0tHU0ZBQ0g3RlR6NS1QZ3M5Qmp6TWphR29xSXpkejdRT3VpTUxRTmM1cF94WUR2Rk9vQnktY1RKbjdwWVdKc0pXWkVtc0otZlBaeWZON2VGTjBWZFRsUWU5NEdhNkVIV2JqY0MwemdBNi1zdEF1Z1plTWlUZmlDMVFqMllKZVotck0tTnFKNlVDLWFWTy1YdkNibS05NXdTTGc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T03:48Z",
+      "Saudi Arabia seeks Pakistan’s support on operational matters related to Aramco’s retail investment",
+      [
+        "Saudi Aramco"
+      ],
+      "Investify",
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1ZnQTk3UXoxVVJKMmtiNDlZVkFpZE9PanBUbXp3MHpObU9pRFVuaHU4YXMweWFGcDdnVGZzQTRzS2gyZXc3QXlHMXAtN2VUQ1pJbUkxYl94RXJmT3NLVzlmc3cwb29IbmQxbWEtNWxkbndPUm5NRzJFUjdlT0JRYm53Y1RRZXBEcG94bnE1dXM1cWR5alFVbTZZRFN3eGtQajM1eGtEV3R2S0ZqR0locUJ0Sl9RUkNTd3g4RmpPdWdZRmJrTUpsUUhWcFZIdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T03:35Z",
+      "Shell to increase oil recovery at Gulf of America field through water injection",
+      [
+        "Shell"
+      ],
+      "Cyprus Shipping News",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMV82ZDFfcC03b2gyVWNZOV93LURobUZiUVhiZFpsVmRCd1JvNmZjOFhDLWZfdEI5MkxwQndPaXZOcFphbVBZOGYyYk5Xd0hoR0loYVlZSmp1MllPUVE3T1htMktjekZiZ3o1eGNfa1dvaFl1S0l2anloRDZDeDdvYnM2N0lQUGd5aUdBc0VKS3pzZXkwYl9IRlRrMDV0ZlNNQ05qS1lhOVdqNGM0RXRsMm1xOUFhYzNvdTFaRjBtdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T03:08Z",
+      "TotalEnergies EP Qatar concludes 2026 learning, safety initiatives",
+      [
+        "TotalEnergies"
+      ],
+      "Qatar Tribune",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWWlCelhydlNCdXptdUpzb0J1b3BZb1dCRlhWRTJJaVFTLXNwei1rOENVUWVMX1pqamtyRnUwZnV4Ry1JOTE4UEhPcHdSQjYtSEhkVVlaUFFFaDNqVWYwV01paDhnZVM1eERkbFV1SjgyQ3NTYXRJb2JRNDBWSVFqNnR0dllhaFVDaFlDU3dLQ2RGSVlmNjZSTGNoZi12ekVYZmszSjdhci1nbk1LbTA4d3o2ZFU1Z3Fz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:47Z",
+      "Warren Buffett Bought Chevron After Oil Fell Below Zero. Greg Abel’s Berkshire Sold More Than a Third of It. A 69-Year-Old Who Kept His 1,000 Shares Is Up $116,000 and Has to Decide Whether to Follow",
+      [
+        "Chevron"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMizwJBVV95cUxPT3BUbVB2OFBrUVJPSXFpbGlmUHBEdnphdk1pcDk4U2J0RGZTM01ET1RiRW9Pd1ZqQXpVWTBDV04tOXp1b0VjaFpLWTI5QzdzZFhPLXBxd1FVWFp0bmlaVGMyUGZZZHdJRjN0V1RlbkF0MXhGbzVvUjBWU1dYd3RnclVqTTBZQ3dyQ1IzZXU5MDlHeVhtVllXVGJiSFpGVjVjRTE3ZVNTVkF1RHBUeEdxbVlBdWljYkVnLXFKSy02anIzUHB2UEs3U2VJbDVndnB0dlJ1bW45RDAzQUlkLW5HR09SbWNfQmRkdGRIZW03dFU4WVA1R0pNcGRwVmtWY1d3Z0dtbzk4bzFESnVGUVk1U194THozMnA3Um1LanV5c1BtX2p3T1MzQjBPNm5wLWRDYWI5VzVkdTI3WGRSekVJT29nWklWQk56TjRzN1BSVQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:42Z",
+      "Occidental Petroleum To Go Ex-Dividend On December 10th, 2026 With 0.28 USD Dividend Per Share",
+      [
+        "Occidental"
+      ],
+      "Moomoo",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVI0cjBOeC01TXlLVzF1RkFKbEp2RHZnSVJRMm80QXBLNTZGVkUza2VqMzdBSDhWS2NvSXNxdWJxU1E0VkJQUmhBazAxWE1JNmlaTjV4M3VwNzhqdmlscGZOQXc3UDhpa1FHZW95YUZ4UzBLTlB3cDV1cGtFQnNLM3hvM0s3WFhlMzRaZDZXUkJPNWtiTDVoLXJhWEhlRDJrQTE4blFGbw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:22Z",
+      "Equinor Cuts 2026 Growth Guidance as Arctic Drilling Window Narrows",
+      [
+        "Equinor"
+      ],
+      "ad-hoc-news.de",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlNveGJBZ3p5U0pfV0M4dnB1TE1KN1dheHpnQjh4OWc2SEJKbnBYU1BjRHBXSnZaUlhfRC1uNUtCR2N2SDRHdHUyamVjbDlnZ19NTTcyV2YxSWVzYlZ0WUdjYWFLS2R0ZGtLT19yYXR2Vlc0TTZlTzZkS3k4eGJTalNmWE5uUzhvTlZWOWdSVGEtajNPNVdNWmZTVW0tYVBRbjd6T1ZnRy1Od1FnTmJRQVg3VWN5a3ZqVGpyVHpTODZ0TjNWZXBwVXhDaVRGYUtYblBaU05n?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:06Z",
+      "BP (LSE:BP.) Registers UK Companies For Azerbaijan’s Babek Gas Prospect",
+      [
+        "BP"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYXhCSWJXbXdTUi1xN2ZxQVpsMzJGd09lUEZiQTR5d0t4V3dsbS01UlliSHEta1ZadjVURFg0MzR6aUlUM3dYeGJiSHU5M0pzWGhjNEJuNXZ3Yy1XSXZZZnZRRloxeGZDU3hVWk1YR2pqckl2dWtIVi1xWG1rRWVidjYtbEYtUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:06Z",
+      "Kinder Morgan Bets on $14.4 Billion Project Backlog as Earnings Growth Slows",
+      [
+        "Kinder Morgan"
+      ],
+      "Crude Oil Prices Today | OilPrice.com",
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUG56TWpkUXRwYnVyLUg0Q2VRQm9WX1ljYVEyUW1lcEVHanRyS04tbFBMcElaQVNpNWNvWlY4eWVWV2ViamlFMk52eHg3dGxIc29oaFZ3WXRaeW5tcTc4emJidHJqbGQtNjhaek4tRmZjYnZUWlVyQkc1dzg4UXNubnBVZ01WaTJpS3dEWjVXUkF5OEVfNFhwYmxWTTlZc0FfcUJMVmM2Zm9id1ZLMlB3aG45c9IBuAFBVV95cUxOVmdKWUFMdGMzbHhuSzg5M0NXZEFrOHdPU3dYVkZsbm11WnRaYjktdmR1NVEtb1I4VXNpNmpDV1pSZEpDNFhZaHcwMjlaOHRxVDAzVUFfQnJ4QmJRVF9HSVJXRnZRTnpFaUlEaWtYMzlsQ1A4Qks3dGdvNjhlbWhXSGVuWUFsTGNaS3hVZmcwRnlrN2VHTnVpbGlNaVdoczZpcVFncm1lN0FLUTdXRUFMM0xPOENSRk03?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:02Z",
+      "RWE and TotalEnergies combine three German North Sea wind projects into 5 GW offshore energy hub",
+      [
+        "TotalEnergies"
+      ],
+      "Energies Media",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakUtWDlGR19OMjEyaEppT29uQlFKM3VYV1BlVU12WU52bnhHenowUW9Md1k1cG1LN2lWTU91aHBVVUFyVlZfaFlSODZnbXZiVkVHX1pyWDZ4OVBKY2d4Zjk4Wjk2eW9nLTJmb0FrcU4tYm9reVNaaGJDM3ZUQWJNWA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T02:00Z",
+      "Kinder Morgan donates to MC Animal Shelter",
+      [
+        "Kinder Morgan"
+      ],
+      "mymcr.net",
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0w5QjV4SUktc2RJdjJManFmNEtKbjZqVmZHVVBkX2FmOXRmZ3lwbUtJdmFENDJjSjBNTmRSMjNtSkFaN0VLVjR0eWE5azhPNTlPRTdFSkFTNTNkcTRLc0JZRmpzbTZhckhncy1IcGZ0dlNlWlNLYjRwYnFFc2lRTnozSmlJNHVraEJvYUhoZkhaeEFTWHpLU1NFWW1xV1NyRHctWU5jeFJYTzBPYTVMZ0k5Zkt6NVJaQnFF?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T01:54Z",
+      "DHT struck a 10 VLCC newbuilding resales deal with Eastern Pacific",
+      [
+        "DHT"
+      ],
+      "Shipping Telegraph",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDdUZkExdVB1WWhwaV9Xa3pCSTgwOFRPYjlLQXJXNVNjX3psVkJIc1hmUkVkVy04SkV1a2FuNllFR1pCcUhoaWthNVBnZHg5NGhzRUtLYWUyNzJhTG1kMGNodjljT1dlbEYzZ0M1ZHZxdXAyN2NmU1N0Z25zdFVOR0REOC1nSHlkUDUtR1RTbEVEVHJnajdoeTRfLU9JQUU3SDV3Q2IzTzM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T01:36Z",
+      "Saudi Aramco Base Oil Company - Luberef (2223/SAR) Stock Price Prediction for 2027, 2030-2040",
+      [
+        "Saudi Aramco"
+      ],
+      "Traders Union",
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CVkRLcFlRYjNia194STk3ZDF4YndEWjU5VHNHcFVLa3k0WmJJWTA1cEtOT29DM2pBMVhUYWhoMmlfWS1RYk53NVZncWJ3enBJZ2xHZGpTVmJCajBOaUtGNml2QWk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T01:18Z",
+      "Carol Devine Miller sells Chevron, buys S&P Global stock",
+      [
+        "Chevron"
+      ],
+      "Investing.com",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZkVqY2hyMjJ2MWxEVzEyaUtYT2I4M0RYQy14NDBqT2NSbDQ0M3lNSGdhNDhlT3hTRWJYOHBINUdWUEFkX2VCWG02LUQtdF94ZWtUZGNBdmRnOWpBd0k3eS01LWt5Y2wyOFAtSTByRnVNY3A1d3IwUGRtUzFSX20wODVKeXozeW5TUHVnSW4xemhvOWdGWEVncEViMGZ3bFBIbGxNUGJISHBneThOak1WZg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T01:13Z",
+      "Chevron Reiterates Commitment to Promoting Education in Nigeria",
+      [
+        "Chevron"
+      ],
+      "THISDAYLIVE",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUk1ORDNvcFN1UnVBa1RVZDkzWDR4U0huZDRRczhGX25vQUQzbWc4bldzRXpOWG14ZXRXbXM1a0lTQTBCSmpSZFVOM2Fvcjg5UmhlYkJZM0c3S2RXN2x2MEM5a0RUNDVFRmo3c3ZaOElUZVQ5UWtMSmljY2I1N1ZXOEpaVTZyZVJRaUtIczdWU2F1N2l2TzdkV3d0cUItVUxSMW43a3dR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:50Z",
+      "Transocean's biggest holder adds $4.9 million of stock days after Valaris deal halves his stake",
+      [
+        "Transocean"
+      ],
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWE45cEpOWndRZk9fU1hmUlJiV1ROVUgzU2hQQzhhSFh1a3ZOVy10YUwxb3hKdWFoQ2tYZGlpcElpZlpHRk5PYmdiNWMyMHdRUV80T1FVaU1jUlQ3WFVtSnpLM1NteUw2SjZCdFJXcHJOZ3prTDdfc3V6eUFjNUFiRnVfbkVXMGMtOUN0MjRtN2h3enJoSVd2N0lrYl9oSmRNbDBYLXBVN2RqRTctR2JVbHVqTUFLam1TWDBHdjFHS0dicklkanc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:43Z",
+      "Equinor's Tax Take: 2.4 Trillion Kroner Paid Since 2001, With a Heftier Bill Coming",
+      [
+        "Equinor"
+      ],
+      "ad-hoc-news.de",
+      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUxacUVac3RsVXJibG5CZU5SeHdUSXlremZSenZWcHV3eml1TVlNZXRSXzZ4WGpCaWNSbUJwODlhclE1VlRuSXJqZHZZOXFFRk1TUi1UM3NTSGtxc3BVVUIzWkVLcUR2NUxrQVRpdkFzaE9GLVRtV2EyeThrcmVYenNkSjFxc2ZROHpWRm5EYVZVTElfX1gtcTNIQzA4VUpoOExnMk5qTDNkVjh5S3p2NXVNVjZYVTkzWXlGRzkxeWRyekVULXBfZk1YVHdCT3h4U1dmOFJ3YVN2Y2ZhT1M2U3IzQkJ2XzZf?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:25Z",
+      "Gas Giant QatarEnergy Throttles LNG Supply by Declaring Force Majeure",
+      [
+        "QatarEnergy"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNU9qYU5acXlyOGhBUXk0MUJwTHoxSnN1bWJJNV9uWDJWbjdkdkN4UFB4MGJMUV9WNGxVTkpVX0lxUFctS0IxTEJUZWFQQzVUTnNvMExmQ3A1WndnRzhZcmdlUk5rSEpSbzZhS3BBcXg1Uk9SN2xtbWF2SEdJdGRsa1QwQS0wOFJ0dFdsSmp3M2xNUm91VC1pTjlLSFk4LTNtY2c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:22Z",
+      "RWE Nears Full Thor Operation as TotalEnergies Spat Leaves Shared Wind Pipeline Untouched",
+      [
+        "TotalEnergies"
+      ],
+      "ad-hoc-news.de",
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVdmek5nSjZRalE3UVRXMFA4YTRWYXVrUEdhNkowZkRwX0FvLVN5NFZyT2Y5S2dTME9CeDNrd2lucWx2dThBek44aUJoTHJqZzI2WHpWNHRRcEhxdUItWFluRzVXNU8zdWlSTlNWc2xHTVdQS1hVa0dKX0tZbDcwTGdDd0JwZnBiY0dFLWw4UThaTXVtb0t1dmJUVEloQ1NTVHlPLWhNNDJFc1lnN3RFX2hqaWwwbFRDY2FUZHFBZVhFdlFlUENPR3djQXJ4OW14WWZ1NG9lQ0hURmp5dUNjb0JiekJuS0tDbTc1cGNuZk4xZ0U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:22Z",
+      "BlackRock Lifts RWE Voting Stake as TotalEnergies Dispute Stops Short of Joint Wind Farms",
+      [
+        "TotalEnergies"
+      ],
+      "ad-hoc-news.de",
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOWlFa2pYSmZpdXkwNEViWktzOGVMVjAzQlRncFQxdHBzVkxMeFdxQlR5dUctQUN2RjktaDdmMmhnX3NiN21UTVEtenl0VFB0czlzcmNhYVp1bHRYb1d6RXlQX1Z1M05mRWQ5bElZOXVTdW16eXdhQ1c2cFM5RDFfNDJueFQyZXlvTVNndEtPVU1CSXQycTlmSXdCZmlYMFdCSGZjaDRtUGZGdG9sTzBxUVc2VWtMWUtLc0dta0hBZ1l2VlRPcXpoeTBsdFRtVHBzODE0eUlfSWZTbG4yOHg1Zld1YmpOMWhmZWlLVFVxM1hubzg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:22Z",
+      "A Look at Golar LNG Ltd (GLNG) After 4.0% Gain -- GF Value $54.75 vs Price $42.95",
+      [
+        "Golar LNG"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3lEZ2hHdU1aOFJkQ2NGSG5NWjgwTnQwazdqUVFFdnRiN2pGTjB3dlFEU0V1X2lCR2tiUlQxZUE1VjQ3YTJiMzhLYXFIRjYwZHBMbXB0ZXRjY3FTZWhvZkUxNnFRazUtY19iQkxKSld2Z1c1LVVmMFEwVFBRTDVBU0ZYTmZoM2FfOWFrUUFxb3JuMmZrSTdNazB1NUVRWUlMWUFfQkNlaDg3MFJUQkE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:18Z",
+      "Kinder Morgan (KMI) Insider Sale: V.P. (President, Terminals) John Schlosser Sells 6,200 Shares",
+      [
+        "Kinder Morgan"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjZmN2xrRmtoZUFXaXBTelhWTmtRY1FfdjQ1TndXOWU1MmhJU3BUUUhnSWlRTlhjeC0wbmtVRGhYWVhlUU1ObXkxbWpmVElieWR0UGg4cTJPNkZmR0hpSGw0cTF3NHhVNUJlZlFScVdXa05JOVdialN6bV9Ba09wWkY1SzR3UWpreDV0dUc4TXBRMThHTllUNV80STRHbGdQal95dER5cW1MWGlyVWFDX2RmTmJneVhkSGM2R1BJdVg0YjQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:13Z",
+      "Chevron Likely to Close Deal for Singapore Refinery stake sale to Eneos in May, Sources Say",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlhYMEJjRk82Ri1yTzRwV1d3VlFtZnNGRS1EV0RFSnJnWVl6LTRVc0hfVThhNDZJWTZBOGVMTDBuelR0U3ltLU1sb2xQTlFTMTNDMlIxbVloRERUWVRTaXFVTlVnSGhEZUJhbXVVXzZ3UTkzMTRLUkxJQWdUbldQOGhqOW9NV2xzcGdhUXVyVlRZYl9OenBWYXpqOU8xeFNKOXJfS1FzZnh4elR5RWY5ZndHYnBtUGM5anpkSjdR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:07Z",
+      "Antimony Resources Limited (ASX:ANT) Completes Tecomatlan Proof of Concept with First Antimony Concentrate Sale to Trafigura",
+      [
+        "Trafigura"
+      ],
+      "ABN Newswire",
+      "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSFEzRmxsbWxyVHAwNjdOdFhLRThGMFFWNWh3VXV3WUhmczE2eEZ0bUdqNEdkZDYzRDc2aThPQ2c0TGZxdDF3XzBmUXpieVZ5eWhsMGR6bF95bG4xVWVpai1CcU8tMG9LY2dZQTZBMUVUNXVvSFhsLWhmTDlqRGtrVU1QcVNVeGstWFJDdlRTQWpwbGkwU2QxU1B3aFBMSTQzdGVuVzk3TjlyNGNFOWZqalVvZWZVZlcyX3dVdkVYelFqeTFpam1oZ1V3SUZDR3dJT2pIczl4dTExRkhSdGl1QXJUZVhFdzZZdGpPOW9oUzNfMVl6aFlBbE40cVhQcEhtV0E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:06Z",
+      "Kinder Morgan (KMI) Guides 2027 EPS Near $1.50 Below Consensus; Dividend Edges Up",
+      [
+        "Kinder Morgan"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGtKNzZsTVlqX1gxTng4UmE2MV9UM3F4WVpXUlc1bE81YlY5QmhVUFlmV2VCX2hBNDdvalg4bGdleGFWNXBMakh4Q0Y0Szc5U3Y4ODd3d3ItNGtxVmlQUm5Pa0Flc19SdFNGZ1F4VnVRRkR4eXBrUzB5c2ZIZElJM3ZNVTFxN1JkNEdZb0tzanVRendmMWJwdmJXNzZ4eVhibENDYW5xWmo1WUNyTk5ma1VRdW45Zw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-09T00:02Z",
+      "A $600,000 Portfolio in PNC, Iron Mountain and Kinder Morgan Pays $22,358 a Year in Dividends. Here’s What Happens if One Cuts",
+      [
+        "Kinder Morgan"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNFZzdks3a3R0dmE3Ymd0anFGMlZWMEdIYVZUZURjaDNYOURvamdObGxsV1c4cWQxbzFLWThPTTFRR3o1T1ZDWTFySXRQUzdXSHNZSkg5bDB1QlhaN1ZwX3Y3bGhFOTM0RnR1aUFkOFpCeDh3Wnd4TFUtNnV5SzB0WElLeUNQREFRdm41SnpuMnEyMW1nd0pXamw2bU1TOVYzYUVRejlrN2pTUTJPVFRSZDFRek9UTU5Vb0hKNlUzb2lfZUZiVlp5THV2eGpmbG5yTWlCU19jMHpMeTJHVWc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:58Z",
+      "Kinder Morgan expects 2027 adjusted EBITDA of nearly $9.2 billion and adjusted EPS of $1.50, both up about 4%",
+      [
+        "Kinder Morgan"
+      ],
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHhnOERSMGlhT0Nqb1pjX0N1cHdWSmVEMEdWdExDRTlUZ1VlempHa1hUU0I3Y1dyVGRzbmJGeVB2TU0xdEpvRVF2NEoza2Nac191SlExUzhocjFlMURZUzVIdzNiY1Z0cENaeklpUHhWUlcxancxNURQNGRuWi1YdUdIMmd4eUNydXZTeDBzVDhmRzRMQnI3aWRWUl9JelVPMnJMVDJlWXVuNlZWWUlnMkJoUTBXbTNKbWVYN1pQWGw3QXhENE4zbExrQUlhQUpmWDVQdllIamItSjc1S3NKbkJZMEQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:57Z",
+      "Chevron Shuts in US Gulf Platform in Preparation for Developing Tropical Storm",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWFIdFo1cGNjeWQtM1RvNkhLcnlPZzdFaWF1YWRiMlZMRFhrekF2RTB1d0kySEFHYWloTXk0Q0I2UEhuaDBKV25sRXpwZnJ4SS1JN1QwaGctSVdkTlgtbEZ0ZGtyc1dFbFJDRlpFa2tkOWlGQ2pPTF9zLXVsamJEN1c0Q01JeEtPVlNSc3hQVmkyX3hLcFY2Ym40SThaTmxQd2xsdThtbDhZVWowVnc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:54Z",
+      "WTI Crude Oil futures hold support as Saudi Aramco cuts prices.",
+      [
+        "Saudi Aramco"
+      ],
+      "CME Group",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2FzZmRfbGk0ckdTMEQxSjl3X1RqRXFnNGNRTThMQUZZSTZOUFk5Ui1ZY3J2WVFyd2swWjFHdTBqVU1hOXBrR1QyWDFkY0pPSjlvbnVUNjJ3cks5N2g2WmNrQUFMb2JIWW1oY2xpdUNtZzk4ZmhOOHhLTzJsMGQ1QmVPSmpxbDdiNXJRd1hwSWotdjRHNzU2LTUwR0ZMLTNkS0dsM2xQN2VYUm8xV1VMcUZqTi0zcGplOWRFWnByb1dvZ0o5UEZaNjRtVQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:54Z",
+      "Form 4 Energy Transfer Equity LP Unit: Marshall S. Mccrea III (Director, Co-CEO) For: 5 December",
+      [
+        "Energy Transfer"
+      ],
+      "Investing.com Canada",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWnZQbGpSVnlhdlcydHhfeWdpX3hSdWJ1cVVsd1V4U3VvNnpUelpHanptZXk5UTRNN0dmNl8yTERLMzBJdDcyMXpqRDd6V3hHRnE0QVVqTng0WXpGWnlKSUNzbFMxQkduRFpKOFNfdzlFRXp4UHdFS2ZDdWRmLUJsMXJiNDNCRVVhWGRMc0lyME9aWFhMVVdrajdxdUJFMlBWMVg5NU1GLU8xcGVrSUwzbVRyTmVLVVpuMXNYcU8xVVpTb09QZnNuMHRYbklWSDJBSVNQWWVUNElnWUJoTktZc0dlZ0U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:40Z",
+      "Kinder Morgan Announces 2027 Financial Outlook",
+      [
+        "Kinder Morgan"
+      ],
+      "TradingView",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZC1WZi1IbEJhcmw0VXRhVFJkeUhWb3l3c1hON3k5Wk5xMkYxZThDZjRVdHRzUEtRdHVtV3E2NDdrSFFfZW82VTdOckRiN09UX18taFByLXplMmNQbGh2SGlTYUpRZC1JMmlJRVVfUlNGWDhBMExrb0pCR1g3SE1RWmJhSHlzTThWbVVpM28ycjV1cjhqNWlfUFRvbVhQUzkxenFLN3hBMlV0bWhwTnlKcEE3LXYxQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:40Z",
+      "Form 4 Energy Transfer Equity LP Unit: Dylan Bramhall (EVP & Group CFO) For: 5 December",
+      [
+        "Energy Transfer"
+      ],
+      "Investing.com Canada",
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbm91YTdrbDUxYUZnd1B6bGlUWHUxLXVrZjNVSkhPeDB5SXZEak55YjNxM1RGems1SF9iSDNydUJTNnNWei00N0tfSXJfYmJKYzdHU2ZrdXAwekhjamlRN1QzWVRyclVGSnMwNlBwRm5zQ2pxa0l0dWtMM3JEcjAxNjRvRXd6R25uZWR2OFZQNXdfMXZRWjBGVWJYaENSWFEwUEctaDZfWkpzT2NaODB4YWQtTzVZV1VvXzdXYTBHSHhaMkMyUUNVeUJuMGFpNjR3ZUJfZUZybXF1TDg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:30Z",
+      "Trafigura Declares $8 Billion Dividend After Record Profit",
+      [
+        "Trafigura"
+      ],
+      "Oz Arab Media",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01mWGRySGF4MV9FTkFhQU9IVWZRMGg3UnNzcWZEMEhoX1l5ZXE3VjBoYVZYNnlSMGZ6NVBkNW9raVhqRVAtS1VtcGY3S0Y2MVdDSmZWQkFWc2JVbUdfNDR3Z01BNzFRd2RiTFIxUjQ4cGNGTWE2cnFzVGFiMWNLNUpQVXduZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:20Z",
+      "Seagems Wins Four-Year Petrobras Contract for Vessel Jade",
+      [
+        "Petrobras"
+      ],
+      "Briefs Finance",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZS1YLUU2dVZEM0ZURGNKM21zOVBSbjV4c2diVkhzc2JFZUt6ZklUZkQ0cU1najVXbkh0N3pDSVhXUk1LM2lOWW81NTdHSmVfbGdkMTN6ZHo2Q0RqaDVMRkdaNGpUZEtCcUxRVGg5R0JTLWsweWgyU2V3cVBlS25VTGJPRGFHa0swX201YV9R?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:20Z",
+      "Kinder Morgan Guides for About $1.50 Adjusted EPS in 2027",
+      [
+        "Kinder Morgan"
+      ],
+      "TOKENPOST",
+      "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZTdrQ2t1WGRkLU1fclItbElZYy1tUXZrSDl3MGlZV3I5bkdxTmpaSlhrSG1YRG1PVTQ1b2NLWHR6VmhjeUQzT0h1dEtDdWQtR25YUWJZTnA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:15Z",
+      "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny (KMI:NYSE)",
+      [
+        "Kinder Morgan"
+      ],
+      "Seeking Alpha",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc20xdHpMTUI2NDczQ1hxX29OTFV1YkVnWW5LT0ZNemNtdTdMdFFCbGU2bHJXbV94ZkFuMVZJV2Q4dVl3SWdLUl90MDRoMWNleGZudkNFRmxkcnczRG9YYTFtTXVRM3BmVDV1YXhTX1VFcnJZQkZIOEV0MlZpTVpaZEotYUpOY2VUUmFSbzdqZFZtR1l6OVdacDJ6VFBMNW9YZy13RnFCamdJVURYX0NYcXAtdHZwZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:15Z",
+      "Antimony Resources Completes Tecomatlán Proof of Concept with First 50 WMT Concentrate Sale to Trafigura Mexico",
+      [
+        "Trafigura"
+      ],
+      "Kalkine",
+      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbXZUc1cxMkFpSHJLQzkya1RqcWxNdzhzaVhRMGZHTWhuU3VIY21Xc0RwUm81WWhoVy1SUFFtOEI1dE5KTGUyWWN4SnhfM2duM0poSUFwS0h3RmptQXhZMGl0WTR0bTNtaGZWT0dBWE9qbUlqR2ljanFzeFBkZU1lNnVEZlVQVHdpNDZUTV9vYzVTd0IyZHRZOW5BSUR5OU1tZVVNZ1NQTFVkaE1yVThKMG1YMEhjTFQxTXJPNEh3TkNpYUktQ3Rsclk2dFFsemZfeVowUklCMXhxeUlCeFZKNjBuYWZMa3pI?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:09Z",
+      "Petrobras delays Brazil gas plant maintenance until 2027",
+      [
+        "Petrobras"
+      ],
+      "IntelliNews",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUZTdXo5d2lSTmYtYS13Z1p0dUNnYVlPMEJxanhianVuN3lrdDFDd1lPMVluWEU4bWRwWW5fVGJKT2xwWktpOGF3UHR5RWNqa20zUkNsQzRqanNlaFFJR0JlRVB4a3k3SmxlMklUX05KSWNLX21DdGtZTEItcUp6VWVHQU5BeVVmZWRYdkxn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:07Z",
+      "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+      [
+        "Trafigura"
+      ],
+      "gCaptain",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFRlXy1BdGhmX2k1djczSlJUeXRyenZZcG83UHRzTy0xNE90TDVKNW56T25rMXJsa25YajE0bmg1cERjNGduU2pSQ2h0cl80VFNkODdPaXlHMmpXVFZoaUhQSXQ2NmNWckMtQ2xqNnN5U2xXQmdqeTJTd1V0N1pfVDJIb2h2dEZSTmtfWGxkR25KdFEyUzJSNA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:02Z",
+      "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+      [
+        "DHT"
+      ],
+      "gCaptain",
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xVXlBR0ktUUFNUmluLTgza184YTZnMVJtTEtXYTNTcnhReWZiS0czLUVWMlIwV0FKREFIcFZ5cExpUkw3Z24tbnppeWt3R1oxTi1yUFFIUGNCOWJucE9ZVEtLcGpmakdXWEFuNXdILTBpS21fY3JxU3BlTUNkQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T23:01Z",
+      "Energy Transfer: 2027 Could Be A Transformative Year For This Pipeline Gem (TXSE:ET)",
+      [
+        "Energy Transfer"
+      ],
+      "Seeking Alpha",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTW1NYTVJdVBJbkJiaTgyUnI2T05hM3dmbVJielR6dFlQSVVvTG81aXZ3cjd0UXozRmN1NFVaVWdwZkdGY3lhNUh1TzJGZXczaFQ4dXo4MnpmU0tGa1JzSDE0V2F3VWNyQ0QtNXl4WTI1YlUtOXpKRUFfTG16cHNKSE0tdWczRTR3RENsM0hHU1FwV25wRURJenEwOWFEVVpIUzMzbEVMM0gwbWcyZzZycksyUng?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:49Z",
+      "Exxon Takes Over Roraima Block Off Guyana, Near Venezuela Waters",
+      [
+        "ExxonMobil"
+      ],
+      "Bloomberg.com",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeTVmVGFGWHdIdFMtSjFUemMzTzZ2clpncGFxb0VQRnJ2ejJGVE9iYlRCS1g2b0xlb1dGeXhDb0o3RVE5U3hGdmZZNlQyZTc3QnhjZERTdmFpdnFwSGg0SXVsOHRrbWtVZXRRWVE5REtXV1c2cEhnRDlEMDhfU2RObS1sandiWnBRNzlWbEpER2VkeHNDNVFNV053LUJmMDQyRnlJZ0tDdW9ETEpDRWhEY1kyWlM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:44Z",
+      "Kinder Morgan (KMI) executive Schlosser sold 6,200 shares for $206K at $33.19 under a 10b5-1 plan",
+      [
+        "Kinder Morgan"
+      ],
+      "Quantisnow",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWlyaktRelJEQWZKbWRfUXhEZ1NEU0VGTi0wZEVvX0ktekJVTndZX0FOZVlWU0dVd0ZKc3VVS0VVZW1jQUQ0Q1RSV1hnM3NHd2RWY256cWQxM3RuSi1ZcE55Ulc2dEZMN1AweDRqcVg3SGRKXzRZXzdhbnZmY3JpVHRiOXpucEFGM2xxRTQza2pQX0ZKc3NhSlJjNjMzeEtjd09hVk9R?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:31Z",
+      "Petrobras signs Seagems vessel for long-term pipelay service offshore Brazil",
+      [
+        "Petrobras"
+      ],
+      "Offshore Magazine",
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTl0dlFhVngyeGN6c2JrSTVSS090OU05eUtObkNRM0s4XzZqSVZfMmV0T2prdlpWYkxuWUNjSTNpWGIxVFh3ZWRHTExQM25lcTFQLWEwRl9SZFZNWE5wam9QUzBDRGJicjNZMUhMY0JqR2UwaGV6TDFUWWRBUlVVMFJ5eklJaGk2N3FCaFlyMmNtV1lrdDYtZ2JNbVFFSFdnckFEdHVhV0pCXzFaMlUwSVJNaE5Zb1duWDdpaGZIeENWYV92U3VVQmlERnlIczROOVlUSmFEN2tyZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:30Z",
+      "'ExxonMobil to divest from Indonesia's Cepu O&G block'",
+      [
+        "ExxonMobil"
+      ],
+      "NST Online",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFNNLWdaWlY4M3FucUQ4NEdjRk5UZGIxWjF6N09ZWUd0blZ6TkZoOWE1ZnY5VTk1dklCTDJIYTc5NFJvb215TFZqY2hJZjN1a21oWlp0RUwxY1dYZUJVR2hWclBIanVxY09lWFcyNEVsQ19Ga1RRUFpXSnMycm8tTjVGeEF4SlhncVQ4RTY3d3RGRjFBa1lEblgxalBNc21FNzJlaHI0WdIBpwFBVV95cUxOZFNNLWdaWlY4M3FucUQ4NEdjRk5UZGIxWjF6N09ZWUd0blZ6TkZoOWE1ZnY5VTk1dklCTDJIYTc5NFJvb215TFZqY2hJZjN1a21oWlp0RUwxY1dYZUJVR2hWclBIanVxY09lWFcyNEVsQ19Ga1RRUFpXSnMycm8tTjVGeEF4SlhncVQ4RTY3d3RGRjFBa1lEblgxalBNc21FNzJlaHI0WQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:17Z",
+      "Jefferson County commissioners to weigh tax break for ExxonMobil 'Project Gold' diesel expansion near Beaumont",
+      [
+        "ExxonMobil"
+      ],
+      "Yahoo",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWl4WXNDc2hpUjh5ZDFQb2FNdGFNeHlGdEYwYzJSYnc0X0FJTkNlVHIwTlQyTFJyZnFBWU5rUkp0ZGVsUlI2eF9HU3hNYWFBaVpjSUNGZGdpYUh1bkNFRlQxY0ZWSWl1TThCdElpZlJuRHdSTC1PVkN1aXlqUTE5d2FHYi10ajRaQ3JSRXhtRXhjZU1vRU1JbGdOcVRFX3A3NHc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:16Z",
+      "TotalEnergies Warns Germany of Lawsuit Over Offshore Wind Reforms",
+      [
+        "TotalEnergies"
+      ],
+      "Dosya Haber",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXZkZXI0c3U1RlByOEdMc040TEZQU04tUG5XTW9ZZlJxY0lFNEcyR3pqNTREekc4MkhVNzJFTlRxYmk1U0EzaW81RUF5Nm1QQ2lvUGhpTmN2VDNKUEthMHNqbEZrZ3dZcmhsVXMwaHBfYk5rSVVWc2RFdzNNQUpYajA3Q2NnNjd3TWlPVVJ4NS1XbDRwQkFtVVplZVJFUjlSemswWl9oc3RSbTJH?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:11Z",
+      "Aramco January Oil Price Below Saudi Fiscal Breakeven 2027",
+      [
+        "Saudi Aramco"
+      ],
+      "https://houseofsaud.com/",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZ25FZUVPYjhNR19CR09XNTlWcHpxU2tPbmpBZkstajdxYWh3Z01ja080UENHT0drTjdTVFBzZkQySmVwcnYzVzVkUE5DdUFLM3VNZGo3dE04WmdsZWNKWmJPekFhWnRIYjNRU0lyZDNOTS1hQTFjR3B3aGtjejg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:09Z",
+      "Kinder Morgan sees 2027 capital spending rise on gas infrastructure demand",
+      [
+        "Kinder Morgan"
+      ],
+      "Traders Union",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeF9fMXdjVGpYTUFkbFhhR0pzdWdiS0cyUUdHM0ZwSU9NRFJGV1FyallKYUhIbFhoTGRENzVMU01ITTZQWUM3bHlsX2tPczZyNk5sVXlRdzVRTzJObVVFenRQTFhDX19RaXlBTDNoZWQ3ajB5YWVQWlRzX3NiZ0xKRHF6WWlsaGhxYUZwQmlJQXgtYzRJbm50V2lzbXRiaFBXVV8xTC1wOVUtS1Rp?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T22:00Z",
+      "Valero Energy (VLO) Stock Slides as Market Rises: Facts to Know Before You Trade",
+      [
+        "Valero"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmFBd0xuamhOV19BR0ROaFRwWnVOLVVyVVdLc1lYS25IRnE2TXJySENfQ3V2RVVvUjFSTDZWODJjTjNKR3p1dUJFQm83MnJGc21ZdVVwVWhxWHg1VVVTb3BPREdvM0FhSjFFeE94T1NVS2JCTEtGSDlRSzJldnJPV0NFb1RfWjBnSGtnelZYekpVNUZBOEFTM2duNA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:57Z",
+      "Chevron reports Mississippi refinery process unit upset",
+      [
+        "Chevron"
+      ],
+      "Quantum Commodity Intelligence",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajRaUFRRaTdja1g4clRTTDY5enZzOVlReW44TjN4LTVscGhvUWhCQWppRGlMd0lCaVZxZGwzOUdIZUxMUGVBUHNBVEZlMkRDdTE2RFVCelJlVzlyZnZKMEgzMnJTdlVtWGxhTVNzMUkyYmNUVHZvekZkWkdXb3BtUjNfaFhQcEhvUjNHT3ZhaEtueWctYW9XajZBMm5VRVU?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:57Z",
+      "Kinder Morgan Issues 2027 Outlook, Expects Underlying Earnings Growth",
+      [
+        "Kinder Morgan"
+      ],
+      "marketscreener.com",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxONkVCWE82Z0l5SEMzVFpUNFJZUm91Q1d1Wk9DNEdMQ2UtMlFsMnpadzB0bUFHNE1VcVVoellVdmxGSHJSQ01hQm1LQVpwY29iRDlVOVBQaHVwOU9oRlpuZ2JQbkVCbzZVclYzN0hBS2hyXzhMTFlVUFZ5QTZRdW5tM0lmbDJCdThYYjBpVlF0NTNVZDlBS1Q5MmFodE5nRWVvQTFCRENRMVIyUk5JZFl0VEhVVC1OZWdtWmp2dzln?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:56Z",
+      "Kinder Morgan forecasts higher 2027 capital spending on gas infrastructure demand",
+      [
+        "Kinder Morgan"
+      ],
+      "Yahoo! Finance Canada",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdmVvUjZySjJNQ0QzYTVia0NiWnZxeVdZLXd4cy02VUpOd25PenBlek1HcVRJT294TjBiZ2xmaHlCNzY5cDU0OWdteWFzVGtPT3VqNW1iMTk1cExFd1RsMjZEbXFGbTZrOHBCTjVfR1d5ZURNaWt2QUxNRmVSanhrYnM5cG5xbUd2M0ZTZQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:55Z",
+      "DHT Holdings stock: Fleet expands 40% in 10-VLCC deal",
+      [
+        "DHT"
+      ],
+      "ad-hoc-news.de",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWmtldEV4U05wZTFwanc3Um9ha1NEVVdEMlRjZ2JBdm9QekEzN1MwSEpIbWcwakE0ZkNjeTJ6aEJuS1ZwaHRTX0JNMndfMlEtUjFxX3piclZBSDZtN0IwVkpmcGluNjBaaXYxNjZrNTllY2taSURGSGxKSFljUHJDNlNRTUhPdmFFTW5qYjl3bnRwUjhRR053YWdKZUxpVEU0ZEx1RjVBaVJ6d1ljdVFsQTI5RzI2cHlma0Q5ZldGQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:53Z",
+      "Baker Hughes Co. stock outperforms competitors on strong trading day",
+      [
+        "Baker Hughes"
+      ],
+      "MarketWatch",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzR6TzFjekZvWmhWdlNWMkpnZ25majczUzRqblRZeWJLb3dfNkVxaW94ay11Y1Q2LWtyV3VUNTFxMk8zZExmSEg3dTNZeGdINFcwTkMyV2tVRWN2b3VNWlU0ZHNab3ZDN3pnMTFIa1RZTlVNUkFnbjIydzlyZDlqX2g1R0lXeWp5bm5nTFlfQVpzSHZ4T2JZT3poVl9SQVdpN0tHTzJvQjBwQXJWZjVKS1Npc200UnZaeWxkZmtqT1lLMzhfUUFCX0ljY19ORFd0aDUycEc1OHY4WWJ0U2c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:46Z",
+      "Kinder Morgan projects $9.2B 2027 EBITDA, $14.4B backlog",
+      [
+        "Kinder Morgan"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2xISzUxQ2owTTk4R19URDFWWjMybzNqRXhUN2xLVmxMandvRVQ0U1ZwRkJURDBqc2lIbzlPb2h6TUU3dkwyeXRtVTVjeHlMTFZSeFZsYlNnOHBoU2cxakxaTW03MVdKME1lQWdSdDFIVUMtYXludEt3QkRmc09XU3RHLUdvaGN3NjFMcEh6eHAydXVibHowSXZ3WFFkaDJpS0V6WWZ5WWdZTkt3M000?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:41Z",
+      "Valero Energy Corp. stock underperforms Tuesday when compared to competitors",
+      [
+        "Valero"
+      ],
+      "MarketWatch",
+      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakttWnlFZDlDZVVnNFNsdlFQVFlPV3d1WDd5NEFPVGlwTkhLazA3NEQzdWM0NjF6MjZORVZvSk5FY21BMENuMGZSTXZROUJxUndPYzNMTEdYWmNRQV9NM0lnVHJEc3JzcEdYRGEtSHMzT3lvTGNhVnVoYUZ3ejFLZ183WTFyV0k2RDFSaF9ublVyNllZNmtIa2FjZm53TE5yWVdHdExrQUZqVHNQMU9LcUcwcHAyaFdXaW5mcnEzYlNMRXV5eTlMa1hVUFhUb2VCWmxDZWF3YU1ZUm9jckliTWNVZXpJR3gz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:40Z",
+      "Marathon Petroleum Corp. stock underperforms Tuesday when compared to competitors",
+      [
+        "Marathon Petroleum"
+      ],
+      "MarketWatch",
+      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbzl0U1NiaDI2RFJ6Z0xUTGxqUDJRa0xMYVBFOVBJYThMNnNwVDY5MjFReTNQb3ZwQ2Fnd2w1cllGZFhwdmd3QTBlYzI3SkpDdnpndVo5ZEY2a2ZYa01xNVBQdk5wd3ZOdTlDNkdIbHRuam5CV01Ea3dLWEQ5QVRJby1ZTFRTU0tsaVlBX2E1QzlGQy1DdTYzay04aTZDSTlaSjdLZmJjVENTTEMxX2xJZG5CcVQ0QjZzTTB1SmFkTlJOMzc0WnNOQTVDRG5xV1cyRDN3SUVGYlBKTVFnSXUtSXItRExwaEFBeGJPcnNHbw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:31Z",
+      "ExxonMobil Plans To Exit Cepu Block, Pertamina Eyes Stake",
+      [
+        "ExxonMobil"
+      ],
+      "rancakmedia.com",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkhHaTh6ZGtkRVVFVG9oWUdud1pYVDJLT3MzWEpJOFpsMjlPektRTFlPT2Y3VU9Gd1FWbUpCMFRkcS0wRjRselc0ZXJaMjR4MjJabThuRzMtY0x5Wk9wYVc4NS1UMmphSWh2LXBIUHJCZTdNN0JXNFhNeUxIQ3M1Y2ZwdG53WGNjd1NkZnk1MkJfZGVVRXI1cXNMNkJZUzRqWEww?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:28Z",
+      "Kinder Morgan projects 2027 EBITDA of $9.2B, raises dividend",
+      [
+        "Kinder Morgan"
+      ],
+      "Investing.com",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXpteFJqSHB4ZkpfZU1sQTN5NFMxdG13ZGRmUjd1WlVDcnNvODVzZy0wYS1FNlVxQmNyNlZocWxScE94VGR6SHlFZTBjX1U5LTVEUTdtRzhkUmZKTlg0TVFBcVhSRW9iWGRVLTlRSEVxRks2Tml3bS0xem1DTXdLcFBPaGpaQ05sYmc0UktqaEFnYmtZLS05b3MybTJPOXdaM0w2U0ZHS1hobTIyblN3UGpIYUY?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:18Z",
+      "TGS secures 4D OBN seismic monitoring contract with Petrobras for Brazil's Búzios offshore oil field",
+      [
+        "Petrobras"
+      ],
+      "Energies Media",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcUtmY0lHTkQ4RzVqaEc2WldWVkZNM0hKVXFHd25IR1VrUENaS0xJR09jcXlHbHV6OWRLX1dtZHlBanZJZTl6THNXclhtV2ZuVTQyZjh6NGlUUnlPTURNUTZXTFFjQWotTHgyQ3luQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:10Z",
+      "Saudi Aramco Seeks to Partner with Countries to Expand its Oil stockpile, CEO Says",
+      [
+        "Saudi Aramco"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVhLSjR3X3lENE5KRkxsQl9oV3ZDM1ZQb1VSYThaQTdGTkd3M2xuV0J3TG5CdVB6aGF1Wm8xYnVtRnJRSVFMa2pOLTk0N0FHZkUtZ1pfdzdWdllLQ0d5UkJIWTJ2UVdDY25JdWc4bmY5OG1UeVJFU3RzV0FJSFI1WlR3NzFMY0JaRzl4VWl2MHdiczg4RVJycHpMZjctVGZVcDh0M1Z2ZU1weTN5QjFSOG13?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:10Z",
+      "Kinder Morgan projects 2027 earnings roughly flat on one-time 2026 gains",
+      [
+        "Kinder Morgan"
+      ],
+      "StreetInsider",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHZHc2hIQ3lfN0FtQlBROVNIdGt1ZHlyTWF4S2NEZXJmbU9nMnA2QmFVdkVBNmhnYkxQYmFRX2YtNVFOTzljY2lUN2p2bTRKdFUzamFUczZnb1Q1X2ZUUGM2MmNhZkI5N1NrQVlsT1JDczBpUzU2T2JEejI4cXVtNzFpdDExY2hzSGhsWFY4ZkpjejJOWmZ5cURjNmkxcVh3WDAxajM3MEliZFNBTGtrMGRNc1o2cHprWDYta05vWVA2WF9zd3F5TWM1RQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T21:07Z",
+      "Australia Is Struggling to Meet Asia’s Rising LNG Needs, Chevron Says",
+      [
+        "Chevron"
+      ],
+      "EnergyNow",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3Y0RUVicGViOHlEUjlwb1c2UzFHMURqRXdrc1JGNExuYnY1Q3c0b3hvblBXaHNZcW05ei1YMG42M1hwbUpQdmpZNk5kSGU5WS1rLUsxUkNnSEE1M1lzQnBFblBEb243Rzdpb0hlSGtnZVBXOEpTLUhZaEFyS295dFUwdVZueHJLNVdKeHIzTkttM2d5RlUtRXJWeXVCQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T20:47Z",
+      "Emergency response drill scheduled for Thursday at ExxonMobil Baton Rouge plant",
+      [
+        "ExxonMobil"
+      ],
+      "Yahoo",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXRGaGl4NmFJZ2l1eFB6bWhPY216dXFsWlYzcU5lYW55R0NqdG1CTWcyWVg1ZW9xd01PTkxKSEJBOU8tY2FWQjIyaTVJakdQUUl0R0FJS2NxMzJ3b2xGUEhjYUxsSE9ZNXp3dnBfdWJvV3o0Qk1jN0pfcnlnS0dSMno1d25xLXAxTW9KLTFLR3R3ZnJQRkZuamln?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T20:40Z",
+      "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T20:35Z",
+      "Dutch court orders Shell to cut greenhouse gas emissions by 45% by 2030",
+      [
+        "Shell"
+      ],
+      "oEnergetice.cz",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWUV0OUM0T2tXbnBpcWxXc3pfOERpRktjd1BIZS1qcDJmVENCZFVzdkxXMUd1MTNWRUdvanE2M0EzWV9IbFd0RE9oSVd4Nm9jYXZjaUwtODJZUERMY19UTUxLbU82cEhwVVlmTGRGWnoyczluMUtBU1BuMVVTWDFKTHNnek53b1hqNFJ2VURSVXlNQi1qVzBkZGhKQTc1Mk9XUGc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T20:14Z",
+      "Frontline Ltd. (FRO) latest stock news and headlines",
+      [
+        "Frontline"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93Qno4OTFSOHdKWnBCSGE2NElsRDN1VkVnaW9lS2tNMnplVVVKbzl6cWtzWDZZVnRwQm9MZEhYd0xaM2tlZjFDVXZJdjZVT1RsTm9ZSjRhRQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T20:03Z",
+      "ExxonMobil weighing future of Indonesia block",
+      [
+        "ExxonMobil"
+      ],
+      "Upstream Online",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEtJOUpFQWpfb1dHWFJtcFZ6MjA5SlNoNWU0M3d6UUVzdWxDOXEwR1I2allWdGp6RzNoeWc0ZE52RXVjSjZoLThqS3BodlBkZVMyTWxaRHJwM24wR2U5VjljZkI3bzQ0a2VNZEtqVnFDbjhycTg4amI2MXZpV25HZWFsRnVPVHFqTHNlX3ZvTnA0VktNT180U0J0ZzZlMS1B?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T19:34Z",
       "Form 4 Halliburton: Earl M. Cummings (Director) For: 4 December By Investing.com",
       [
@@ -468,6 +1226,16 @@
       ""
     ],
     [
+      "2026-12-08T18:47Z",
+      "Trafigura’s employee owners are in line for an $8 billion payday, FT reports",
+      [
+        "Trafigura"
+      ],
+      "Digg",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XT1gzYUlNeS1FYnN2WmhHZGpmMFp0VlFsY3FTRjR0Vk5pVWJsUUFFaWdkbG8tMFlvY3NIbGI2dEE4UlpHcWhKZmtZQTROVmFfYmc?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T18:41Z",
       "SLB Wins New Chevron Contracts to Expand Venezuela Drilling",
       [
@@ -497,6 +1265,16 @@
       ],
       "Oil & Gas 360",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZERnp6OGRKcXI5MXVCUWloeTdubU0xZW1vYzFaV1ptNVRxdHZ4ay05Q3RHLVkwX3NKaGt1UDdnZ29WbFUxU3NFaElkaDRkLVF4WTFRZDFTTnRROFlHOUMydDBoZ2djRmpMcFZGbWIwdkhpZFg0QklYWXk5Wm4yNms2aG0tT1h3UXJGR3k2bkJSNHZPQnQ1anFoZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T18:22Z",
+      "COMESA opens competition probe into OLA energy’s 100% takeover of TotalEnergies Ethiopia",
+      [
+        "TotalEnergies"
+      ],
+      "Capital Newspaper",
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTW85eWwycklvMkd2MnVrRV9LRElxeUtsV1pQMVVZMTdNd25RdXN5RUhmT3BKcFBLaUR4bUM0c3BZRjJjSHk4d1dGR1ZGSWM5Tm9FRGdvV0U3SkE1SURiSDVlUDI1OG0xbEFTeVVXbFZQY3VkVkh3NTFmczRmZWdSOWRBd0lydVpJN2M0X1UtOXMxVjlURnJqSk1ZNXE4X0FJTGlBN3BnLXJIcll0dFFFa2lTcDVUS1Z3Z0pvcTVBLXlQWG5J?oc=5",
       ""
     ],
     [
@@ -571,6 +1349,16 @@
       ""
     ],
     [
+      "2026-12-08T17:49Z",
+      "ExxonMobil Plans Exit from Indonesia’s Cepu Oil Block as Production Declines",
+      [
+        "ExxonMobil"
+      ],
+      "Tekedia",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXloQk51bTRXLWZyWUt0SHhDVUYtQlNEcDBZMFJFTEFKanhxeE1GQk8tTXdWeXE2TlVCNUFUUm5NWERsU0tQamFkSmE2cUdvdTFNVXN3TU9NVi16YjZDajV1bF9CM0xsczJtTml6NHlXQXhpbDZNRzM4ZjYzMUF2VUlqaUZNelhnRWgxYmxneG1HbldwYmhHU0ZvdnFodmt4dUE?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T17:47Z",
       "SLB Wins New Chevron JV Drilling Contract, Extensions in Venezuela",
       [
@@ -633,6 +1421,16 @@
       ""
     ],
     [
+      "2026-12-08T17:34Z",
+      "Venture Global Inc (DW3.DU) stock major holders",
+      [
+        "Venture Global"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TWkNnOGhPY0JCZUFXczJnZUFpSmVFN3pOT21xdmlMZ1h1LU1LZm5pSGFKUmphTWlJZDJZWkxhYmF1NnNtZm90dUVuZ3pEU2tpa054UVc0bVFfYk9KMWNF?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T17:33Z",
       "Chevron CEO sees 'decades' of opportunity ahead for American shale",
       [
@@ -643,6 +1441,16 @@
       ""
     ],
     [
+      "2026-12-08T17:29Z",
+      "Weatherford expands subsea contract with Brazil’s Petrobras",
+      [
+        "Petrobras"
+      ],
+      "IntelliNews",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3E1R0MzUTQzUk00alNfU3BfRFAwSzFBZmlqUDE2OFZvOXRDR2V0Uk9jZzA4Y3pWdlBWajVCTVhYczVYWWlwSi1uWGlJZk1MX0dlOXdLMDhQUi05eDZtYkdjbVJRYUdmTVF1d2MwNGdBeVgxWnBMeHBFWXFjQTJ1WFBLLXNFeUlqVDhWbDVGU0I?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T17:02Z",
       "Brazil regulator authorizes Petrobras to resume operations in P-77 platform",
       [
@@ -650,6 +1458,16 @@
       ],
       "marketscreener.com",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGl0VHFFZ2c4eFhKdGZaNmxyU2RiQUpEQXotSnJfVmdFMHlEOVJlY2dYVmRLc0pzbWs5bmFfMGQtenp0d0UyZ0FfUHNkeVFKbVdHS1d1NFVOekNlWlhwWEd5LWw2WW14NjgwTVduU1Z1cnRyU2Zlb2pVYzVUV0pYS1FWR1J3NnRla0xiRy1RSVE0RnZLbnp5Sl9PczRWOGRHTDlOYmZReDJERHJ2Qy1oNE0tRm5YOXBBdHAzQTNKdnRyWEdJc3h3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T16:54Z",
+      "TotalEnergies Energy Outlook 2026",
+      [
+        "TotalEnergies"
+      ],
+      "TotalEnergies.com",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSVRwRXBQc2RnNEQtYzJocUZYMklkcW5vaFVvWHpySlFBb1pCRHVJbm5IcTF4Qk5sc05GcWVaM3JMWW83aWxSU0VMZHdYdGhycE1PRkFjaEt0eHhuQ2d2RkdoelA4dVRtMDVha1BWcklkQQ?oc=5",
       ""
     ],
     [
@@ -694,6 +1512,26 @@
       ""
     ],
     [
+      "2026-12-08T16:30Z",
+      "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid",
+      [
+        "Chevron"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTBwaXEydENpS0VEVHVXcHYtVmV5N2hZZ2VmVEs2OVFfRUFObFMzQkctUlB3bldRRkxIZEs2V0JoSGJuR2ctVG1YZE5DaHdKYWIyd3NuQXRlWVFFVG8tbzV4RTQwa3VscXg2by13c0dtRFpkZlljTlQtNFByQjFLdExBdDM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T16:29Z",
+      "Chevron Won’t Pay Toll to Move Ships Through Hormuz, CEO Tells Bloomberg TV",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalhvYjd3d3VlblE0Z1lmY19kWEs4ckdJYzRKN1Q3bElfZE9JOU5adWFXZU5Pb2pPMk9DY1U4N0lseFJWUWd3bkN1MWg3RHdvaS01R2FWMThPSzBtN0ZOVjlrMGhqMVFXTnE3UnYtazRuZ1VTTllPM21MSmx0RUM3V1puZ1FuZV9QbUlhU2R2N2F0RzU3bTdRUTUxbFZJRHdVZ0xkaDdoQQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T16:27Z",
       "Energy Transfer Asks FERC to Fast-Track Its 17.8-Mile Gas Line for Oracle's New Mexico AI Campus",
       [
@@ -731,6 +1569,16 @@
       ],
       "Oil & Gas Journal",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGtXWWtHS21CdFN6TGdEd1V0QURoN3RtcFJRMTZyWU0ydno3a1VhbVhzVkFFWmtLMTFNb2tUUmhMSUI0b05ydFI1Vjc4RVIyOXZNM0I2OHVvRWhWNkI5QVFaSXBMd3BRYy12Mi1nWVoybVRlaHprd3pGd0s0SnU3ckg2VXp0dkpYMllHWk05YXJfQ3N2N1VKTjV1bkZjTTBWLWhJYjlUSnhhUG9vSUMtWlBGNjNVdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T16:10Z",
+      "Trump Demands Lower Gas Prices From Oil Companies, Chides Chevron CEO",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFJ6YmgybVVRNmhHYmszYmhFVkw0T1JFQVFNUWk0SlRVMk12T3dZQzl5UmcxX1U0TGVqajI2WUJfRnhJOVhzdWt1XzBoQ3BXQXNuREhoZTg0eExLQjNLenYzd3pJeXZiZkExbG92UGFEbEU3Z2FmbWRTdGRYVURfVVl2NC1EYkIwaDl4V3JaQmRtb3ZHX05yYmRYZklwUEpy?oc=5",
       ""
     ],
     [
@@ -825,6 +1673,16 @@
       ""
     ],
     [
+      "2026-12-08T15:50Z",
+      "Trafigura Pays Its Itself $8 Billion After Tripleing Profits On The Iran War",
+      [
+        "Trafigura"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ29RWXpfWUxGYUh4MGp0UlV2a3VjQncyOU4xMC1PRTF0TVgwaG9MSzFwajI2X3MtWWZUTG90UWhIV3dTUTNsdVBia24wM243dHh4aERsaEhzRk5reTc0amxNY1BPTjFwU0JRWnhwUC1laVVqRHExaWF6Q1J1VXgyYklvV0h1akRnZVJCcnhqUkRMNlp1VkUyTlotamJMNkdxWVJZ?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T15:49Z",
       "DOF wins four-year Petrobras contracts for three pipe-laying support vessels",
       [
@@ -855,6 +1713,16 @@
       ""
     ],
     [
+      "2026-12-08T15:45Z",
+      "Energy Chamber, analyst welcome BP’s Manakin move",
+      [
+        "BP"
+      ],
+      "Trinidad Guardian",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUTFrRW1OQ3RsRFFrNVRrOUdZN05HQXh4dlpYdnFkNzF2cEo5OGpvMDFfRWJYQURiakFqVUthaHZCc0NrUzczaS0tX1F0eVpFOVVVUDBRRGNiczJ4RXI5MlJTVGpjZnBFSlpXbnhDWEJ6U3lQWWdsS1h2Q2ItMXhFTEphZy1ZSk5jcG9feVFkaVMtTjBfYkw4OFYzQ2YxUWduS0VrRFBFNlQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T15:43Z",
       "Top 5 Shipping Balance Sheets Compared: Frontline (NYSE:FRO), International Seaways (NYSE:INSW), Scorpio Tankers (NYSE:STNG), Teekay Tankers (NYSE:TNK), Star Bulk Carriers (NASDAQ:SBLK), Which Has the Firmest Footing?",
       [
@@ -876,6 +1744,16 @@
       ],
       "Kalkine",
       "https://news.google.com/rss/articles/CBMivAJBVV95cUxPWWNGM0FkWDl4ZjZlandicm1pbXQzVGpvbE90cmxMcFBNU0pfQy0td2FTZzhoZW1Fb2wwSE8waE1FYjBlaU1QM3FCblRteDBQSFdDYi1EYnM2UktReFZtR0tuY1JDelZ3RFcyX0hJamtxRklZelJ2NGxxRm5nYzVlaG9PU1VZeUotbDlKemhyOG53bkxSZThYRFc2eF9pcmR2dzMtUElURkdmSkFYNF9OVzdFczRtWGJqd25HZEM2YTJ6dDRIZk9SRmFUb0xZR2lXQ19WVWc0cFRVY2x0dWI3TXQwLXlRMW9oVWstRExRUUIzOUw5YlRjV3h6XzRkNjJKUFZsR2NmeHJrNU1UM2JaaEV3dWVzRWUwYm9xNTYwc2lBb3dWa1NMYi1DSzlWVXdBdFk4WklJR0p0dG1D?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:43Z",
+      "SLB to support planned drilling restart at Petroboscán in Venezuela",
+      [
+        "SLB"
+      ],
+      "Drilling Contractor",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnBmTm15LVpreVJSUEJ0UmFLZk4wMDdHWFBCaEdwX3hodnZwMXBEbWdJMGtuVEpER2Ytd2NKcnBrbjF1OUVvR2pFRUQ1cDQ3UVh5NUtJeFRTVmhDYko3UTdvek1NYUs3bTQ2UGFZTlNBYXozOWpoeGZJdHJDSGpXRFhsVG04ZmxPam9LZUhBVXA2RzdjMGxXQWNIZGRxQXg5WktkbUNKMA?oc=5",
       ""
     ],
     [
@@ -906,6 +1784,47 @@
       ],
       "Kalkine",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFI4ejl6WmdRVWhBbDdaRTh2S2ZiOVZTYWJzdlotUUYzMWJGTnpoLU8zZTVSUTlSTjZyZ1cyU3pTUFhuV1d2TUR2YUR6VmxYckNRbGpfc3NibjRQakRJa2IyOXR1MVdBa3luVlhrSlpaN0hqOUZnMEttQkowM3BxTnMySGp4VW1KVzhpdlhGTDNxYk9KbkpVZzdSN0VCQXhCd1l6TldFNUl6all0cGNLOXVNMWtpYS1fd3c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:42Z",
+      "Is Teekay Tankers (NYSE:TNK) Rallying 2.72% Despite No Borrowings and USD 1.42 Billion in Cash?",
+      [
+        "Teekay Tankers"
+      ],
+      "Kalkine",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0p6Tk1nazFpY3ZlSFlnSEZsOUJCR3c2R28zd0tENldBcmlTNl9pMVNncGNSOW1wNUtFNy1YZ0tDRHphLU5VQ3BnN3hyNHh5TGsxR0RvR1diMmZYSGo3Z0s2SGNPVXhhbHc0VHdrdHBNbTNUUFdPWFNQZmZtbXh1dkkzeGxzVkJ1WmdOODRRLTBJdkNkeXVKZlRBVkk3Z0t0NXRsb0tFU29SWjIyRndHbFU2MUtmSEJwVFhsTUU0X2Q?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:40Z",
+      "Exxon, Chevron Warn of Continued High Fuel Prices From Iran War",
+      [
+        "ExxonMobil",
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWRkNGNYcEtjRnBjUHJIcVRvSVVpcGw4enJlYXNSVUtOOGdRejJyRko4YTlxYmdfcFExcC1WUmJnOTk3SW10VUlncUl6dmRNbmRTc0xRbWVzY1M3aV9yd3FNLXA0eW9JdTBsODJxbmx5SDh6N19aOWVPRmU3eTZVVmFJdEhBMHdjQlVvWlFLQkI0aFI0MGJyTQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:39Z",
+      "EYEING MORE: Chevron Eyes More Deals to Power US Data Centers",
+      [
+        "Chevron"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUpidFR4a2x3cWVINllXNFJRZzlnT1UzVUJBUnBEMXRjSnpoeUx0VkdQbHh3WXdpSWZIcjdEd3Fyb0ZVbzZSLXZUM3ZyTDlmWC1sdEN4YlBsT1JvMlZfMDZ5c0s5djFzVkxTMUJSUVBvd2x4cWxpeHV5dnJOMmtOeTYwZ1lzZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:39Z",
+      "SHEL: Shell Plc - ADR (Representing - Ordinary Shares) Latest Stock Price, Analysis, News and Trading Ideas",
+      [
+        "Shell"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03ZGNfc1hYTklWWUxkdnlmSV9IekNJTlk0YmhqMGl5LU9NaXBCVGhINGRmUnFSbHkyb2gxVWQzN0ZkWFNHS295WEZn?oc=5",
       ""
     ],
     [
@@ -956,6 +1875,17 @@
       ],
       "Lloyd's List",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3FaN1lYTGlycUdxYWpCV1diSzcwdEFIY2Z5Rzd1MjNORnJiRW1lb1dNNFZuSnY2ZUVYTVNXV1NkMGRjclZ4UngxaGtVS0cwRGxOTlBBdEE3cF8taVBBVldKU0l1YzlETWN5TXctd082aHFwNDJNZnQ4WnlmS2VZN2c2TkVqNEplUTN0SWNTMjg5TTRaZEJZVEVqNGFGZXpsX0xyMUpza3VHTGo5?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T15:31Z",
+      "SLB wins three-year well construction contracts at Chevron's Venezuela ventures",
+      [
+        "Chevron",
+        "SLB"
+      ],
+      "Mugglehead Investment Magazine",
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnd19uLWVCTVdNMGVVVlpMQzhfRkRQOVZuM2lqQk9mUXZDelpMdkVlcXB4WDN2dHRDc05SZHBBZElvR092eE91QmhCNUc4SEFzbnNQTDRDeDFQd2xIMkxDSUxVWmpnREVsZm5kbXdSS1VqNXRBNHZwZFdxaHNpUQ?oc=5",
       ""
     ],
     [
@@ -1101,6 +2031,16 @@
     [
       "2026-12-08T14:52Z",
       "Trafigura declares record $8.05 billion dividend after $8.3 billion Iran war trading windfall",
+      [
+        "Trafigura"
+      ],
+      "MLQ.ai",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEI4TG5rNXlHY2ozaW4zM2xIU2tubXJIdEZNSlBHWG93SG5hZHdXRWlqTWthTnJvU0lpLURtQi1lR19OWGszMmZvTE44WmVhRkxMVHN2VXVTQzlkSmo0WjBoQWY5V2xXRFcxc3ppamZ3UVBRYkt6Y1l2SWtpbC13eFBCSC1zQldtQ2RBTEhadndvT0JGX0F4RWN1aklMSkZ5VmFCV3hHM0lPQl9mRENj?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T14:52Z",
+      "Trafigura declares a record $8.05 billion dividend after an Iran war trading windfall",
       [
         "Trafigura"
       ],
@@ -1296,6 +2236,16 @@
       ""
     ],
     [
+      "2026-12-08T14:28Z",
+      "Shell Sees LNG Demand Growing Despite Iran War Volatility",
+      [
+        "Shell"
+      ],
+      "EnergyNow",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUZoWHVXZmxVNFdIa3B0cXNyLUJ0X0ZDV0FEOWllaU1iUUQ0S0hSWVliUTRPTzRtR3JJUW02NGZSNVh5dTF0X0lnQVk1VHdjU200RnllMlU3ZUtDbE14VHRvUktwSkNHdk1UQ2h0dHR0ZUFzTkFXTWdpYU8xa0xpRXlWOUJtb2l6SUpaY1FnSk0?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T14:18Z",
       "ExxonMobil (XOM) Weighs Sale of 45% Cepu Stake in Indonesia: Is the Dividend Secure?",
       [
@@ -1336,16 +2286,6 @@
       ""
     ],
     [
-      "2026-12-08T13:56Z",
-      "Chevron CEO Mike Wirth Says Data Center Development Likely to Slow",
-      [
-        "Chevron"
-      ],
-      "www.marketscreener.com",
-      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYm9GVnQ0QUtWSjBpbkVtQkk3MHRGOTlwWXVubVd1RkJFM3FLZjJkZThJR21CZEdQeVcwYi01clRSTWpRYzlvalFxZW5JWU9CaGJ6TnZCQ2hpc3hWU3ZjMy1MRDU3V2ZjZW9mbXVaSFpscVFrOVBmczR4bFhNUnZsMkM1UzFKckx4eUNLMnUxdGx2N2ZXd0o0LVhweVdhc2poMURqcldCMm5tWkhCTHpES3VuVk5qVS1SVklV?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T13:51Z",
       "SLB Lands Well Construction Contracts With Chevron in Venezuela",
       [
@@ -1364,6 +2304,16 @@
       ],
       "Nasdaq",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYm44SVc2NkRvTS1uZFhubFA3YmgtQk5sRmJMbldzLTVFaC1ONVF1LTA0d0J3bG1DRHJYZDF3UnFqLTJ1ZExvMVoySk8yZ3R4d0xKR256X1p6d2diMUJld204YVlvU0NpRGFqLVlfa2FyM01zdGVCMVFQd2FIV0R6Q2JQNkNFazF0b2dlX2JUMUExMG1XY3ZncGJyejl4S244S1Vz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T13:50Z",
+      "TotalEnergies with offshore wind licenses in Germany",
+      [
+        "TotalEnergies"
+      ],
+      "Inspenet",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xV1dXNEE0bVVDQllrYmxGcTRBaU1lRkM4bXI2MGktSzRGZHBFZnVJRUlOclRWalRPLUd0Mzg2aHc1UXNPTm8zSDdfOFF1VktrejVpU2U5bUdpZGY3YjlieFZFQU1rSEVham12SVJRVEE0cWt0?oc=5",
       ""
     ],
     [
@@ -1394,6 +2344,16 @@
       ],
       "EnergyNow.com",
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLUpaMklfM3VuSUw5elJGWXF0ZXk3WkFhZXhIa1ZPVFZ4MlJEdGRIMzlUT3d6UFRkRDRpNTRvdVRlY0xjMkZadElmX3UtZXJmR1VzVEFLZzlvS3ZPN1NNcUJOcG5JelpGckdoQ09KdTctQ2s0Ni1XeUhwencxTjBNeEZNRVlWVEZxR0JuOHVtaHViRXg1OWZPQ3I4b0c5TVQzYXludmlJZGN3QUROWEF2alNzbUYycGNL?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T13:41Z",
+      "BP Names Carol Howle as Deputy CEO, to Oversee Portfolio Review, Strategy",
+      [
+        "BP"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWo0NmhGSXRXalYzRndtZmFTWERaNWVReENLZlVxOThwN3d3cXVhcVV4cUVHbWxSNjFIdnNmLVBRbGxUYWg1ck94ejdwVVRXZUQyZXZqVzdvQkVETk80ZzNRMkhtajk2U1poN1Nrd3RBVFFkdTA2MVQyOURvZ2JlbjBqc1V0LVFzejZoc29nUmlRalU2OWI3Ti1WaTM1aUtrd1JCeA?oc=5",
       ""
     ],
     [
@@ -1469,16 +2429,6 @@
       ""
     ],
     [
-      "2026-12-08T13:27Z",
-      "Chevron CEO Says Oil Market ‘Remains Very Fragile’",
-      [
-        "Chevron"
-      ],
-      "Bloomberg.com",
-      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjFDUlFpblN2Nk1fQnlNc0tXbGpPMWZrb0lBNXh0R1RmcGUxTWUtZU5URl96ZzJIVXJCQkpKSXJSdUR4aWpqTUE3ZE5NLTNvRVVTblR2VjBvYkVsZGQ3NGJ5eVlfOE5FaXNuSTVwOWNNVGRyV3Z6dUZtNXRtcmxfM3A1MVpsVVB6WS1BeHZfc0JCTkpxa0VXSEltcTZFWGFSck1zWTVLNHljNko2NER5UjMyaDZSN0JmUXRuMm1yQ242Ylk?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T13:26Z",
       "The Technical Signals Behind (SLB) That Institutions Follow",
       [
@@ -1486,6 +2436,16 @@
       ],
       "Stock Traders Daily",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnN4eUxGdTB6TC10dlhwc2N0YTZIRE1HQ0ZXbXRBZk1RZEw3OUNBT3VyNy1tSmRXeVlOZ1BLMTA4VGthM0p4cnBQUDJ6X2I5WjEydUMxZFA1QUpiT1N1VlNDVTBYQzljQ0JHMzBQOEVRZ2hqYkFZaktrRVhBSVZKTUk1SEtBNFllTjNXbEZsWU5OQ2JQaGIyNl9DSkNPVzA2LWhpOVY4dFV0cVVZdUttSWhZanNoQWt6cE8xNHhiOFd6TF9SQU5GWHJQOTkzRXp2eVc0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T13:25Z",
+      "TotalEnergies EP Gabon: net income of $17m in the third quarter of 2026",
+      [
+        "TotalEnergies"
+      ],
+      "www.marketscreener.com",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlBmbHF6Tm9oT0pfRGFsTkdHWVdNcC01UUliYjdHb1pncVU1NEdLU05qSTViVHpCcEtPU2FZMU1nUlBXY01kV3ZaYVJMRG5NdjFyaEtIQU1TNTRySmZ0N3JLd1ppS05WY1hPc0lSanZDbDV0bmJydXdYZVB1bnQwd0twdE5zYlBvN2hFdk54WmFadTRJNC1fTWhsaTNtZnBjZW9QQXZIcUFVbWh5S1hSbHdia1RjX1J0WDk2cXV5bw?oc=5",
       ""
     ],
     [
@@ -1863,26 +2823,6 @@
       ""
     ],
     [
-      "2026-12-08T12:10Z",
-      "Chevron CEO Mike Wirth on details of the company's 2027 capex plans",
-      [
-        "Chevron"
-      ],
-      "CNBC",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLXJPSzYwcExCdl9ydjMtUTRrbVpvLXNsdU1qcEJsdExaWF81WUtYUUg4ZGYxZFN5ZDQybC1ZRDc4V0VYR3RySVgzWkowcG5TTFJQdzd0UFpVQzdPNGJYY2dLcGw3c1dKdFkyd2NqSDFWSDhuMzhhNDlINXZxaWQ0bWFVaFRGTEVMeDVUWHpoZG5vS21leWFCNWxzdTFRTTlsLWRpbEp6S01XWndGeVE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T12:07Z",
-      "Watch CNBC's full interview with Chevron chairman and CEO Mike Wirth",
-      [
-        "Chevron"
-      ],
-      "CNBC",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYm9UZFFLMjlnR1hWdTBXRkV4LVpzMnlGWnItZVZMeU9KdFRjNFpNOVNfRVpiSEhGNV9XNC14djA5NHVqZENIak84Y2hCamxFS2hIaU42NjFWX1lYMk94MENvSnRZWmNVbG52UEdqSEFhaHMxZnpaNTk4by1ONWtQMUNPWWFsSm9icXMtV2Vucm9KZ3BhQXJyZGZqYThkYmQ2UnB5V1BxdDFTdFNPTTQ0?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T12:03Z",
       "Saudi SILQ Raises $43 Million with Participation from Aramco’s Investment Arm",
       [
@@ -2020,6 +2960,16 @@
       ],
       "Gulf Times",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxORzhJaHJPck5wNkpHV2lucHEtN1JwMURwcFctSWdLNVB0VWp2MDNVcVFCZ0pRcnk2TWNvUDJFT2ZMM0Joa0g4amVidnNEUmtnRjRUTWRkLXBRT242azR0OGVhU09kS05SMnNIMHdCMlNBclNMMk9iX055bEFzVzN5NmVRaTYtM1c2QkUtcXBHMktPMTRTcnNLR29ieXdrZTdjODdJWDRiT01Va1dpMHBWSTJRYkZ4dGpLdU1CUDh2Z9IBvwFBVV95cUxORzhJaHJPck5wNkpHV2lucHEtN1JwMURwcFctSWdLNVB0VWp2MDNVcVFCZ0pRcnk2TWNvUDJFT2ZMM0Joa0g4amVidnNEUmtnRjRUTWRkLXBRT242azR0OGVhU09kS05SMnNIMHdCMlNBclNMMk9iX055bEFzVzN5NmVRaTYtM1c2QkUtcXBHMktPMTRTcnNLR29ieXdrZTdjODdJWDRiT01Va1dpMHBWSTJRYkZ4dGpLdU1CUDh2Zw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T11:36Z",
+      "Deputy Amir chairs meeting of QatarEnergy board | Gulf Times",
+      [
+        "QatarEnergy"
+      ],
+      "Gulf Times",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHlQT21PUllxLTQ2QUxpYVdycFpjWGNKVWY1VXFmT2dGWnFTMjdhakdoTTE4RDB3bWxFUkpJcjU4elY0NXRGaTRSTjJyeUNLazhXclJxRUc5SXlSZ1hKRUI0ZUpjbWtfcVFTSW91c056MXBoSEt0Rk54aU4yaFJBUERqd0prcUd2S1hVQUE3czA1dk9RUjhrdW8tb9IBoAFBVV95cUxQbTlZVlFxWDdXTEc0dU51RFRENUpSVVVqMVdMeGtvaE52UW1LUDU3YUdsaVIwaWV6VHg1WnJXTEpRMmRtTjBfUjdlYlBtbmttbE92QTNkYjZ0V3NpMG43aWl2TXBlejhQbzJwTHZjbnU4Y3U5NnIyVGpMaDl4X184TjVvbWNKSGhVZDltMm1HaEkzcFNkZ1dYRWFOWm1PS1U0?oc=5",
       ""
     ],
     [
@@ -2245,16 +3195,6 @@
     ],
     [
       "2026-12-08T09:46Z",
-      "Chevron’s CEO Mike Wirth Takes Over As National Petroleum Council Chairman",
-      [
-        "Chevron"
-      ],
-      "Head Topics",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkVLVVBsXzNvaE5QUzh3VDcxVUhfc3RNOENrdmtzQUVvLUo0WXBqV2JVeUQwejVSSldtUXJLWDBGVFI2aGVDRXdKVFhPRkMxYW1VakZjMUlRVlN6Q005OGVzNE9DcE1jRUFnOE1JanhZdHhRUXd4dGxJcms1U3ZLb3FWSnIyUC1VYUJLUzNyM1hmVlFrR0N5M0xQTnZqZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T09:46Z",
       "Energy Transfer stock seeks FERC approval for Oracle gas pipeline",
       [
         "Energy Transfer"
@@ -2311,6 +3251,16 @@
       ],
       "MEED",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFM0Ynk0NHBUZmw5eEZyMFIxZElMcFRVeFk0ZkdEV0NPSUFxNVoyeHlkNHVpcW85ODFmQWcwNUw4ZjdIRWRIYU0tYXVpVWFVNWhuTHFPbDNqb3pibUhIcnpFY3JaZWoydFlRcHNtSjktWXVnVlZTTDU3UFJDRHBDdHBxU29sNUdIWFE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T09:06Z",
+      "Govt welcomes new OFAC licences for BP, Shell",
+      [
+        "BP"
+      ],
+      "Trinidad Guardian",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWm9SRkdnakdsNk9aN3ozQzVmcTVpaDZJTERSV2M2X3VjZ1NKWnl2WTBtUnVHdHBDMklkVnN1WnI0MzVJeUdienVRbzRrdWhQVmJPTlhXZEpFVXVMMlJrUWxyNENySmpKall0T0RWaS14OUdwc1M2eld4NUs3RjRnMk5WUFltbmxsQWhsY0RqTlpPWVRSMGtkM01VMG5JZjJQMU5rVw?oc=5",
       ""
     ],
     [
@@ -2445,16 +3395,6 @@
     ],
     [
       "2026-12-08T08:02Z",
-      "Chevron to Exercise Capital Restraint in 2027",
-      [
-        "Chevron"
-      ],
-      "Industrial Info Resources",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1BMN29wVFEzamxTWnNxdE9FY2M5TlhrR1VpS1hvUFE1ZVJxa1FOMTZZNjlNWUZwakQ4d0E0dGU5UTB4VWgwT0JIZnI4QnJyX21HWXc4akVyM3Z5dm8zNi1SRnJWZHJkZGFJc2J1R2dQWXdCd1hTRjV4RlRmb21XTC15TDNXNzh1S3N0dUVGLWk0dmttNW1HaUxORVVmZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-08T08:02Z",
       "Uzbekistan prepares two solar plants with TotalEnergies, including a 65 MW project",
       [
         "TotalEnergies"
@@ -2564,16 +3504,6 @@
       ""
     ],
     [
-      "2026-12-08T07:25Z",
-      "TotalEnergies, Papua New Guinea partners to supply Japan's Marubeni with LNG for 15 years",
-      [
-        "TotalEnergies"
-      ],
-      "Reuters",
-      "https://news.google.com/rss/articles/CBMizAFBVV95cUxQakpGR1I0YjV2WHFJN1ZUcHJDX1hCUGhuS0MwTVFWU1RNSTRteGF2enVEZTRXdDY5OS0zYTRGdWY3dWxmQ1J4dUlHeTdRV1V4Q0xXZjZpRmRBd3FzSkJnTUozRVA2c2ZKNVA5cmtyV3cwejNrMmpqdWJXRURUY0ZEVHhNMVU5c2lfdjdYdEZpZzhsMFFPNnpiUG9HanhiRHVYZmhGZFVRSUZsZ3V3Y0FuWXFWdlRBaU53dnQ3cldhdjBEV0FrMEkyN2dPUVQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T07:20Z",
       "Shell launches water injection at Vito field to increase oil recovery",
       [
@@ -2634,16 +3564,6 @@
       ""
     ],
     [
-      "2026-12-08T07:00Z",
-      "TotalEnergies SE: Disclosure of Transactions in Own Shares",
-      [
-        "TotalEnergies"
-      ],
-      "Business Wire",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVdTNVdYRjkwSzRCckRqUjE0dVRDaVhOUUlTY0x2dnFDdXltSmRXOVgyZTNDazJxcS1YM2lPRUtRVWdaWTlZZEtreXE1cDM4NUM2MEE1YXdSWlhwakZxVVFJV2k1YndlVURCUXZRdWdDNzAzZFk5VUVxQXlXWXlvU2tBdzRTQ000d3JYVTYtNVlURGlaUDRsWEc0blAwdFU3VUR0MjlFdDFzcWRQMFZYRzFreEQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-08T06:57Z",
       "Shell (LSE:SHEL) LNG Growth and Analyst Upgrade Put Gas Project Pipeline in Focus",
       [
@@ -2664,6 +3584,16 @@
       ""
     ],
     [
+      "2026-12-08T06:48Z",
+      "Venezuela awards BP Loran Phase 2 licence",
+      [
+        "BP"
+      ],
+      "Trinidad Guardian",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0ZVcnU0ek44ZE5ja3RIWFp4ckFWWVFfNUlOcVhsZ2Nna0RudVJwQTMxdUMxSy1fUU0yR0trSEZyd2E4TkpXMTRoVDlzY254T2t4TXdJOFIzaW00RTNJQTNRZzd4aEI0Nm1KMDFfVE50NGluR3dBLU1zcWZQOXJyZ2lVLVVsNVVPOUo2Q2U1czBncVFMVXpiQW1CNy0zYnBS?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T06:39Z",
       "FTSE 100 Oil Majors Shell and BP Stay in Focus as European Energy Markets Normalise",
       [
@@ -2672,6 +3602,16 @@
       ],
       "Kalkine Media",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1dDdElyTk1mSXd3NGowdWhJLWdzcl9CLWtTTTU1NGtwS2xkbHVpTy1YNUpDenFDUnNkRXppdTFRUkZLSmZKbmg2eU9mYXg1ekVYR2s2dDJYaXRpNUFubGhyZVRPVE5OazdqbUctUlhPYUhJVjBUaFEwVDVrRFhZYnBwd2ZCcGp5OWt2U3NiOFhQa1R6MmtOaE5vT3hfWU04Qkp4UEwzSnlnRmdpbGVqVFE0SHBVb3I1NkJlZ2FTN3NtUWsx?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T06:19Z",
+      "Paratus Energy's Seagems JV to Lease Pipe-laying Support Vessel to Petrobras",
+      [
+        "Petrobras"
+      ],
+      "www.marketscreener.com",
+      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2VPYWViRVFCQVpCT1VHa3ROX0pfWGl0Ml8yd2YxZmlrR1Z4bTRJRXhsVDRlNktLZ085c25JWC1NRVFUUG1WQmhONlBfYnFETDBYQWY1djZMWjMwRWZDRGRHQXZJSGNLRVZDOTRld0c0REV2N0t3clU2RWpUcHlIN3BwYjdrNTY0MmJmRG9tWmZXZmYzU096TG9aNThXdUhXZGlpa0ZjNXVrSEJPWWx2SERrY3VPbzVHb0EwRUkwcWFRUGxoR1FBSw?oc=5",
       ""
     ],
     [
@@ -2805,6 +3745,16 @@
       ""
     ],
     [
+      "2026-12-08T03:42Z",
+      "ExxonMobil Single Stock futures (SXOM0=F)",
+      [
+        "ExxonMobil"
+      ],
+      "Yahoo Finance Singapore",
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FLVo2dnl3dUFZVkdoc2Q5OVhxYTBMVWsyNWdCUHAzNmVpUDFvM3BETWR3QnZRY1ROVmVSeFpxblJxQWNsUDVJT3pudlVTSkdmQnNWVzlzVFpvUS01S25ONzljVQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-08T03:35Z",
       "Baker Hughes: Will This Fresh Supply Zone Influence Price? for NASDAQ:BKR by SurjeetKakkar",
       [
@@ -2882,6 +3832,17 @@
       ],
       "EnergyNow",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJScWI2VGRwNmQ1dFpXWXhEcjlUM3RydTFfVVRsbDhJNVM5REowSXVodmNMb29QeEhPUjY0am95OWxQalJMemw5WllMRGdqWU5XLU9YWjFCVy1VNmFMSV9xemJpckl5V2ZLRU9GYlZVZ0p0UGVHTUd0VE03M1hwTGk0Z0EtUUhfTjlQTnJZUDlYcXZSdHpwWEJXQTM2LW5TX0pUcHJuTmxwbTNkQ2YzaGt3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-08T01:13Z",
+      "Exxon and QatarEnergy’s Joint Venture Golden Pass Produces First LNG at New Texas Facility",
+      [
+        "ExxonMobil",
+        "QatarEnergy"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVVxTFlyM2NBS3NIeGFEbzRKUWQtdnhJaE5qd3BPaVdSV1lXRGxtWHJ3cFJNN0dxbVI0OXlDRkc2aDkxYlFNZzZTTXBZcGVOa1JIV0RLTWF1WmdLemw5cm9MZ0xUTHRTVWE3Z3lEUE0wV0FjdWtwb0ZRbHJBN2prSW5GN0M0YzFxQmkyOHNoM2pCcUJwUGU3N1lpVmFyMjhXZ0FaUzYzRGpkQ0UwazRWR0dwWndLQ0NINTR6Sg?oc=5",
       ""
     ],
     [
@@ -3012,16 +3973,6 @@
       ],
       "Aktualita.co",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE52Q1VkS3llQWRkS1FjUmpzUGJOQTZWenplQmhjdG52M284RFI2Q0F1dXlxZDh4QUJROXkwRlBCVGV5aE5FeEQtR3QwcF9nR2hjQ2FtdFJtQzk1YVpiUmsxMHpaR25RSFdCRXg3YTFVUUVFeXc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T23:32Z",
-      "Galerie, 2022 TotalEnergies 24 Hours of Spa, page 2 | 24 Heures de Spa",
-      [
-        "TotalEnergies"
-      ],
-      "24 hours of Spa",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQklwRjU0c2czX1BrOWxkSFJ6ZnRPVVZNbDRfSDI2UG11WmVQNkJkMmxzd3RDVDFfMzFBMXNWaC1ENDFMRExDdGp0NXF5MnpDMENNN2E0QUkwNHYxdnMwc0ZKTl9HdTNLSm83cW8xRVc0WkEtWHBxQ3dUMWpiNWFXY3NjRUZFaldCR3lUQ0h1dW0wNl9LdjVEMHE0dGpoVlRBVy1MUjRiWTVDWWFsSzMwSVZB?oc=5",
       ""
     ],
     [
@@ -3176,16 +4127,6 @@
       ""
     ],
     [
-      "2026-12-07T21:20Z",
-      "180-MMft3d Teja and Pepulut: TotalEnergies, partners take FID on Malaysia gas fields to feed Malaysia LNG",
-      [
-        "TotalEnergies"
-      ],
-      "Pipeline and Gas Journal",
-      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRnJKSGpKb2JtcUtYbXlhNXJEMFN3QnBEWi1CaGVIMTF5WTdvWVhpX2YxMnNINk1SVjVTUlRESTU5T3VLS2Z1Nmw3YjJ0YmMtNnl3UmRxSWFCSkN5LU9ReVVFR3FJb1BKTTBxQ0x5ZGFDQmpiMVg5MW15aHpxYnlPYmNTU0V3NkRzSFJkRFpQMG1YOW5mVVRFQzdUemlDQm9CcEJlcUZWWXNMZ0hyS1piWHlQb3BGY2RiRXhfV05pencxWDBYeC1iTE5qdlRoMDlZX3paUkFoYTNQcHRy?oc=5",
-      ""
-    ],
-    [
       "2026-12-07T21:17Z",
       "Scorpio Tankers Breaks Above 200-Day Moving Average - Bullish for STNG",
       [
@@ -3203,26 +4144,6 @@
       ],
       "The Globe and Mail",
       "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd09RRTgtcVRFeHV6MGt1TTlZTERtMTRTaHpOVG12ZlNlZGYxMXdSVEJRVzhJcHlUbVA5YkNvTnF0clRLSGRVbTd3MWhXUG5FczFKcEc0d1U0ZURBMTlZdENlVURJTHdFaURSbmVmdS1xcE5zM1FYYUpXd0lnTnZHWW5nX25PQ1BOaUE0VktZQlRDb0VFTnk0R1IwaHItdlNWU3RLMHBVZ2dLM29OTTVNaFVoVGtfQW10OWJVSC1vNkFGNmUwUWltWXJrdzhKTzZpcDE3VzRxNC1EVWhrVWdRYm5oZEs1RlU?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T20:33Z",
-      "Results | TotalEnergies 24 Hours of Spa | Main Race after 23 hours | Belgium",
-      [
-        "TotalEnergies"
-      ],
-      "24 hours of Spa",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVk5tWGtNYTkzaW9LUmNkaDVlcGZncFJwUWZiZE1qalpBRHJ0SG5janBxYWc3ejJwb1MtTW9NRHF6a0tmUTFrVkZqVVUxS0Yta1FkVHlGaG1oMHZ3bnJYRlU4ZGpaVFFpc0Z0eWdnN1FjakRqOFRPUUFsTVhaSUF1V0N3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T20:33Z",
-      "Fotogalerij, 2021 TotalEnergies 24 Hours of Spa, Main Race page 33 | 24 Uren van Spa",
-      [
-        "TotalEnergies"
-      ],
-      "24 hours of Spa",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWtveUszLV9aUVRUTmoyWGg4UV9jQUpQOTZDUDEwejBrLUlpVDZDdVk0eTFlTTJTMlRxNEdmdk5naVpsSWNMdmQzUEhab2V1Ump3WkFTNXk4WVJhZ2NRNkN5Yl92TW5EVlRISTB5ZTVTSVlPcUJWV3NMR2lJdDBybWc1Tk1TZTR3MXVLUHNQSHU4aTR4dHdPS1dwRWYxcHowUUIxMk4xT3E1dUpxeGlrb0o5UQ?oc=5",
       ""
     ],
     [
@@ -3338,16 +4259,6 @@
     ],
     [
       "2026-12-07T19:13Z",
-      "TotalEnergies EP Gabon Q3FY26 Results: Net income surges 183% QoQ to $17M",
-      [
-        "TotalEnergies"
-      ],
-      "scanx.trade",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQck5YVWZISlVUaUgtUk1LZzVWOEVXUXhJNzl2VGJaQVpiUm9Cd0dxZi1mM1QzdzRoemNqN3RBdzlpUFNkNzFyTDRuRk1yQzZWTlhqUldBUXR3dkllSVZNdTZIWWRpSDA3T0xRbmhqTlVsQUt2RmhLLXBMd1hWanJabl9JWUlraC16dlg1OFdPR3YzYUhxTWlTWnB0cFcwRDVoYUxWMFg2ZDV5dXBtS2RoMW5RM0ZnRGZxNHZ3akdYUDlDdw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T19:13Z",
       "ConocoPhillips (NYSE:COP) Lifts Its Dividend As Production Stays Strong",
       [
         "ConocoPhillips"
@@ -3374,16 +4285,6 @@
       ],
       "Agência de Notícias Brasil-Árabe - ANBA",
       "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWT29MeDdQUFRYbTYwLTFvMEhZQzV1dF9FcS15UDE4RmNreVVlSmNQcmZjb1lpaWEtSEJINGktRG85VFl5Y3p6TUF3UWExdnd3NF82dEl6TGR2YlNWMlRndzZlMENOc1RRZHAtWWc5STZUX3VzLUdR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T18:44Z",
-      "TotalEnergies EP Gabon: Quarterly Financial Information",
-      [
-        "TotalEnergies"
-      ],
-      "StreetInsider",
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQem0wQ1o2SzVjNG4zNlRIeHdtZ1RvTm5GQmwyR1BGMzFlN3pQT2Y4Q1Nkd3p5ZnFrd3F4cTZtX0EtOXlOTVQ3akxRN0lrVWUzSl9KS1FsVWFKYzRtemJWY0twU3BJQVZidURqeXpEZ3JUbEJFR05pbF8wd1VZR3ozSzlWLXpFZENzN2lBcElWd1M4bFozR2dRamJKUjBHMEZ4SHNWRWs5TFNfZ2xwakxhTkNHSURoZw?oc=5",
       ""
     ],
     [
@@ -3595,871 +4496,1088 @@
       "TradingView",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ISFVkbktGSTlGd0MyRmx6YWNrNUxtaGxlbTdTZ3lEZW9tbXhzc09GZWpybW1ndi00VnBTMENtNzRsMjJPdHExVTR2QkJTVGlrYy11aVdvTG5CeGcyVzMyVmdISS14d0w4cERyUzJLLTJhYm9Vb3phRw?oc=5",
       ""
-    ],
-    [
-      "2026-12-07T15:49Z",
-      "King Salman Royal Reserve Authority, Saudi Aramco Sign MoU on Biodiversity Protection",
-      [
-        "Saudi Aramco"
-      ],
-      "وكالة الأنباء السعودية",
-      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GY3FVZ1BEV2xRNnZhTHNqLTFBQl9qWElNVkVCSnhGaXZEalZXNGluVlFCM3FNalB3OXpEVzBjV2dHWjRZSnRKSnF3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:43Z",
-      "February 2027 Options Now Available For Valero Energy (VLO)",
-      [
-        "Valero"
-      ],
-      "Nasdaq",
-      "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDJjN3dXbFZ6S21scE5jcGZhOG1IUmpmWFBQMlc1Rk1jLUswOVl2WjBETEJKMWhqTVdjdTZwQUlqRDByaXRTNXpRaTZqUVZwQ1F0WGFuU25oLVVnVmdfVjhNdFF6M2pGUnR2bTVfZTg2UVg1NEI4X0dnYnZkYWNfeGlSMFpoYlp3SnkwVHVB?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:31Z",
-      "Occidental Petroleum stock: Piper Sandler raises target to USD 90",
-      [
-        "Occidental"
-      ],
-      "ad-hoc-news.de",
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXFnRHJhZXByRFRnWmRMMVktdTZKY2ZIeG5mVFpOZ3o0UXhoZVhDVllpR1dTYmhicG1hWm9nekFsbXhUZGFSOWt3cUFRSExHQmI3ZkYyMTNPdFdCei1VaHlqTzdJbTI5M1pQQXVxWXFjdVR5UXdacWFxazNYUnh6TW9HVWd6RkRkWnEycFNOX1pnMzVOYzVKMzRBWkItX2pscXRGcVFmYk4zRWJ4ZmJ0YUlYY2tqVllhaVItU2pOMmMybTVBTWc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:20Z",
-      "Cash Dividend On The Way From International Seaways (INSW)",
-      [
-        "International Seaways"
-      ],
-      "Nasdaq",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMG4waUgtdE9IbVZCcVRfb3pWUkREVGExX0puWURrVWtabnFIeFNwRWFhMFNhZDM2S3Bvd3ZXYzB4aUNzVlpWLW5yeWRCdll6YVhzYVhkY3dJWkdHRkV3QXdPUFpWWGgxVTlxMVdTWGlNd3ozaTQwaVFCdlA1X1BlcHFn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:15Z",
-      "Public Pushes For Full Environmental Review Of JERA’s LNG Project",
-      [
-        "JERA"
-      ],
-      "Honolulu Civil Beat",
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXhKSEZxc2VRYkhVOTAyWHlPc3hLc1A0X01nSW1sajhKTzQ1NW5ZTURSRlVyN2N1dk9Lb2ViNzlkXzBwZldGcGZUczRqdnlrYkJHT2RES2JEQmZhWnl6WHRIalhsNU1BNHY2VmxCaUtocV8ySlRldEVXMjhKXzdqZURtY3RyckJSN1dPd05aZDVUWHVWQUduVHFkU2doMGdZ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:09Z",
-      "Shell (LSE:SHEL) Expects Rosebank Investment Decision No Earlier Than 2027",
-      [
-        "Shell"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUxCdkJueGxoUkh3RFhaeVhDTFZVWWs2aDZKeGVHYzRjSERxdHFfdGtVbXNmVllBdlVqVU1UWGV2X2hOWWZfX2pJaWNfN1RVS3Y1ZWpsZy1oOU03OU1NWWdna2RjRzB3Yko0bUFuTlFmSXhKcW8teVdVLS1EcHY2VEtFN242UFhLTEp5TkV1SmpEdw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:08Z",
-      "Caturus Signs LNG Supply Deal with Saudi Aramco - Energy News, Top Headlines, Commentaries, Features & Events",
-      [
-        "Saudi Aramco"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0o0S3ZzemxJRkRaZE0zTlN1c2o2OFpDX0F1MWg2UHRUeXdSR2xvX1ZLRE1IMkE3RzNzNHhyYzVUZ2FNanhHd0J0ZFBEVlVYTEkwbU9pcFlTWjhVd2RwY0xiUGVCbVRQZ1lYX04zclVFZlNwS2p0ekJsRThlWExESXBWaDE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:08Z",
-      "Oman’s MDO Signs Up to $1.5B Copper Offtake With Trafigura",
-      [
-        "Trafigura"
-      ],
-      "SaudiGulf Projects",
-      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHZuNk51Rk9OWmQ4TDRfMW5HbWRMQXA1UENVeVpYaDRfX3NZVWxwVnVTeXlaZFA5ejJhVWVBVnowamljcWxFaGM3TE4zd2VQNV9vTGQwT2UtRWZMdGp4Zm9CbURWYkVlcmZRME12aFlzb1Y3VWJzQnMyWXRzbUdmc1BkalgzdUd4WWlxc2lUR1FSZE14?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:06Z",
-      "Two Killed After Drone Intercepted Near Saudi Aramco’s Shaybah Oilfield",
-      [
-        "Saudi Aramco"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjVfLXBVQ0psZWU3VkhZMFdIc0hyT1hIWHBBeUc0dnJWalA5eEFLaUstekhab19YWnlraTFRczg0ZzhMdU9QRDRUZnBvSy1ZbWF0TG52VzkxZzRrTE94SUxGVFByejRud1FtWXc0alVrX1JWREpPdkVxZXpSM0pHMWZDU05GTHpHejZXNlY5QnJiRi1lS2RoNTdjbDBVeTRmYlRz?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:06Z",
-      "Which Four Stocks Trade Ex-Dividend on December 11? United Bankshares (NASDAQ:UBSI), Spire (NYSE:SR), Nordic American Tankers (NYSE:NAT) and Williams (NYSE:WMB)",
-      [
-        "Nordic American"
-      ],
-      "Kalkine",
-      "https://news.google.com/rss/articles/CBMimAJBVV95cUxPU2JxRXBHakd6bVVzd0lnWjNQMGVMMndCTE11VGw3M1p6Rkk4RXNGN3BRNDdRa05sRENJc0FzbTZyUS1qTnhPUktISF9sLW92UFBIS1RyTFBqR2JyR3VMUlljZXp0dE91MzIwSUJRcm5KNGNlV1Q0Q19uYjJHT3VCeWJ3cXo4emZXYWdtdG80UjhSTk92aFgyZjk2LVlSOHlvVTN5SEFkMkVsZTF6REU3LWgxQjRicVF6eVZ6TFF3NTdxVlEwTXgxb3JwYl9DM2Q2V0NzTXBfbEZiS1ZPQnlVeFpzUzlydHBDdjdTemJ3M3FNVWlrZUJiREI0SXhDME9uLTBqUXJ5U0x0U0tCWWVtSEtGYkU2MUVI?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:02Z",
-      "Valero Shuts Texas Refinery After Explosion Rocks Diesel Unit, Sources Say",
-      [
-        "Valero"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXV6VTJNdEs5VjRYSXFQalFFM21jYjZ1VWdINDJiV080NF83UWs5eVB0X2RjWm1DNjVha0ZVZXoxRlFHMTkyZnVPYkc4OFNxMTdQcUVqTjJWLTBJSWI5VUlHMUFtS1NLMmlKa2o0RDhRMTV4RlNhcVIzbVJuR3dLVGQ3ZkZXejdVVkoxLTFmTFk0Ry0xTk5mbGNiQ0Y0UlA1Wlp0UnMtbw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:01Z",
-      "QatarEnergy Buys 33 US LNG Cargoes to Offset Hormuz Disruption",
-      [
-        "QatarEnergy"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHMwRFdQa0ZINzNVUjF5YmpaV1gyTllsZmlRYWZXSEF6NXgySWVaUVF0cnE5YkZvRzJjbVRLRmEtdnd4aUJmWGc1aHZ0b3IwdDk5U2tIdzBwTEpNQlRzei0tR2lIeFdvWG5RNVBuWlZmWGs5VlZCVlEwaXVfVnpnelhuY2xObzN1ZkVWeUxHdUJxVy15NnpXMQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T15:01Z",
-      "Oil Market Could be Underpricing Risks, Vitol’s Bahrain Chief Says",
-      [
-        "Vitol"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3JtMkF1MW5sZHdwZThHVDV1dFdraGF5TDA1UU9PWEFQYmhjZm51LXVLQWNXYUdIVEwwVjltNGtpT3VQNDZfRXk0ZEFaZk14UTJ5ZGMzVW4tcTRRY2daTlJFNjdJNDh2MERBUFBqVUUyeE5KZkVRMmE4eFNJXzNiNFVBaUQ5Ty13QXlLMFZhMkhxQ1Rtcjdzcmowaw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:59Z",
-      "10-year supply deal in the bag as QatarEnergy targets LNG expansion start-up next year",
-      [
-        "QatarEnergy"
-      ],
-      "Offshore Energy",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2NxQU1XLTVjRVZHcFNwVkNJdUh5b1VoMF9vRE53aTNVb1hIVWN6RnplODh2R1BkTVFKX2hxNXdqQmN6bWVvZkVCSGYxbk80WENnSEU0bXBOOXVWaUtVM2Z5VGVTVDVIcHp0NDZselUxMWdHdHprWWJlVXhRMWI2M1dhNjVPOEpOTzhuMmJPQzJRb3M5cmQyMkNKalBIa1kxal9uNnVSWnY0Y3pVcjk2dUxlVTFfR1ZDQ2JxcTFvOG5pVmJDeURYRQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:59Z",
-      "Cheniere Energy to Join S&P 500 in December Rebalance",
-      [
-        "Cheniere"
-      ],
-      "Benzinga",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFdULTRjVmtOcGptNi14RmVpbWlGV3FOM1doZ253dW5xdXJ1RHozRWQyamN1eVZ6SXRWUDBIRzRhRGdKT3dtS1V1NFBVZk9VVU1iTDVhem45TFA1bW1qb0NHeGpYRW96dmpuLTRCX3U3eWVxTnFpTE1yTTdicFd0cWJvWWNHWW1FY2xiUWNHakdELVVsTEs4NTZJdzI2ZGFKakI2RTNEMlRlZEpCTklZ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:53Z",
-      "Realm Buys Transocean's Houston HQ Tower for $81.8M; What It Means for RIG",
-      [
-        "Transocean"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTczdURIeC1MNnVFc0lBZzJ5dEh3SjVPZU5TUnBvZ21tRHhVa0RJeXVhYmVMWS13UDRrTmdPSGU3Nm5qd3IyUUFoR1BzeUM4TTBUdU5kUF9MaEZEZlJvVENFM25SLVIzMXlhNEd4NGhFM0t2MFpMLVdOcGRoUDVQalZ1ZGp0OXB1ME8zYThTUk9FRUY4N2NuMkh5RlRyVHEyc0ZHNVRtcTNuclR5YXc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:42Z",
-      "REALM Acquires Transocean’s Houston Headquarters for $81.8 Million",
-      [
-        "Transocean"
-      ],
-      "citybiz",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNjJDcDR6TmZVMEV5c1V4OUV5TUlPOTlTWXlQVG13QmdBd0FXczl5RXRzVjV1eGJBVFE1ZUI4VkJGSHYzbE5CMnRDdmxmRVZ5QXBGU3cwSWIxWDc2SGtWZVN6ZHFPeDd2eUVObWFkS0tBMnFNRnhYd3pEc2dubDlXMnBzRDVPeGpVNmk3eFdDWmc1aW9CVmFKdE14N25xdmh5eWt1NEx3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:32Z",
-      "Weatherford receives two multi-year contract extensions from ADNOC",
-      [
-        "ADNOC"
-      ],
-      "Drilling Contractor",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDlaemg5Rm1CM09nMW43Nm1BVWtGRkE3NlJiS2MtUFlNd2FfZmZkczVBelRzLW5SM1YzZTlvMWdBQTk5MW9VMEZnMUx2QlpqbFFMbWw3TFNIank0NkZQdU9LYTA3T2V0Nmp3cU4yckw5VV9kMDE5LVpIQXRBVTVBQzFqNGk5eGZlRUVwdjhLSk50NUlEV0h6bW9RMmF5UjdhQmxXeFlR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:32Z",
-      "Energy Transfer shares technical analysis: Downtrend persists with $18.72 support in focus",
-      [
-        "Energy Transfer"
-      ],
-      "Traders Union",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjR3WnJqN1hNNHB5QTNmTENOUkdMRmlaUXZFX0NMT254S2N5V0F3TVdEd3hlRDVRZ0dNQjBwZFA2eDdmbUlkTlQzODJCMmJyeGFWUmJrcEVyOUk0VkZJeVdUTmM3NXJEVm9qM285VVpySl94WmNKVy1NSkhjZ2g2QjVRM1FJUm90SnRvdXBrd1E?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:25Z",
-      "Why is Cheniere Energy stock surging today?",
-      [
-        "Cheniere"
-      ],
-      "Investing.com",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkVoVGNFeXVFRl8zbjI2YzRObUlRVXo3TzUwTGtLd2Q3bC1HQmVXNWRUT3l1aHNoSGhMLTBLdnY1T2RUcDFUMlNwZEFtTk9Qa0xRdG5rSUhUMzl0SldqZFRaRWYxRUxwajdXTzlNcHZpMk85a1pBeDBiVWo1T1ozUXpGc3BYLVFuTnFuV1BfSHFDTU4wYXRUMlZYdlJSR0EwejVQT3VZWQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:20Z",
-      "Is Phillips 66 Stock Outperforming the S&P 500?",
-      [
-        "Phillips 66"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaENCVG83OGxPM09QeU8tVGF1bE9yOUxOdkpWeE11RmpnOUNhYXZhdW9UUExhN1Rzdmdmb0RyRTh1RmpiSzlwNGxFY0dTckhuREQtT3k5MlhOWi0wejBvZVZZaTEzUE9xSjJ3di1OT0FhNVVyUGVsS0JLUGRUNzlQRE1zTnY4Qll5MF9SSjRDQW1mcU5uLURJOWl1ZWo5bnM?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:19Z",
-      "Energy Transfer’s New Pipe Gives M-U Gas Another Road to Florida",
-      [
-        "Energy Transfer"
-      ],
-      "Marcellus Drilling News",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0lzcXdGbUJyTnJoVGE4X2tqX3ZQbnlHcXJtVjFmeFBGc09PWlVuNXA1cU01ZnB0SlVjVFVmbU82VDk0dDVCR3F2bm9CVTFRRzJtTmhJZHNMejJNZWpzc1BxZWVIczA1cF9qbUY0QWRaVVdLNXFlVjRvRGVtdV9ZTkdGMnVRLXMtTWw2cG9LRk5sSGJibnJTNmhma0VmVVNZRnpvdA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:15Z",
-      "Tri Star CEO exits following Shell sale, COO takes helm at Kimbro Oil",
-      [
-        "Shell"
-      ],
-      "C-Store Dive",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUhDLWdwSU1hd3Roc1BUZVFBM3JtbFpzQXRYLXJCRmZ3T1I5OUZaZzB6N0NvQnN4aTc3clN5MVRmT1VhRUFuU0NST3gxVmRtOU9QSHpsWnJieURTbl9DZFFHLVpycXRDQVU0cC1RTkRJZ1ZmWnR3OG5CeDZDaG9IckxSaVZ5WEFiNkpiLWVLcERTTFF2VkFkUzlVWGxIZFM3SG5Ia1NWS1hIUVVN?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:15Z",
-      "Realm acquires Enclave Place, Transocean’s U.S. headquarters in Houston",
-      [
-        "Transocean"
-      ],
-      "TipRanks",
-      "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR29lekhZeG9PaEFERjJRbVJzY1VJbkFLVHVpMWdZOVJjRTJKb3dkTmw2dDNVQTN6YzF4dUpncjVydENaUTdNX3E4Tk44SzFlNFVVNmttSEw5aFRjdDFxdkR3eVJlOG11X25KSERRWVZ6YnhOd2d2ZUNxQ1RNVGg2aW93cUEyelJhMWVhVmU3TGRNUS1YV1FoS1ZEb2NPNm8yVVRmSnhEOEh1VWNBT0NYOFNlSHJhVEVYUjc3SU9YX0VXUlY2b200c2E5bVB0ZUhITXpNM1VsSXlWZEV4MXMwcDNzZEdsTVRyal9xNnZha0N6UXJPdWUyaw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:08Z",
-      "What Houston Cougars Coach Willie Fritz Said About Oregon Before Valero Alamo Bowl",
-      [
-        "Valero"
-      ],
-      "Sports Illustrated",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRVZOblhtaWtQbFdvdW1RZFRCT0lZcE1zZjg4T095Z2N6eWJhZDFhYlYxMUltaDhHeDZwU2FGSUduVk5sOHlydXhkd2o0d2N5a0RKdFpPbjdmU3pVVGpGbjNmOGdtRGIzdDdHWWNCajRhQW1DWnlMRHlhWV9xOFoxZ0hwbVZJdDE1WnNDQ1J1dk1yQ25Bam9oR3Y1OEY2MUhadWFGdXhaS1BKdXNPMWc2Wlo4WQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:07Z",
-      "Petrobras Eyes Better Buzios Output With New Seismic Contract",
-      [
-        "Petrobras"
-      ],
-      "Zacks Investment Research",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNemk0YnUtcGJ4bW12ZmhfMFlpNFg0eVd0OFQ3b3dlNWFzX3FwVEhyaFIwakJvT29idzV3U2xzVmJ6WGtnUEVhNHdzbkdLT3hwc1YzODJYWmxKUGlfZTc3aklmM0E5YzMxX0ZKN2NfU3MyY1BqLWw1aFdDWTc3dXZneHNXSFQzUkkyVHlyRnNHYVpEVTM2M2R3Q3VLUGFwaExMZjVvdg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:00Z",
-      "Tennessee-based co. buys Transocean’s US headquarters in Energy Corridor for $81.8M",
-      [
-        "Transocean"
-      ],
-      "The Business Journals",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZW5VQjlfWmcwMm42Slg5UWpSVjU1U1I3ZFhyeTlZYTk3Ym5zWGd2ODdtVkFBTmVzVy0wdVdNZGozeUFNNkloRWtJZlg3SHQ1VFFZRHVXd0treUlBbEJCRm42V1NHa0w3OVU4Rml6VmNMZHYxMkZsbGNsLW8xYkZGLWxZd1U5ancxUk56TldIQTU5QWNMWklqUmZYZmNld1ZxXzFXXw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T14:00Z",
-      "REALM Acquires Enclave Place, Transocean's U.S. Headquarters in Houston's Energy Corridor",
-      [
-        "Transocean"
-      ],
-      "PR Newswire",
-      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUWlaNmJZNjFnZDRvQU9iYjNQYnROSEFDRGJsb0FxLXU4bVl2ZmFLZEdYTzZqVlNaZjd3VGVqUU1PQmxaTncxU3FzYmN5c01IQTB1TkRpYml4ZE5zWi1wTjZxQWp6aVJxUS1uNHlSQmZ1YjF2cFMwNEJaOUc3UUFyclB0eXlSUlJXLTdZSUl3dVBEZ0taTnVKMHRsWkdkZjIxcjMxR29OYmNmQ09YR3YxSkx4Wkc1WllyYnJiRHdCT0pSclJGTllhd3JLaDU5TXFxbG9GajVHRQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:58Z",
-      "BP Exits Mexico Fuel Retail Market in Divestment to HR Sol",
-      [
-        "BP"
-      ],
-      "Mexico Business News",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOS13RDJMRjJuajdXN0JRY2RKZlJfTFZwUHBKUmtydHBBWWZSZUpJNWwtamVWRkdleE85QmQ0eVdHdjBuOFp5LVRoOTJNUDA0RGZUNEI3Y1pHZjdXOElNQzVMRllnUkYwTHBaakpTZjFjSmJqVlF5QWFocW5RWTdjY2ZwYXJRT2RhSWUzQjJkUW5ic2pkZXJ1OUlTdw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:57Z",
-      "BP Expands Venezuelan Natural Gas Portfolio With New Offshore License",
-      [
-        "BP"
-      ],
-      "Natural Gas Intelligence",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMC0xZ0RJX1pkVTYxd0hFUXNDQ0pEQkFBQjlxUWFzcWVteTBrRVE3SWJDbW5Nb3Y3WTA2Y2ZmRUlXYnkwOHhhLWhRRVVxczBCMWNmTmIwcE5FNFo5QVZmdl9YVUZJVEJiUjlacThiNHlLZWc4SUNZZkVXTm9kejhVbm1hbHNGTUFLLU90UVlrV2JrNzNjOHlINTNONHo0c0dkQnd1ZXln?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:56Z",
-      "Weatherford Expands Subsea Intervention Contract with Petrobras",
-      [
-        "Petrobras"
-      ],
-      "euro petrole",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVhjSEdCbVVZSlEwakl4ZUdDc3NnX2Y4eDR4dlROT2JEenpyd3Q5WHVsSnIteDk5X0Fld1NuT2RMVlp3SXVIMDFkT0toZkJTZFZ6cDJtMERNSG05QmJvbm5EcUkzTGlTcDFaUl83cDFzNmZPRTNOYXc3SFpLTVppek84akNGRDRZWjQtR1d0akNyOFlFTVMyT19qWVVJbU9WRTJRSw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:46Z",
-      "Why Cheniere Energy (NYSE:LNG) Is Higher by +3.14% Ahead of the Open Today",
-      [
-        "Cheniere"
-      ],
-      "Kalkine",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmhJNDRNOTAyczRFUklQaUUtRmZ2b05yRmVlc1NmNUliR1Z2VzNFRU9McnVWR0Y4cUhtSm1LXzhZUVZ4MjY5a3RaMDZEWk11dDBMa01TZUhDeTRQRF9OeWJNX19ORWJVYVZSUElXd1BsOGM0b3lxRmdLdXRvR1NGUFNMdVZGdElKcDZNc0xFMG9GRU1lZ2RtZzRkdVd4NmVXeXp3OER3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:45Z",
-      "Exxon, ConocoPhillips Seek Safeguards to Return to Venezuela",
-      [
-        "ConocoPhillips",
-        "ExxonMobil"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUENGYzhvUXJWUGRWaW5NMFBTM2NqTkhuOVk0M044TDM4U2VUbHJYSHFJYUQ2aDZYWXFrRzRPQV9tSURRZjJGSFlaeFE0U3FSbmJIc3ZockRMczdKUkJsZGVPcEhCZ1hvNzhTdUJXQTc0bVlqVjJ1cFhfZEVtTkszZS16RWdZbWxLZUc1X1d5RzlPVEo1?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:34Z",
-      "Marcelo Pogliese sold 271 Petrobras shares for $2,608 and closed his book",
-      [
-        "Petrobras"
-      ],
-      "Quantisnow",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXRwbk9pYXdTdFVsb2VGQlNXQjRrX1JHUWRiblhfUXFpX2NUWDlmVjhLTXk0dFg2UndWZUpIZzduZ1lPZkZUYWxwdXRYTTA2dTlrclR0V3NoQUVDN3hEemFDWGhwOHFOWTdSWHljTzktd0xGcVFnREEyX1dYNVhoYmVzYkpwYWpvN19oY1JOSG9tVjhndlBhczBrRU10M0tLcWVMUFRJWXVSSmxUR2RuUDF3dm5USVVM?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:33Z",
-      "Petronas Acquires 30% Stake in Equinor’s $14B Bay du Nord Project",
-      [
-        "Equinor"
-      ],
-      "ChemAnalyst",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdU4tbnpxNzBoTzI1eGxhaWhDSVU1a0hISzJHdDhzVWg3czFCT25HbExVZTdnNGRXWTFmaWtmU2R1dW9YZzl4YzZodTUwcnFidGh5UU5PQlVzTENOODRLWjF4YTMwM08wZ3FWR3pFZFlORXlwa1hjQUNveGM1TVFBU0Z2aENpTmlxTlJNRkFIdXZDLVdtNmJBM0NibjF6MUxyYUpjdmJUdkMteGt0?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:26Z",
-      "Aramco High Bay Facility is ‘flagship’ research lab for new engineering faculty",
-      [
-        "Saudi Aramco"
-      ],
-      "The Pennsylvania State University",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1Nqd1hyMWpMc3dFSHoyaUZnSnlQSUlqQnV2WjlQUkRfT2RlZzB5eVVPYl85c21DX0pyZUhPcENEbUwwQnFtQVBBMjBfaUEwZ2RYTzBJdkxKY3V4aDBKbWFETjV3VHVZOHpQOV8wTldBUG1yMHlCTXJYeXhtR1BkRmUxN2x3Mi1fdDAtWElyMzNlSTZ1R1ZxWXdZRlhHaHp5UXFOdTV5RjU3cWRJMTRNYUc3U2hMQVRH?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:24Z",
-      "Halliburton Names Shannon Slocum CEO as Jeff Miller Moves Up",
-      [
-        "Halliburton"
-      ],
-      "Business Chief",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWVE4OWZxSnhhc2tzc01ZNmVLMzZUUVh2NEFCeHhFbmNFZE9KYU55eHRiWXpIeHczYzN4ZFI3enFZZF95ZS05LVFyMFo4eVpoUGVCMk5JdEQ2d3NWSHF0TDY3cUkzZ0pfUlMxZmhYVFRlUUhST2NPWHQ3eHY3RTJaMXlkQmkwZHBJMGpBQjIzZlR3bDZreWxqTWEzOA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:24Z",
-      "Petrobras to Spend US$24 Billion on Refining, Transportation, Mar...",
-      [
-        "Petrobras"
-      ],
-      "Industrial Info Resources",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEduR2xObElGM1dUckZTdVM3VGl1ZFhhY2Nkd1kwa2dFZ2Z3UDVHZ2lQcVZFUzAwY21rXzh4czQ1UWNNc3NzVHlaUFZqOFRyUUQ0di0yUEl3SzJZWGhNT24zby00Wl9uS3lSaFUwVEFUcmpuSzFpUE9kTVJnUXMyV0JVUkRVSUx2RjZmTWs1ZnhnanMtNHU1OXNHdEtaYi1kZTBVRERpd2N1VTQtVkZKY2tsOF9MWGRVYld0aw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:19Z",
-      "Cheniere (LNG) Stock Jumps 4.8% Premarket Without Company News",
-      [
-        "Cheniere"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxPTEo3Y0hDUFY5bzVSZHNlWkRYWVJBYkJKck9GSmJxaDhHWC0wdEJxZEpvbXVvZHF4YXlHdW9zSFRLMHVqV1J2N3VPU1llSlpDREhkSGtVWUZwQnJabXFseVpuQW9ybVhOVFhuZDhMdnFBdWFKdEFFbElTSVNCS0NhY2xobjhKR3BoR2VOTzBuSU1fMUt0MGdBWFplNkhjQQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:15Z",
-      "Shell (LSE:SHEL) Closes Out The Year With Steady Capital Return Momentum",
-      [
-        "Shell"
-      ],
-      "Kalkine Media",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbC1GcEFQNDVJekRJSFRwaGFMcFlPaGFIMzJHRlcwWFJBU0dpMVJCeW5yUEJaaWFSLUxWNmxBdGlYOGJhWGNEckpCcDBsbFZDYjJJek1QRVJsbWttV0Fyb3ptc1cxWVhKdU04RU83WG00ZXQtRnRUTDgzWmdpM2NWc0ZjWnBLY01iRVFBRHk1Ul90SktaRHdnSDd4UmxFckMzTHlNd2dhT2Q5V004LXlpREJB?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:09Z",
-      "ExxonMobil starts operations at its first Indian plant in Maharashtra",
-      [
-        "ExxonMobil"
-      ],
-      "BusinessLine",
-      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU1iMk52TkNVMXg3LXRJN3F3LWRjVHlQUXpTNVB3TnEtbVdkd1lmNmR6MWpXcDV3NGt1VlNmaFh5TXhpT2tpTUZhSFhQZmpGX1h6ajRUZDM0aUJQdjB0WVZwRDBUQXlwSTRNSWY0NklvaXNGMzZpa1lKUVRkblBvakpJbmZhWmF3WUthWVhGNGFteXpGUHY5QmpqMTAtRWctcmxUcl82dXBRU2tQSDNiUS1OSDFub0puc1VHWlJicFM2UmgwVm41djlReDlsNTRLSWfSAdgBQVVfeXFMTlV2NWRXak9GSkpHQzhKMjg0Y2w2a1hfVzBJYklGR29HTjhNRGFEMDBJMmlpZi1kRDRtYWdpX2pVQ1k2NUxwTXZjOFBIUnNWenRoWWhydXp6V2pVeWZKWjhrX2FFanBBVHFMMkZsMWtFUEFwUkFjU0ZNd0t6MEhXNDRwOExMSUJlczRnSnRjWWpWUHI1RU5pUnlIdjN0ekpsUHlQcVY0RW1oUUNQdlJDZkxIREVwNWRkREl2MDRZYl9aWWJpMUNZU3d0TlVfWU4tdmFEZE1IWWZu?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:01Z",
-      "DHT locks older VLCC into three-year charter worth $93m",
-      [
-        "DHT"
-      ],
-      "TradeWinds News",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjMyUlZ5eTBBbGxoVWF1MlFETVhnaS0zU01jMFQ0cTlqVmtfeG11cktaRng5UHEyNEtZLXhUT0pCeVFhRmxsNTBDVHBDNUd2ZkYyUGk2MXR6OWVYZEN3X2VLeUszcEtENkl6RUJqT25fLTNLY284UDVnUDRBV3hJcFc4bXFxNUFQY2FjaHRrVDc0dmdERU9JVkpaS1lpaTdKZ203WlFZQXk?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T13:00Z",
-      "LANXESS joins forces with ADNOC Distribution to accelerate ADNOC Voyager’s specialty expansion",
-      [
-        "ADNOC"
-      ],
-      "Indian Chemical News",
-      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQi1EX0ZGSnNnNHZRUURpTGNfSDU2dnVXbzRHOV9rVjBzYW1rMVVUb1hFbUtxRGJIRG9UZHZaa2YxU3o0TllEeFZRSTVIcWRZQXljamUxTG05YzliNUtiUUxnRjN2aXdmd193QjFDeVUzNVRkV1ZscW1PX3BGZENpd2t6enk2NnBrM2c5ZVQtdW00T0xmMlVzUUt3N2N4ajI3eUwxTGhhUXdMdDJOd2dlUjlyRjN1c3BvNXByRXZ1aG9yYS1PeXNCNTRWcVpkeE52X2JMZFctVXhJcXNvdXRpN1NRWVNrbjjSAecBQVVfeXFMTUItRF9GRkpzZzR2UVFEaUxjX0g1NnZ1V280Rzlfa1Ywc2FtazFVVG9YRW1LcURiSERvVGR2WmtmMVN6NE5ZRHhWUUk1SHFkWUF5Y2plMUxtOWM5YjVLYlFMZ0Yzdml3Zndfd0IxQ3lVMzVUZFdWbHFtT19wRmRDaXdrenp5NjZwazNnOWVULXVtNE9MZjJVc1FLdzdjeGoyN3lMMUxoYVF3THQyTndnZVI5ckYzdXNwbzVwckV2dWhvcmEtT3lzQjU0VnFaZHhOdl9iTGRXLVV4SXFzb3V0aTdTUVlTa244?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:51Z",
-      "TORM PLC-A (NASDAQ:TRMD): A Decent Value Stock Backed by Strong Fundamentals",
-      [
-        "TORM"
-      ],
-      "ChartMill",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnR0YWZNVmU4R3JDc0dkRzJSTHV5MjZJcUF1VjdsYXB1NzFGQlkzZENfLVk5NWQ0dHFQc3A3WGdIaERzNlBJbTh1TXBHdVg2MDI5bkxNa3ItbkJuekxyM1JpU1MzSGFBbXFfNG90dXVYNEtZWFhjZDY5MkdhTmlJTlRCbmZZSTNiZ1dqODFtMDcyUU5BS0Q2YjJlYlQxOTNGa2RzY3Z5SDZxZnVMV2p4UHYyeEF3Zm53cnNsNm5iZUFVZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:40Z",
-      "Weatherford Expands Petrobras Subsea Intervention Contract in Brazil - News and Statistics",
-      [
-        "Petrobras"
-      ],
-      "IndexBox",
-      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDFaOTg1TzEwV25hRWZDMm9SYUN0V09pTV9kMFJBZkEtTHdFTWEzUVZNTVM3VlB1TlJkSVc5V0t1RWxka2NiMDZ4TW1kbmtFNEo5NUdqVkNwMTRxSndUanluVXd4Z181OXpmWW9xekdSMTMwdExYSEJ5a29COWtnc0tORVk2b1RVaWVabFZoUXhNRTVxT09qdVZyVElPNmZNcF9KVkRFajZhZVNtRmVxcQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:28Z",
-      "Form 4 ExxonMobil Holdings Corporation: Susan Elaine Buchanan (VP - CAO & Controller) For: 26 November",
-      [
-        "ExxonMobil"
-      ],
-      "Investing.com UK",
-      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlRUbUFpS3pTUmp6c1ZLWkxDbUVpQlRWTWh4anhJWHcwLVl6ejI1djJUS05Gano3elhBdnluOEhCLWJqbXdSYTdsU0xBd0QxaDM3U29PZHFEb1J5RXg3d1FYRmx2WWFaM1Z0T0RkcVF0aWswS1RWMTJUck0xSl84N1JfbkpvX3E2TlFhZmpqV01aeUQtWUZpNTEyd0w5YlhjQ0ZLcXVYRkdSMEhDLTRGVEhaSzFhU1dhbl8yVG9iZlRSR2pjTFowejgxN1ZjRElNSGtCMTJOTjBad1ByWWp3MkJqcDJETEpzNFR6WEtn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:26Z",
-      "ExxonMobil Commences Operations At INR 9 Billion Lubricant Plant In Maharashtra",
-      [
-        "ExxonMobil"
-      ],
-      "Motoring Trends",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1ozZHVzUFVyQ0tFRWdSMk5mWmVmQU82cV9tZE55SUYyNUwzSG9GT3dKcVZTLVoyTmtjdlhuNHlIYnlnSW1kU2xqOTFPMG13eUthbmR6ZjdhckpaTnVVUENmZU90dTJoOVVmTmktVWs4cGljQ2Ryel9rdHR3Z3dvWTloZC1Xb2JLZlRvSDBKTUlxVGR2aHBTeGFJd2hxd1NGMFJ4cnpYSHBHeTlyVnZ1bU5FZUNhOTRfUVJfUktB?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:14Z",
-      "China’s COOEC starts work on QatarEnergy’s $4bn North Field Project",
-      [
-        "QatarEnergy"
-      ],
-      "Construction Week Online",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSm5YUF93TTQyRlZhODJYOW5zbERmUUxDRmtmcnBDa3ppaElnaE5IRy1xbGJ5RW15ZWxxc19hN3pRY2dlZFJZUV9KbkpNNjVmOElQYTZJV2NkNERKVGdBNjN3alRwRjVmX0NCZW5CbVhReENxU0Rwd1FDcGtkZGREVFJoYnlEN1lKX1V5emVwQ0FSeER5elRtOWJxa0tPR19TT0M4Q2dBemtDdlFx?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:13Z",
-      "Cheniere’s Corpus Christi Trains 8 and 9 project 62.6 percent complete",
-      [
-        "Cheniere"
-      ],
-      "LNG Prime",
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVzdXX1NxQ3RQeGJES3Bya0xYcDlPT0NlOG5iQm4yZGVaN1YyWHpzSTRXMW02RmFBWURXUUhMUHBIYkJ2N0dyTURoTTJBQTRfUGFCTW9Fa3BRdGNYWHRKYzZSTm1yekZDUEhiYWRrQjEweF9yNEVGSC1qdTZlWFFSZnJVTXZfNExRNGNLQWlscldnYlllbHRYZUhYazEyY1lzTlJZclFJa1VqTTQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:10Z",
-      "Williams Companies (WMB) PT Raised to $92 at Truist Securities",
-      [
-        "Williams"
-      ],
-      "StreetInsider",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY3E3eTA0SGR3c2d1XzZ0TUJFYjRNVmtwSU9Lc2oyUHh6OXpaUk1aM0lEbUdaUGkzcFFzUzc3TFVnNFRjZ01JOGJEVkxNZHFETzZDeElpQkhXck0wRndSckhFajBxcHlSdXhjdGtldVlzZVlNUjVSS002TXJuOE9tS3JUcW42MjY0TUFrRU5tMUJiZ205MkZUUGl3eDlwY3I3TzNZRk9yY0xfZDB4LWtMTDF6N19mLVNueXNWUlVMN05PeWdsd2Y5RA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:00Z",
-      "White & Case advises Aramco on landmark investment in HUMAIN",
-      [
-        "Saudi Aramco"
-      ],
-      "White & Case LLP",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUxOaUJSNk1CcExHay0wM0JROFN3T2xXaFdFbzZyREZjUmlNT2dvdmN3aVR3SHRUQnRyVTdIdGlvckowMDJPUkg4eTgzbGxaY2syYUk0TEtETnF5YlM3SnQwM1hVRnBoakVJdW0tcS1vc2tJWms0N2IzSVhkakMtV1NSQWFGVkQxNDAySnMyRGFBNzFWYXJrWU50SGdMQQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T12:00Z",
-      "Weatherford expands subsea intervention deal with Petrobras",
-      [
-        "Petrobras"
-      ],
-      "Splash247",
-      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlliOEpKdnN2TE1TWVhVaV9ldjg0MFlDcy04cXNBazY3eG00QkRaN29jQTRhUUVOQnlEMlRYQ1BWSlVwRlM0MXQ4UllpQ1gxbEswT2VpVm4xWWZfbEQ2cHdqS3Y5VEl1c2hzS2xBT3pWeElTRUZ1cWlLN0FjZmRsamZSall3NjdzRWc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:51Z",
-      "ExxonMobil Commences Lubricant Production at Maharashtra Plant",
-      [
-        "ExxonMobil"
-      ],
-      "Autocar Professional",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnM4QjNzRzNySm9heW1qa28xZThTNF9mUFNUM2I5U01TOGVZSE5XblVrVlIxVlFCNFMwdXU2TFd4cmJPbUpPQTJ5bDZRMnZncEtoa1FaQ0hYb1VEV0hNcFZWNmtFVXlUQ0h6MGQ3NWRWZ0wwd0dtV2pjZmxnM2xjcWJWaVNwMWI4YjZkV3doTkY1aEtDeW01djdHd3pWcDktblHSAaoBQVVfeXFMUFEwclk1eDR3UkNzS0VtcDg4TVBXNm1wMG5aV2NRcHkzOXlleGRFRi0yX09hV0tlTFFuMEloWTVYZHJQRUQ3SG1DVXJvWWVjUWxpa3BuNm10NGRYTlFQWlF5Z1ZCVHVVa01ZU05BNUc5WUpRaXl0MDdRRXpFYUI3T21YT0tPOU9iblRJRGd4YUNVMjZkTDdXdVRmU1JrdWRWb24xR3lJNEdtelE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:48Z",
-      "Is Occidental Petroleum Stock Outperforming the Dow?",
-      [
-        "Occidental"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHIyOUg3VE53VFpGd2ExT0oyQTU3Mktxbmc3S2N0OWREb2xubXFhUWJKd3Y1WER4cHdMRDh3ZHROR0Nhc2NWak50OWl5bks5eWgtTVhvVjh4MlZ5XzVkQkVBQWFGcExDOWM1UkdxTko5OVphM3Q1YjI5a0wxeGM4cDUyTlhxUXN6YTVxUXhsYkVqR1FpdndVUk5ZYkJtS0tINi1kSGtybGNaenpiX1E?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:24Z",
-      "International Seaways Inc. R (IS5.DU) Q2 FY2025 earnings call transcript",
-      [
-        "International Seaways"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHZIUTdCMFBuYkFGLXdCcXdoUmFaWTN1c2FoRjNMeEVZd2lTUU1WOFhuNXJ6aDJQY0RhSTJjVUN4b1pxZFVaS3BuSkZLSUdKM19DcHh6ZC1aNVJ1YUhEZlI1ZU1QQS1uQXBkOE5YcnJ3cGJGcWpHMTJELWo4OUVSYlBhV2NBQ25MaEtBM29rUzgxSW8?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:21Z",
-      "ETFs Are Net Sellers of ExxonMobil (XOM) on Thursday",
-      [
-        "ExxonMobil"
-      ],
-      "GuruFocus",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTGphN0pKdU1CaEFIVUhELVRYNkZ0UmU4QTMxd1pjcFI1X29JTDV4aEpKMC16UUtycEhMVE02empvSkVWcUppbXNoMm16WUczVHlJN3YzX0V1VnVnbFhma1Zhb0NXeFlZeEc5TUJRa0l2NGVpRmwyT1hYSkN4YkVSOVlGZmZRY3ZKVDQ0NGhyZnlwT2M?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:20Z",
-      "International Seaways (NYSE:INSW): High Growth Momentum and a Breakout Setup",
-      [
-        "International Seaways"
-      ],
-      "ChartMill",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGU1cG81NFlheHBhYkFGand5X1BoUzZVSEpudGpDcU1oem5zcVNzLVlNYkRieWNsaFBHZXZWTU93N1ZGMXlRcTR1X3pESXppeVZUcGhMM3ZqNThyMDd3OVVPTi1jcm5JQndWYVU3ZC1xcXJGWUlQcHlwajBqdE1yN3dTV3pqQmExYzIwVzRlbjVwc0ktQllkbFh0Ukk3SGJhNUFMbmhiUm5iS3lFejF0MUtkMjctVkthUHBUajJSQWd4dw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:01Z",
-      "Valero seals Houston refinery deal ahead of 2027 restart",
-      [
-        "Valero"
-      ],
-      "Quantum Commodity Intelligence",
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlZFdXBoZXM4cGxobzFhTmZQRFZ3ZDc4OVhnS0pJVzBrZHhocFFEWkRoUy11MGwzX0hJeUpOQXNfY0FsQWg1U0lLU3k2MHo1MXBrOTQ3MFJIN2hPaHEyellET1llelNUYW1Qd3p1c19wbzMwVjdmX3NhcE1najZwMVo5Q3hPT3A4cmp6RGNJWWhlS2NlcDE2M3JfUkJhdUdp?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:00Z",
-      "Weekly Recap: Petrobras Contract Expansion and ADNOC Contract Extensions",
-      [
-        "ADNOC",
-        "Petrobras"
-      ],
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVVJNTmpKRjhLMXZBblllbnNmWndxd01Mb3VuelRoRU9xN0FJVGwydlpBYTZVOFQzWFEya2FyQUlvOUx3c0VqamZZWlVpZEVPTW9XUkRvWGE3Tmh2bWQ3RnYwNjV0MnhyNFBFWEctTkt0ZFJtck01ZmxYOXlpZkxJam93NDZ3elNCLWdvNHo2Q28yQ2xKbjU4aVpTUGhkXzc1TWpNNU5sd2NDOGR0MWRndzRUZ1IwbGpGa3h6b0ZlZkFMMUdITEZZczlUZ2ViZw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T11:00Z",
-      "Weekly Recap: Strong cash generation and Houston site sale to Valero",
-      [
-        "Valero"
-      ],
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbzJFNS1IWjhhMVVTSFExTUtUMVNaRUlrTlBCbFhrVFFWSl9xVk50bjJrTnFIbnhYVDZQb01MSDhmNmN5Z1pCeWJfamlKYktVc2s4dFBORjN4bDlsaHgxRjFmMDFhcUdKMWxzWVdpWkVoLUdBeWdrRWxvcC1IaUw5MUpwR2lHSTRMVERuX0tPa01obXQzWWlIMHVZV0pGT3hkbExzZWNTcWpKSEZUSTVtOEVUV3YzRlZzc2Q5TUxJTllXRHVnR3d3TA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:58Z",
-      "SLB (NYSE:SLB) Timor-Leste Contract Expands Subsea Work",
-      [
-        "SLB"
-      ],
-      "Kalkine Media",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOFZyU2tRbi16aW1uSzlRNTNwVUh4UGlUeEk0amcyQ0xGYlZRNjJnMHlIVjFCdjRzaFVzb29jQlB6ZzFzYnZDd29XSWdnbXl4dWRiMVlBTHF0TE5uRHpVRldZNGZIWTR1RnRiNkZ1ZE5UeTB5TTV2XzZ0QUdaS3hkQkQyOFJWX193M0dTOENfOWRLekJsZElYdmR3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:48Z",
-      "Saudi Aramco deepens January crude price cuts for Asia to entice buyers",
-      [
-        "Saudi Aramco"
-      ],
-      "Baird Maritime",
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkNfNEowTHB2bXVpM19hVHB2dXZTVXRRTmRjeXowOWpJbWQwU1U4Z2hZRENVT0c2VzlwX0MycGJwdG5MOE44ZUYwcDRpaUxpM2Z4LXJHWXBfOF9tWEV3WWNJcHN4elJGYVBkVkktSWw1SW8xaXBoMERwaFdnOEd1UzdOaWk2a0oyQVh5bGlhNklKaUlqa2FFalQxSWR2SEVJSVlMV2YwVWpqWFZNV1NfSjNvZ2N4Z1czR0HSAccBQVVfeXFMUG5JalY1UDQwc2pZV2JlWGNGWENYbU1uVlZ2UlFfOGNFVE5nZlpxMkY2VHNNYmxHVkF4Wk9KbnQyQUQxVkIzdnZWVWI4OWhaWXVwMU90STBHT0hNZ3FhUEJwTVc2NUp4Wm9Sd2tWRHdlSjBuYWFzWlV6bGJRNjF4ZzBOcm1zSXZpa1p6eG9wNmtieU8yclFBWGFheFU2UUhFOEpsUWw5Sjg1eHNiZ0VYWEFaeDdXcHR2ZDI5bFp0aWFrSFp0WUNScw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:44Z",
-      "Shell to buy into Equinor’s Bay du Nord project offshore Canada",
-      [
-        "Equinor"
-      ],
-      "IntelliNews",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUNDUDJGMzB4RUdxMHpWalFGalpBbTRQcHdHLTRaZ3p3aUF5Vm03bU5aWnE0SGRoRTlZMlFOOUdYeEc5Uy1IWkhZNE8zZ2FyaVFUamptc2d5b3pibzZua29yTFlTYkI4V2xwM3Z2cmRoMWlpdFZmSktPbHFPU1dtRGQ3cmZlNjlidXpMTG1paVVhbEdrZzRXSHBnLVkwTnc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:41Z",
-      "RBC Upgrades Vår Energi to Outperform Amid ConocoPhillips Deal",
-      [
-        "ConocoPhillips"
-      ],
-      "www.marketscreener.com",
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmNsRjg0X3U1MnhEV3BuRUZ4THloZnpZdUpzckJhdVVMNDNUcEd5MVg3T0NxQnJxZE9fRjdGQko1TjA5WEVMdzdRaG9SbFRkRlNOYVdMaWVSNXpXbk1PSHFWQmYwODhxQ0dobVNTMjllYVlaV1lTQTlyZ0pDdXNLVWZyb256Q0I2NzJIZVJoc09fdEw2TmNIM2o4Z3A4SXlzTkJfNXY3bUtSNDJUNjloMk0xUGg3dw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:40Z",
-      "Enterprise Products Partners (NYSE:EPD) Raises Its Payout as Pipeline Volumes Hit Records",
-      [
-        "Enterprise Products"
-      ],
-      "Kalkine Media",
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbmF6S2ZlRi1yZk9Ya0Fnb1dUOFROaGRHWVowVzN4THZFNDVsVzR6ZnZEWkszdl9heFhfLTh3allBTkdpM05Jbl9MTW1MeHFydVg5RzhjaVNOaTUzUXBBVDhvLUZzVTctOGlTdXdxZTB6ZVNFZmZqRHpCbzVPLUhpbGUwa0hZX24xY01CdXl5Zlc4aE9temM2dkpLODFDVURsU3JPMVdIRF9xelhZUW1MVnNJMU83MkliQk11azhyWk1JRmJ2V3dHZzZR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:35Z",
-      "QatarEnergy Delays North Field Expansion Over Strait of Hormuz Blockage",
-      [
-        "QatarEnergy"
-      ],
-      "Data Portuaria",
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxObExGZ3ozSVJIWmJzX25vU0xQdG8yTG94TmJTUkFsMGVibFB6NlBGOU5yeElfUnpva2VqcHNZYWwxUDlxSFFoRHI1VkhJZkk4dFA4Z0ZUd2ZNV3BScjk1emlpQXdLZEN6YkxBb01BZ0pyVVNGYjFVOS1ZbnBadVZvTWRZZTFqY3NKMWN6bmVGVFRRN3NmV2J5ZDFlVzRud20zMFV3QW82M1FQcGNXQ0xzV0h0dWh5alN4TlE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:33Z",
-      "Sinopec Bought Back 5.4 Million Type H Shares For HKD 24 Million On Dec 7, HKEX Says",
-      [
-        "Sinopec"
-      ],
-      "TradingView",
-      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmxUeFRHWWxTVEItNTdXc1pyOUxYcGpyS29UMlZIREc0VjJlVHVPZV85QnlwWGFfTWNxd2h5bGE2VVY5ZGhFNTM4N3FVNHVCX1pES3pqNnJ6bFdQUGQ1NzZpOVFXVkdIdWUxX0ZRM2c1YzlzRmpxR3VIb0JySUh6VE5nTXFzLTFPTmk2TlZJTk8zeXF4bWlmSERWOTZNYnoxVFJLWXliekZuYU1aX0xuNkhEejEzekQ0LUFYVlo5Y1ZLd0FYUzVMRGFYVW9vYTBNOGtjbThsUE03LThzZ1M4dXdVYjl4UFdS?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:31Z",
-      "United Drilling Tools Receives Rs 32.27 Lakh International Order From Baker Hughes Indonesia | EquityBulls",
-      [
-        "Baker Hughes"
-      ],
-      "Howl.Link",
-      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yXzVjMFZzN2o3UThmMks0MzZzaG12Z2JJNTE3SkI5R0F2UGYtQl91aVZRbWhQdDlxaWlR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:31Z",
-      "Petronas to Take 30% Stake in Equinor's Bay du Nord Offshore Development",
-      [
-        "Equinor"
-      ],
-      "IndexBox",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcS02SUE4bmduUlVvYlZVMS1xV19wVUtTWnZ3bWRaX2dQYXhZTTF1dWZpaGZOaTZYWkxlaWItUlJlMTRFX01ObVp2NjlWX1JnOV9Xd05hX0E3dGRsblJyZUdZaWZmakE4MzlHdUZJYVVpbFd1bFVsMEx4c1J6b1laSXZJWEROUjVkYjVMV1Y3ckVNcFBhaW9Qbm11WmhoLXRYUmc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:30Z",
-      "ExxonMobil tours Venezuelan oil project with China stake",
-      [
-        "ExxonMobil"
-      ],
-      "scanx.trade",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTF4YTQ5MlZwbThaZ0ZHZjJMbWY4YklKd2NIUVByYkdYb1BxVG5rNE5HYnpPOUNOZ281YTl0V0lhZnQ0cVZ3Y1kyVFhEa2h3eVBZUUg4dm0zc2EzWmxIX2UtcDk2TFRlR1hIWXJrMjc4ZHFBcGJjcEhWdzlvMXZlcUtyVzVoMjhJaTNjSENYc2M2RnZjZVBOWFMtM2VIdUlEVUYzbTYxd1EzV2RuLTR3SkJMTXQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:21Z",
-      "Hormuz Disruption Delays $18 Billion North Field South and West LNG Expansions by QatarEnergy",
-      [
-        "QatarEnergy"
-      ],
-      "Construction Review",
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3hCV0M2YjRockFhZndzVF9rLTlRTXRDVXZjdE1mYW5raFhlNG5feWZMdEF0M0hheVlnS0ZBZTNoakJHTEFPNWQwZzVUTUNqazNyUmFXVXljMnc0dG9nVV9sNTQ4azNteGFDcjZjOV93dmViMU1JdG45eF9WLUhQNWxoTFJYeFNwdG5MakNkY3V5bVVtRUkzTGx2YVdDT3hWTVg5S3RhNzI5Y2hUVEdTMmtaWXZLbkduQ3BDMGc1Z3pWal9ubHhyMVZR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:10Z",
-      "SLB and Nabors advance drilling automation",
-      [
-        "SLB"
-      ],
-      "Oilfield Technology",
-      "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2RVbGtDZU82aDVzSFc3MUNoT1dfYXFLUUJ1a3ZjRzVuRFlidjdVUUZWVmlEYkNaWUdoT3ZNeldmcDlfSzdFSjQ1SzRoOFdTWURpQVVyUHR4M2JBTERyWmJxYVRBNXUzTktvTkZXQ1dsbzhaTHNQa1JHcTkyaWdxbDdRVy1YX2NqQ09hWEsxUndHbkZMbG9ZQXRSY2tMY1NidW80UEQ4TzliS0RtNS1tVg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T10:06Z",
-      "QatarEnergy set to increase US LNG buys as its chases world trading crown",
-      [
-        "QatarEnergy"
-      ],
-      "TradeWinds News",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1pNNFNaXzBPVlpHTnkyVUxlbVlOSVh6eFhIVXpfNUNoTEQ2ZXpsb2RTdWVCaWpmcDNmSk9zUFZtMFN5ak5yTVhJOExiNEVGVjMwSGtjWFdldml6RUdnTmFpUVFtQ0JvLS04NWJZV2JsUmxkMFpIVmY0UmpPWkQyNGd4ZC1oN2x1SGI5cXNKb2lWUy1TWm1paDY2UXBTQkRKZW55clBOc3Y2QVltSEhEUlhOVERDWG9sUUNxcw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:49Z",
-      "QatarEnergy's North Field West Expansion Faces Hormuz-Related Setback",
-      [
-        "QatarEnergy"
-      ],
-      "Asian Oil and Gas News",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUpLaHRycDk2ckhOaHlVR0NyUGd4ZDIzUWIzTWtnS2NuZUNJVXVpcUJJaUlXOGVVUlZXUkY3VGtrY2VvNkhUanE2VEotM1VUX3MzSG9hV3dFTzNMMzZVTGUwbjk2a1hTNHdJTmdLYUxUSzdmOXNlN1lhMUplUm1IMFBqVGNwZmkyX0NtMnByMnZpZDh6MGVoQjYxNHdBUHNESEN3Rw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:21Z",
-      "Shell CEO Says Blockade May Mean Energy Shortages Last Into 2027",
-      [
-        "Shell"
-      ],
-      "EnergyNow.com",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUE5peTN1Q0FReVdyZWZzcWNOa3h4c1U3TkluZjliZDRaaEhHV2d3c09QX3hPZjFLUUdzRzRLdjkwR2RyWGdpd2dmTGxGQzlmUk8tOEFYTGNzSGJaMUZreVJtak5sU3BBbjUzekNhUS05ZjNEUTcxUzdFZGNETFNrd1pCTEhFRjZOSkt4ZDR2dzA1Tkd3S05CdkdIbw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:21Z",
-      "Equinor discovers gas in the North Sea",
-      [
-        "Equinor"
-      ],
-      "Oilfield Technology",
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnNaZmpYbXloVzBrYkVxaUF6dFdIXzItemxOZi16S2pVNkNkYXRHYVRJN2hGMEdwVXF2c211cTZjMlVob09XSGxlZHJZZ1hud0VMbEpqUHRFa3pQemRtWXowNkg5VmVTaW1DZlBOZDBRNjNfS2xLMXRkbVV0dXlnYldUWVpiZkdpUmk5Tjk1NElUcG1MeW9ITWRhc2FSMEt4?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:19Z",
-      "Oil prices rebounded on Middle East supply fears, lifting London-listed energy stocks including Ithaca, BP and Shell.",
-      [
-        "Shell",
-        "BP"
-      ],
-      "Pluang",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVkRSMXRiN08zUFZTMHhXT2g4SkJVQXB5UTFLSk4yMXFEOThhT3YxZ2d1clEyN0JJN0N5bXlMM09GU2xBV3JQVzRfMWZWbkVKYkVjSWc1Z1FnZi0zZkdjZVF2RGpVYmxHcFpqUmtSOXl3bkQtS0FrU3dhVHpzMEZKRjRZSUNaeUl1eDFJ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:02Z",
-      "Transocean (NYSE:RIG) Expands Contract Backlog as Valaris Deal Advances",
-      [
-        "Transocean"
-      ],
-      "Kalkine Media",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEp6eExPR2wyckJ5aXJBMGxGYmVLQ0JrLW1mMHdJcEM3eERoX2cxQ0xQT2JvclB4aDZDeUM2TWJiZ05wQjBjWFNZS3czaVdCQ0lyWEJQTFNQX3RjeWp6OGcwdkJRb1VKXzJBSGVRRGlkUzVXdlZjSnhiX1ZhZjZQSklBLXBkQTY1NmF1MW1kenloRkowSEYxckF5Z0VmTUNYLTVlRUJpMmExUmgza1E?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T09:01Z",
-      "Occidental Petroleum: Operational Efficiency Alone Cannot Offset Lower Oil Prices",
-      [
-        "Occidental"
-      ],
-      "Seeking Alpha",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlQtc25YWnkwemNQTUFWd1k5Wnp0Vnh4ZXlwS0JMaG80QmNxN2xoU25mZmJsbV9udG1MZmJRZlhvbDJVVjEyM3RrRXllN0F1aWlVOXowc3AwZ2ZtWnVOcEJsS2lBRmhmeHdEUHlCSERnVVAtUExGR090NDlvVDVGejVkMVo4Y2N1TDREemlOMUdseThhWXdvMUt1Q0kySlZ6STlweEpaejduRGRzd2hEcjhNUGttS1lwZVNkMTln?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:57Z",
-      "European stocks open lower as chipmakers slip and BP, Shell gain on oil",
-      [
-        "BP",
-        "Shell"
-      ],
-      "MLQ.ai",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUswOENsdmxydExXRGViV3drQWRuN2xuV2Zic2trS3UwMUNzQk1UTnNuODlRbk5CaDQ3Y2xPLVEzOHhMQjhHSl9zUE5fNzJSTmJiVzA0czM4YkQwNnQtdTcyM0s4LWdhVFNFMG9ncnZmekJRcTlYVmxhSFFyZUFGMEVXRExkQ0lRYVJkT0sxRkY3Tm5uWHc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:55Z",
-      "United Drilling Tools Receives International Order from Baker Hughes",
-      [
-        "Baker Hughes"
-      ],
-      "TipRanks",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaGp1a2gxeFhEZl9xaHB1SldTUVJ1X0tmV0dLZWEtWk05NzlNNHhMbkRDSWhqbDByc1F4WnIxUE1pZldjcXNBdTJHd3czVHFMel9TbmU0cFBsYnBRNktTeXRtajRkb1J5NThrbUU1NExrT3pPMWo0czN3c2lUSEppTEo0aHJBZzVrdk1LdUpYaGlxYTNMcWRiUG9sOHZaRUxJbHJZd2VpckwtZUVrOWdMYzgya3N2b2xBWWVyTg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:45Z",
-      "Riyadh Towers Damaged 5 Times In 4 Weeks And Aramco Is Still On The Houthi List",
-      [
-        "Saudi Aramco"
-      ],
-      "https://houseofsaud.com/",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qcDNyTlFBcVRwUVlSOUdubjJQdzNxNXpyNTNHX1ZuNjZqZVRodjR1c08xdmFPelJSRFpCa25qV243MDFQSm9vTUttLTRNaEhEUDBvRndBLVBBbC1LRy1zYUJvYll6cVRoU0k4NXd3?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:38Z",
-      "EagleBurgmann Saudi Arabia Achieves Major Milestone: Saudi Aramco 9COM Approval for Dammam Facility",
-      [
-        "Saudi Aramco"
-      ],
-      "The Manila Times",
-      "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYUdaUXFwZ0hyZk1aR09wcV9pTXgxRzBYdHF1YURWRUU5S0QzU1F6MmFrSG9EMmhtcWZBQmptaTBGV3VPR2VyUndRNmc0c3ZydWpqS0hYOHMxZWJ5T1lnb19sLWROWV9jYWQ1cy1YTkFLM05NMExZQ3lFTjJrbThZV1VXT0lMdFRsUWY1anhBR2xFcWViblBOelYxS1RmeDU0YXNRbUgtT05KS2hBdXlNUE1YT0lNRDludmlOczd5c3RNTDd5ZjlpRWZZLTdST2t0MmVlTGh4RTVqVmVDR0I3ZEVwZlRfc0pKTnJjVDlQUUplTmgxYlNWMVNXbVRpUkVteUE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:38Z",
-      "ADNOC's XRG, MidOcean Revive Santos Takeover Talks",
-      [
-        "ADNOC"
-      ],
-      "ChemAnalyst",
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWdTY3lLQTBJaFV3V0dTclNpajlQcTBVSWhPVVUwM3MzZWQ1WFdaVUswOWZUaWN5Mk5DdDBDN1ZjS2R2alFpSlNiQXIzZE1wODk0Nk9ycXFYaFRSb0Z1MHQ1d0VHLWNsNVpGQWN6WG42em9hci1nTWlfR3RPOFNZWmhCZFJPLWlOdVUyN3pyeUVNdFJSSkNYaUFsWkt6Zy1COHVJTEhPQnZVV0U?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:37Z",
-      "AGS Blue Eagle Lucio Valero earns four podium finishes in U.S. Kids Golf Fall Tour",
-      [
-        "Valero"
-      ],
-      "Ateneo de Manila University",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalBoN2NsejdLYVdPQVFaVk9DaW50MVZaUGVzWWFKUm1sZFNUUVdmQ1M5WU5STS1oTEk2U2prMDdFRnpSb3BjRk5pYjdKMlktSnpnS2MyS3UtLWhIakVYd2ExM0ZHWWRTRVMzTVZfRFBLdzN1aTR5bTBqUFhHLWVuRjdyRHVxbUR5eGdxRks5TkpEdWFzOHc4NFk1N291dTMtRWhhaU5veWFjQVY3RXFRWFFwYw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-07T08:34Z",
-      "BP and Shell climb as Middle East supply fears lift oil and gas stocks",
-      [
-        "BP",
-        "Shell"
-      ],
-      "Proactive financial news",
-      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0JJbjBnMmx0ZElLOENDbE43RG05ZFcyYWlnY1g4b21qdThMa1Zwa3lidXoxRGF0M2paTjJjNTFGYXVNZHVUelV5RmNBM3FLeUtYWmVPTl81WVNfWk9Tdmc1SFpBMnkyeHVUVllGU2pIQ0R3cDNtVnBLZE5wbVg3Y2djS2JsekVqTXlGM0Qtd2Y2OUVVY0ZqOEJNWTRpN3FMbzMzdDM4RUxnMUJjekNJa3oxY3FBenZNQThoYVh0elh3Xy03ZkxYakFJa1N4UzBGTzU5b09VMXI?oc=5",
-      ""
     ]
-  ]
+  ],
+  "financials": {
+    "SLB": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=87347&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 9284000000,
+          "net_income": 1095000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 8490000000,
+          "net_income": 797000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 8546000000,
+          "net_income": 1014000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 8928000000,
+          "net_income": 739000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 9744000000,
+          "net_income": 824000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 8721000000,
+          "net_income": 752000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 8972000000,
+          "net_income": 786000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 9449000000,
+          "net_income": 735000000
+        }
+      ]
+    },
+    "Halliburton": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=45012&type=10-",
+      "quarters": [
+        {
+          "end": "2016-09-30",
+          "revenue": 3833000000,
+          "net_income": 6000000
+        },
+        {
+          "end": "2016-12-31",
+          "revenue": 4021000000,
+          "net_income": -149000000
+        },
+        {
+          "end": "2017-03-31",
+          "revenue": 4279000000,
+          "net_income": -32000000
+        },
+        {
+          "end": "2017-06-30",
+          "revenue": 4957000000,
+          "net_income": 28000000
+        },
+        {
+          "end": "2017-09-30",
+          "revenue": 5444000000,
+          "net_income": 365000000
+        },
+        {
+          "end": "2017-12-31",
+          "revenue": 5940000000,
+          "net_income": -824000000
+        },
+        {
+          "end": "2018-03-31",
+          "revenue": 5740000000,
+          "net_income": 46000000
+        },
+        {
+          "end": "2018-06-30",
+          "revenue": 6147000000,
+          "net_income": 511000000
+        }
+      ]
+    },
+    "Baker Hughes": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1701605&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 7364000000,
+          "net_income": 1179000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 6427000000,
+          "net_income": 402000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 6910000000,
+          "net_income": 701000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 7010000000,
+          "net_income": 609000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 7386000000,
+          "net_income": 876000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 6587000000,
+          "net_income": 930000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 6742000000,
+          "net_income": 681000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 8025000000,
+          "net_income": 411000000
+        }
+      ]
+    },
+    "Transocean": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1451505&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 952000000,
+          "net_income": 7000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 906000000,
+          "net_income": -79000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 988000000,
+          "net_income": -938000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 1028000000,
+          "net_income": -1923000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 1043000000,
+          "net_income": 25000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 1081000000,
+          "net_income": 71000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 966000000,
+          "net_income": 170000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 937000000,
+          "net_income": 26000000
+        }
+      ]
+    },
+    "ExxonMobil": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2115436&type=10-",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 81506000000,
+          "net_income": 7082000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 85294000000,
+          "net_income": 7548000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 116017000000,
+          "net_income": 14525000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 113164000000,
+          "net_income": 15413000000
+        }
+      ]
+    },
+    "Chevron": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=93410&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 52226000000,
+          "net_income": 3278000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 47610000000,
+          "net_income": 3500000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 44822000000,
+          "net_income": 2490000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 49726000000,
+          "net_income": 3539000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 46873000000,
+          "net_income": 2771000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 48607000000,
+          "net_income": 2210000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 70055000000,
+          "net_income": 12072000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 67798000000,
+          "net_income": 9924000000
+        }
+      ]
+    },
+    "Shell": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1306965&type=10-",
+      "quarters": [
+        {
+          "end": "2022-03-31",
+          "revenue": 84204000000,
+          "net_income": 7116000000
+        },
+        {
+          "end": "2022-06-30",
+          "revenue": 100059000000,
+          "net_income": 18040000000
+        },
+        {
+          "end": "2023-03-31",
+          "revenue": 86959000000,
+          "net_income": 8709000000
+        },
+        {
+          "end": "2023-06-30",
+          "revenue": 74578000000,
+          "net_income": 3134000000
+        },
+        {
+          "end": "2024-03-31",
+          "revenue": 72478000000,
+          "net_income": 7358000000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 74463000000,
+          "net_income": 3517000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 69234000000,
+          "net_income": 4780000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 65406000000,
+          "net_income": 3601000000
+        }
+      ]
+    },
+    "BP": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=313807&type=10-",
+      "quarters": [
+        {
+          "end": "2018-06-30",
+          "revenue": 76907000000,
+          "net_income": 2799000000
+        },
+        {
+          "end": "2019-06-30",
+          "revenue": 73747000000,
+          "net_income": 1822000000
+        },
+        {
+          "end": "2020-06-30",
+          "revenue": 20776000000,
+          "net_income": -16848000000
+        },
+        {
+          "end": "2021-06-30",
+          "revenue": 37598000000,
+          "net_income": 3116000000
+        },
+        {
+          "end": "2022-06-30",
+          "revenue": 69506000000,
+          "net_income": 9257000000
+        },
+        {
+          "end": "2023-06-30",
+          "revenue": 49479000000,
+          "net_income": 1792000000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 48250000000,
+          "net_income": -129000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 47677000000,
+          "net_income": 1629000000
+        }
+      ]
+    },
+    "TotalEnergies": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=879764&type=10-",
+      "quarters": [
+        {
+          "end": "2022-03-31",
+          "revenue": 68606000000,
+          "net_income": 4944000000
+        },
+        {
+          "end": "2022-06-30",
+          "revenue": 74774000000,
+          "net_income": 5692000000
+        },
+        {
+          "end": "2023-03-31",
+          "revenue": 62603000000,
+          "net_income": 5557000000
+        },
+        {
+          "end": "2023-06-30",
+          "revenue": 56271000000,
+          "net_income": 4088000000
+        },
+        {
+          "end": "2024-03-31",
+          "revenue": 56278000000,
+          "net_income": 5721000000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 53743000000,
+          "net_income": 3787000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 52254000000,
+          "net_income": 3851000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 49627000000,
+          "net_income": 2687000000
+        }
+      ]
+    },
+    "Occidental": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=797468&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 2054000000,
+          "net_income": -120000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 5704000000,
+          "net_income": 945000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 5258000000,
+          "net_income": 468000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 5519000000,
+          "net_income": 842000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 5112000000,
+          "net_income": 114000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 5230000000,
+          "net_income": 3359000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 8065000000,
+          "net_income": 2996000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 6567000000,
+          "net_income": 1821000000
+        }
+      ]
+    },
+    "Equinor": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1140625&type=10-",
+      "quarters": [
+        {
+          "end": "2020-06-30",
+          "revenue": 7603000000,
+          "net_income": -254000000
+        },
+        {
+          "end": "2021-03-31",
+          "revenue": 17589000000,
+          "net_income": 1851000000
+        },
+        {
+          "end": "2021-06-30",
+          "revenue": 17462000000,
+          "net_income": 1938000000
+        },
+        {
+          "end": "2022-03-31",
+          "revenue": 36393000000,
+          "net_income": 4710000000
+        },
+        {
+          "end": "2022-06-30",
+          "revenue": 36459000000,
+          "net_income": 6757000000
+        },
+        {
+          "end": "2024-09-30",
+          "revenue": 25446000000,
+          "net_income": 2282000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 25145000000,
+          "net_income": 1313000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 26049000000,
+          "net_income": -210000000
+        }
+      ]
+    },
+    "Petrobras": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1119639&type=10-",
+      "quarters": [
+        {
+          "end": "2018-06-30",
+          "revenue": 20753000000,
+          "net_income": 2794000000
+        },
+        {
+          "end": "2019-06-30",
+          "revenue": 18502000000,
+          "net_income": 4811000000
+        },
+        {
+          "end": "2020-06-30",
+          "revenue": 9481000000,
+          "net_income": -417000000
+        },
+        {
+          "end": "2021-06-30",
+          "revenue": 20982000000,
+          "net_income": 8121000000
+        },
+        {
+          "end": "2022-06-30",
+          "revenue": 34703000000,
+          "net_income": 11010000000
+        },
+        {
+          "end": "2023-06-30",
+          "revenue": 22979000000,
+          "net_income": 5828000000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 23467000000,
+          "net_income": -344000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 21037000000,
+          "net_income": 4734000000
+        }
+      ]
+    },
+    "Cheniere": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=3570&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 4436000000,
+          "net_income": 2217000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 5444000000,
+          "net_income": 353000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 4641000000,
+          "net_income": 1626000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 4441000000,
+          "net_income": 1049000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 5450000000,
+          "net_income": 3766000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 5868000000,
+          "net_income": -3502000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 5732000000,
+          "net_income": 3068000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 6173000000,
+          "net_income": 1170000000
+        }
+      ]
+    },
+    "Venture Global": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2007855&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 1524000000,
+          "net_income": 990000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 2894000000,
+          "net_income": 517000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 3101000000,
+          "net_income": 475000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3329000000,
+          "net_income": 550000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 4445000000,
+          "net_income": 1191000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 4599000000,
+          "net_income": 625000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 4578000000,
+          "net_income": 1417000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 4756000000,
+          "net_income": 2628000000
+        }
+      ]
+    },
+    "Kinder Morgan": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1506307&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 3987000000,
+          "net_income": 667000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 4241000000,
+          "net_income": 717000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 4042000000,
+          "net_income": 715000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 4146000000,
+          "net_income": 628000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 4508000000,
+          "net_income": 996000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 4828000000,
+          "net_income": 976000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 4477000000,
+          "net_income": 867000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 4531000000,
+          "net_income": 764000000
+        }
+      ]
+    },
+    "Enterprise Products": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1061219&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 14201000000,
+          "net_income": 1619000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 15417000000,
+          "net_income": 1393000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 11363000000,
+          "net_income": 1435000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 12023000000,
+          "net_income": 1338000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 13793000000,
+          "net_income": 1644000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 14386000000,
+          "net_income": 1482000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 18269000000,
+          "net_income": 1840000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 17948000000,
+          "net_income": 1624000000
+        }
+      ]
+    },
+    "Energy Transfer": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1276187&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 19541000000,
+          "net_income": 1077000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 21020000000,
+          "net_income": 1323000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 19242000000,
+          "net_income": 1163000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 19954000000,
+          "net_income": 1019000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 25320000000,
+          "net_income": 928000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 27771000000,
+          "net_income": 1254000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 34334000000,
+          "net_income": 2088000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 37103000000,
+          "net_income": 1207000000
+        }
+      ]
+    },
+    "Williams": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=107263&type=10-",
+      "quarters": [
+        {
+          "end": "2024-09-30",
+          "revenue": 2653000000,
+          "net_income": 706000000
+        },
+        {
+          "end": "2024-12-31",
+          "revenue": 2743000000,
+          "net_income": 486000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 3048000000,
+          "net_income": 691000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 2781000000,
+          "net_income": 546000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 2923000000,
+          "net_income": 647000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3198000000,
+          "net_income": 734000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3030000000,
+          "net_income": 865000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3053000000,
+          "net_income": 827000000
+        }
+      ]
+    },
+    "Frontline": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=913290&type=10-",
+      "quarters": [
+        {
+          "end": "2011-09-30",
+          "revenue": 173914000,
+          "net_income": -166156000
+        },
+        {
+          "end": "2012-03-31",
+          "revenue": 149253000,
+          "net_income": 7175000
+        },
+        {
+          "end": "2012-09-30",
+          "revenue": 126809000,
+          "net_income": -49017000
+        },
+        {
+          "end": "2013-03-31",
+          "revenue": 125903000,
+          "net_income": -18755000
+        },
+        {
+          "end": "2013-06-30",
+          "revenue": 121222000,
+          "net_income": -120277000
+        },
+        {
+          "end": "2014-06-30",
+          "revenue": 118972000,
+          "net_income": -78230000
+        }
+      ]
+    },
+    "DHT": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1331284&type=10-",
+      "quarters": [
+        {
+          "end": "2019-09-30",
+          "revenue": 104740000,
+          "net_income": -9387000
+        },
+        {
+          "end": "2020-09-30",
+          "revenue": 142196000,
+          "net_income": 50669000
+        },
+        {
+          "end": "2021-09-30",
+          "revenue": 59095000,
+          "net_income": -21035000
+        },
+        {
+          "end": "2022-09-30",
+          "revenue": 109938000,
+          "net_income": 7031000
+        },
+        {
+          "end": "2023-09-30",
+          "revenue": 131565000,
+          "net_income": 30759000
+        },
+        {
+          "end": "2024-09-30",
+          "revenue": 142107000,
+          "net_income": 35206000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 107348000,
+          "net_income": 44803000
+        }
+      ]
+    },
+    "Scorpio Tankers": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/STNG/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 241361000.0,
+          "net_income": 84452000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 250903000.0,
+          "net_income": 128118000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 312860000.0,
+          "net_income": 216264000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 408734000.0,
+          "net_income": 387536000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 266467000.0,
+          "net_income": 224316000.0
+        }
+      ]
+    },
+    "CMB.TECH": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CMBT/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 387808000.0,
+          "net_income": 7768000.0
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 454248000.0,
+          "net_income": 19872000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 588980000.0,
+          "net_income": 89058000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 519630000.0,
+          "net_income": 368834000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 703943000.0,
+          "net_income": 364380000.0
+        }
+      ]
+    },
+    "Flex LNG": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FLNG/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 85680000.0,
+          "net_income": 16818000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 87537000.0,
+          "net_income": 21550000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 80457000.0,
+          "net_income": 19511000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 106799000.0,
+          "net_income": 44851000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 97381000.0,
+          "net_income": 42832000.0
+        }
+      ]
+    },
+    "Phillips 66": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1534701&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 33685000000,
+          "net_income": 8000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 30430000000,
+          "net_income": 487000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 33323000000,
+          "net_income": 877000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 34515000000,
+          "net_income": 133000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 34108000000,
+          "net_income": 2906000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 32540000000,
+          "net_income": 207000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 51004000000,
+          "net_income": 3847000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 50540000000,
+          "net_income": 5616000000
+        }
+      ]
+    },
+    "Reliance": {
+      "currency": "INR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 2436320000000.0,
+          "net_income": 269940000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 2649050000000.0,
+          "net_income": 186450000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 2940590000000.0,
+          "net_income": 169710000000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3094680000000.0,
+          "net_income": 209460000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 3306010000000.0,
+          "net_income": 255480000000.0
+        }
+      ]
+    }
+  }
 }
