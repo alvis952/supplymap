@@ -36,9 +36,15 @@ jobs:
           python-version: "3.12"
       - name: Build the site
         run: python build_site.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true   # Pages not switched on yet: skip quietly instead of failing every run
+      - if: steps.pages.outcome != 'success'
+        run: echo "::warning::GitHub Pages is off. Turn it on in Settings > Pages > Source - GitHub Actions to publish the website."
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deploy
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
