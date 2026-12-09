@@ -241,6 +241,132 @@
    }
   ]
  },
+ "First Solar": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1274494&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 1514031000,
+    "net_income": 393116000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 844568000,
+    "net_income": 209535000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 1097170000,
+    "net_income": 341868000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 1594856000,
+    "net_income": 455943000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1682782000,
+    "net_income": 520883000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1044240000,
+    "net_income": 346619000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1056193000,
+    "net_income": 422569000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1230936000,
+    "net_income": 571063000
+   }
+  ]
+ },
+ "Vestas": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VWS.CO/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 5339000000.0,
+    "net_income": 302000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 6270000000.0,
+    "net_income": 439000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3966000000.0,
+    "net_income": 82000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 4723000000.0,
+    "net_income": 280000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 5677000000.0,
+    "net_income": 320000000.0
+   }
+  ]
+ },
+ "Enphase": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1463101&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 382713000,
+    "net_income": 62160000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 356084000,
+    "net_income": 29730000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 363153000,
+    "net_income": 37052000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 410427000,
+    "net_income": 66638000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 343321000,
+    "net_income": 38713000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 282900000,
+    "net_income": -7406000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 291854000,
+    "net_income": 36079000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 293329000,
+    "net_income": 23387000
+   }
+  ]
+ },
  "NuScale": {
   "currency": "USD",
   "source": "SEC filings",
@@ -619,238 +745,97 @@
    }
   ]
  },
- "Vertiv": {
+ "Fluence": {
   "currency": "USD",
   "source": "SEC filings",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674101&type=10-",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-",
   "quarters": [
    {
     "end": "2024-12-31",
-    "revenue": 2346400000,
-    "net_income": 147000000
+    "revenue": 186788000,
+    "net_income": -41466000
    },
    {
     "end": "2025-03-31",
-    "revenue": 2036000000,
-    "net_income": 164500000
+    "revenue": 431618000,
+    "net_income": -31046000
    },
    {
     "end": "2025-06-30",
-    "revenue": 2638100000,
-    "net_income": 324200000
+    "revenue": 602533000,
+    "net_income": 6252000
    },
    {
     "end": "2025-09-30",
-    "revenue": 2675800000,
-    "net_income": 398500000
+    "revenue": 1041891000,
+    "net_income": 17946000
    },
    {
     "end": "2025-12-31",
-    "revenue": 2880000000,
-    "net_income": 445600000
+    "revenue": 475234000,
+    "net_income": -45070000
    },
    {
     "end": "2026-03-31",
-    "revenue": 2649500000,
-    "net_income": 390100000
+    "revenue": 464891000,
+    "net_income": -20927000
    },
    {
     "end": "2026-06-30",
-    "revenue": 3274300000,
-    "net_income": 497800000
+    "revenue": 649848000,
+    "net_income": -32817000
    },
    {
     "end": "2026-09-30",
-    "revenue": 4312800000,
-    "net_income": 764500000
+    "revenue": 744091000,
+    "net_income": -106840000
    }
   ]
  },
- "Modexus": {
+ "Tesla": {
   "currency": "USD",
   "source": "SEC filings",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=67347&type=10-",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-",
   "quarters": [
    {
     "end": "2024-12-31",
-    "revenue": 616800000,
-    "net_income": 41000000
+    "revenue": 25707000000,
+    "net_income": 2190000000
    },
    {
     "end": "2025-03-31",
-    "revenue": 647200000,
-    "net_income": 49600000
+    "revenue": 19335000000,
+    "net_income": 409000000
    },
    {
     "end": "2025-06-30",
-    "revenue": 682800000,
-    "net_income": 51200000
+    "revenue": 22496000000,
+    "net_income": 1172000000
    },
    {
     "end": "2025-09-30",
-    "revenue": 738900000,
-    "net_income": 44400000
+    "revenue": 28095000000,
+    "net_income": 1373000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 805000000,
-    "net_income": -47400000
+    "revenue": 24901000000,
+    "net_income": 901000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 954400000,
-    "net_income": 73300000
+    "revenue": 22387000000,
+    "net_income": 477000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 874100000,
-    "net_income": 73900000
+    "revenue": 28236000000,
+    "net_income": 1114000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 994400000,
-    "net_income": 30000000
-   }
-  ]
- },
- "Trane": {
-  "currency": "USD",
-  "source": "SEC filings",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1466258&type=10-",
-  "quarters": [
-   {
-    "end": "2024-12-31",
-    "revenue": 4874100000,
-    "net_income": 604300000
-   },
-   {
-    "end": "2025-03-31",
-    "revenue": 4688500000,
-    "net_income": 604900000
-   },
-   {
-    "end": "2025-06-30",
-    "revenue": 5746400000,
-    "net_income": 874800000
-   },
-   {
-    "end": "2025-09-30",
-    "revenue": 5742500000,
-    "net_income": 847600000
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": 5144500000,
-    "net_income": 591300000
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 4969400000,
-    "net_income": 584400000
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 6353500000,
-    "net_income": 925700000
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 6759700000,
-    "net_income": 1048700000
-   }
-  ]
- },
- "Johnson Controls": {
-  "currency": "USD",
-  "source": "SEC filings",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=833444&type=10-",
-  "quarters": [
-   {
-    "end": "2024-12-31",
-    "revenue": 5426000000,
-    "net_income": 419000000
-   },
-   {
-    "end": "2025-03-31",
-    "revenue": 5676000000,
-    "net_income": 478000000
-   },
-   {
-    "end": "2025-06-30",
-    "revenue": 6052000000,
-    "net_income": 701000000
-   },
-   {
-    "end": "2025-09-30",
-    "revenue": 6442000000,
-    "net_income": 1693000000
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": 5797000000,
-    "net_income": 524000000
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 6142000000,
-    "net_income": 613000000
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 6614000000,
-    "net_income": 749000000
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 7113000000,
-    "net_income": 967000000
-   }
-  ]
- },
- "Comfort Systems USA": {
-  "currency": "USD",
-  "source": "SEC filings",
-  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1035983&type=10-",
-  "quarters": [
-   {
-    "end": "2024-12-31",
-    "revenue": 1867804000,
-    "net_income": 145870000
-   },
-   {
-    "end": "2025-03-31",
-    "revenue": 1831286000,
-    "net_income": 169289000
-   },
-   {
-    "end": "2025-06-30",
-    "revenue": 2173319000,
-    "net_income": 230848000
-   },
-   {
-    "end": "2025-09-30",
-    "revenue": 2450969000,
-    "net_income": 291615000
-   },
-   {
-    "end": "2025-12-31",
-    "revenue": -4624288000,
-    "net_income": 330806000
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 2865332000,
-    "net_income": 370378000
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 3265656000,
-    "net_income": 441602000
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 3766302000,
-    "net_income": 489044000
+    "revenue": 28046000000,
+    "net_income": 787000000
    }
   ]
  },
@@ -1089,6 +1074,70 @@
    }
   ]
  },
+ "Brookfield Renewable": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BEP/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1596000000.0,
+    "net_income": -57000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1539000000.0,
+    "net_income": 167000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1514000000.0,
+    "net_income": -115000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1710000000.0,
+    "net_income": -104000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1780000000.0,
+    "net_income": -148000000.0
+   }
+  ]
+ },
+ "\u00d8rsted": {
+  "currency": "DKK",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ORSTED.CO/financials",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 15047000000.0,
+    "net_income": 3096000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 19983000000.0,
+    "net_income": -3461000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 24663000000.0,
+    "net_income": 2323000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 18897000000.0,
+    "net_income": 518000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 19764000000.0,
+    "net_income": -963000000.0
+   }
+  ]
+ },
  "Dominion": {
   "currency": "USD",
   "source": "SEC filings",
@@ -1277,6 +1326,129 @@
    }
   ]
  },
+ "Duke Energy": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326160&type=10-",
+  "quarters": [
+   {
+    "end": "2018-03-31",
+    "revenue": 5928000000,
+    "net_income": 620000000
+   }
+  ]
+ },
+ "Exelon": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1109357&type=10-",
+  "quarters": [
+   {
+    "end": "2024-06-30",
+    "revenue": 5361000000,
+    "net_income": 448000000
+   },
+   {
+    "end": "2024-09-30",
+    "revenue": 6154000000,
+    "net_income": 707000000
+   },
+   {
+    "end": "2024-12-31",
+    "revenue": 5470000000,
+    "net_income": 647000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 6714000000,
+    "net_income": 908000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 5427000000,
+    "net_income": 391000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 6705000000,
+    "net_income": 875000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 5412000000,
+    "net_income": 594000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 7242000000,
+    "net_income": 919000000
+   }
+  ]
+ },
+ "Iberdrola": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/IBE.MC/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 10300100000.0,
+    "net_income": null
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 10212800000.0,
+    "net_income": 978000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 12017600000.0,
+    "net_income": 1711300000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 10451500000.0,
+    "net_income": 2625000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 11935900000.0,
+    "net_income": 1479800000.0
+   }
+  ]
+ },
+ "Enel": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ENEL.MI/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 16152000000.0,
+    "net_income": 1808000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 16142000000.0,
+    "net_income": -1011000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 18579000000.0,
+    "net_income": 1861000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 17049000000.0,
+    "net_income": 1882000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 20417000000.0,
+    "net_income": 1891000000.0
+   }
+  ]
+ },
  "Oklo": {
   "currency": "USD",
   "source": "SEC filings",
@@ -1300,11 +1472,6 @@
   "url": "https://finance.yahoo.com/quote/CCJ/financials",
   "quarters": [
    {
-    "end": "2025-06-30",
-    "revenue": 877016000.0,
-    "net_income": 320888000.0
-   },
-   {
     "end": "2025-09-30",
     "revenue": 614555000.0,
     "net_income": -141000.0
@@ -1318,6 +1485,11 @@
     "end": "2026-03-31",
     "revenue": 845365000.0,
     "net_income": 130751000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 813772000.0,
+    "net_income": 25219000.0
    },
    {
     "end": "2026-09-30",

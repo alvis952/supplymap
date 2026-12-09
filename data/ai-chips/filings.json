@@ -607,5 +607,19 @@
     "accession": "0001730168-26-000089",
     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
     "company": "Broadcom"
+  },
+  "NVIDIA_0001045810-26-000101.txt": {
+    "form": "10-Q",
+    "date": "2026-12-09",
+    "accession": "0001045810-26-000101",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "company": "NVIDIA"
+  },
+  "NVIDIA_0001045810-26-000100.txt": {
+    "form": "8-K",
+    "date": "2026-12-09",
+    "accession": "0001045810-26-000100",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+    "company": "NVIDIA"
   }
 }

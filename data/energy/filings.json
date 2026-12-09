@@ -754,5 +754,131 @@
     "accession": "0001769628-26-000490",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
     "company": "CoreWeave"
+  },
+  "First_Solar_0001274494-26-000215.txt": {
+    "form": "8-K",
+    "date": "2026-11-30",
+    "accession": "0001274494-26-000215",
+    "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000215/fslr-20261127.htm",
+    "company": "First Solar"
+  },
+  "First_Solar_0001274494-26-000212.txt": {
+    "form": "10-Q",
+    "date": "2026-10-29",
+    "accession": "0001274494-26-000212",
+    "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm",
+    "company": "First Solar"
+  },
+  "First_Solar_0001274494-26-000021.txt": {
+    "form": "10-K",
+    "date": "2026-02-24",
+    "accession": "0001274494-26-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
+    "company": "First Solar"
+  },
+  "Enphase_0001463101-26-000112.txt": {
+    "form": "8-K",
+    "date": "2026-11-20",
+    "accession": "0001463101-26-000112",
+    "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/enph-20261120.htm",
+    "company": "Enphase"
+  },
+  "Enphase_0001463101-26-000102.txt": {
+    "form": "10-Q",
+    "date": "2026-10-27",
+    "accession": "0001463101-26-000102",
+    "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm",
+    "company": "Enphase"
+  },
+  "Enphase_0001463101-26-000013.txt": {
+    "form": "10-K",
+    "date": "2026-02-17",
+    "accession": "0001463101-26-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm",
+    "company": "Enphase"
+  },
+  "Fluence_0001868941-26-000057.txt": {
+    "form": "10-K",
+    "date": "2026-11-23",
+    "accession": "0001868941-26-000057",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+    "company": "Fluence"
+  },
+  "Fluence_0001868941-26-000056.txt": {
+    "form": "8-K",
+    "date": "2026-11-23",
+    "accession": "0001868941-26-000056",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/flnc-20261123.htm",
+    "company": "Fluence"
+  },
+  "Fluence_0001868941-26-000029.txt": {
+    "form": "10-Q",
+    "date": "2026-08-05",
+    "accession": "0001868941-26-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000029/flnc-20260630.htm",
+    "company": "Fluence"
+  },
+  "Tesla_0001628280-26-077532.txt": {
+    "form": "8-K",
+    "date": "2026-12-07",
+    "accession": "0001628280-26-077532",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+    "company": "Tesla"
+  },
+  "Tesla_0001628280-26-066775.txt": {
+    "form": "10-Q",
+    "date": "2026-10-22",
+    "accession": "0001628280-26-066775",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "company": "Tesla"
+  },
+  "Tesla_0001628280-26-003952.txt": {
+    "form": "10-K",
+    "date": "2026-01-29",
+    "accession": "0001628280-26-003952",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "company": "Tesla"
+  },
+  "Duke_Energy_0001104659-26-132820.txt": {
+    "form": "8-K",
+    "date": "2026-11-30",
+    "accession": "0001104659-26-132820",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_8k.htm",
+    "company": "Duke Energy"
+  },
+  "Duke_Energy_0001326160-26-000051.txt": {
+    "form": "10-Q",
+    "date": "2026-11-05",
+    "accession": "0001326160-26-000051",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+    "company": "Duke Energy"
+  },
+  "Duke_Energy_0001326160-26-000014.txt": {
+    "form": "10-K",
+    "date": "2026-02-26",
+    "accession": "0001326160-26-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+    "company": "Duke Energy"
+  },
+  "Exelon_0001109357-26-000095.txt": {
+    "form": "10-Q",
+    "date": "2026-10-30",
+    "accession": "0001109357-26-000095",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000095/exc-20260930.htm",
+    "company": "Exelon"
+  },
+  "Exelon_0001109357-26-000092.txt": {
+    "form": "8-K",
+    "date": "2026-10-30",
+    "accession": "0001109357-26-000092",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030.htm",
+    "company": "Exelon"
+  },
+  "Exelon_0001109357-26-000018.txt": {
+    "form": "10-K",
+    "date": "2026-02-12",
+    "accession": "0001109357-26-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000018/exc-20251231.htm",
+    "company": "Exelon"
   }
 }

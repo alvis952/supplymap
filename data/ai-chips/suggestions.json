@@ -3206,5 +3206,19 @@
     "status": "approved",
     "confidence": "keyword rule, checked by Claude",
     "id": "541732dd2c17"
+  },
+  {
+    "type": "edge",
+    "from": "NVIDIA",
+    "to": "OpenAI",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "Credit Support Guarantees SB Energy Corp. credit support guarantees – In the third quarter of fiscal year 2027, we entered into guarantees with SB Energy Corp., or SB Energy, capped at a total of $105 billion, to provide credit support on a land, power, and shell buildout with subsidiaries of SB Energy that are deemed to be VIEs, on behalf of a customer, an affiliate of OpenAI Group PBC, or OpenAI, related to leases for approximately 4.25 gigawatts of IT load in the aggregate at SB Energy’s PORTS Technology 19 NVIDIA Corporation and Subsidiaries Notes to Condensed Consolidated Financial Statements (Continued) (Unaudited) Campus in Pike County, Ohio.",
+    "source": "NVIDIA 10-Q filed 2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "c6c1e1a62c19",
+    "already_on_map": true
   }
 ]
