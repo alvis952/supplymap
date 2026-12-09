@@ -712,5 +712,26 @@
     "accession": "0001769628-26-000104",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
     "company": "CoreWeave"
+  },
+  "Modexus_0001104659-26-135799.txt": {
+    "form": "8-K",
+    "date": "2026-12-09",
+    "accession": "0001104659-26-135799",
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+    "company": "Modexus"
+  },
+  "Constellation_0001868275-26-000125.txt": {
+    "form": "8-K",
+    "date": "2026-12-09",
+    "accession": "0001868275-26-000125",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+    "company": "Constellation"
+  },
+  "Dominion_0001193125-26-491306.txt": {
+    "form": "8-K",
+    "date": "2026-12-09",
+    "accession": "0001193125-26-491306",
+    "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526491306/d188810d8k.htm",
+    "company": "Dominion"
   }
 }

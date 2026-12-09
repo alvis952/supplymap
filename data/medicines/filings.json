@@ -565,5 +565,19 @@
     "accession": "0001156039-26-000013",
     "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
     "company": "Elevance"
+  },
+  "Sanofi_0001193125-26-491732.txt": {
+    "form": "6-K",
+    "date": "2026-12-09",
+    "accession": "0001193125-26-491732",
+    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484d6k.htm",
+    "company": "Sanofi"
+  },
+  "GSK_0001654954-26-010458.txt": {
+    "form": "6-K",
+    "date": "2026-12-09",
+    "accession": "0001654954-26-010458",
+    "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010458/a5911g.htm",
+    "company": "GSK"
   }
 }

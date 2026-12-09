@@ -1,23 +1,36 @@
 {
- "updated": "2026-12-09 05:06 UTC",
+ "updated": "2026-12-09 18:26 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 111,
-   "likely_loaded": 16,
-   "moving": 38
+   "tankers": 119,
+   "likely_loaded": 14,
+   "moving": 48
   }
  ],
- "heading_to_russian_oil_ports": 41,
+ "heading_to_russian_oil_ports": 36,
  "by_russian_port": {
-  "Ust-Luga": 25,
-  "Primorsk": 10,
-  "St Petersburg": 2,
-  "Vysotsk": 4
+  "Ust-Luga": 23,
+  "St Petersburg": 4,
+  "Primorsk": 7,
+  "Vysotsk": 2
  },
- "no_declared_destination": 20,
- "tracked_ships": [],
+ "no_declared_destination": 24,
+ "tracked_ships": [
+  {
+   "mmsi": 538005401,
+   "imo": 9686883,
+   "name": "STI HACKNEY",
+   "company": "Scorpio Tankers",
+   "destination": "FISKV",
+   "russian_port": null,
+   "draught": 6.9,
+   "lat": 59.809432,
+   "lon": 25.077015,
+   "speed": 15.6
+  }
+ ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
 }
