@@ -1,33 +1,48 @@
 {
  "Albemarle": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ALB/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=915913&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 1231713000,
+    "net_income": 75293000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 1076881000,
+    "net_income": 41348000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 1329992000,
+    "net_income": 22897000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 1307829000.0,
-    "net_income": -160694000.0
+    "revenue": 1307829000,
+    "net_income": -160694000
    },
    {
     "end": "2025-12-31",
-    "revenue": 1428031000.0,
-    "net_income": -414179000.0
+    "revenue": 1428031000,
+    "net_income": -414179000
    },
    {
     "end": "2026-03-31",
-    "revenue": 1428731000.0,
-    "net_income": 319091000.0
+    "revenue": 1428731000,
+    "net_income": 319091000
    },
    {
     "end": "2026-06-30",
-    "revenue": 1743313000.0,
-    "net_income": 479959000.0
+    "revenue": 1743313000,
+    "net_income": 479959000
    },
    {
     "end": "2026-09-30",
-    "revenue": 1553097000.0,
-    "net_income": 296755000.0
+    "revenue": 1553097000,
+    "net_income": 296755000
    }
   ]
  },
@@ -97,33 +112,48 @@
  },
  "MP Materials": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/MP/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1801368&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 60986000,
+    "net_income": -22342000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 60810000,
+    "net_income": -22648000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 57393000,
+    "net_income": -30872000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 52823000.0,
-    "net_income": -41780000.0
+    "revenue": 53553000,
+    "net_income": -41780000
    },
    {
     "end": "2025-12-31",
-    "revenue": 55208000.0,
-    "net_income": 9426000.0
+    "revenue": 52685000,
+    "net_income": 9426000
    },
    {
     "end": "2026-03-31",
-    "revenue": 92214000.0,
-    "net_income": -7968000.0
+    "revenue": 90649000,
+    "net_income": -7968000
    },
    {
     "end": "2026-06-30",
-    "revenue": 108490000.0,
-    "net_income": -20296000.0
+    "revenue": 108490000,
+    "net_income": -20296000
    },
    {
     "end": "2026-09-30",
-    "revenue": 119584000.0,
-    "net_income": -20710000.0
+    "revenue": 147655000,
+    "net_income": -20710000
    }
   ]
  },
@@ -353,65 +383,95 @@
  },
  "NXP": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/NXPI/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413447&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 3135000000.0,
-    "net_income": 631000000.0
+    "end": "2024-12-31",
+    "revenue": 3111000000,
+    "net_income": 495000000
+   },
+   {
+    "end": "2025-03-30",
+    "revenue": 2835000000,
+    "net_income": 490000000
+   },
+   {
+    "end": "2025-06-29",
+    "revenue": 2926000000,
+    "net_income": 445000000
+   },
+   {
+    "end": "2025-09-28",
+    "revenue": 3173000000,
+    "net_income": 631000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 3433000000.0,
-    "net_income": 455000000.0
+    "revenue": 3335000000,
+    "net_income": 455000000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 3144000000.0,
-    "net_income": 1122000000.0
+    "end": "2026-03-29",
+    "revenue": 3181000000,
+    "net_income": 1122000000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 3447000000.0,
-    "net_income": 767000000.0
+    "end": "2026-06-28",
+    "revenue": 3496000000,
+    "net_income": 767000000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 3742000000.0,
-    "net_income": 884000000.0
+    "end": "2026-09-27",
+    "revenue": 3786000000,
+    "net_income": 884000000
    }
   ]
  },
  "onsemi": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ON/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1097864&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 1550900000.0,
-    "net_income": 255000000.0
+    "end": "2024-12-31",
+    "revenue": 1722500000,
+    "net_income": 379900000
+   },
+   {
+    "end": "2025-04-04",
+    "revenue": 1445700000,
+    "net_income": -486100000
+   },
+   {
+    "end": "2025-07-04",
+    "revenue": 1468700000,
+    "net_income": 170300000
+   },
+   {
+    "end": "2025-10-03",
+    "revenue": 1550900000,
+    "net_income": 255000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 1530100000.0,
-    "net_income": 181800000.0
+    "revenue": 1530100000,
+    "net_income": 181800000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 1513300000.0,
-    "net_income": -33400000.0
+    "end": "2026-04-03",
+    "revenue": 1513300000,
+    "net_income": -33400000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 1603500000.0,
-    "net_income": 226800000.0
+    "end": "2026-07-03",
+    "revenue": 1603500000,
+    "net_income": 226800000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 1722300000.0,
-    "net_income": 313900000.0
+    "end": "2026-10-02",
+    "revenue": 1722300000,
+    "net_income": 313900000
    }
   ]
  },
@@ -449,129 +509,189 @@
  },
  "Wolfspeed": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/WOLF/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=895419&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 196800000.0,
-    "net_income": -643600000.0
+    "end": "2024-12-29",
+    "revenue": 180500000,
+    "net_income": -372200000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 168500000.0,
-    "net_income": -150600000.0
+    "end": "2025-03-30",
+    "revenue": 185400000,
+    "net_income": -285500000
    },
    {
-    "end": "2026-03-31",
-    "revenue": 150200000.0,
-    "net_income": -119900000.0
+    "end": "2025-06-29",
+    "revenue": 197000000,
+    "net_income": -669300000
    },
    {
-    "end": "2026-06-30",
-    "revenue": 149600000.0,
-    "net_income": -145300000.0
+    "end": "2025-09-28",
+    "revenue": 196800000,
+    "net_income": -643600000
    },
    {
-    "end": "2026-09-30",
-    "revenue": 155000000.0,
-    "net_income": -143800000.0
+    "end": "2025-09-29",
+    "revenue": 196800000,
+    "net_income": 420200000
+   },
+   {
+    "end": "2025-12-28",
+    "revenue": 168500000,
+    "net_income": -150600000
+   },
+   {
+    "end": "2026-03-29",
+    "revenue": 150200000,
+    "net_income": -119900000
+   },
+   {
+    "end": "2026-09-27",
+    "revenue": 155000000,
+    "net_income": -143800000
    }
   ]
  },
  "Aptiv": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/APTV/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1521332&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 4907000000,
+    "net_income": 268000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 4825000000,
+    "net_income": -11000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 3199000000,
+    "net_income": 393000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 3127000000.0,
-    "net_income": -355000000.0
+    "revenue": 3127000000,
+    "net_income": -355000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 5153000000.0,
-    "net_income": 138000000.0
+    "revenue": 5153000000,
+    "net_income": 138000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 5086000000.0,
-    "net_income": 189000000.0
+    "revenue": 5086000000,
+    "net_income": 189000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 3274000000.0,
-    "net_income": 248000000.0
+    "revenue": 3274000000,
+    "net_income": 248000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 3199000000.0,
-    "net_income": 194000000.0
+    "revenue": 3199000000,
+    "net_income": 194000000
    }
   ]
  },
  "BorgWarner": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BWA/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=908255&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 3439000000,
+    "net_income": -405000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 3515000000,
+    "net_income": 157000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 3638000000,
+    "net_income": 224000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 3591000000.0,
-    "net_income": 158000000.0
+    "revenue": 3591000000,
+    "net_income": 158000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 3572000000.0,
-    "net_income": -262000000.0
+    "revenue": 3572000000,
+    "net_income": -262000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 3533000000.0,
-    "net_income": 242000000.0
+    "revenue": 3533000000,
+    "net_income": 242000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 3648000000.0,
-    "net_income": 277000000.0
+    "revenue": 3648000000,
+    "net_income": 277000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 3487000000.0,
-    "net_income": 221000000.0
+    "revenue": 3487000000,
+    "net_income": 221000000
    }
   ]
  },
  "Tesla": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/TSLA/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 25707000000,
+    "net_income": 2190000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 19335000000,
+    "net_income": 409000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 22496000000,
+    "net_income": 1172000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 28095000000.0,
-    "net_income": 1373000000.0
+    "revenue": 28095000000,
+    "net_income": 1373000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 24901000000.0,
-    "net_income": 840000000.0
+    "revenue": 24901000000,
+    "net_income": 901000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 22387000000.0,
-    "net_income": 477000000.0
+    "revenue": 22387000000,
+    "net_income": 477000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 28236000000.0,
-    "net_income": 1114000000.0
+    "revenue": 28236000000,
+    "net_income": 1114000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 28046000000.0,
-    "net_income": 787000000.0
+    "revenue": 28046000000,
+    "net_income": 787000000
    }
   ]
  },
@@ -609,97 +729,112 @@
  },
  "General Motors": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GM/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1467858&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 47702000000,
+    "net_income": -3006000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 44020000000,
+    "net_income": 2784000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 47122000000,
+    "net_income": 1895000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 48591000000.0,
-    "net_income": 1327000000.0
+    "revenue": 48591000000,
+    "net_income": 1327000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 45286000000.0,
-    "net_income": -3310000000.0
+    "revenue": 45286000000,
+    "net_income": -3226000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 43624000000.0,
-    "net_income": 2627000000.0
+    "revenue": 43624000000,
+    "net_income": 2627000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 48026000000.0,
-    "net_income": 1305000000.0
+    "revenue": 48026000000,
+    "net_income": 1305000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 50015000000.0,
-    "net_income": 3335000000.0
+    "revenue": 50015000000,
+    "net_income": 3335000000
    }
   ]
  },
  "Ford": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/F/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=37996&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 48211000000,
+    "net_income": 1831000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 40659000000,
+    "net_income": 473000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 50184000000,
+    "net_income": -29000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 50534000000.0,
-    "net_income": 2447000000.0
+    "revenue": 50534000000,
+    "net_income": 2448000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 45890000000.0,
-    "net_income": -11064000000.0
+    "revenue": 45890000000,
+    "net_income": -11054000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 43253000000.0,
-    "net_income": 2548000000.0
+    "revenue": 43253000000,
+    "net_income": 2551000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 48296000000.0,
-    "net_income": -1327000000.0
+    "revenue": 48296000000,
+    "net_income": -1322000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 49526000000.0,
-    "net_income": 2049000000.0
+    "revenue": 49526000000,
+    "net_income": 2049000000
    }
   ]
  },
  "Toyota": {
   "currency": "JPY",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/TM/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1094517&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 12377427000000.0,
-    "net_income": 932081000000.0
+    "end": "2019-12-31",
+    "revenue": 7608931000000,
+    "net_income": 559298000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 13456852000000.0,
-    "net_income": 1257465000000.0
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 12597347000000.0,
-    "net_income": 817207000000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 13525400000000.0,
-    "net_income": 1477044000000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 13437063000000.0,
-    "net_income": 759402000000.0
+    "end": "2020-12-31",
+    "revenue": 8150032000000,
+    "net_income": 838696000000
    }
   ]
  },
@@ -737,33 +872,18 @@
  },
  "Stellantis": {
   "currency": "EUR",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/STLA/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1605484&type=10-",
   "quarters": [
    {
-    "end": "2025-09-30",
-    "revenue": 35987000000.0,
-    "net_income": -4542000000.0
+    "end": "2019-06-30",
+    "revenue": 26741000000,
+    "net_income": 4652000000
    },
    {
-    "end": "2025-12-31",
-    "revenue": 42008000000.0,
-    "net_income": null
-   },
-   {
-    "end": "2026-03-31",
-    "revenue": 36825000000.0,
-    "net_income": 390000000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 42084000000.0,
-    "net_income": 266000000.0
-   },
-   {
-    "end": "2026-09-30",
-    "revenue": 36142000000.0,
-    "net_income": -470000000.0
+    "end": "2020-06-30",
+    "revenue": 11707000000,
+    "net_income": -1048000000
    }
   ]
  },
@@ -818,65 +938,95 @@
  },
  "Rivian": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/RIVN/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1874178&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 1734000000,
+    "net_income": -744000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 1240000000,
+    "net_income": -545000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 1303000000,
+    "net_income": -1117000000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 1558000000.0,
-    "net_income": -1173000000.0
+    "revenue": 1558000000,
+    "net_income": -1173000000
    },
    {
     "end": "2025-12-31",
-    "revenue": 1286000000.0,
-    "net_income": -811000000.0
+    "revenue": 1286000000,
+    "net_income": -811000000
    },
    {
     "end": "2026-03-31",
-    "revenue": 1381000000.0,
-    "net_income": -416000000.0
+    "revenue": 1381000000,
+    "net_income": -416000000
    },
    {
     "end": "2026-06-30",
-    "revenue": 1658000000.0,
-    "net_income": -833000000.0
+    "revenue": 1658000000,
+    "net_income": -833000000
    },
    {
     "end": "2026-09-30",
-    "revenue": 2155000000.0,
-    "net_income": -913000000.0
+    "revenue": 2155000000,
+    "net_income": -913000000
    }
   ]
  },
  "Lucid": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/LCID/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1811210&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 234473000,
+    "net_income": -397218000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 235048000,
+    "net_income": -366171000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 259432000,
+    "net_income": -539432000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 336580000.0,
-    "net_income": -978428000.0
+    "revenue": 336580000,
+    "net_income": -978428000
    },
    {
     "end": "2025-12-31",
-    "revenue": 522730000.0,
-    "net_income": -814020000.0
+    "revenue": 522730000,
+    "net_income": -814020000
    },
    {
     "end": "2026-03-31",
-    "revenue": 282465000.0,
-    "net_income": -1028344000.0
+    "revenue": 282465000,
+    "net_income": -1028344000
    },
    {
     "end": "2026-06-30",
-    "revenue": 405347000.0,
-    "net_income": -1034851000.0
+    "revenue": 405347000,
+    "net_income": -1034851000
    },
    {
     "end": "2026-09-30",
-    "revenue": 350319000.0,
-    "net_income": -830859000.0
+    "revenue": 350319000,
+    "net_income": -830859000
    }
   ]
  },
@@ -978,97 +1128,142 @@
  },
  "ChargePoint": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/CHPT/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1777393&type=10-",
   "quarters": [
    {
+    "end": "2025-01-31",
+    "revenue": 101890000,
+    "net_income": -58837000
+   },
+   {
+    "end": "2025-04-30",
+    "revenue": 97640000,
+    "net_income": -57121000
+   },
+   {
     "end": "2025-07-31",
-    "revenue": 90317000.0,
-    "net_income": -66179000.0
+    "revenue": 98590000,
+    "net_income": -66179000
    },
    {
     "end": "2025-10-31",
-    "revenue": 98393000.0,
-    "net_income": -52479000.0
+    "revenue": 105674000,
+    "net_income": -52479000
    },
    {
     "end": "2026-01-31",
-    "revenue": 100112000.0,
-    "net_income": -44418000.0
+    "revenue": 109320000,
+    "net_income": -44421000
    },
    {
     "end": "2026-04-30",
-    "revenue": 94082000.0,
-    "net_income": -43204000.0
+    "revenue": 101819000,
+    "net_income": -43204000
    },
    {
     "end": "2026-07-31",
-    "revenue": 106615000.0,
-    "net_income": -35624000.0
+    "revenue": 116075000,
+    "net_income": -35624000
+   },
+   {
+    "end": "2026-10-31",
+    "revenue": 120735000,
+    "net_income": -25204000
    }
   ]
  },
  "EVgo": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/EVGO/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1821159&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 67513000,
+    "net_income": -12415000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 75287000,
+    "net_income": -11362000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 98030000,
+    "net_income": -12998000
+   },
+   {
     "end": "2025-09-30",
-    "revenue": 92299000.0,
-    "net_income": -12385000.0
+    "revenue": 92299000,
+    "net_income": -12385000
    },
    {
     "end": "2025-12-31",
-    "revenue": 118470000.0,
-    "net_income": -4829000.0
+    "revenue": 118470000,
+    "net_income": -4829000
    },
    {
     "end": "2026-03-31",
-    "revenue": 109531000.0,
-    "net_income": -16420000.0
+    "revenue": 109531000,
+    "net_income": -16420000
    },
    {
     "end": "2026-06-30",
-    "revenue": 82648000.0,
-    "net_income": -20773000.0
+    "revenue": 82648000,
+    "net_income": -20773000
    },
    {
     "end": "2026-09-30",
-    "revenue": 91417000.0,
-    "net_income": -20263000.0
+    "revenue": 91417000,
+    "net_income": -20263000
    }
   ]
  },
  "Fluence": {
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/FLNC/financials",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1868941&type=10-",
   "quarters": [
    {
+    "end": "2024-12-31",
+    "revenue": 186788000,
+    "net_income": -41466000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 431618000,
+    "net_income": -31046000
+   },
+   {
     "end": "2025-06-30",
-    "revenue": 602533000.0,
-    "net_income": 6252000.0
+    "revenue": 602533000,
+    "net_income": 6252000
    },
    {
     "end": "2025-09-30",
-    "revenue": 1041891000.0,
-    "net_income": 17946000.0
+    "revenue": 1041891000,
+    "net_income": 17946000
    },
    {
     "end": "2025-12-31",
-    "revenue": 475234000.0,
-    "net_income": -45070000.0
+    "revenue": 475234000,
+    "net_income": -45070000
    },
    {
     "end": "2026-03-31",
-    "revenue": 464891000.0,
-    "net_income": -20927000.0
+    "revenue": 464891000,
+    "net_income": -20927000
    },
    {
     "end": "2026-06-30",
-    "revenue": 649848000.0,
-    "net_income": -32817000.0
+    "revenue": 649848000,
+    "net_income": -32817000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 744091000,
+    "net_income": -106840000
    }
   ]
  }
