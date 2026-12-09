@@ -18,7 +18,8 @@ class SiteTests(unittest.TestCase):
                 for m in menu:
                     d = json.loads((out / "data" / f"{m['id']}.json").read_text())
                     names = {c["name"] for c in d["companies"]}
-                    self.assertEqual(len(d["columns"]), 5)
+                    self.assertIn(len(d["columns"]), range(3, 8))
+                    self.assertTrue(all(c["col"] < len(d["columns"]) for c in d["companies"]))
                     for e in d["edges"]:  # every link points at companies on the page
                         self.assertIn(e[0], names)
                         self.assertIn(e[1], names)

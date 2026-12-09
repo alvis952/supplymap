@@ -38,7 +38,7 @@ def industry(name, logos):
     return {
         "id": name,
         "title": meta.get("title", name),
-        "columns": meta.get("columns", ["", "", "", "", ""]),
+        "columns": meta.get("columns") or [""],
         "updated": m.get("updated", ""),
         "companies": [{
             "name": c["name"], "col": c.get("col", 0), "role": c.get("role", ""),

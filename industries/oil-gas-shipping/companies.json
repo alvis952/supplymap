@@ -36,7 +36,7 @@
   {"name": "Phillips 66", "cik": 1534701, "check": "PHILLIPS 66", "col": 4, "role": "US refiner and chemicals", "aliases": ["Phillips 66"], "ticker": "PSX", "domain": "phillips66.com"},
   {"name": "Reliance", "cik": null, "col": 4, "role": "Runs the world's biggest refinery", "aliases": ["Reliance Industries"], "ticker": "RELIANCE.NS", "news_query": "\"Reliance Industries\"", "news_context": ["oil", "refin", "gas", "Jamnagar", "crude"], "domain": "ril.com"},
   {"name": "Sinopec", "cik": null, "col": 4, "role": "China's biggest refiner", "aliases": ["Sinopec"], "ticker": "0386.HK", "domain": "sinopec.com", "logo": false},
-  {"name": "JERA", "cik": null, "col": 4, "role": "One of the world's biggest LNG buyers", "aliases": ["JERA"], "ticker": null, "news_query": "\"JERA\" LNG", "domain": "jera.co.jp", "logo": false},
-  {"name": "Vitol", "cik": null, "col": 4, "role": "World's biggest independent oil trader", "aliases": ["Vitol"], "ticker": null, "domain": "vitol.com"},
-  {"name": "Trafigura", "cik": null, "col": 4, "role": "Big commodity trader", "aliases": ["Trafigura"], "ticker": null, "domain": "trafigura.com"}
+  {"name": "JERA", "cik": null, "col": 5, "role": "One of the world's biggest LNG buyers", "aliases": ["JERA"], "ticker": null, "news_query": "\"JERA\" LNG", "domain": "jera.co.jp", "logo": false},
+  {"name": "Vitol", "cik": null, "col": 5, "role": "World's biggest independent oil trader", "aliases": ["Vitol"], "ticker": null, "domain": "vitol.com"},
+  {"name": "Trafigura", "cik": null, "col": 5, "role": "Big commodity trader", "aliases": ["Trafigura"], "ticker": null, "domain": "trafigura.com"}
 ]

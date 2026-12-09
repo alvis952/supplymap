@@ -160,9 +160,10 @@ class FeedTests(unittest.TestCase):
             names = [c["name"] for c in companies]
             self.assertEqual(len(names), len(set(names)), d.name)
             meta = P.load_json(d / "industry.json", {})
-            self.assertEqual(len(meta.get("columns", [])), 5, d.name)
+            n = len(meta.get("columns", []))
+            self.assertIn(n, range(3, 8), d.name + ": an industry has 3 to 7 stages")
             for c in companies:
-                self.assertIn(c["col"], range(5), c["name"])
+                self.assertIn(c["col"], range(n), c["name"])
                 self.assertTrue(c.get("role") and c.get("aliases") and c.get("domain"), c["name"])
                 self.assertNotIn("/", c["domain"], c["name"])
             for a in P.load_json(d / "seed_approved.json", []):

@@ -1,7 +1,7 @@
 // SupplyMap public site: reads data/*.json made by build_site.py. No framework, no build step.
 // Routes live in the hash: #<industry>, #<industry>/companies, #<industry>/c/<name>, #<industry>/news, #oil-gas-shipping/tankers
 {
-const COLORS = ['#3d6fd8', '#1c9c8c', '#6b55d6', '#c77d14', '#e4634a'];
+const COLORS = ['#3d6fd8', '#1c9c8c', '#6b55d6', '#c77d14', '#e4634a', '#2f8f4e', '#b4447a'];
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const CUR = {USD:'$',EUR:'€',GBP:'£',JPY:'¥',CNY:'¥',KRW:'₩',TWD:'NT$',HKD:'HK$',INR:'₹',BRL:'R$',CAD:'C$',AUD:'A$'};
 // Ticker suffix (Yahoo style) -> TradingView exchange
@@ -35,10 +35,11 @@ const symbolText = c => c.ticker ? 'Stock symbol: ' + esc(c.ticker) : 'Private, 
 const label = c => !c.ticker ? c.name : !c.ticker.includes('.') ? c.ticker : c.name.length <= 12 ? c.name : c.ticker.split('.')[0];
 function tvSymbol(t) { const m = /^(.+)\.([A-Z]+)$/.exec(t); return m && TV[m[2]] ? TV[m[2]] + ':' + m[1] : t; }
 
-// ---------- layout of the mind map: at most 6 a row ----------
+// ---------- layout of the mind map: one band per stage (3 to 7), at most 6 a row ----------
+const mapH = I => 128 * I.columns.length;
 function layout(I) {
   const pos = {};
-  for (let col = 0; col < 5; col++) {
+  for (let col = 0; col < I.columns.length; col++) {
     const items = I.companies.filter(c => c.col === col);
     const rows = Math.max(1, Math.ceil(items.length / 6)), per = Math.ceil(items.length / rows);
     const offs = {1: [0], 2: [-26, 26], 3: [-40, 0, 40], 4: [-48, -16, 16, 48]}[Math.min(rows, 4)];
@@ -73,7 +74,8 @@ function viewMap(I) {
   const pos = layout(I), byName = Object.fromEntries(I.companies.map(c => [c.name, c]));
   const S = byName[sel[I.id]] ? sel[I.id] : (I.edges[0] ? I.edges[0][0] : I.companies[0].name);
   const nb = new Set([S]); let sup = '', riv = '', stake = '', tree = '';
-  for (let i = 0; i < 5; i++) { const cy = 64 + i * 128; tree += `M60 320 C 150 320, 150 ${cy}, 215 ${cy} `; }
+  const H = mapH(I), mid = H / 2;
+  for (let i = 0; i < I.columns.length; i++) { const cy = 64 + i * 128; tree += `M60 ${mid} C 150 ${mid}, 150 ${cy}, 215 ${cy} `; }
   I.companies.forEach(c => { const p = pos[c.name], cy = 64 + c.col * 128; tree += `M285 ${cy} C 310 ${cy}, 300 ${p[1]}, ${p[0] - 34} ${p[1]} `; });
   I.edges.forEach(e => {
     if (e[0] !== S && e[1] !== S) return; nb.add(e[0]); nb.add(e[1]);
@@ -88,18 +90,18 @@ function viewMap(I) {
   <h1>Who supplies whom in ${esc(I.title)}</h1>
   <p class="muted" style="margin:8px 0 20px;font-size:18px">Tap a company to light up its suppliers, customers and rivals. ${I.companies.length} companies, ${I.edges.length} checked links.</p>
   <div class="mapwrap">
-    <div class="mapbox"><div class="map">
-      <svg viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true">
+    <div class="mapbox"><div class="map" style="aspect-ratio:1000/${H}">
+      <svg viewBox="0 0 1000 ${H}" preserveAspectRatio="none" aria-hidden="true">
         <path d="${tree}" fill="none" stroke="#e1e5ec" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
         <path d="${riv}" fill="none" stroke="#8a93a6" stroke-width="1.8" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
         <path d="${stake}" fill="none" stroke="#e4634a" stroke-width="2.2" stroke-dasharray="1 5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
         <path d="${sup}" fill="none" stroke="#3d6fd8" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
       </svg>
       <div class="root">${esc(I.title)}</div>
-      ${I.columns.map((t, i) => `<div class="cat" style="top:${(64 + i * 128) / 6.4}%;background:${COLORS[i]}">${i + 1}. ${esc(t)}</div>`).join('')}
+      ${I.columns.map((t, i) => `<div class="cat" style="top:${(64 + i * 128) / H * 100}%;background:${COLORS[i]}">${i + 1}. ${esc(t)}</div>`).join('')}
       ${I.companies.map(x => { const p = pos[x.name], on = x.name === S, near = nb.has(x.name);
         return `<button class="node${x.logo ? ' logo' : ''}${x.ticker ? '' : ' priv'}${near ? '' : ' far'}" data-sel="${esc(x.name)}" aria-label="${esc(x.name)}${x.ticker ? ' (' + esc(x.ticker) + ')' : ' (private)'}"
-          style="left:${p[0] / 10}%;top:${p[1] / 6.4}%;${on ? `background:${COLORS[x.col]};color:#fff;border-color:${COLORS[x.col]}` : near ? `border-color:${COLORS[x.col]}` : ''}">${x.logo ? `<img src="${esc(x.logo)}" alt="">` : ''}${esc(label(x))}</button>`; }).join('')}
+          style="left:${p[0] / 10}%;top:${p[1] / H * 100}%;${on ? `background:${COLORS[x.col]};color:#fff;border-color:${COLORS[x.col]}` : near ? `border-color:${COLORS[x.col]}` : ''}">${x.logo ? `<img src="${esc(x.logo)}" alt="">` : ''}${esc(label(x))}</button>`; }).join('')}
     </div></div>
     <aside class="panel">
       <div style="display:flex;align-items:center;gap:12px">${badge(c, 48)}<div><p class="muted" style="margin:0;font-size:14px;font-weight:800">${c.ticker ? esc(c.ticker) : 'Private company'}</p><h2 style="font-size:28px">${esc(c.name)}</h2></div></div>
