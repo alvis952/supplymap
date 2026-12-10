@@ -1,5 +1,45 @@
 [
  {
+  "id": "b098e84ca8c9",
+  "title": "Tesla has perfected self driving car",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdU9KNWZCSUVaTUNkLUtRVjJ2Qm1qS1Rlc3RJT1gxX2RKTUxYY2VnOEpFX28zOUsyLVBUTVQzME9VVTQ3bDJfRVdGckFvT3FfcHpUNEl4Z2FGX2EweDQ4OUQyVXVvbUtqQkpDQWZUXy1FcXJkSVJsd0VMM3hXRW9uTktpc3k3UQ?oc=5",
+  "source": "The Era-Leader",
+  "time": "2026-12-10T13:24Z",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
+  "id": "2156a7cafd54",
+  "title": "Rio Tinto raises $2.75B from Franco-Nevada in silver streaming deal",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUFA0aHE0UnZHUGphV3E4SU9LaHZnNWltVGFTQzVLVHRQUU5BaWgwN1ZyMzlRMFZaODN5SF9LLUJiREZFb3QyYlZTSzllOWc1SDlRcjV5Q3JSWDQxZDllU1FHNnpiZVhRTkx0VTQ2UU4xYXN3VFQtdTdXYk5kaFR2amVuZmEwRkh0aFpTMW1GdzYwcGRjczhhcUMzTFJIQ25naXc?oc=5",
+  "source": "Dealroom",
+  "time": "2026-12-10T13:22Z",
+  "companies": [
+   "Rio Tinto"
+  ]
+ },
+ {
+  "id": "18047629dfee",
+  "title": "Maserati plans 50% cut in Stellantis investment needs",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGpVbS03MWk2OFhtTm5qek52bWE1ZWVFSmxSNjN6WGpCb1RGcjQyMUN0V1lXZmI5WWZleXZUQTBVWG0yNU1fZmdhcnE4VWlqM2RyU0JiLWtiLU01cmhMVFJBbk9xV2h6R2prY256OGdlYXNaaXRrZC14YjBOTnVHUmthUllTQzJuSU5USTVzcUQxdnF1NjBkMkxNaV9iQQ?oc=5",
+  "source": "Breakingthenews.net",
+  "time": "2026-12-10T13:18Z",
+  "companies": [
+   "Stellantis"
+  ]
+ },
+ {
+  "id": "27622a0c4dd7",
+  "title": "The Tesla Cybertruck Is Getting An Unexpected Upgrade In 2027 - Here's How",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LMzMwcm1ScHVxSVc2YjZWWkJlRGhsRFlleVI1MG5QclIxS0tzcEg4NVFTTWJkdDNRTDBYU29fRmN5MnY4WWIyeTJtaEg0OTFFVWx6TWhiQXYtZmJleW1OSEs5SWJCLTNOLUk5c0JNYkpXNV9xRHo1Rg?oc=5",
+  "source": "www.bgr.com",
+  "time": "2026-12-10T13:17Z",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
   "id": "4e608a010429",
   "title": "Volkswagen CEO Claims Chinese EVs Will Be Worthless In Five Years - How Does That Really Differ From VW's Current Ice Vehicles? - AutoSpies Auto News",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NVpPSmJ0SUhBc3BRZmlzRHNhYkY5MU95UzIyOG1aRUhSaWw5ZGNCX1dmNWR2XzFrd21vUnZkZ0VQZGE4b3RYQ1Z2WTJmTEljczc4cFFYOU5OYTJDZEs5Y3VfRzJWb0JRb0lrSVZB?oc=5",
@@ -160,6 +200,16 @@
    "Ford",
    "Geely",
    "General Motors"
+  ]
+ },
+ {
+  "id": "bf2f72fc8fc7",
+  "title": "Comparison: Volkswagen California vs Volkswagen ID. Buzz Cargo Long",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanROS09mYm80bURrd1Y1QjlmMGtHOGk5eURRVF9EMHdBZGhLWGJ6RTE4LWF5OTNJYlIycng2QlRhR3lFMExMZklETkNITHZYRHZLLXItLXBCS2J5c1FtRzNCNjNkTVZaNGNmQ2tLQVFQOHJYZ1RVUWxfUE9obmx3cExOelhRS3VYZGxLNFlIM3V1U0I0UTVV?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-10T12:40Z",
+  "companies": [
+   "Volkswagen"
   ]
  },
  {
@@ -3750,26 +3800,6 @@
   ]
  },
  {
-  "id": "d7db5fd48cc3",
-  "title": "Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0lVTGREMlNuRUw4VUdNaFZETHlZakNMalFnQkpnVi10VE9jOWdWamNkbmlib3AwWC1GaXNNbGQzbWlZNHBzeHFIbEppVnYyRkd0a3ViQ1dNWWR4ODlVbmRHajZabFppb3pIWTN0M3QzcHloYWpzMjVSZERTZ21WRmtORU1pMmdsUEduc1AzSG9HM1ozWGh4X1BEYXU2eExkS3VLZjVn?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-10T01:04Z",
-  "companies": [
-   "Tesla"
-  ]
- },
- {
-  "id": "ae9bf431abbb",
-  "title": "Tesla launches Cybercab rides in Miami, its third city for the driverless two-seaters",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDF5dEtpT1FEM0w2VWN0UTkwTnA2UjRMUjdtMDZHbDFhbFg5U2dGYU5CRDlZemw1QjZjd3hMU2g0Y21lcFJsOHhjU0VYNlNNUXhUWm9CcmYwUVBTb3hPYnpRLTVjeERaVzd5blFqUlBRdU1peGlvZ1dvQnlqNzMybFRDajVuSGZUNGowdm1UWHhDWmVQbUlLTmNxX0ZoTXRuU0tVN3BtOXkxZzllODM1WTV6WQ?oc=5",
-  "source": "CBS News",
-  "time": "2026-12-10T01:03Z",
-  "companies": [
-   "Tesla"
-  ]
- },
- {
   "id": "93907e0c9f00",
   "title": "Geely turns Malaysia’s Proton into a tariff shield against Mexico’s 50% China car duty",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmo1THdJRS11WUtqQUpSbS1DeWNld3BQUXdCNDRrc2ZqZ1BFTDlrUUNYd0JDSGxUbkdDdW5NUnN2S1BCTGQwYk5hOThZR21uOFIzNHNDb3VsY0ZpQ0pfU0ZfZVVkYWpGb2NGMWk5OWNkSlZoM2RlTU1pdWlYdDdnSGlUOWkwRGVtc0VNOGl0N1BaMHFuZmJQMndPWVo0Zkt3dGRDbW9FZG9iY2owMVpIbHB3c0psRTZNMDhHbg?oc=5",
@@ -5119,16 +5149,6 @@
   ]
  },
  {
-  "id": "7f93162669df",
-  "title": "Workday, Inc. (WDAY) Stock: Dip as Stellantis Unifies HR Operations Across 39 Countries",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjdsVTZHWk5Zb3pUenU2UTJiWmlSeWJMTW1aNDFTZkFrMW9oblA1eHZkZXl0VGF5WEl2X2V1d19xOGhadGVOdkFlM2ZRTVJYWFFnS2tlRjRuS0I3UmQ1ZWE1ZklncXFvMURBcXBwdFI0Y2VVTFVtTjRjWlJxOTRBbHNiaW5kSWNZQlIxSFBYZmtrcDktX3czNS1mMDE3MFp5UFhNeTBrUUhlQQ?oc=5",
-  "source": "Blockonomi",
-  "time": "2026-12-09T16:09Z",
-  "companies": [
-   "Stellantis"
-  ]
- },
- {
   "id": "7b9cb6b87d64",
   "title": "BYD reportedly eyes $2bn battery plant in Brazil’s Minas Gerais",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3dnSXFNZkQ0NTRwRHhHQW12bjR1aDU2eXY4aFBzejRiS1dFUW5XLURIUVZ3NGpON0RWN2thOXRUcVlCbGFXeXYyVjdkRHJoaWl5dDRzbFpEa1ItQUxnWk9PZUVwQ0dyNHFEZ2theEhiMTBWM00xU1NqTTFtb2dpRXFIOA?oc=5",
@@ -5136,16 +5156,6 @@
   "time": "2026-12-09T16:07Z",
   "companies": [
    "BYD"
-  ]
- },
- {
-  "id": "c0576bf77b1e",
-  "title": "Volkswagen to book $3.8B in job cut costs",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR08tZElmMXExWF9lcWRidmxscFZpOVo3aWRjYVMyc3FlZzhhSUdwOFdfakprVVk1Vmw5X3hZU0YxelRpempCaGlhMk1PSjRKWHNwaTFDdmk1R3Z0SXNtUUNKa1BDcEt5MG5pSXZjRnZiNkc4MjA3ZHBDUWoybTlGNnpvcWJtQWF5N29QZDltWlZnUXlwa2dmQWpoX1N5REVCV2lLYkZQZEdxNDN5cVhSdVRB0gG3AUFVX3lxTE5ZVGJIem9oV2FRc1pSNm54ZEpGRXcyZW9HLWR0UGlZMzJ5MHh1TGwzUlJzbzBuR2lhc1F6eFpWU3ZvaVZXZ3BzZzBMY2RYN0I5b3BCLTVMTUlPdzg3NkNocjI5bTNkMk92R3ZRNUdXZm9qLUR5ZlcwaTV1TTN1dFZOZFdxcFdZQml1SEZTVkZBQWRwQVh0VEJRZV9oRHhxM3Ayc0FESDhMb0lNai1jQTktSVRBY2FMTQ?oc=5",
-  "source": "The Manila Times",
-  "time": "2026-12-09T16:03Z",
-  "companies": [
-   "Volkswagen"
   ]
  },
  {
@@ -5740,16 +5750,6 @@
   "time": "2026-12-09T12:48Z",
   "companies": [
    "Geely"
-  ]
- },
- {
-  "id": "fe0fbd73cd82",
-  "title": "Rio Tinto, Franco Nevada announce $2.75B silver streaming deal",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOci02bkNxVGRVSDJoR292OXROUl9MZ3BJYTZLWEJtaXRmRXFvYWg2cWN1Nk04YmhJRy1PY1ByaEhnTVNXY3p3U2I5YkU4VXBNUm9ycW5DbjNQNktpdlhkQ2RFZTN3Yk8wWWJsYUF4ZUM2OE9lLWNKY3hzd3M5QWxVMVlnaEE2aEJKd2MtODJPRy1YZG92MGdDZENOdkdja3p1NFVWRUFvMVUtX2NWWmNISTlSOW0wbldfTkhjbEx3?oc=5",
-  "source": "BNN Bloomberg",
-  "time": "2026-12-09T12:44Z",
-  "companies": [
-   "Rio Tinto"
   ]
  },
  {
