@@ -1,39 +1,39 @@
 {
-"checked": 1796861248,
+"checked": 1796862473,
 "fx": {
-"AUD": 0.65997888,
-"CHF": 1.1715089,
+"AUD": 0.6595436,
+"CHF": 1.17109732,
 "CNY": 0.14984865,
-"DKK": 0.14566855,
-"EUR": 1.08896875,
-"GBP": 1.30446126,
-"GBp": 0.0130446126,
-"HKD": 0.1277645,
+"DKK": 0.1455922,
+"EUR": 1.08849461,
+"GBP": 1.30395097,
+"GBp": 0.0130395097,
+"HKD": 0.12776124,
 "INR": 0.01081935,
-"JPY": 0.00620625,
-"KRW": 0.00075885,
+"JPY": 0.00620732,
+"KRW": 0.000759,
 "SAR": 0.26634705,
 "TWD": 0.03030487,
 "USD": 1.0
 },
 "quotes": {
 "005380.KS": {
-"change_pct": 1.48,
+"change_pct": 2.28,
 "currency": "KRW",
-"price": 274500.0,
-"time": 1796797825
+"price": 280750.0,
+"time": 1796861268
 },
 "005930.KS": {
-"change_pct": -2.46,
+"change_pct": 4.83,
 "currency": "KRW",
-"price": 182400.0,
-"time": 1796797827
+"price": 191200.0,
+"time": 1796861267
 },
 "006400.KS": {
-"change_pct": -2.42,
+"change_pct": 4.21,
 "currency": "KRW",
-"price": 463000.0,
-"time": 1796797828
+"price": 482500.0,
+"time": 1796861269
 },
 "0175.HK": {
 "change_pct": -1.22,
@@ -78,10 +78,10 @@
 "time": 1796834249
 },
 "207940.KS": {
-"change_pct": 4.84,
+"change_pct": -0.7,
 "currency": "KRW",
-"price": 1430000.0,
-"time": 1796797802
+"price": 1420000.0,
+"time": 1796861267
 },
 "2222.SR": {
 "change_pct": -0.15,
@@ -132,34 +132,34 @@
 "time": 1796794210
 },
 "3436.T": {
-"change_pct": -3.3,
+"change_pct": 5.27,
 "currency": "JPY",
-"price": 2211.0,
-"time": 1796797800
+"price": 2327.5,
+"time": 1796861567
 },
 "373220.KS": {
-"change_pct": 1.99,
+"change_pct": 2.26,
 "currency": "KRW",
-"price": 332500.0,
-"time": 1796797811
+"price": 340000.0,
+"time": 1796861269
 },
 "4063.T": {
-"change_pct": -0.59,
+"change_pct": 1.93,
 "currency": "JPY",
-"price": 5749.0,
-"time": 1796797800
+"price": 5860.0,
+"time": 1796861567
 },
 "6501.T": {
-"change_pct": 0.05,
+"change_pct": 0.04,
 "currency": "JPY",
-"price": 5562.0,
-"time": 1796797800
+"price": 5564.0,
+"time": 1796861568
 },
 "6752.T": {
-"change_pct": -2.41,
+"change_pct": 3.78,
 "currency": "JPY",
-"price": 2975.5,
-"time": 1796797800
+"price": 3088.0,
+"time": 1796861569
 },
 "688825.SS": {
 "change_pct": 2.51,
@@ -168,16 +168,16 @@
 "time": 1796799601
 },
 "7011.T": {
-"change_pct": 0.8,
+"change_pct": 1.39,
 "currency": "JPY",
-"price": 3031.0,
-"time": 1796797800
+"price": 3073.0,
+"time": 1796861568
 },
 "8035.T": {
-"change_pct": -8.03,
+"change_pct": 3.08,
 "currency": "JPY",
-"price": 8078.0,
-"time": 1796797800
+"price": 8327.0,
+"time": 1796861567
 },
 "AAPL": {
 "change_pct": -0.5,
@@ -852,10 +852,10 @@
 "time": 1796850201
 },
 "PLS.AX": {
-"change_pct": 2.63,
+"change_pct": 4.25,
 "currency": "AUD",
-"price": 2.535,
-"time": 1796860042
+"price": 2.575,
+"time": 1796861267
 },
 "POWL": {
 "change_pct": 5.21,
@@ -1146,5 +1146,5 @@
 "time": 1796850150
 }
 },
-"updated": "2026-12-10 00:07 UTC"
+"updated": "2026-12-10 00:27 UTC"
 }
