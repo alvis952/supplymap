@@ -1,5 +1,35 @@
 [
  {
+  "id": "1dab7e3d0ac2",
+  "title": "Stellantis filed a 6-K with the SEC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000107/a6k12102026_stla.htm",
+  "source": "SEC EDGAR",
+  "time": "2026-12-10T19:50Z",
+  "companies": [
+   "Stellantis"
+  ]
+ },
+ {
+  "id": "3ae76dc52f05",
+  "title": "Pre-Order opens for Xiaomi 18 Pro Max",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2UUdOZ1AxeXUwcEpEVHE3LWk2OHZHYjlRZ2M3eWU2NFo1dDdPQ1F0U0VPMlg1akMwY3hHcTVVV0p3ZnNWSnhpSDRxaklsaEJ4c29nSnZjZHBmcTdPVWpTWA?oc=5",
+  "source": "Technology Khabar",
+  "time": "2026-12-10T19:47Z",
+  "companies": [
+   "Xiaomi"
+  ]
+ },
+ {
+  "id": "1fbe36765365",
+  "title": "Toyota Redlands BarX Husqvarna Signs Australian Ryder Kingsford",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0VQMHE4SndSdHhydUJhLWhRWmZKOWk4eG81c3ZfY1FHa185Y1FDVWJnWmRheDhxalFVc2otbDgyMzZlbkpLZFlVeFRDTmxIaXAyenNJbGNWVXpfS2JXaU02cE1STkFrdUcwM2ozbWJSMm54VTAxa0hhRkNmZWpoY2s3RkhKcXhOdkVrbUdWNFFxa28?oc=5",
+  "source": "Vurbmoto",
+  "time": "2026-12-10T19:44Z",
+  "companies": [
+   "Toyota"
+  ]
+ },
+ {
   "id": "a632f5ae399a",
   "title": "Xiaomi Launches Watch 6 and AI Glasses in China",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXE2c243YmpydUhTak9UdEhLdVc0YXlzckNYMmt5OHQ4VzBiLWRpZzl2SG95RlRRUEdUSFE1cHVBTHNmNE41Q2VhaXN2U3QxU1BKUFo3aFl0MVdKV2FBaThmNEdUenNxQnUxY0NrV3RhUnExcjFYRjlvYzdvakFMSG5R?oc=5",
@@ -669,6 +699,16 @@
   "time": "2026-12-10T17:34Z",
   "companies": [
    "Rivian"
+  ]
+ },
+ {
+  "id": "55673eaef306",
+  "title": "Panasonic Launches a Number of Innovative Products to Meet the Needs of Urban Households",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxME1IQVRGcWxjSFdWMEJLSjFQTVBiME8xY3NvN2hoVzVEVUJRa0lWckEwcUVXcWFTRHMwNUNCRlh4MERDLUFn?oc=5",
+  "source": "VOI.ID",
+  "time": "2026-12-10T17:32Z",
+  "companies": [
+   "Panasonic"
   ]
  },
  {
@@ -2077,6 +2117,16 @@
   ]
  },
  {
+  "id": "0412add58747",
+  "title": "Ford’s Rare ‘Employee Pricing’ Event Is Back: Get Up to $4,000 Off a New EV",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXR1N2tTM1F1b0lSRnd3YlFVWWlpUDRKdU40SGZXcWpZWWRDLU5XaXFPRldWVzNROXR5UWJrc25ZMnVXdXB6UXZVVUwtcnFFSjJyMHJ3WjNyb2MwNW11NE9CLVoyc0NoUXBRRnVFcmpaekJjUzRPV0Y1eWRvekVWRW5nYw?oc=5",
+  "source": "InsideEVs",
+  "time": "2026-12-10T14:54Z",
+  "companies": [
+   "Ford"
+  ]
+ },
+ {
   "id": "86b4873f225b",
   "title": "The Volkswagen ID. Polo Electric Supermini's Fifth Euro NCAP Star Is Optional",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkM1dWhxU09qSGE3UzR1TmFsR1J3M1k3MUFaUUJkcngzUi1fX1NhUHppcFREdkJyQW5Gc0NXVWtfSFBkVUtXSkl3T01MakRLaGpFZTQwOHh2cjVGUDFiNmZ2V0QzUmJUWmxPWTgtYUt6b2hZWV9yajFadWkya050cThwaXI2OTdTUDlrQno4OTlaWVR4aG5obDF1M0NJdXZwUVhoOXVEcHFlUGdwek5XQVo1eHVURVJXNFBDTl9sT2g?oc=5",
@@ -2888,16 +2938,6 @@
   ]
  },
  {
-  "id": "e7172643aafe",
-  "title": "Xiaomi 18 Goes Official with Dual 200 MP Cameras, 7,250mAh Battery and Snapdragon 8 Elite Gen 6",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYndNR1RhNk5PSTRlNFNnaDBjM2dmRUNKQkFuZFJ0RlJiRnkxb0MtTENNMWIydEFDQkZkOEtnRDh0bC1COTg2RnZUdXprT1J5NVA5Z2JsdnVpZHZYR0s3dFowZFJZd3hvZjByTmRrdG05bFRvcGRJaTNhNzBIT1ZJMjY0RQ?oc=5",
-  "source": "Beebom Gadgets",
-  "time": "2026-12-10T12:51Z",
-  "companies": [
-   "Xiaomi"
-  ]
- },
- {
   "id": "6dad1871099c",
   "title": "Fortescue Plans Nearly 1,000 Electric Toyota Hilux Pickups as Mining Giant Accelerates Diesel Phase-Out",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3kyWFJ3cmljeURES3VWc0FQVWV5RHAtUndhZVM2UVUzOHRDTnJiV1JRRnNWb0w4NFJiVXRuUEZsaHg0d2c3WHNOTzQ5Q3JpYUNJWjhOX1dWN3dFYXpaYmZyazNTZ1ZNWjhkRWt2aUhYc0Fld3lFR1d6X09XbTZZUjdqbVlDT1ZCRGdFam9DaTg3aUZkQmxjMG9NQTB1WDdpT25tSXdRUG9kMWJYbGxkN2FGdFpXNnFlQmFSMTlWeTNNT3FLY2NIaGI0aGVYZHZub1J1TUNyRWpISWxwUWg0c1k5QQ?oc=5",
@@ -3570,16 +3610,6 @@
   "title": "Hoptown’s McKnight On Big Day at Toyota of Hopkinsville Invitational",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEZIdDZGSm5TamRIWDRGZ1Z4MzZpV0VQNl9pVEphMGhkUGlwVnBjYTBvUTNTYXNMeDk1cElNZm4zUG55STVPQVRCMGJsMG94VmJSVUJqT2RnYmxJdk43VGVaUnlJSFRGZDJQaFc0czMtbmpsM3A4RWJ2TjJPUzAyUnhtOHRYV29qT08tZjl5UlhFYUI4OXpUMEtkY0hnTXo0TEZ1c2V5SQ?oc=5",
   "source": "Your Sports Edge",
-  "time": "2026-12-10T10:04Z",
-  "companies": [
-   "Toyota"
-  ]
- },
- {
-  "id": "7037978410a0",
-  "title": "Toyota LandCruiser FJ 2027 review: international first drive",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2Fhdmo3bEQzRUhaVGN3d3Ntc3VYcGVqY1E4RTFGQ3dNbHltcnR3bFlzak5kRHlxY05xRlFoTlc4QWt4Qi1iekdIc1NGTkRKVUxiczhBdjQ4RlFKMVpQTDE4OTVRLXN6ZEdrSWoyaUxzd0lLNlIxQ2p2NGcwQ0hlRndOTHh3U3JwSG0zelFSUkpGSmdQcFlWcHlGUWdOazBJcDNBN2pCeFBpd3pqT016NXFn?oc=5",
-  "source": "www.chasingcars.com.au",
   "time": "2026-12-10T10:04Z",
   "companies": [
    "Toyota"
@@ -4388,16 +4418,6 @@
   "time": "2026-12-10T06:21Z",
   "companies": [
    "LG Energy Solution"
-  ]
- },
- {
-  "id": "ab736ffdfb67",
-  "title": "Tofaş to Build Two Stellantis SUVs in Turkey in €670M Deal",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTFMVTVORTk4MzU5Z3MyMGlmSDNWMEw1WlZZOFpFSDlSS1Q3YVFrTHRkMVRPbTV1cTJGVHZhWVRoVFphVkdIVkJMREI4YjhoVldCSlN3TFdrVkNmWmVBbWtHQmhzeTJOcW52NFZEZDA2MWhZVzN0cnNNZ0VjbTVWOA?oc=5",
-  "source": "ShiftDelete.Net",
-  "time": "2026-12-10T06:19Z",
-  "companies": [
-   "Stellantis"
   ]
  },
  {
@@ -8361,16 +8381,6 @@
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDVlMnpRQWZaNFhDeUJ1NTFGTkxLd2lOSlowaUFmSV9sQnkzZ1pBVWhLcEJaUnpKeThQY2ZqSFhIV2ctYVJfUk1ueWRmcjQ4WjNRb0xZaHkyVnJLbmM2d0dBUVB6Z2lQU1QwTGZ6NE5UWXpUcWF1Y3EyMkdxdmxzZFM1cWVmT0JXa0R6blF2VQ?oc=5",
   "source": "MEXICONOW",
   "time": "2026-12-08T16:39Z",
-  "companies": [
-   "Ford"
-  ]
- },
- {
-  "id": "589893c1acaa",
-  "title": "Ford Built Its $28,350 Fathom EV Truck Around Giant Castings, But Engineers Added a Way to Cut Away Crash Damage Instead of Totaling It",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDhxYXMxX0ZyS3o4a05QT21EUGhlNW44ODFDcDU1WUtkVmZJakhGckdUVVl2ZFczM0NSMXpPTDgtVjBDbmNsTmpab2ZsX0dERXBvME1xV0hJQnQzV1NDb0dmM25PSUxqNkJzbktKcjFWV2Y4WjdlOHJCdGpZNW91RVN2Y2RCQlVONWZwVExoTDRIbC16YWNZbFVsSU1FTE5ySldjRWVYYXc4SkZBSk96YUQzcDlaaDc0LUE0ekFwdDlBLU16?oc=5",
-  "source": "Torque News",
-  "time": "2026-12-08T16:21Z",
   "companies": [
    "Ford"
   ]
