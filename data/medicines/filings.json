@@ -586,5 +586,19 @@
     "accession": "0001140361-26-047566",
     "url": "https://www.sec.gov/Archives/edgar/data/10795/000114036126047566/ef20087267_8k.htm",
     "company": "Becton Dickinson"
+  },
+  "GSK_0001654954-26-010480.txt": {
+    "form": "6-K",
+    "date": "2026-12-10",
+    "accession": "0001654954-26-010480",
+    "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010480/a8191g.htm",
+    "company": "GSK"
+  },
+  "Sanofi_0001193125-26-492860.txt": {
+    "form": "6-K",
+    "date": "2026-12-10",
+    "accession": "0001193125-26-492860",
+    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526492860/d203112d6k.htm",
+    "company": "Sanofi"
   }
 }
