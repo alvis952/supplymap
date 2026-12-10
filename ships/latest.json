@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:27 UTC",
+ "updated": "2026-12-10 20:38 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -10,10 +10,10 @@
    "moving": 52
   }
  ],
- "heading_to_russian_oil_ports": 41,
+ "heading_to_russian_oil_ports": 42,
  "by_russian_port": {
   "St Petersburg": 12,
-  "Ust-Luga": 22,
+  "Ust-Luga": 23,
   "Primorsk": 5,
   "Vysotsk": 2
  },
@@ -27,9 +27,9 @@
    "destination": "FISKV",
    "russian_port": null,
    "draught": 6.9,
-   "lat": 60.271237,
-   "lon": 25.538305,
-   "speed": 0.3
+   "lat": 60.27123,
+   "lon": 25.538145,
+   "speed": 0.4
   },
   {
    "mmsi": 220634000,
@@ -39,9 +39,9 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 59.097332,
-   "lon": 21.792063,
-   "speed": 6.5
+   "lat": 59.111883,
+   "lon": 21.82278,
+   "speed": 7.0
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
