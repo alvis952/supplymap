@@ -1,19 +1,19 @@
 {
-"checked": 1796990097,
+"checked": 1796991313,
 "fx": {
-"AUD": 0.65406501,
-"CHF": 1.16455107,
+"AUD": 0.65350935,
+"CHF": 1.16482236,
 "CNY": 0.14996551,
-"DKK": 0.14483308,
-"EUR": 1.08307159,
-"GBP": 1.29617628,
-"GBp": 0.0129617628,
+"DKK": 0.1448163,
+"EUR": 1.08283703,
+"GBP": 1.29600829,
+"GBp": 0.012960082900000001,
 "HKD": 0.12768783,
 "INR": 0.01082017,
-"JPY": 0.00620205,
-"KRW": 0.00075534,
+"JPY": 0.00620301,
+"KRW": 0.0007554,
 "SAR": 0.26635414,
-"TWD": 0.0302636,
+"TWD": 0.03026543,
 "USD": 1.0
 },
 "quotes": {
@@ -186,10 +186,10 @@
 "time": 1796936401
 },
 "ABBN.SW": {
-"change_pct": -2.16,
+"change_pct": -1.87,
 "currency": "CHF",
-"price": 67.86,
-"time": 1796989180
+"price": 68.06,
+"time": 1796990393
 },
 "ABBV": {
 "change_pct": 0.52,
@@ -258,10 +258,10 @@
 "time": 1796936401
 },
 "ASM.AS": {
-"change_pct": -0.86,
+"change_pct": -0.69,
 "currency": "EUR",
-"price": 602.0,
-"time": 1796989179
+"price": 603.0,
+"time": 1796990393
 },
 "ASML": {
 "change_pct": -4.75,
@@ -456,10 +456,10 @@
 "time": 1796936402
 },
 "ENEL.MI": {
-"change_pct": -1.13,
+"change_pct": -0.77,
 "currency": "EUR",
-"price": 9.875,
-"time": 1796989183
+"price": 9.911,
+"time": 1796990400
 },
 "ENPH": {
 "change_pct": -4.74,
@@ -468,10 +468,10 @@
 "time": 1796936401
 },
 "ENR.DE": {
-"change_pct": -3.06,
+"change_pct": -2.39,
 "currency": "EUR",
-"price": 121.5,
-"time": 1796989184
+"price": 122.34,
+"time": 1796990394
 },
 "EPD": {
 "change_pct": -0.08,
@@ -570,10 +570,10 @@
 "time": 1796936401
 },
 "GLEN.L": {
-"change_pct": -1.1,
+"change_pct": -0.56,
 "currency": "GBp",
-"price": 473.25,
-"time": 1796989184
+"price": 475.8,
+"time": 1796990408
 },
 "GLNG": {
 "change_pct": -0.34,
@@ -600,10 +600,10 @@
 "time": 1796936402
 },
 "GXI.DE": {
-"change_pct": -3.04,
+"change_pct": -2.74,
 "currency": "EUR",
-"price": 33.22,
-"time": 1796989142
+"price": 33.32,
+"time": 1796990007
 },
 "HAL": {
 "change_pct": -3.94,
@@ -624,16 +624,16 @@
 "time": 1796936402
 },
 "IBE.MC": {
-"change_pct": -0.04,
+"change_pct": 0.35,
 "currency": "EUR",
-"price": 23.11,
-"time": 1796989178
+"price": 23.2,
+"time": 1796990400
 },
 "IFX.DE": {
-"change_pct": -2.04,
+"change_pct": -1.75,
 "currency": "EUR",
-"price": 44.665,
-"time": 1796989171
+"price": 44.795,
+"time": 1796990400
 },
 "INSW": {
 "change_pct": -0.03,
@@ -690,10 +690,10 @@
 "time": 1796936402
 },
 "LONN.SW": {
-"change_pct": -0.95,
+"change_pct": -0.78,
 "currency": "CHF",
-"price": 687.4,
-"time": 1796989126
+"price": 688.6,
+"time": 1796990400
 },
 "LRCX": {
 "change_pct": -7.22,
@@ -828,10 +828,10 @@
 "time": 1796936636
 },
 "ORSTED.CO": {
-"change_pct": 0.83,
+"change_pct": 0.93,
 "currency": "DKK",
-"price": 152.2,
-"time": 1796990090
+"price": 152.35,
+"time": 1796991232
 },
 "OXY": {
 "change_pct": -2.85,
@@ -864,10 +864,10 @@
 "time": 1796936400
 },
 "PRY.MI": {
-"change_pct": -1.22,
+"change_pct": -0.97,
 "currency": "EUR",
-"price": 101.3,
-"time": 1796989178
+"price": 101.55,
+"time": 1796990399
 },
 "PSX": {
 "change_pct": -1.46,
@@ -1002,10 +1002,10 @@
 "time": 1796936402
 },
 "SU.PA": {
-"change_pct": -2.28,
+"change_pct": -1.86,
 "currency": "EUR",
-"price": 223.35,
-"time": 1796989170
+"price": 224.3,
+"time": 1796990400
 },
 "TEVA": {
 "change_pct": -3.15,
@@ -1062,10 +1062,10 @@
 "time": 1796936402
 },
 "UMI.BR": {
-"change_pct": 0.52,
+"change_pct": 1.04,
 "currency": "EUR",
-"price": 17.4,
-"time": 1796989079
+"price": 17.49,
+"time": 1796990261
 },
 "UNH": {
 "change_pct": -3.8,
@@ -1086,10 +1086,10 @@
 "time": 1796936402
 },
 "VOW3.DE": {
-"change_pct": 1.04,
+"change_pct": 1.33,
 "currency": "EUR",
-"price": 63.92,
-"time": 1796989157
+"price": 64.1,
+"time": 1796990385
 },
 "VRT": {
 "change_pct": -7.87,
@@ -1110,10 +1110,10 @@
 "time": 1796936402
 },
 "VWS.CO": {
-"change_pct": -2.68,
+"change_pct": -3.05,
 "currency": "DKK",
-"price": 157.8,
-"time": 1796990054
+"price": 157.2,
+"time": 1796991292
 },
 "WMB": {
 "change_pct": -2.94,
@@ -1146,5 +1146,5 @@
 "time": 1796936524
 }
 },
-"updated": "2026-12-11 11:54 UTC"
+"updated": "2026-12-11 12:15 UTC"
 }
