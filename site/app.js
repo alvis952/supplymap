@@ -264,11 +264,13 @@ function viewLegal(kind) {
       <h2>Not investment advice</h2><p>SupplyMap shows public information: who supplies whom, taken from company filings and public reporting, plus share prices, results and news from free public sources. Nothing here is a recommendation to buy, sell or hold anything. Do your own research and, if you need advice, ask a licensed adviser.</p>
       <h2>Accuracy</h2><p>We check every connection and show its source, but filings and news can be incomplete, out of date or wrong, and prices can be delayed. We don't promise the data is complete or correct, and we aren't liable for decisions made with it.</p>
       <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>
-      <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>`],
+      <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>
+      <h2>Contact</h2><p><a href="mailto:supplymap.co@gmail.com">supplymap.co@gmail.com</a></p>`],
     privacy: ['Privacy', `<p>Last updated December 9, 2026.</p>
       <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
       <h2>Others who see your visit</h2><p>The site is hosted on GitHub Pages, which keeps standard server logs such as IP addresses. Fonts load from Google Fonts and share price charts from TradingView; those services receive your request when the page loads. Their own privacy policies apply.</p>
-      <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>`]
+      <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>
+      <h2>Contact</h2><p>Questions about your data: <a href="mailto:supplymap.co@gmail.com">supplymap.co@gmail.com</a></p>`]
   }[kind];
   app.innerHTML = `<div class="legal"><h1>${T[0]}</h1>${T[1]}</div>`;
 }
