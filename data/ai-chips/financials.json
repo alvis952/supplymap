@@ -84,11 +84,6 @@
   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=6951&type=10-",
   "quarters": [
    {
-    "end": "2024-10-27",
-    "revenue": 7045000000,
-    "net_income": 1731000000
-   },
-   {
     "end": "2025-01-26",
     "revenue": 7166000000,
     "net_income": 1185000000
@@ -122,6 +117,11 @@
     "end": "2026-07-26",
     "revenue": 9115000000,
     "net_income": 2538000000
+   },
+   {
+    "end": "2026-10-25",
+    "revenue": 10409000000,
+    "net_income": 2718000000
    }
   ]
  },
