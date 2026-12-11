@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:13 UTC",
+ "updated": "2026-12-11 10:23 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -27,8 +27,8 @@
    "destination": "FISKV",
    "russian_port": null,
    "draught": 6.9,
-   "lat": 60.270217,
-   "lon": 25.537247,
+   "lat": 60.270072,
+   "lon": 25.537133,
    "speed": 0.0
   },
   {
@@ -39,8 +39,8 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 59.747318,
-   "lon": 24.611822,
+   "lat": 59.750515,
+   "lon": 24.644072,
    "speed": 6.6
   }
  ],
