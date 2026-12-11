@@ -1,13 +1,33 @@
 [
  {
+  "id": "82a71ba1aa00",
+  "title": "OpenAI sets up first Chinese subsidiary in Shanghai Free Trade Zone",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XYllhVWY0dlFQcm9td0lISWozUkVmTFJlQmNBbjE0WnZGSm56TWR2MXRzS1F3ZzJlWF9GUnNDMUU5RWRhZzJBOXVRMnVOQzU3d2d1UA?oc=5",
+  "source": "AzerNews",
+  "time": "2026-12-11T17:41Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "d18bc4411084",
+  "title": "Anthropic's Dario Amodei Says Tech Leaders Don't Understand AI. His Own Company Just Raised a Warning",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFNOaUJIay1XQXZ4ZURpLWFNT0h0bDZzR3hDdVIwdE5kQWxJbFloQzFHUkx6bGJ5TVk0VG5EQWx5ZHA4ZFlUWmJ0REdqbXZINGhIaWhKaTJzNHJraTZpaF90T0ZNQVFRWHVFbkRvWlduRENLV0libVl4WnBXal9QMlVOQmg5REFtZm5jZ1Z3?oc=5",
+  "source": "Inc.com",
+  "time": "2026-12-11T17:39Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "9986111aee55",
   "title": "Dell Falls as Nvidia’s Ownership Plan Raises Questions for AI Servers",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaXBna0xjdHhod2tGWlh4ajhjeW5DeU4wUVJ3LU5zRFg1bnQzQWdpTS1ZRkI0c1ZQMzl0NVBuYnJneGEyclJ5TERuR0t5MHQ3QnBCRlYxSmJaNWxXTWlTeFhCYVM3UmNWUG9mZE1GY3p4SExoZzJYbEtfS0o2SGtnVUtRd210al85dVdjRnRfR1RhMzNsdUZNVU1aaFk5RFBwOTE3dnFSRVB0aV9jRVlyRE05aVVZM2RqOHRuV0JQU2lhZUtkeGc0T0d1RGU0Umx5dHdLeVgzNDB2ZWowUVE?oc=5",
   "source": "finchannel",
   "time": "2026-12-11T17:33Z",
   "companies": [
-   "NVIDIA",
-   "Dell"
+   "Dell",
+   "NVIDIA"
   ]
  },
  {
@@ -18,6 +38,16 @@
   "time": "2026-12-11T17:32Z",
   "companies": [
    "Micron"
+  ]
+ },
+ {
+  "id": "840179057f89",
+  "title": "Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3JIUy0zQ3IyNDRkczk3Qk95WkxocEJROWk4NEVDdUtNMktuMDZwVUxQVEVsZUlKRUwyMXVKaHFQX0J0WjJxRWtaeWl2VzBacnQ5QW5tYW1uYng3LTEybC1WUkZMT3BjQ1c2WmlGRG1YQ0xNcjFYcDd0LV90eTBEczBxbWl1VllMZ0d2ZjhUZlpERWxTbzFRZTBlNkgtY2N2OHc?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-11T17:31Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -121,6 +151,16 @@
   ]
  },
  {
+  "id": "b8575081fa70",
+  "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm10bEhiZ3ZHb1o1WVo3bGRWNFdYWXFiaHRPZkI0czBLSnhlcXc1ZmZKN0ZvQTJzTGpNellTaWE4dDJpVHZVWkQxVHk4MTBtS05hOWNjREVWNUhlQlMwLTFkb1FFMXdodE0wQk1wMnNsQ21oZGMzUVdYdFRoX0RlS3l0T18tdmNuR0xDNUtJbkVtOG0waEN4YXY0Q2FWblplSkIyZUlfRHBlNW1DeTQwUw?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-11T17:17Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "b25505da471d",
   "title": "Dell Technologies (DELL) Stock Falls 7% on Friday as Shares Slip Below $307",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenNuenE5dGxmTDBUZ3JvTmRWMDJWNFhuZHpydXFwT182a2RiaWQzNm0yTUliMGo4U09sdXhCY1U5OXBBQkNUVEFkU1YzdXA5ZDZUYm5Mb2UyUVFMR1Z6cWpBVHpKY1dGSWtOcDZ2WEZLeDFLdlJacjQ4N2hiazQ5RnFURXJMTmZHSGIwb2kzQVQtX1hja3QxSWIyRHBhOU1HeHBSc19TdjZ0Wl80UGlV?oc=5",
@@ -187,8 +227,18 @@
   "source": "Wccftech",
   "time": "2026-12-11T17:08Z",
   "companies": [
-   "Intel",
-   "AMD"
+   "AMD",
+   "Intel"
+  ]
+ },
+ {
+  "id": "d727d37df71c",
+  "title": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up?",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1VudnVlMFRERGp4STh2VlZHUmZ5U1cyY20tcklSUnVoTkYtUDRhU0dSWS00alYtM3FKY2pOVTBmRW9Gb09ibk5kcFJUR1NSTjFYcVNQc3VLNHNMb2YxaTJONFVuTG9BUjBrR2xsMmZKd0M4M2lEY2FNVkk2RDhzaHE0MmtRNDVIekNUUzdKaGg4cDQ?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-11T17:08Z",
+  "companies": [
+   "Super Micro"
   ]
  },
  {
@@ -255,6 +305,16 @@
   ]
  },
  {
+  "id": "d2743fe5757b",
+  "title": "Nvidia's stock bounce fades under congressional scrutiny, legal risks",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnF4RFdaTjBuTVFTaW1aazFEOGVENUJzU25MUGFScFZwS3hXcC1GOFd3WTdFMnNnZjVGNHZzb1hqdENzOGxiSXNOQlg5WEFLZTRZZ2VKaHhiS2NJc0w3VEtXMlczQklQeFB3QjFuUm56aVY0dHVVejZjVWJBbWdIRFp5QWloeVA5ZHlpM3Z3VEVhbmMwZ1lwOEdTM0JuU0lyWEJNcndn?oc=5",
+  "source": "WRAL",
+  "time": "2026-12-11T17:01Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "6cbb9d2008aa",
   "title": "These paid open-source Windows apps are free outside of the Microsoft Store",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDR2ZXh0TlQ2aXUyUnQwTXBkYXJWYW5GWWh3NkNsdDd4UHNGZkQyZFBERkx6aVFWLTRreXZaRjRNLUt0bzRDNXFuci1tS09CV0N2T3h5emlnMEJYN01YRFozSXV5YWFTRElCVnIzVHA2V3BOOXp2eHFuanZvRzdNQ2FQY1RYUmtPWkstVzlnUVpsV0xJVGpiNkk2QQ?oc=5",
@@ -282,6 +342,16 @@
   "time": "2026-12-11T17:00Z",
   "companies": [
    "Apple"
+  ]
+ },
+ {
+  "id": "4b81b56a610a",
+  "title": "How Much Power & Water Does One ChatGPT Query Use? | OpenAI's Data Explained | N18G - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xRGtPUWRlbklTRzlxNk5jblFQXzZZV2V5LWZxMElVWG1BREtBSS1jMTBrZlR0azNpUGI4?oc=5",
+  "source": "Howl.Link",
+  "time": "2026-12-11T16:56Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -464,6 +534,16 @@
   "time": "2026-12-11T16:39Z",
   "companies": [
    "Intel"
+  ]
+ },
+ {
+  "id": "568dc0bb4d22",
+  "title": "Howard Lutnick Scrambles to Locate a New Fall Guy for Nvidia Scandal",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtdzVSTzV2Y254TlJSUElVMkhWTDlNY0I3ai1XOEtuVDFucTNFQTlDQzdsamlRUktfc0xXZjNad1dFWV9jRE9sb3BpaUFyZzVnVlFrNUN5Q252ZXotY0tIZzdnczlPeWwwVFFxa29XMG1DNGJPekxtX0hwcw?oc=5",
+  "source": "The New Republic",
+  "time": "2026-12-11T16:39Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -1196,6 +1276,16 @@
   ]
  },
  {
+  "id": "01360d4c7662",
+  "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVi1DOVRvTjBkZUZTcXU5eG1WeDV6UURIeklCM1U0bXJIWWJDeHpuQk1ZbnF2M0Q3Y0w2Zm1rT3IwUFEzbEZ6QTA1RHVtaHZLZDg3MHZGOENPTEpURDVGNGJSaWI1NVVnaUV1ZTVPdXZwYU01NXNIeldzQ0NyemJBcnNlaUM0ZGFWNWhjZC16TTdpTEd0dUdZd0kwaUc5RDV5VWczNDFMSkpERVlZRC1lRXpsZDVtcTN4c1RVbmlCTWF3V00?oc=5",
+  "source": "WSJ",
+  "time": "2026-12-11T15:49Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "63c6f39fb9fb",
   "title": "Nscale Pauses Its West Virginia Data Center for Anthropic Because the Money Is Not There Yet",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEJ0YmVMZFhxWjZCcVdVTFAtQmJVLXViMlV2bmY3MTAxWW0yOFRMV2hhOEJ6UTRRQXNlZk1mVFZmMXJ0MEpad0lKZzNCYTlhSV9hbGZFTmRnazUxWHlENksySEFyNW5vUkdSc3BVS1lVVExuWWQzV1dheXpqUDZvaTRWQTF1M3BGTi1WY2FnbWdvUlFrTkdVVUY1ZXExaFV5NjFZVHkyUEREX2RDMUpXVng4LUFRMVRHakd4T0FsTQ?oc=5",
@@ -1716,6 +1806,16 @@
   ]
  },
  {
+  "id": "bbc5a6581347",
+  "title": "Nvidia Will Rent, Not Sell, Its Chips to Regional Clouds. That Could Make It “GE Capital 2,” Warns Ed Zitron",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zUEFjR2s1V0NwbERaLXZPdklPN1JOZUhzc09veHo1MTJLaE1hblJPRjYwYVFDMFJBZEJaX3I0SFRRakJ2ODJFYTRIMllxMmNhVVhPdi12bG42TWxGMnFnYmNDelJ4QVYxYXR2bVcwNHhjN2kwYUFTWXBRdS0?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-11T15:20Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "cdfeb0924255",
   "title": "Anthropic CEO Takes Aim at Nvidia CEO With Stark AI Warning",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTVKX1hTZl9mNFRyVk5kaTA3VVI4NGlHcDVyT3htRDBmTHoyeUNUUjhINjZTQ0FlUXdRNFY3blJnaTJhbTBHZ0t0RGJmaF9jVUFvdXZObzJuVzJrQjFDS0h4Rm1Yd0dmYVA3eW1rT1F3NHlnMHRjTVNhN0tMY0lfeUFlaEZ0NUt1UVFPNGl6STFJeFVTcU96dEZEY2NpWEtpQVNuUDVScnBfRlliVUFTVG1Oa3cxVkUtNDZF?oc=5",
@@ -2021,26 +2121,6 @@
   ]
  },
  {
-  "id": "083773f248c1",
-  "title": "Nvidia Warns of “Possible Material Fines” Over Taiwan Deliveries. Its Discount Isn’t Going Away",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOHUteHo3UnBaUUFzVkJyTXZqNnZyVTU4SmlhdkZtQXdwcGRTVU41YVpyZzZrWG9Ja1NjLUIzNWsxUldNbHBvY2xCNktYakZweHJ0bzJWZjZzQVEtLTcwUmhqS0d0cWRKNkdIYnNhLVVYRHhQem85VzJaN2FtYmlNOHhaQ2lMang0RlU5bEpPSnBURUR4UU9tek5faXYyWGY5aVNGZkdtQXY2cXNHaE44bnJ0TVZhbng3dUtOYWx0N0c3TW1Yb3k3YkIzVUJFZVc5a19Pa1R2ZnVQdDN1Y3hEOEFibTh5d09kUHA1ZmRwaw?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-11T14:59Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "58894261e546",
-  "title": "“Nationalizing 41 American Companies,” Including a Cut of Nvidia’s Profits, Worries Mike Pence. Nvidia Holders Should Too",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFNmakdzV1FxNkpZNmtGZ1BrejFNTjI0eUdXcHJBWGZ6VFVKRnVKbXVWOTRMNllBMXlnWUVLb1drR3lrdml4cjQ2YlR5eC1oQmF6djRFekZIZlF6a1ZpU1g2N2lkTUFCODY5NFhtZUl2MmxrNUdoN01yVWdXTjZuVWZneWFHb0o5SzZMejFLRlIzN2NOTEFOalM2WVhMU05rNGZuU296bDUxckRGSkZz?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-11T14:59Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "a3b5e560271f",
   "title": "Google’s SynthID AI Detector Can Now Show Full Editing History Through C2PA Content Credentials",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODFlS1FfRk42cGFGZlpIZzJfdGVtRVJNWHhzdDZHa28yQWJIM3kzeVpHQTFYcHNMbTNkczdGalhLTkEwRVJuRUIxeXVOa2Q5enluY3R5U1NDTDRxajR1TmtXX0sxMFBjLTFRRzIxeHhBbWVLSWFQbDBJZWVlNmJsNnczMUtleXk4Y3ZJSTRjYXNNQVY2QzE0QVB3?oc=5",
@@ -2079,16 +2159,6 @@
   "time": "2026-12-11T14:53Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "4fdaf8d53e91",
-  "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOUVKVHBweUJNZW80YlNJWTZnRU5ORjY2X0NpU1V2YTlLLXFQbDYtYWFBNFR6Sm0zR2E4d1F3Y082MExNc2FLcVI1ZUROY1gtNEk1STcwRkw4eW5hNGN5U0E0aURscy0xRDktaFpqS0M1aGhnRTdfcHhsNlRXV3NiZGtMR0NOaXFvM0pEX0Ezb0hhekFiOW9wMzE4Q2N1VU9QcmhSRmxtLTM0Q2tGSkZIYTk4OHZxU2FvVl9lcjNSVHQ?oc=5",
-  "source": "WTOP News",
-  "time": "2026-12-11T14:53Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2179,26 +2249,6 @@
   "time": "2026-12-11T14:47Z",
   "companies": [
    "Micron"
-  ]
- },
- {
-  "id": "3262c3af08f0",
-  "title": "The Worst CEO Of 2026: Nvidia’s Jensen Huang",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbElfbkktNWVCcjEwZ3YzZ0Z4c1pvVVROTnFDRGZQbHZOVFJ2dzFjb1RZbV9VVEV0YmhVRnd2YjBTd1ItQndKaGs2OEI0dndNenUxbmk5ZVJDME9JTjV2TU9TSzRWWC1qUDl2YVRkb1RxZkJRSmdBcDNGRFN0MHQ1QlJtUEpXcWh2SllqUS1zb29wNS1fTnRrQg?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-11T14:47Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "a48578a1a043",
-  "title": "Nvidia stock slips as chip sector attempts to stabilize",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-11T14:47Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -3228,16 +3278,6 @@
   ]
  },
  {
-  "id": "89ea98802e4d",
-  "title": "Anthropic CEO Dario Amodei says he wondered early on in career if his AI concerns were \"crazy\"",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLWl4c0x6TkM3R0RZQS05ajRhUVFGTTdZSDhTYURQbUVJREJ0N3RPQXZ1bTF3MjBtM21yUDQzcl80VFllazdXMnNrNTVQSWZqLS1vZTF6UVVfWi04cHRLU091QUU0OXZtM2I3dEZJVGJtSDgwVUNGODRjekVOSVhJV1p5ZVA5ZTlveXE4bVpGSERLT3FZcTg0WDlOTWxEakNXczFPZnB6MkRpSzVCMDBuT1ZPMTd0aFJDTlltMndnbFA?oc=5",
-  "source": "CBS News",
-  "time": "2026-12-11T13:06Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "187d11184ad1",
   "title": "Is CoreWeave a Comeback Candidate for 2027?",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NRHJRa181UDlQbm8zS3FDM3M2X1ZabllDZ0lRTmxCVkhfVVcxTjFnQzFNRmhlbExoUHRoX0c0WHRjU2xtVm8xZk94cEE3VE50VlBoRWJCcmxyRngxM1dfTV9sM0FnVncyUWxuMW5TS19heVE?oc=5",
@@ -4100,26 +4140,6 @@
   "time": "2026-12-11T11:45Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "c76490aa0c42",
-  "title": "Rivian To Add Claude And OpenAI Voice Models To Its EVs",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTk9BQjVBR3R6cXJCWGhISDhPcjd3dXJYWTZaVzR3cldCLVU0ZFBSQi1RNDlCTUh4LW00Z0N3ZG03V3JEOGZ2MG5JdGdRd1dncm50Rm5DbFpySS1tYkZNUlFUQVBNbU5DWWVEWi1TUzltTlFIVVlkalBvVVh4N2tFTW9mcDZvdTItX1hNclFBMzRMS1pX?oc=5",
-  "source": "Dataconomy",
-  "time": "2026-12-11T11:44Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "053fb900e564",
-  "title": "OpenAI Hires Georgie Jeffreys as CMO",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZS210VGhYSTNoVnpjTmFZQ0FqNEdsS2tCWnA0bmNyNmJNSWJpQ0VUdjFOd2JZY3Y1V1dGc19zR0NpdFdvOGNqc2JYdDNNZE1ueHFEQzVhR0I4aWo5UmZBNDBKdjhkaURxTGN6Q2JBdw?oc=5",
-  "source": "remio",
-  "time": "2026-12-11T11:43Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -10788,17 +10808,6 @@
   "source": "Barchart.com",
   "time": "2026-12-09T18:30Z",
   "companies": [
-   "Super Micro"
-  ]
- },
- {
-  "id": "51359cb77315",
-  "title": "$2.5 Billion Nvidia Hardware Smuggling Probe Rattles Then Releases Super Micro Computer (NASDAQ: SMCI) Stock",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU2NJa1lhNVgtUUVLZ0premM3aHlnUE8tbnJWVTFsLWpOSGx2VzZvdVVmQ2lSUTZYRXF1UW5xQUVQVEdtWWJMVm05RGtLYXIwLXloMTJya21WZjBSLUhZbGJYcFVHanh6bU1MamJ0RmVNd3dtc0lFUzg3c1p1cmg5TDhsTm05RUlselR0R2UyWmFpSHF0RWxvajNHaG4xR0hYay1ibFVkZXdiaXFIWlRrRkdMZV9oQ010UFFHaUc1NXQ0b2c2M0lfQlFhMXM4LWcwemZMUmlISFk5N0d2RFZBSm9IUVBuZXBw?oc=5",
-  "source": "Foreign Policy Journal",
-  "time": "2026-12-09T18:18Z",
-  "companies": [
-   "NVIDIA",
    "Super Micro"
   ]
  },
