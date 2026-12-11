@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 02:44 UTC",
+ "updated": "2026-12-11 02:54 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -7,7 +7,7 @@
    "zone": "Gulf of Finland",
    "tankers": 112,
    "likely_loaded": 16,
-   "moving": 57
+   "moving": 56
   }
  ],
  "heading_to_russian_oil_ports": 41,
@@ -27,9 +27,9 @@
    "destination": "FISKV",
    "russian_port": null,
    "draught": 6.9,
-   "lat": 60.270903,
-   "lon": 25.5377,
-   "speed": 0.5
+   "lat": 60.270913,
+   "lon": 25.537578,
+   "speed": 0.2
   },
   {
    "mmsi": 220634000,
@@ -39,8 +39,8 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 59.486743,
-   "lon": 22.965662,
+   "lat": 59.493862,
+   "lon": 23.00281,
    "speed": 7.1
   }
  ],
