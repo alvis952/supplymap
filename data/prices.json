@@ -1,19 +1,19 @@
 {
-"checked": 1796972304,
+"checked": 1796973521,
 "fx": {
-"AUD": 0.64998375,
-"CHF": 1.15767539,
-"CNY": 0.14976113,
-"DKK": 0.1442169,
-"EUR": 1.07816712,
-"GBP": 1.29148909,
-"GBp": 0.0129148909,
-"HKD": 0.12769272,
-"INR": 0.01078778,
-"JPY": 0.00619429,
-"KRW": 0.00075318,
+"AUD": 0.65023734,
+"CHF": 1.15901715,
+"CNY": 0.14979478,
+"DKK": 0.14433763,
+"EUR": 1.07909787,
+"GBP": 1.29215661,
+"GBp": 0.012921566099999999,
+"HKD": 0.12771555,
+"INR": 0.0107971,
+"JPY": 0.00619763,
+"KRW": 0.00075342,
 "SAR": 0.26634705,
-"TWD": 0.0302636,
+"TWD": 0.03025719,
 "USD": 1.0
 },
 "quotes": {
@@ -36,40 +36,40 @@
 "time": 1796970607
 },
 "0175.HK": {
-"change_pct": 7.88,
+"change_pct": 7.96,
 "currency": "HKD",
-"price": 13.56,
-"time": 1796971398
+"price": 13.57,
+"time": 1796972608
 },
 "0386.HK": {
-"change_pct": -0.9,
+"change_pct": -1.13,
 "currency": "HKD",
-"price": 4.39,
-"time": 1796971386
+"price": 4.38,
+"time": 1796972615
 },
 "0981.HK": {
-"change_pct": -2.72,
+"change_pct": -3.0,
 "currency": "HKD",
-"price": 50.0,
-"time": 1796971381
+"price": 49.86,
+"time": 1796972615
 },
 "1211.HK": {
-"change_pct": 1.9,
+"change_pct": 1.54,
 "currency": "HKD",
-"price": 56.3,
-"time": 1796971400
+"price": 56.1,
+"time": 1796972617
 },
 "1772.HK": {
-"change_pct": -0.94,
+"change_pct": -0.88,
 "currency": "HKD",
-"price": 19.04,
-"time": 1796971386
+"price": 19.05,
+"time": 1796972615
 },
 "1810.HK": {
-"change_pct": -0.58,
+"change_pct": -0.33,
 "currency": "HKD",
-"price": 24.14,
-"time": 1796971398
+"price": 24.2,
+"time": 1796972617
 },
 "1SXP.DE": {
 "change_pct": 2.62,
@@ -90,10 +90,10 @@
 "time": 1796905180
 },
 "2269.HK": {
-"change_pct": -2.32,
+"change_pct": -2.89,
 "currency": "HKD",
-"price": 44.66,
-"time": 1796971401
+"price": 44.4,
+"time": 1796972615
 },
 "2317.TW": {
 "change_pct": -3.29,
@@ -114,16 +114,16 @@
 "time": 1796967002
 },
 "300207.SZ": {
-"change_pct": -0.13,
+"change_pct": -0.26,
 "currency": "CNY",
-"price": 15.54,
-"time": 1796971399
+"price": 15.52,
+"time": 1796972593
 },
 "300750.SZ": {
-"change_pct": 2.37,
+"change_pct": 2.09,
 "currency": "CNY",
-"price": 206.91,
-"time": 1796971399
+"price": 206.34,
+"time": 1796972563
 },
 "3231.TW": {
 "change_pct": -4.79,
@@ -162,10 +162,10 @@
 "time": 1796970600
 },
 "688825.SS": {
-"change_pct": -3.28,
+"change_pct": -4.74,
 "currency": "CNY",
-"price": 40.38,
-"time": 1796971396
+"price": 39.77,
+"time": 1796972401
 },
 "7011.T": {
 "change_pct": -1.76,
@@ -900,10 +900,10 @@
 "time": 1796936400
 },
 "RELIANCE.NS": {
-"change_pct": 0.29,
+"change_pct": 0.36,
 "currency": "INR",
-"price": 1282.5,
-"time": 1796972302
+"price": 1283.4,
+"time": 1796973519
 },
 "RIG": {
 "change_pct": -2.44,
@@ -1146,5 +1146,5 @@
 "time": 1796936524
 }
 },
-"updated": "2026-12-11 06:58 UTC"
+"updated": "2026-12-11 07:18 UTC"
 }
