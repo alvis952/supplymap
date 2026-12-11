@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 12:15 UTC",
+ "updated": "2026-12-11 12:25 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -27,9 +27,9 @@
    "destination": "FISKV",
    "russian_port": null,
    "draught": 6.9,
-   "lat": 60.269175,
-   "lon": 25.537693,
-   "speed": 0.0
+   "lat": 60.269068,
+   "lon": 25.53788,
+   "speed": 0.1
   },
   {
    "mmsi": 220634000,
@@ -39,9 +39,9 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 59.79471,
-   "lon": 25.067442,
-   "speed": 6.9
+   "lat": 59.798368,
+   "lon": 25.099635,
+   "speed": 6.8
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
