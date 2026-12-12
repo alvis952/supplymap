@@ -249,7 +249,7 @@ async function viewTankers() {
 // ---------- plans and legal pages ----------
 async function viewPricing() {
   const C = await get('config.json').catch(() => ({}));
-  const pro = C.pro_checkout_url ? `<a class="btn" href="${safeUrl(C.pro_checkout_url)}" rel="noopener">Get Pro</a>` : `<span class="btn" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Opens soon</span>`;
+  const pro = C.pro_checkout_url ? `<a class="btn" href="${safeUrl(C.pro_checkout_url)}" rel="noopener">Get Pro monthly</a>` + (C.pro_yearly_checkout_url ? `<a class="btn" style="margin-top:.5rem" href="${safeUrl(C.pro_yearly_checkout_url)}" rel="noopener">Get Pro yearly ($180)</a>` : '') : `<span class="btn" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Opens soon</span>`;
   const team = C.contact_email ? `<a class="btn gold" href="mailto:${esc(C.contact_email)}?subject=SupplyMap%20Team">Book a call</a>` : `<span class="btn gold" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Book a call (opens soon)</span>`;
   app.innerHTML = `<h1>Plans</h1><p class="muted" style="font-size:18px;margin:8px 0 0">Open beta: everything below is free while we build accounts. Prices start when Pro opens.</p>
   <div class="plans">
