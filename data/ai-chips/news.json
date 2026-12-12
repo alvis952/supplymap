@@ -6,8 +6,28 @@
   "source": "Beinsure",
   "time": "2026-12-12T17:01Z",
   "companies": [
-   "NVIDIA",
-   "Dell"
+   "Dell",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "3c85f9adcff0",
+  "title": "Microsoft 365 outage hits desktop clients, company says",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUQxOGhyTVlnRFBHblNZeHZic0VQUEF6R1R1cnZiRU9NbWRFWmxWenZsLUdUMXJ3bFZReTRVSFNrTkIzRUxzSnh0QU1yaUEzSllMSEpzN0RzdldUbGRMazFjd2FWd2drTTBqZ21ORmNQMERiQ3hOU1ZlMzNxVEY1bEhVNGQ1MlFwT3o1SzdES3RmcXBhWFlLQlpib1pKV1FlczFhdjZ0MDN5SmhmSkt2Nk5Bb3RTSF9Y?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-12T17:01Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "a38aaeafb12f",
+  "title": "Huawei's HarmonyOS laptops can now install apps outside AppGallery, but only Mac-style",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkpJcFJDRXRnSU5sZjRSb0IxOS1BWlpNM253dk1MbUozT3F6djlYbG5scjRYSE84ZXhyX0FLTTdjenZtdTQ3cUZsNmNZV2pxbDdFSm8wdEZJVVdxLTBmeFNSSWZGMWxRMHJRUWVEaGJRUi1kOTJnNS14cDc2N1NkaEIwbFU4UHkzZXJFU25ia0RPWU5YQ3Juc1owRlE0TGdpQjhxNFpoN0ZkdGFoTVZCcXIwUGFmaVJ2TVdTVW1LYzlkZTBlRmQzRHlB?oc=5",
+  "source": "Notebookcheck",
+  "time": "2026-12-12T17:01Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -38,6 +58,16 @@
   "time": "2026-12-12T16:52Z",
   "companies": [
    "Apple"
+  ]
+ },
+ {
+  "id": "c8a515ba9000",
+  "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlI0TjBBSGkzdG80Zl9NaVRDUmswaEswNzVsNWhCNFNic0RRN2xuQzgtUDRSc0gtSmdrMU9nSHp3SjdvSWZ3YUZqcHA0QUtqYzU1ZHZ3eDJBb0VNMVRiYlNWaEtycUNDZldzWVJTdW5keHF1bVhTYll0SWZ3Q1NZUGdtaG1URU1YNjdKdWtFODBjdWloOW1nVURKNHczaEJU?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-12T16:52Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -572,6 +602,16 @@
   "time": "2026-12-12T14:33Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "cd922962b74f",
+  "title": "OpenAI upgrades ChatGPT With GPT-6.3 Astra amid rising AI competition",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREtZc3AyZXdHR2tWVkVncE9tcWZ3T0hSZzlGTUNvbHljZ1V6dWI1anFPYmpoa3hCQkVwcGlNdERGNFplR2VLM294THhzdENwZmF3YTJ1WjFiOV9OTEd3MENmZG1GMmhFVy1rY1JBV3ljN3pwZDJ0Ui1MSFRLYTlyel9nSnhsdUhpczhmb0FtRmRvSGFLaEZZeWMwS2JzZVlvU2JXVUUzQm1weHlUYzRF0gGrAUFVX3lxTFB0WEt6b21KbUFsYlNOcDdOM0FfTUF0bnYtb3lobmljaVYtX3VtWUwwajZXWWZCYXR1VG00SnZvUURGX3l1bjg5X0pjSjJER2RGSGV4TFVXU3UyWXRHVUJOWFpBcWpBZzJTNExrVFJnejFtdU9BNHZ6bGg3b01PZGwtYktZeExhZkVKNENnVm0ybXBLUW5tOW1DRjgwM0owZERZNThqZlJCLUJLcw?oc=5",
+  "source": "The News International",
+  "time": "2026-12-12T14:30Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -1425,9 +1465,9 @@
   "source": "KarloBag.eu",
   "time": "2026-12-12T12:08Z",
   "companies": [
-   "OpenAI",
    "Anthropic",
-   "Google"
+   "Google",
+   "OpenAI"
   ]
  },
  {
@@ -2296,16 +2336,6 @@
   ]
  },
  {
-  "id": "717081e2bfaa",
-  "title": "OpenAI launches GPT-6.3 Astra with Persistent mode",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXh4S3AyMWFZUDhhUTlRTU5fMkVyeUFFT0JOdGJQQnBCSjd5UUVicTVSR1J5NUhXSkFjVTNwRVZ3WGtoNnFDa0RPclVCOHFoRDY1aXlBNHpVeFlQZFRpVF90Y3JRR0VvUkJmWlFNSUQxNW9fNEFlaFo1ZGNTclc2dHVUTDRxTkJYc3c?oc=5",
-  "source": "TestingCatalog AI News",
-  "time": "2026-12-12T09:34Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "f7cd6df4cbb7",
   "title": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3BOaFRvNXdPVjJfUVZ2MlNUR05UOWUtdHVMNzZ2RTd6bkdkUUd2YU01WEp0S2JMOU9LdkN2cnhLR2Vic3daS1d2d0NydzA2cVhjYkxHdUIxQzJId0FGTnFGVlEyeGtBNEpqVUV1SkRIUTY5eXAxQ2hZMHIyZGpxLTd3TW11a3ZiZENqYzk0OVZfRWJfUm1uNzF3ZWl3bnpwb2JvU0RCUzBJZw?oc=5",
@@ -2540,16 +2570,6 @@
   "time": "2026-12-12T08:10Z",
   "companies": [
    "Synopsys"
-  ]
- },
- {
-  "id": "8957932a2201",
-  "title": "Microsoft issues emergency security update for IIS servers",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmJhQ1BfZU9DTEZzWlZSb2FhWkJxaUZabzFnX0lvOHIwZ09wcDZpaUcxUW9sX2ZzRTFic1FqenJ0UDk5X3hfdUZqS0JQWGxYWHJ1SGRDaFRSUTJTU2lpcTNjcWRSWlJTRGtVc2QwdWRMWk5YT3lHbTdlWEdRZl9YQzZTeW5GZmI5bFJYX3lKMHRUUQ?oc=5",
-  "source": "UkrMedia News",
-  "time": "2026-12-12T08:08Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -4452,16 +4472,6 @@
   "time": "2026-12-11T21:32Z",
   "companies": [
    "Applied Materials"
-  ]
- },
- {
-  "id": "53c51320342b",
-  "title": "Huawei’s Global Launch: Pura X Max, Watch Air and More",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEI1MVNmTkR4MDhlUzlJYm9zOEhzN1l5SXBGdFVnWDljTkpWVE1GNXJJRlNpNUNtbWktNURway05bGZoRjV5YjRtQjhhR0ZTTE5xT1RpQ3JzNEk2VWpJZEdGMHRNc21sSURWNHR2UFI4Xy1GT2tneHpUc0pyc3ZrbERicG5yeGRjU241OQ?oc=5",
-  "source": "TechRepublic",
-  "time": "2026-12-11T21:32Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
