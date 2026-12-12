@@ -1,5 +1,15 @@
 [
  {
+  "id": "b6ee7211b49c",
+  "title": "Google Reportedly Pauses Work With AI Training-Data Provider Mercor",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGpCTHQ0U05XWXRLMlNJVFAyeGZRWnF0MWJfaDhYYktMemhjV3BjLWhZODNYYVNOUFlvdVJYR0VLRk1nV3Nka3ZNRmxTcTRGdEFvWklFVzBVNXVsVW5sVnBYQnF1SGdVQlUweFVaeFEyOTZoX2FxY1dWcGIxRFRUelA1NzRTZGtXZ0VYaThUT0hxckk?oc=5",
+  "source": "Unite.AI",
+  "time": "2026-12-12T21:16Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
   "id": "708f91710b08",
   "title": "@srchvrs says they’ve left Oracle after a year and a half of AI work",
   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE96TW9xcHlWalVtMldlQ2lJNEJreXptUTlYQlhISUVwd0ZxOU5jZWpTMm5wOVlqXzJhd244ZGlXalNPdw?oc=5",
@@ -57,8 +67,8 @@
   "source": "Howl.Link",
   "time": "2026-12-12T20:53Z",
   "companies": [
-   "Intel",
-   "AMD"
+   "AMD",
+   "Intel"
   ]
  },
  {
@@ -194,6 +204,16 @@
   ]
  },
  {
+  "id": "a5210a9d0899",
+  "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDVSRVJfUUdSa3otdk45bnpqRzg0VmNobXpfYmdtc19QSXQybno3UlRUYUt3aF9ndDBGX0hnc3FEaFVIMUwzT2l1WC12YzJrUjFleEh4Rll4NC1aYklyc0l1RzM2dFNwaVFEbU5ldDRQVkpXUGtacVhfVXlLcmRBeDUyLTRCTmZNZzdoWWpPSjRfaE0?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-12T19:44Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "5c718a2c46d1",
   "title": "A whole box of fake Samsung 1080 PRO 4TB SSDs for $40 each fell into the hands of a user.",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX2FVa0pZNEo3N1hkT2xVdXZxSWpwVk90S1ZTOTNGUklsZ3RGR2xGNjhUVTNPcHFOMXZVSUoweVNCbnZCZWxfZ1hGRXJxZVc1cTM0aVB3TkZMNXFGV0R4UENpRF9scllLMFR2Y0ZEN3dHNVladmR4TGwtQWZfNnV2UktfRkdQdi1kdlVJTGowTUlGYVZHUlRFRzVISnNYN3pQNVdqZGJTTFpwVkhkNnFESFZtUjdXNWx5MXB1X1J4cWRnelNMWnc?oc=5",
@@ -272,6 +292,18 @@
   "companies": [
    "Micron",
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "79a4f9b27c03",
+  "title": "Oracle and CoreWeave default insurance doubles as Nscale halts a $45 billion Anthropic data center",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKaDhnNFVuU09oZkRYUGNUOFRLa0tOcHZDNFdKVUpLRWNKeUpzbWZNbHU3SktEeEE5UXhzOXVqSmp2VUZWRUFUQlBlRklUM1JYNC1oYXh4Nm5wUDA?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-12T19:08Z",
+  "companies": [
+   "Anthropic",
+   "Oracle",
+   "CoreWeave"
   ]
  },
  {
@@ -831,6 +863,27 @@
   "time": "2026-12-12T17:13Z",
   "companies": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "14333db7f099",
+  "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1ZJNUFLZWpQSk5jbUgwTWhucXhqdFpFZEowWlE3YUZDWjJlTmNhb0N6N2dMZmtQSkN2NUx2RE9QSTRFcldEcmlmLUhiRENYVEM0bXFNZWxwUnp5TE8yaVpmOVdsOG04TnJtWXlBSUhxZnk4WExGRzE3WVF1SGt0MUJHTQ?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-12T17:13Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "63b41b8360a9",
+  "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-12T17:13Z",
+  "companies": [
+   "OpenAI",
+   "Google"
   ]
  },
  {
@@ -2489,17 +2542,6 @@
   ]
  },
  {
-  "id": "479181975b30",
-  "title": "OpenAI Unveils GPT-6.3 Astra As AI Competition With Anthropic Intensifies",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUszOUhhQ1VqeUtITmNjLTdlVXBWOTQtVWVWS1hzVllBaThWNkNMWWYwZ3Z4WHdBY3pCc2pZWVFHRW1DakJWRGszZnRUaXZLaGJjVnR0bzM4S1ZHb2YwWDFKV3FjekNlT3RkRmZmeE52SHVVUWNFMEs5SUQzUFpMMldfaVdiZVBDMDdaS3hQVFV2VHRPRGNXTFdYQ3EtRUJuZF9CQmhvYXUyck1zOVpPcW9hd1ZlZ2xpUUdRS0JENi1IQXNiUjhwdlM0dDhnR3dJNGZUVUE5SmpCSzRxWXRNRUhqbTBmeE44T2VoODhkZ3JnZVp4SGZNYXhKdw?oc=5",
-  "source": "Forbes Middle East",
-  "time": "2026-12-12T11:37Z",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
-  ]
- },
- {
   "id": "c7206b31b8ce",
   "title": "First Intel Nova Lake laptop demoed, HP EliteBook features 8-core engineering sample",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUFhMDctU1p0RTE2Ql90X1ZyN2RqMlZlMF9VdXFqSmdtVEh2VnlPX3BRMVd6My1PZDc0cmdEc1RrSFpfU29Wc1NDQWQ5NTFwOWQyd3VVTC1jbTdZcFpvOERHdkRnNGI4X0lNXzloejlXWFktYXcyX1dCQllVSU4teU8yNHdaWFQ1aXpTMXlOUVlSM3diTkRFX1VaWThPZy1QZkxDaElLVDJKLTAyZ2VRag?oc=5",
@@ -2529,26 +2571,6 @@
   "time": "2026-12-12T11:33Z",
   "companies": [
    "Google"
-  ]
- },
- {
-  "id": "3c75cac1cabe",
-  "title": "Jensen Huang takes drastic steps to repair Nvidia’s reputation",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkpyUmNLN1FJd0IwUXZCNmY4clNYbTllVHJxV0N1OUVTMnBXbkJQSXZaRTNqTW90NFJWaHRZRWJVRzVDZUdfeHc5dm83SG1NcU9oTmZsSVZfWExSYWRiV0cxMUs0cmdjSDcteWZZbkdhTm93YzVnN3BibEZMaFN5MVpfN3F0dFRBdVNZclZaeFRqVnM?oc=5",
-  "source": "TheStreet",
-  "time": "2026-12-12T11:33Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "febab5985b8c",
-  "title": "Lutnick reportedly tells senators to blame Bessent for Nvidia chips reaching China",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEhKWmctZFBXU0gwMFZSQkUyeG1ULVFwNV9TRVRSQmJqODF5WUZrc1NyMWVWaUN5cjdmOEdPeW1UZzc1aks1aWt0RlJ1S0E5aGNqRGt1MExNOWJLYXR1Q3ZtbXdvT1pJaTNPbnFTTEZDc2RnV1o5OEtwRDAyQXFYdEFlY25uaWhDRlR3TVZ6RkM4Z2JYOGprMUhsSE4wX2hxazRPdzFOZVlPeHJYeVM4?oc=5",
-  "source": "Startup Fortune",
-  "time": "2026-12-12T11:27Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -4144,16 +4166,6 @@
   ]
  },
  {
-  "id": "67e5d823e6ec",
-  "title": "14-Year Google Engineer Quits Over Pentagon AI Deals and Race Toward Self-Improving Models",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU5QMDlyOC1fNHFsNFlHOXdMenA2XzdVMG10YlVVblJFS19TN01jNC1LN1J1WEJidE0wRWRfSDhnTW5NMWx5WTE2N1BHSHBQMjFrYkxQdzdUZExWUG53c01ockNBbEpUMExKREliMl9BTG5zcmJfZk5XOHZiRTd0S2ZDYnFzcHFNN2VXLS1CM3N1MWI5bDRIMTdR?oc=5",
-  "source": "Android Headlines",
-  "time": "2026-12-12T00:07Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "f761bb596289",
   "title": "JeffyG 1v2 Intel Arc B70 – Qwen4-35B-A3B Agent Turn",
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQajNfckVpNHY5REZSdTJuWEN1c2l1RzNyZEsybXd3d2lFT0hrOWl6UXItV1FBOXdJOS0zc0dwb0drVDdrdzB6OWM1c2oyZzltSUhib0tpcGdPQkFaSWtaU05xM0ttN1c2eFVZLUl3eUItaEFsLURKMGdVbVRZRjVrREU3Y0VvRjhFMlF5OHRzQ1AxUWhpQUtsYmpKQ3FHYjducHhXNUJMV0NtdzZ3Y3A5Nnhqb2lHMEhsc0MyaWJHaXBLZE0xX2xFVThZbzhMQlNvazRVUzVGQ2J4SFEyeTc1Ug?oc=5",
@@ -4222,16 +4234,6 @@
   "companies": [
    "Dell",
    "Intel"
-  ]
- },
- {
-  "id": "462d9a590956",
-  "title": "I ditched plain Google searches for these 5 app features",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObzZvZ2hSRzhsRVcwSC1vQU1IeWRmN3g4bVdRUElrZEVfU3NmWTZ1aW9ic1lOMnpYSDRxaXcxQU9zd0wxQ2lOSkpDbUl4bVNtVkVzTl9uUVZLQmRBY2IyaHFrR2dfWXc3VDFwOEZ6akI2ZUlfMDJEc0hETk9sSHNhcm9fLU0tc0F2QWE2QmZB?oc=5",
-  "source": "Android Police",
-  "time": "2026-12-12T00:00Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -5724,16 +5726,6 @@
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkV2UmNtUFgyX1dHVmJveHl1aVItZHZfYml4dDl0RHpGWDhkTWJwdms0WW1hRlZuNmNHSGhyalpxeEJwNE9DZGZPX091WUFOal9la2ZHdVFGM2ZrMTkySmo5VS1YdzVQZDBsMlBUbG1lSGFmaXpvM2xVRW0zbEluaU5aWUJlbEdwY2F1azNWUWp3Y2pnNHV5M3QtNktjSjV3ZHhib1lJa1lhanVHUFVuVDBqWkVtc0dPRDdJb2hob3A4a0pqOFJn?oc=5",
   "source": "24/7 Wall St.",
   "time": "2026-12-11T17:45Z",
-  "companies": [
-   "CoreWeave"
-  ]
- },
- {
-  "id": "18da293593b1",
-  "title": "Mike Khouw says options traders are too pessimistic on CoreWeave. Here's how he's playing the stock",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlB2d2hldW9EdnJZWWZmT0NrXzQtSGpFQWViR29UNjF1N01PRjJ2RFJfM2FHaXB0R1l5eHBodDhGdGlCeDJNNEFBR1hLOE5Kc3dHMkxpZFBqZTZpUnFERUZPVlVrS1VlXzFIUlRnSEVabzNkWm5nQzVwRlItOGU3bGhwVDcxOXNwN3BkSEl5ZVZVcG96T25SdmtMNW9ic0J4aENCdmwtQXhiUmFmWnRTT3ZWUG5kdFh0ZVB1czhvdHVJN3dnU2UyZjVWQjZ1NndxcGNDaDJR?oc=5",
-  "source": "CNBC",
-  "time": "2026-12-11T17:41Z",
   "companies": [
    "CoreWeave"
   ]
@@ -8558,16 +8550,6 @@
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTY0w3NklfYzhzeVBsMTFHWFd4Tm5lT1pJQ0ZPSERBalNwOHc3ajJ5N0pBd3JhUDZfSFVhUU0xcWd1TGJsNkh0WnJjS1hVV2RuM1dRZV85Zm1Sb00?oc=5",
   "source": "www.tokenpost.com",
   "time": "2026-12-11T01:30Z",
-  "companies": [
-   "Oracle"
-  ]
- },
- {
-  "id": "9af0e704e8fa",
-  "title": "Oracle Puts Database Governance at the Center of AI Agent Trust",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xSWl4aVpScmNPdjNlbGYzdnVhM2NSZnpYaG5mMDlJNGJEQzdXNEpCdjVTR01UYk1CNDd1ZlYzQ2l6NGRreV95OWNaaHZVLWVWYWV1WUFDSlZ4VXc?oc=5",
-  "source": "www.tokenpost.com",
-  "time": "2026-12-11T01:29Z",
   "companies": [
    "Oracle"
   ]
