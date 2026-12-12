@@ -9,7 +9,7 @@ const TV = {T:'TSE',KS:'KRX',KQ:'KRX',TW:'TWSE',HK:'HKEX',SS:'SSE',SZ:'SZSE',AS:
   DE:'XETR',MI:'MIL',SW:'SIX',L:'LSE',CO:'OMXCOP',OL:'OSL',ST:'OMXSTO',SR:'TADAWUL',NS:'NSE',TO:'TSX'};
 const app = document.getElementById('app'), tabsEl = document.getElementById('tabs');
 const cache = {};
-let menu = [], sel = {};
+let menu = [], sel = {}, lastId = '';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
@@ -117,11 +117,38 @@ function groups(I, X) {
 // ---------- views ----------
 function industryChips(I, sub) {
   return `<div class="chips"><span class="muted" style="font-size:14px;font-weight:700;margin-right:4px">Industry</span>${
+    (sub ? `<button class="chip" aria-pressed="${I.id === 'all'}" data-go="#all/${sub}">All</button>` : '') +
     menu.map(m => `<button class="chip" aria-pressed="${m.id === I.id}" data-go="#${esc(m.id)}${sub ? '/' + sub : ''}">${esc(m.title)}</button>`).join('')
   }</div>`;
 }
 
-function viewMap(I) {
+// ---------- "All" industries: every company once, every headline once ----------
+async function allData() {
+  const Is = await Promise.all(menu.map(m => get(`data/${m.id}.json`)));
+  const seen = new Set(), rows = [], news = new Map();
+  Is.forEach(I => {
+    I.companies.forEach(c => { if (!seen.has(c.name)) { seen.add(c.name); rows.push({c, I}); } });
+    I.news.forEach(n => { const k = n[4] || n[1]; if (!news.has(k)) news.set(k, {n, I}); else { const o = news.get(k); o.n = o.n.slice(); o.n[2] = [...new Set(o.n[2].concat(n[2]))]; } });
+  });
+  return {id: 'all', title: 'All industries', rows, news: [...news.values()].sort((a, b) => a.n[0] < b.n[0] ? 1 : -1)};
+}
+
+// ---------- ranking: size from the last four quarters, in US dollars ----------
+function yearly(I, c, key) {
+  const F = I.financials && I.financials[c.name];
+  if (!F || !F.quarters || F.quarters.length < 4) return null;
+  const Q = F.quarters.slice(-4); if (Q.some(q => q[key] === null || q[key] === undefined)) return null;
+  const r = F.currency === 'USD' ? 1 : I.fx && I.fx[F.currency]; if (!r) return null;
+  return Q.reduce((a, q) => a + q[key], 0) * r;
+}
+const SORTS = {
+  name: ['A to Z', null],
+  revenue: ['Biggest by sales', ({c, I}) => yearly(I, c, 'revenue')],
+  profit: ['Biggest by profit', ({c, I}) => yearly(I, c, 'net_income')],
+  today: ["Today's move", ({c, I}) => { const q = c.ticker && I.quotes && I.quotes[c.ticker]; return q && q.change_pct !== null && q.change_pct !== undefined ? q.change_pct : null; }],
+};
+
+function viewMap(I, pick) {
   const i = menu.findIndex(m => m.id === I.id), prev = menu[(i - 1 + menu.length) % menu.length], next = menu[(i + 1) % menu.length];
   app.innerHTML = `<div class="carousel">
       <button class="side" data-go="#${esc(prev.id)}">${esc(prev.title)}</button>
@@ -129,22 +156,33 @@ function viewMap(I) {
       <h1>${esc(I.title)}</h1>
       <button class="arrow" data-go="#${esc(next.id)}" aria-label="Next industry: ${esc(next.title)}">›</button>
       <button class="side" data-go="#${esc(next.id)}">${esc(next.title)}</button></div>
-    <p class="car-sub">${I.companies.length} companies in ${I.columns.length} stages, ${I.edges.length} checked links${I.prices_updated ? `. Prices from ${esc(I.prices_updated)}` : ''}</p>
+    <p class="car-sub">${I.companies.length} companies in ${I.columns.length} stages, ${I.edges.length} checked links</p>
     <div class="bmhost" id="bm"></div>
     <section class="watch" id="watch"></section>`;
-  SMBubbles.mount(app.querySelector('#bm'), I, {dayOf: c => dayOf(I, c), priceOf: c => priceOf(I, c), badge});
+  const P = pick && I.companies.find(c => c.name === pick);
+  SMBubbles.mount(app.querySelector('#bm'), I, {dayOf: c => dayOf(I, c), priceOf: c => priceOf(I, c), badge, stage: P ? P.col : -1, pick: P ? P.name : ''});
+  if (P) app.querySelector('#bm').scrollIntoView({block: 'center'});
   drawWatch(app.querySelector('#watch'));
 }
 
+let sortBy = 'name';
 function viewList(I, q = '') {
+  const rows = I.rows || I.companies.map(c => ({c, I}));
   const draw = () => {
-    const s = q.trim().toLowerCase();
-    const list = I.companies.filter(c => !s || (c.name + ' ' + c.role + ' ' + c.ticker).toLowerCase().includes(s));
-    app.querySelector('.grid').innerHTML = list.map(c => `<a class="card" href="#${esc(I.id)}/c/${encodeURIComponent(c.name)}">${badge(c, 40)}<span><b>${esc(c.name)}</b><small>${esc(c.role)}</small><small>${c.ticker ? esc(c.ticker) : 'Private'} · ${esc(I.columns[c.col])}</small></span></a>`).join('') || '<p class="muted">No company matches.</p>';
+    const s = q.trim().toLowerCase(), f = SORTS[sortBy][1];
+    let list = rows.filter(({c}) => !s || (c.name + ' ' + c.role + ' ' + c.ticker).toLowerCase().includes(s));
+    if (f) list = list.map(r => [r, f(r)]).sort((a, b) => (b[1] ?? -Infinity) - (a[1] ?? -Infinity)).map(x => Object.assign({v: x[1]}, x[0]));
+    const val = r => !f ? '' : r.v === null || r.v === undefined ? '<small class="rk muted">No data</small>'
+      : sortBy === 'today' ? `<small class="rk ${r.v >= 0 ? 'up-t' : 'down-t'}">${r.v >= 0 ? '▲' : '▼'} ${Math.abs(r.v).toFixed(2)}% today</small>`
+      : `<small class="rk ${r.v < 0 ? 'down-t' : ''}">${esc(money(r.v, 'USD'))} ${sortBy === 'revenue' ? 'sales' : r.v < 0 ? 'loss' : 'profit'}, last 12 months</small>`;
+    app.querySelector('.grid').innerHTML = list.map((r, i) => `<a class="card" href="#${esc(r.I.id)}/c/${encodeURIComponent(r.c.name)}">${f ? `<span class="rank">${i + 1}</span>` : ''}${badge(r.c, 40)}<span><b>${esc(r.c.name)}</b><small>${esc(r.c.role)}</small><small>${r.c.ticker ? esc(r.c.ticker) : 'Private'} · ${I.id === 'all' ? esc(r.I.title) : esc(r.I.columns[r.c.col])}</small>${val(r)}</span></a>`).join('') || '<p class="muted">No company matches.</p>';
   };
-  app.innerHTML = `${industryChips(I, 'companies')}<h1>${esc(I.title)}: ${I.companies.length} companies</h1>
-    <p style="margin:16px 0 0"><label for="q" class="muted" style="display:block;font-weight:700;font-size:14px;margin-bottom:6px">Find a company</label><input id="q" class="search" type="search" placeholder="Name, ticker or what it does" value="${esc(q)}"></p><div class="grid"></div>`;
+  app.innerHTML = `${industryChips(I, 'companies')}<h1>${esc(I.title)}: ${rows.length} companies</h1>
+    <div class="finders"><p style="margin:0;flex:1 1 260px"><label for="q" class="muted" style="display:block;font-weight:700;font-size:14px;margin-bottom:6px">Find a company</label><input id="q" class="search" type="search" placeholder="Name, ticker or what it does" value="${esc(q)}"></p>
+    <p style="margin:0"><label for="sort" class="muted" style="display:block;font-weight:700;font-size:14px;margin-bottom:6px">Ranking</label><select id="sort" class="search sortsel">${Object.entries(SORTS).map(([k, v]) => `<option value="${k}" ${k === sortBy ? 'selected' : ''}>${esc(v[0])}</option>`).join('')}</select></p></div>
+    ${'<p class="muted" style="font-size:13px;margin:8px 0 0">Sales and profit add up the last four quarters, in US dollars. Not investment advice.</p>'}<div class="grid"></div>`;
   app.querySelector('#q').oninput = e => { q = e.target.value; draw(); };
+  app.querySelector('#sort').onchange = e => { sortBy = e.target.value; draw(); };
   draw();
 }
 
@@ -203,9 +241,19 @@ function chart(el, c, I) {
   el.querySelector('.tradingview-widget-container').appendChild(s);
 }
 
-function newsList(items, I) {
-  return items.length ? items.map(n => `<article><p class="date">${esc(n[0].slice(0, 10))}</p><p class="t"><a href="${safeUrl(n[4])}" target="_blank" rel="noopener">${esc(n[1])}</a></p><p class="date" style="font-weight:600">${esc(n[3])}</p>${
-    I && n[2].length ? `<div class="ntags">${n[2].map(t => `<a class="ntag" href="#${esc(I.id)}/c/${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</div>` : ''}</article>`).join('')
+function localTime(t) {
+  const d = new Date(t);
+  if (isNaN(d)) return t.slice(0, 10);
+  const now = new Date(), same = d.toDateString() === now.toDateString();
+  const hm = d.toLocaleTimeString(undefined, {hour: 'numeric', minute: '2-digit'});
+  return (same ? 'Today' : d.toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: d.getFullYear() === now.getFullYear() ? undefined : 'numeric'})) + ', ' + hm;
+}
+// items: [news row, industry] pairs
+function newsList(items) {
+  return items.length ? items.map(([n, I]) => {
+    const by = Object.fromEntries(I.companies.map(c => [c.name, c]));
+    return `<article><p class="date"><time datetime="${esc(n[0])}" title="Your local time">${esc(localTime(n[0]))}</time></p><p class="t"><a href="${safeUrl(n[4])}" target="_blank" rel="noopener">${esc(n[1])}</a></p><p class="date" style="font-weight:600">${esc(n[3])}</p>${
+    n[2].length ? `<div class="ntags">${n[2].map(t => `<a class="ntag" href="#${esc(I.id)}/c/${encodeURIComponent(t)}">${by[t] ? badge(by[t], 20) : ''}${esc(t)}</a>`).join('')}</div>` : ''}</article>`; }).join('')
     : '<p class="muted">No news in the last few weeks.</p>';
 }
 
@@ -218,21 +266,22 @@ function viewCompany(I, name) {
   <div class="head"><div><div style="display:flex;align-items:center;gap:14px">${badge(c, 56)}<h1>${esc(c.name)}</h1></div>
     <p style="margin:6px 0 0;font-size:18px">${esc(c.role)}</p>
     <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px"><span class="tag" style="background:${COLORS[c.col]}">${esc(I.columns[c.col])}</span><span class="sym">${symbolText(c)}</span></p></div>
-    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn ${isWatched(I.id, name) ? 'watching' : ''}" id="watchbtn" aria-pressed="${isWatched(I.id, name)}">${isWatched(I.id, name) ? 'Watching ✓' : 'Watch'}</button><a class="btn ghost" href="#${esc(I.id)}">See it on the map</a></div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn ${isWatched(I.id, name) ? 'watching' : ''}" id="watchbtn" aria-pressed="${isWatched(I.id, name)}">${isWatched(I.id, name) ? 'Watching ✓' : 'Watch'}</button><a class="btn ghost" href="#${esc(I.id)}/map/${encodeURIComponent(name)}">See it on the map</a></div></div>
   ${(() => { const p = priceOf(I, c), d = dayOf(I, c); return p ? `<div class="quote"><b>${esc(p.big)}</b><span class="${d.cls}">${esc(d.txt)}</span>${p.small ? `<span class="loc">${esc(p.small)}</span>` : ''}</div>` : ''; })()}
   <section class="box" id="chart"></section>
   ${finBox(I.financials[name], I.fx)}
   ${facts.length ? `<section class="box"><h2>Key facts</h2>${facts.map(f => `<p style="margin:10px 0 0">${esc(f[1])}. <a href="${safeUrl(f[3])}" target="_blank" rel="noopener" style="font-size:13px">${esc(f[2])}</a></p>`).join('')}</section>` : ''}
   <div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
     || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>
-  <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news)}</div>`;
+  <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news.map(n => [n, I]))}</div>`;
   chart(app.querySelector('#chart'), c, I);
   const wb = app.querySelector('#watchbtn');
   wb.onclick = () => { const on = toggleWatch(I.id, name); wb.textContent = on ? 'Watching ✓' : 'Watch'; wb.classList.toggle('watching', on); wb.setAttribute('aria-pressed', on); };
 }
 
 function viewNews(I) {
-  app.innerHTML = `${industryChips(I, 'news')}<h1>${esc(I.title)} news</h1><p class="muted" style="margin:8px 0 18px">Headlines that name a company on the map, newest first. Checked every 10 minutes.</p><div class="news">${newsList(I.news.slice(0, 60), I)}</div>`;
+  const items = I.id === 'all' ? I.news.slice(0, 80).map(x => [x.n, x.I]) : I.news.slice(0, 60).map(n => [n, I]);
+  app.innerHTML = `${industryChips(I, 'news')}<h1>${esc(I.title)} news</h1><p class="muted" style="margin:8px 0 18px">Headlines that name a company on the map, newest first, in your local time. Checked every 10 minutes.</p><div class="news">${newsList(items)}</div>`;
 }
 
 async function viewTankers() {
@@ -266,12 +315,12 @@ function viewLegal(kind) {
       <h2>Accuracy</h2><p>We check every connection and show its source, but filings and news can be incomplete, out of date or wrong, and prices can be delayed. We don't promise the data is complete or correct, and we aren't liable for decisions made with it.</p>
       <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>
       <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>
-      <h2>Contact</h2><p><a href="mailto:supplymap.co@gmail.com">supplymap.co@gmail.com</a></p>`],
+      <h2>Contact</h2><p><a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`],
     privacy: ['Privacy', `<p>Last updated December 9, 2026.</p>
       <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
       <h2>Others who see your visit</h2><p>The site is hosted on GitHub Pages, which keeps standard server logs such as IP addresses. Fonts load from Google Fonts and share price charts from TradingView; those services receive your request when the page loads. Their own privacy policies apply.</p>
       <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>
-      <h2>Contact</h2><p>Questions about your data: <a href="mailto:supplymap.co@gmail.com">supplymap.co@gmail.com</a></p>`]
+      <h2>Contact</h2><p>Questions about your data: <a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`]
   }[kind];
   app.innerHTML = `<div class="legal"><h1>${T[0]}</h1>${T[1]}</div>`;
 }
@@ -279,19 +328,33 @@ function viewLegal(kind) {
 // ---------- router ----------
 async function route() {
   if (!menu.length) menu = await get('data/industries.json');
+  if (!lastId) lastId = menu[0].id;
   const parts = decodeURIComponent(location.hash.slice(1)).split('/');
+  const tabs = (id, sub) => {
+    const views = [['', 'Map'], ['companies', 'Companies'], ['news', 'News']].concat(id === 'oil-gas-shipping' ? [['tankers', 'Tankers']] : []);
+    tabsEl.innerHTML = views.map(([k, l]) => `<a class="tab" href="#${esc(id === 'all' && !k ? lastId : id)}${k ? '/' + k : ''}" ${sub !== null && (sub === k || (k === '' && sub === 'map') || (k === 'companies' && sub === 'c')) ? 'aria-current="page"' : ''}>${l}</a>`).join('')
+      + `<a class="tab" href="#pricing" ${sub === null && parts[0] === 'pricing' ? 'aria-current="page"' : ''}>Pricing</a>`;
+  };
   if (['pricing', 'terms', 'privacy'].includes(parts[0])) {
-    tabsEl.innerHTML = `<a class="tab" href="#">Map</a><a class="tab" href="#pricing" ${parts[0] === 'pricing' ? 'aria-current="page"' : ''}>Pricing</a>`;
+    tabs(lastId, null);
     if (parts[0] === 'pricing') await viewPricing(); else viewLegal(parts[0]);
     document.title = 'SupplyMap: ' + {pricing: 'Plans', terms: 'Terms of use', privacy: 'Privacy'}[parts[0]];
     scrollTo(0, 0); return;
   }
+  if (parts[0] === 'all') {
+    const sub = parts[1] === 'news' ? 'news' : 'companies', A = await allData();
+    tabs('all', sub); document.title = 'SupplyMap: All industries';
+    if (sub === 'news') viewNews(A); else viewList(A);
+    app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+    return;
+  }
   const id = menu.some(m => m.id === parts[0]) ? parts[0] : menu[0].id, sub = parts[1] || '';
+  lastId = id;
   const I = await get(`data/${id}.json`);
-  const views = [['', 'Map'], ['companies', 'Companies'], ['news', 'News']].concat(id === 'oil-gas-shipping' ? [['tankers', 'Tankers']] : []);
-  tabsEl.innerHTML = views.map(([k, l]) => `<a class="tab" href="#${esc(id)}${k ? '/' + k : ''}" ${(sub === k || (k === 'companies' && sub === 'c')) ? 'aria-current="page"' : ''}>${l}</a>`).join('') + '<a class="tab" href="#pricing">Pricing</a>';
+  tabs(id, sub);
   document.title = `SupplyMap: ${I.title}`;
-  if (sub === 'companies') viewList(I);
+  if (sub === 'map') viewMap(I, parts.slice(2).join('/'));
+  else if (sub === 'companies') viewList(I);
   else if (sub === 'c') viewCompany(I, parts.slice(2).join('/'));
   else if (sub === 'news') viewNews(I);
   else if (sub === 'tankers') await viewTankers();

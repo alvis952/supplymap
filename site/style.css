@@ -181,3 +181,10 @@ aside.panel{flex:1 1 280px;background:var(--soft);border-radius:24px;padding:22p
 footer .links a{margin-right:14px}
 
 main.seo{max-width:760px;margin:0 auto;padding:1.5rem 1rem 3rem}main.seo li{margin:.4rem 0}main.seo h2{margin-top:1.6rem}
+
+.finders{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin-top:16px}
+.sortsel{max-width:240px;background:#fff;cursor:pointer}
+.card{position:relative}.rank{font:800 15px Nunito,sans-serif;color:var(--muted);min-width:22px;text-align:right;align-self:center}
+.rk{display:block;font-weight:700;margin-top:2px}
+.ntag{display:inline-flex;align-items:center;gap:6px}.ntag .mono{border-radius:6px;flex:none}
+.social{display:flex;flex-wrap:wrap;gap:6px 14px}

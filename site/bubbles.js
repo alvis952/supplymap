@@ -36,7 +36,7 @@ function geo(n, narrow) {
 }
 
 function mount(host, I, opt) {
-  const S = {stg: -1, focus: '', pick: '', narrow: null};
+  const S = {stg: opt.stage >= 0 ? opt.stage : -1, focus: '', pick: opt.pick || '', narrow: null};
   const n = I.columns.length, byName = Object.fromEntries(I.companies.map(c => [c.name, c]));
   const of = i => I.companies.filter(c => c.col === i).sort((a, b) => (b.logo ? 1 : 0) - (a.logo ? 1 : 0));
   const pc = (v, W) => (v / W * 100).toFixed(3) + '%';
