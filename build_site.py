@@ -73,16 +73,20 @@ def main():
         logos = {p.stem for p in (ROOT / "logos").glob("*.png")}
     found = [p.name for p in (ROOT / "industries").iterdir() if (p / "companies.json").exists()]
     names = [n for n in ORDER if n in found] + sorted(n for n in found if n not in ORDER)
-    menu = []
+    menu, all_data = [], []
     prices = load(ROOT / "data" / "prices.json", {})
     hist = load(ROOT / "data" / "price_history.json", {}).get("series", {})
     for n in names:
         data = industry(n, logos, prices, hist)
         (OUT / "data" / f"{n}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+        all_data.append(data)
         menu.append({"id": n, "title": data["title"], "companies": len(data["companies"])})
     (OUT / "data" / "industries.json").write_text(json.dumps(menu, ensure_ascii=False))
     shutil.copy(ROOT / "ships" / "latest.json", OUT / "data" / "ships.json") if (ROOT / "ships" / "latest.json").exists() else None
     (OUT / ".nojekyll").write_text("")
+    import seo
+    base = load(ROOT / "site" / "config.json", {}).get("site_url") or "https://alvis952.github.io/supplymap/"
+    print(f"search pages: {seo.write(OUT, base, all_data)}")
     print(f"site: {len(menu)} industries, {sum(i['companies'] for i in menu)} companies, {len(logos)} logos -> {OUT}")
 
 
