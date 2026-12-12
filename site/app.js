@@ -256,7 +256,8 @@ async function viewPricing() {
     <section class="plan"><h2>Free</h2><p class="price">$0<small>forever</small></p><ul><li>The core of the AI chips map</li><li>Share price and quarterly results for every company</li><li>Latest headlines</li><li>Baltic tanker tracker</li></ul><a class="btn ghost" href="#">Open the map</a></section>
     <section class="plan pro"><h2>Pro</h2><p class="price">$19<small>a month, or $180 a year ($15 a month). 14-day free trial.</small></p><ul><li>All 5 industries and every company</li><li>Every connection, with its source</li><li>News for every company</li><li>Watchlist with email alerts</li><li>Spreadsheet download of any map</li></ul>${pro}</section>
     <section class="plan team"><h2>Team</h2><p class="price">Let's talk<small>a yearly contract for funds, banks and research desks</small></p><ul><li>Everything in Pro, for your whole team</li><li>Portfolio exposure: the suppliers your holdings share</li><li>Alerts when a company gains or loses a supplier or customer</li><li>Full link history, Slack and Teams alerts, a data feed</li><li>Shared watchlists and notes, priority support</li></ul>${team}</section>
-  </div>`;
+  </div>
+  <p class="note" style="text-align:center;margin-top:1.5rem;opacity:.75">For information only, not investment advice. SupplyMap never recommends, buys or sells anything, and portfolio exposure only shows how the companies you enter are connected.</p>`;
 }
 function viewLegal(kind) {
   const T = {
