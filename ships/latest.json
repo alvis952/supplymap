@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 22:06 UTC",
+ "updated": "2026-12-13 22:16 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -26,10 +26,10 @@
    "company": "Scorpio Tankers",
    "destination": "FISKV>>FRBES",
    "russian_port": null,
-   "draught": 10.6,
-   "lat": 59.505437,
-   "lon": 22.58485,
-   "speed": 14.7
+   "draught": 10.5,
+   "lat": 59.488377,
+   "lon": 22.512015,
+   "speed": 14.5
   },
   {
    "mmsi": 220634000,
@@ -39,8 +39,8 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 60.312028,
-   "lon": 25.556938,
+   "lat": 60.312015,
+   "lon": 25.556933,
    "speed": 0.0
   }
  ],
