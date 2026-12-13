@@ -16,9 +16,20 @@
   "source": "FourWeekMBA",
   "time": "2026-12-13T18:57Z",
   "companies": [
+   "Anthropic",
    "NVIDIA",
-   "OpenAI",
-   "Anthropic"
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "c92fd29e52da",
+  "title": "Intel Arrow Lake CPU Sales Surge By 579% In November, According To Amazon US Data, Marking One Of The Biggest Jumps In Intel Processor Sales",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDUzbDVpV2U2Z0FfZWdhbHBLUDRlRHFmazhPamR1TVQwOVdscTdTNzJJQldldE1jVVZXbmFwaEhOM0V4b2FhSXhtV3VsU0EycnFGbU9SendPYjFCNWpmNTZsc21zSkdmeVZtMm5mejQ0ZlBCUWptWmM5TnJvQkZvdWRYYXBUQWUxN0pOb0RyT09rOFE5WHlaRVVxTGtyYzN2VW1Z0gGoAUFVX3lxTE5ucUJkdllVcm5fQnVkdnZCRjNNZ3JSb0xoLXQ3cDdZcmU3Mk41ZTdlOEEtNWZUNkVoYmg0NFBkYUhQMXZPN0JlWUJjZWJBRk5FMGYzR1lkbXN6X25SSVZScDIyaDdDejhiRUZlSnAzdnNKeXgzY1BoU3FNZ1VicmhDemNHeUVkLTVNNlVxSzNHUU9hMTFuVS1tN3hBbGxaX2ZVRlY0X05jUQ?oc=5",
+  "source": "Wccftech",
+  "time": "2026-12-13T18:55Z",
+  "companies": [
+   "Intel",
+   "Amazon"
   ]
  },
  {
@@ -52,10 +63,30 @@
   ]
  },
  {
+  "id": "810a472c9a76",
+  "title": "Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczhKbkN1b1g3eGgwam0tejBIRmN4WGhUVU5ITjdoYi1EZVR0LTRsWWptMXJwWXlBQlB5RmxwaUdPWmZ5cE9GWndjUXAxMDVpMzMwMzZ6WnpDQ081VUtLR3luLWxJY043SFZPbWdmU09aVU1scE9yMEtLaElJSDNjTXBSNHFlaXBsbHIzSzBhSEFFb2NaVXJFVQ?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-13T18:36Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "8e68eb2d57ec",
   "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal (NVDA)",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0FSSVRqRWpFaVJ1M2dYNUxKQ01vUFRNQWxmZFFvMXZGSUgybm1sZk1NbUhhRVplQ0x2NTkzM2NBWjgxbW9oWEtBWVNRc0FfV3ZtTVQ2WEp1cmpWWHcwX1J5c01xa0VZSER6WmI4YzgtaWRxTlMtVlk4Rmt1akpkQ3g2ZW04SGVqNkFmcktsZnpBaUV5d3JIYml0eFJWSTkxQmJlMw?oc=5",
   "source": "Seeking Alpha",
+  "time": "2026-12-13T18:34Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "3acbe9fbc3e8",
+  "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDNXR2E1OUJFaW9SbnpSNG1qaE8wNWllTzFzMlpIejZLbUxoa1FsUUpoc1hfNUlUZ25DTkZMekpVRThEZFZEMGxlREktSXNmeVQwellxN3VyTWpqTTFVQ1ZPVzZKZzdLUDM4Vllja1pLMHJ3WDBMNmYyQXQtTWoyUV9QUXk2SV84dXpyU1FYMDI4eE84WUN5alh4emlYOWZmc3MxbmpKRUl3V0dBb3hrZzNoQ2doTHU5Um1GdlNsSnZsV0hIQWc?oc=5",
+  "source": "TradingView",
   "time": "2026-12-13T18:34Z",
   "companies": [
    "NVIDIA"
@@ -231,6 +262,16 @@
   "time": "2026-12-13T18:00Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "2cee900b641c",
+  "title": "Nvidia saga continues as DOJ reportedly opens probe into Alice Huang",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibGlEMjJmVXNiZXB5TEpjcFY5YjhISGs5R3BVaDlIV2FOdGloZkFka0ZVVGhUU1VYTjJBbVB3eWMzZi1UTExfemYwakUzZnM1S2l0LW42eVpCUFI4LUdfdjgxblA?oc=5",
+  "source": "Mashable",
+  "time": "2026-12-13T17:59Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -854,6 +895,16 @@
   "companies": [
    "HPE",
    "Huawei"
+  ]
+ },
+ {
+  "id": "7fbd25ba23e1",
+  "title": "OpenAI Faces Quadruple Hardship as New AI Model Fails to Gain Traction",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbkl1ZnNVZWRQNDYzRV9veHdwQ3laVFVqRXBHYkR4YzlocUNuUVhSemhMdkllVUZkejFRRG53ODhCU2FlaDVsbmlKN0R0eG1KLXJfcjROTTh4c3cxUTZsNVhIS3NHRkR3YlZ0TVVvVUxTMkl2RU9Hc2dDeEpiaTNrT25KRkFJTlgy?oc=5",
+  "source": "조선일보",
+  "time": "2026-12-13T15:33Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -1957,16 +2008,6 @@
   ]
  },
  {
-  "id": "ce59edb4c125",
-  "title": "HOW-TO: size a target from Nvidia's past: 3x came first 47% for NASDAQ:NVDA by SignalPilotLabs",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOV8wVzJmcXZtYmxuYTVfMHdubmR0S1F2N1ItYXJFbFVaOVdLQjBiNk5JbkpUTWF2ZDFwbjExY0VWSS1jTFFyMzJTTmNnQlJydzNBQUJtcWl5ZDljOFVVOS1PRjQ2ZkRveTlGaHVqelRIZDNXVVZmTkJwY0tkVTNabUFpQ3pTVjlVUTJtMWdpaE5CSDNLbGhCbWxqLUx4aDhnZWZTTXdCOHo?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-13T12:21Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "e15a72235a82",
   "title": "Anthropic Restricts Some Cryptography Research, Scholars Say Innovation Will Be Hindered",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbFVQUHE3dWhOOVhnQm5pQVdVZVlFUlFEOVp4d2ZiTnNIZWxlOXpJa3Zxb1k5VjRvSG5ubmlEXy1JcnlZX1owVDdfRTd4dXQzVkFVNi1WNjczNnFaTDA5cFM4S0hxMjJxSEVuNG10eUpkdFNXd2Y1aTlnazI3d3I1UzNmSk1kb0tlbHlBS0tTYVRFczNfb2ZCRXIyOXFXT2llSW1LWmo2TGtDQTZiRWhlX3dRRnJ0eVl2QWI1R2R6ZV8tRmRRaWtwU0M5YXVsWWJUaDF6TXN2RlNQQkVWOXgxcndJNHQ?oc=5",
@@ -2004,16 +2045,6 @@
   "time": "2026-12-13T12:18Z",
   "companies": [
    "Micron"
-  ]
- },
- {
-  "id": "c1902eab9df6",
-  "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnd2SHRyc0dwR1hfZWtsVDdkYms4NHZwVE5Va2tFbDlFR0xZT3FYYTVjM25YQlp3eDNYZVZkRWNDWDUwMGJzYjFlWlhPd0g2NFdIYWg3NURIdWpGMS05MjJWLWZDZXFtQUhWVUEtSVNSX3JOYW9jVE1FSWxDZjM4UUJ0MGk0MjlBN3NsaFdhNnhUdnJUYkg2TzF3LWtjMHBRVlo2TEQxZmEzX2ZmbDRLTzJBM00?oc=5",
-  "source": "NPR",
-  "time": "2026-12-13T12:15Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2690,26 +2721,6 @@
   ]
  },
  {
-  "id": "51ecf670ea6d",
-  "title": "OpenAI Reportedly Misses Revenue Target by 42%",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5",
-  "source": "Gizmodo",
-  "time": "2026-12-13T10:00Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "26a9e27993f1",
-  "title": "Cyber Monday 2.0: Last day to get Microsoft Visio 2021 for Windows for $12.97",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORS13X3BjUTRyNmxhU05QREZrYVBfRVIySDgtVVlHRnBIUk9tV2tpb1FTNmhwS25icjZfS2ZfOS11TVY5dXRzRTBYcy11bDFKZmxlbHJGZFFNNHBMUnlYd3hGNG5scmR0MmJtbk4tTzB4U0c5MlVDVjYtbnVNaGhWWXg5RV9Ta0RjVHZ2TG5RSjFZYUJkN3F4eGROSQ?oc=5",
-  "source": "Mashable",
-  "time": "2026-12-13T10:00Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "84515838a08e",
   "title": "Apple iPhone Duo vs. iPhone 18 Pro: First-hand impressions, how to decide",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JV09qRnJsUTEtX203dmd3VGV0emFDRXFmSWE4SGdsVTRlLTRSWWNQQWtUcXIxbVIzc1kwa3VTaU1ERG1rNHpHV0E0ZFBZdGNhYXFFbEFyNW1Rd2xRcjk4WXpEOGJDeTJ2TUFyRHM2eHRlODg2Y0hDOThEOU5Vbkk?oc=5",
@@ -2727,6 +2738,16 @@
   "time": "2026-12-13T10:00Z",
   "companies": [
    "Samsung",
+   "Huawei"
+  ]
+ },
+ {
+  "id": "d8b01bb9b821",
+  "title": "Huawei brings advanced solar energy storage to Bangladesh",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTENWYUR3c3liWmNCY1M3SGlvU2xoWUh2a283b1hkUml1WVd0U0xweXpwanhDcXYzSkFoYUtMS3p1bHRHS0JhWWpObzZyV0FTQXVGRW8tQUE2VTZVNUxLWVg3dDNJVzZTcUhTQ185UktQQzg3NjVFbVR5TC1TVzk1bGg1R1BlLW1UQlVaYXNn?oc=5",
+  "source": "New Age BD",
+  "time": "2026-12-13T09:53Z",
+  "companies": [
    "Huawei"
   ]
  },
@@ -4736,16 +4757,6 @@
   ]
  },
  {
-  "id": "a38aaeafb12f",
-  "title": "Huawei's HarmonyOS laptops can now install apps outside AppGallery, but only Mac-style",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkpJcFJDRXRnSU5sZjRSb0IxOS1BWlpNM253dk1MbUozT3F6djlYbG5scjRYSE84ZXhyX0FLTTdjenZtdTQ3cUZsNmNZV2pxbDdFSm8wdEZJVVdxLTBmeFNSSWZGMWxRMHJRUWVEaGJRUi1kOTJnNS14cDc2N1NkaEIwbFU4UHkzZXJFU25ia0RPWU5YQ3Juc1owRlE0TGdpQjhxNFpoN0ZkdGFoTVZCcXIwUGFmaVJ2TVdTVW1LYzlkZTBlRmQzRHlB?oc=5",
-  "source": "Notebookcheck",
-  "time": "2026-12-12T17:01Z",
-  "companies": [
-   "Huawei"
-  ]
- },
- {
   "id": "29883aef128c",
   "title": "Broadcom: Brace For A Bigger 2027 (NASDAQ:AVGO)",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHE0UnVNTVU1dFVFVU1YYjExbFFqUzZadkxrUWZhQ2JTcHlVcHQyekFYcnk4RDJZRkNzWUdkNnZ4UG5aSS1jOGhheDl1eUFnVmFDZ1F2aXpHUmpKb29wUXlNWXg4Ql9nRW1mLTluUkk4Nk83RHdvZUJkUEtSX3pXbFZHYjRBUlViSGV2SVdnQXJoZ3ZDMUI2dE5zZ0hyQTla?oc=5",
@@ -5702,16 +5713,6 @@
   "companies": [
    "Anthropic",
    "CoreWeave"
-  ]
- },
- {
-  "id": "c7206b31b8ce",
-  "title": "First Intel Nova Lake laptop demoed, HP EliteBook features 8-core engineering sample",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUFhMDctU1p0RTE2Ql90X1ZyN2RqMlZlMF9VdXFqSmdtVEh2VnlPX3BRMVd6My1PZDc0cmdEc1RrSFpfU29Wc1NDQWQ5NTFwOWQyd3VVTC1jbTdZcFpvOERHdkRnNGI4X0lNXzloejlXWFktYXcyX1dCQllVSU4teU8yNHdaWFQ1aXpTMXlOUVlSM3diTkRFX1VaWThPZy1QZkxDaElLVDJKLTAyZ2VRag?oc=5",
-  "source": "VideoCardz.com",
-  "time": "2026-12-12T11:36Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -7950,16 +7951,6 @@
   ]
  },
  {
-  "id": "8f12839d2262",
-  "title": "Amazon Stock Rebounds After Thursday Selloff as Investors Weigh AI Spending, AWS Growth and NYC Delivery Bill",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTk9PUVFURjJzazFuWklETWRZcUJBOFBNZzU1aU9NOGNBWlVCX0N4SlJkckRrZFFkdnVsaFJlSFItbmhaWWx5eF9SX2FfVWZSVWZpOXZuMnNVbkY0V2c0UGZGN1BGMUFfY1d2M0psT2lyT1dQWDFIdGdVdWxUeWd6U2FFaw?oc=5",
-  "source": "International Business Times Australia",
-  "time": "2026-12-11T15:01Z",
-  "companies": [
-   "Amazon"
-  ]
- },
- {
   "id": "6ecc76be93bb",
   "title": "Advanced Micro Devices Short Interest Falls From November Peak",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWE1odU1tVS13a2UtTXJuOVJzMmU2Z3VmNHlkZEprYktNTXlZR1lmczRlSWNxam1WcGJqVUZMQWRIcDVjbDEzYTUzTFhUNGZScUcwZ2hPQ293Q2g1azU4VkFZR1NNaUtNQl9JWEtTbTRZZzhYV2hfVzRVR2NtbDNiNUJHN2hEMWhUa2NGSkFVSG5QVVZxeGxyUXhONUZ6TTNHS2VxTzk4d01lb3hYRnpWcld0bzU2RllWQmFVQ250emlVUGpEc2hN?oc=5",
@@ -8058,6 +8049,16 @@
   "time": "2026-12-11T14:10Z",
   "companies": [
    "GlobalFoundries"
+  ]
+ },
+ {
+  "id": "0a7c9c5f9244",
+  "title": "ASML Dec 2026 1970.000 put (ASML261211P01970000) Stock Historical Prices & Data - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wbzNMTGlCNEs0S2pqckdydEIwZXg5MHN2SkI5SmVqZG5ub1U5MXBNWGVzWEdKZktGZjNpckVFc3R3bWhvWmhjZEtDTEF1bXdId05VUUo1dGw4WHNlV1ppbHE2STJNdENpSmZIQVVxSU0?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-11T13:54Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -9215,16 +9216,6 @@
   ]
  },
  {
-  "id": "dc627c06f14f",
-  "title": "Netherlands seeks European support against US bill over curbs on ASML sales to China",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3liRjJEQkY1Q2NrSTR0dWxXUkFEVE1EMm5yMFZqNTVuWllQUmszazNBU3p3OW1MdWgxZWlXNWgyWDRTZjA5T2diOFBTblAtTFFUTzdydURMWTd0eHdUSjB5Z3RvY2pHX2MwTkVna3NaempIQjJiQW5VTWNNNDc2ak85d3RzSC1ldEhVY2RoRnhKTWZoOS14V0FZanJEbFFfZE5GbF92QlJTckF6WEVSMVE1Z2hIS1Y5blNXbGNxdTNoMkNXdGc?oc=5",
-  "source": "联合早报",
-  "time": "2026-12-11T03:05Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
   "id": "189292f48a5e",
   "title": "Tokyo Electron Ltd (8035) Financials: Income Statement, Balance Sheet and Cash Flow",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BLXhVaUFGR1pNT0ZoN2g5dzhIMXYtbDJEVkVTTEg4cUllcVVFaGtmRmJXZmNJYk5WWl9PdURaZEloVEdzZ1RaLWhwREI0bFU1aXZkclloVkw1aFdNdTBhaWV1bk9jaUZGLUE?oc=5",
@@ -9731,6 +9722,16 @@
   "time": "2026-12-10T22:19Z",
   "companies": [
    "Synopsys"
+  ]
+ },
+ {
+  "id": "2f8a5b758f36",
+  "title": "Applied Materials Options Spot-On: On December 10th, 78,445 Contracts Were Traded, With 563.07K Open Interest",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWptZlFfcVRoaXBkQW93aW5idV9RbzNMLTFqODN1dXMyMmRibTBEMGI0dE54X1p1YThpOFlwYmlhTGhRLXN1Rm1HVjU2aEhzYU5UN2hOSnBsMVNKTzA1SlZTUlNDZ01KQUxjZE9oRnEyb2pZN0VSYWhvLVpfeHlTazRjZ0F5dXVNOEEwSzVRaERKbWxjREg3U1hpd1hrS1Y2WjJNY0xTTEI2LXYtYWFZ?oc=5",
+  "source": "Moomoo",
+  "time": "2026-12-10T22:18Z",
+  "companies": [
+   "Applied Materials"
   ]
  },
  {
