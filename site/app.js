@@ -69,8 +69,9 @@ function toggleWatch(id, name) {
 }
 async function drawWatch(el) {
   const L = watchList();
+  if (watchLocked()) { el.innerHTML = `<div class="row"><h2>Your watchlist</h2></div><div class="box" style="background:#f3f0fd;border:0"><h3 style="margin:0">Watchlists come with Pro</h3><p class="muted" style="margin:6px 0 12px">Pick the companies you care about and follow their price, today's move and news in one place, on every device.</p><a class="btn" href="#pricing">Try Pro free for 14 days</a></div>`; return; }
   const head = `<div class="row"><h2>Your watchlist</h2>${L.length ? `<span class="muted" style="font-size:14px;font-weight:700">${L.length} ${L.length === 1 ? 'company' : 'companies'}, across all industries</span>` : ''}</div>`;
-  if (!L.length) { el.innerHTML = head + `<p class="empty">Open any company and tap <b>Watch</b>. It shows up here with its industry, price and today's move. Saved on this device for now.</p>`; return; }
+  if (!L.length) { el.innerHTML = head + `<p class="empty">Open any company and tap <b>Watch</b>. It shows up here with its industry, price and today's move. Saved to your account.</p>`; return; }
   const cards = [];
   for (const w of L) {
     const I = await get(`data/${w.id}.json`).catch(() => null), c = I && I.companies.find(x => x.name === w.name);
@@ -161,6 +162,10 @@ function downloadCsv(I) {
   a.href = URL.createObjectURL(blob); a.download = `SupplyMap ${I.title} ${new Date().toISOString().slice(0, 10)}.csv`;
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
+
+const gated = () => window.SMAuth && SMAuth.gating() && !SMAuth.isPro();
+const locked = I => gated() && I.id !== 'ai-chips';
+const watchLocked = () => gated();
 
 function viewMap(I, pick) {
   const i = menu.findIndex(m => m.id === I.id), prev = menu[(i - 1 + menu.length) % menu.length], next = menu[(i + 1) % menu.length];
@@ -285,17 +290,17 @@ function viewCompany(I, name) {
   <div class="head"><div><div style="display:flex;align-items:center;gap:14px">${badge(c, 56)}<h1>${esc(c.name)}</h1></div>
     <p style="margin:6px 0 0;font-size:18px">${esc(c.role)}</p>
     <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px"><span class="tag" style="background:${COLORS[c.col]}">${esc(I.columns[c.col])}</span><span class="sym">${symbolText(c)}</span></p></div>
-    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn ${isWatched(I.id, name) ? 'watching' : ''}" id="watchbtn" aria-pressed="${isWatched(I.id, name)}">${isWatched(I.id, name) ? 'Watching ✓' : 'Watch'}</button><a class="btn ghost" href="#${esc(I.id)}/map/${encodeURIComponent(name)}">See it on the map</a></div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn ${isWatched(I.id, name) ? 'watching' : ''}" id="watchbtn" aria-pressed="${isWatched(I.id, name)}">${watchLocked() ? 'Watch · Pro' : isWatched(I.id, name) ? 'Watching ✓' : 'Watch'}</button><a class="btn ghost" href="#${esc(I.id)}/map/${encodeURIComponent(name)}">See it on the map</a></div></div>
   ${(() => { const p = priceOf(I, c), d = dayOf(I, c); return p ? `<div class="quote"><b>${esc(p.big)}</b><span class="${d.cls}">${esc(d.txt)}</span>${p.small ? `<span class="loc">${esc(p.small)}</span>` : ''}</div>` : ''; })()}
   <section class="box" id="chart"></section>
   ${finBox(I.financials[name], I.fx)}
   ${facts.length ? `<section class="box"><h2>Key facts</h2>${facts.map(f => `<p style="margin:10px 0 0">${esc(f[1])}. <a href="${safeUrl(f[3])}" target="_blank" rel="noopener" style="font-size:13px">${esc(f[2])}</a></p>`).join('')}</section>` : ''}
-  <div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
-    || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>
+  ${locked(I) ? `<section class="box locked" style="padding:26px 20px"><h2 style="margin-top:0">${G.reduce((a, g) => a + g[1].length, 0)} connections, each with its source</h2><p class="muted">Who ${esc(name)} buys from, sells to and competes with is part of Pro. The AI chips map stays free.</p><p><a class="btn" href="#pricing">See Pro</a></p></section>` : `<div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
+    || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>`}
   <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news.map(n => [n, I]))}</div>`;
   chart(app.querySelector('#chart'), c, I);
   const wb = app.querySelector('#watchbtn');
-  wb.onclick = () => { const on = toggleWatch(I.id, name); wb.textContent = on ? 'Watching ✓' : 'Watch'; wb.classList.toggle('watching', on); wb.setAttribute('aria-pressed', on); };
+  wb.onclick = () => { if (watchLocked()) { go('#pricing'); return; } const on = toggleWatch(I.id, name); wb.textContent = on ? 'Watching ✓' : 'Watch'; wb.classList.toggle('watching', on); wb.setAttribute('aria-pressed', on); };
 }
 
 function viewNews(I) {
