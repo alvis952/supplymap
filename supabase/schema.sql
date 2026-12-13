@@ -62,3 +62,7 @@ revoke all on public.watchlist from anon;
 grant select, insert, delete on public.watchlist to authenticated;
 drop policy if exists "own watchlist" on public.watchlist;
 create policy "own watchlist" on public.watchlist for all to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- The payment webhook (service role) needs these, because new tables get no access by default in this project.
+grant usage on schema public to service_role;
+grant all on public.profiles, public.pending_subscriptions, public.watchlist to service_role;
