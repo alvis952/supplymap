@@ -6,7 +6,7 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 const CUR = {USD:'$',EUR:'€',GBP:'£',JPY:'¥',CNY:'¥',KRW:'₩',TWD:'NT$',HKD:'HK$',INR:'₹',BRL:'R$',CAD:'C$',AUD:'A$'};
 // Ticker suffix (Yahoo style) -> TradingView exchange
 const TV = {T:'TSE',KS:'KRX',KQ:'KRX',TW:'TWSE',HK:'HKEX',SS:'SSE',SZ:'SZSE',AS:'EURONEXT',PA:'EURONEXT',BR:'EURONEXT',
-  DE:'XETR',MI:'MIL',SW:'SIX',L:'LSE',CO:'OMXCOP',OL:'OSL',ST:'OMXSTO',SR:'TADAWUL',NS:'NSE',TO:'TSX'};
+  DE:'XETR',MI:'MIL',SW:'SIX',L:'LSE',CO:'OMXCOP',OL:'OSL',ST:'OMXSTO',SR:'TADAWUL',NS:'NSE',TO:'TSX',MC:'BME',AX:'ASX'};
 const app = document.getElementById('app'), tabsEl = document.getElementById('tabs');
 const cache = {};
 let menu = [], sel = {}, lastId = '';
@@ -86,7 +86,8 @@ async function drawWatch(el) {
   el.innerHTML = head + `<div class="wgrid">${cards.join('')}</div>`;
   el.querySelectorAll('[data-unwatch]').forEach(b => b.onclick = () => { const [id, ...n] = b.dataset.unwatch.split('|'); toggleWatch(id, n.join('|')); drawWatch(el); });
 }
-function tvSymbol(t) { const m = /^(.+)\.([A-Z]+)$/.exec(t); return m && TV[m[2]] ? TV[m[2]] + ':' + m[1] : t; }
+// Hong Kong codes drop their leading zeros on TradingView (0981.HK -> HKEX:981)
+function tvSymbol(t) { const m = /^(.+)\.([A-Z]+)$/.exec(t); if (!m || !TV[m[2]]) return t; return TV[m[2]] + ':' + (m[2] === 'HK' ? m[1].replace(/^0+/, '') : m[1]); }
 
 // ---------- layout of the mind map: one band per stage (3 to 7), at most 6 a row ----------
 const mapH = I => 128 * I.columns.length;
