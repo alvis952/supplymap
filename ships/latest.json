@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 10:43 UTC",
+ "updated": "2026-12-13 10:53 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -24,11 +24,11 @@
    "imo": 9686883,
    "name": "STI HACKNEY",
    "company": "Scorpio Tankers",
-   "destination": "FISKV",
+   "destination": "FISKV>>FRBES",
    "russian_port": null,
-   "draught": 6.9,
-   "lat": 60.305503,
-   "lon": 25.551882,
+   "draught": 10.6,
+   "lat": 60.305493,
+   "lon": 25.551918,
    "speed": 0.0
   },
   {
@@ -39,9 +39,9 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 60.31206,
-   "lon": 25.556902,
-   "speed": 0.1
+   "lat": 60.31198,
+   "lon": 25.55694,
+   "speed": 0.0
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
