@@ -188,3 +188,11 @@ main.seo{max-width:760px;margin:0 auto;padding:1.5rem 1rem 3rem}main.seo li{marg
 .rk{display:block;font-weight:700;margin-top:2px}
 .ntag{display:inline-flex;align-items:center;gap:6px}.ntag .mono{border-radius:6px;flex:none}
 .social{display:flex;flex-wrap:wrap;gap:6px 14px}
+
+#acct{margin-left:auto}.beta+#acct{margin-left:0}
+.acct-btn{font:700 14px 'Nunito Sans',sans-serif;padding:7px 14px;border-radius:999px;border:2px solid #d5dbe6;background:#fff;cursor:pointer;min-height:36px;display:inline-flex;gap:8px;align-items:center}
+.pro-dot{background:#6b55d6;color:#fff;border-radius:999px;padding:1px 8px;font-size:12px}
+.acct-dlg{border:0;border-radius:20px;padding:22px 24px;max-width:420px;width:calc(100% - 32px);box-shadow:0 20px 60px #0003}
+.acct-dlg::backdrop{background:#1d243366}.acct-dlg .x{float:right}.acct-dlg h2{margin-top:0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin:14px 0 6px}
+.locked{text-align:center;padding:40px 20px}

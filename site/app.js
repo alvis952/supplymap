@@ -56,7 +56,7 @@ function dayOf(I, c) {
   return {txt: (up ? '▲ ' : '▼ ') + Math.abs(q.change_pct).toFixed(2) + '% today', cls: up ? 'up-t' : 'down-t'};
 }
 
-// ---------- watchlist: saved in this browser until accounts arrive ----------
+// ---------- watchlist: saved in this browser, and to the account when signed in ----------
 const WKEY = 'supplymap.watch';
 const watchList = () => { try { return JSON.parse(localStorage.getItem(WKEY)) || []; } catch (e) { return []; } };
 const saveWatch = l => { try { localStorage.setItem(WKEY, JSON.stringify(l)); } catch (e) { /* private mode: not saved */ } };
@@ -64,6 +64,7 @@ const isWatched = (id, name) => watchList().some(w => w.id === id && w.name === 
 function toggleWatch(id, name) {
   const l = watchList(), on = l.some(w => w.id === id && w.name === name);
   saveWatch(on ? l.filter(w => !(w.id === id && w.name === name)) : l.concat([{id, name}]));
+  if (window.SMAuth) SMAuth.pushWatch(id, name, !on);
   return !on;
 }
 async function drawWatch(el) {
@@ -298,9 +299,10 @@ async function viewTankers() {
 // ---------- plans and legal pages ----------
 async function viewPricing() {
   const C = await get('config.json').catch(() => ({}));
-  const pro = C.pro_checkout_url ? `<a class="btn" href="${safeUrl(C.pro_checkout_url)}" rel="noopener">Get Pro monthly</a>` + (C.pro_yearly_checkout_url ? `<a class="btn" style="margin-top:.5rem" href="${safeUrl(C.pro_yearly_checkout_url)}" rel="noopener">Get Pro yearly ($180)</a>` : '') : `<span class="btn" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Opens soon</span>`;
+  if (window.SMAuth) { await SMAuth.ready; C.pro_checkout_url = SMAuth.checkout(C.pro_checkout_url); C.pro_yearly_checkout_url = SMAuth.checkout(C.pro_yearly_checkout_url); }
+  const pro = window.SMAuth && SMAuth.isPro() ? `<span class="btn" aria-disabled="true" style="cursor:default;text-align:center">You're on Pro ✓</span>` : C.pro_checkout_url ? `<a class="btn" href="${safeUrl(C.pro_checkout_url)}" rel="noopener">Get Pro monthly</a>` + (C.pro_yearly_checkout_url ? `<a class="btn" style="margin-top:.5rem" href="${safeUrl(C.pro_yearly_checkout_url)}" rel="noopener">Get Pro yearly ($180)</a>` : '') : `<span class="btn" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Opens soon</span>`;
   const team = C.contact_email ? `<a class="btn gold" href="mailto:${esc(C.contact_email)}?subject=SupplyMap%20Team">Book a call</a>` : `<span class="btn gold" aria-disabled="true" style="opacity:.6;cursor:default;text-align:center">Book a call (opens soon)</span>`;
-  app.innerHTML = `<h1>Plans</h1><p class="muted" style="font-size:18px;margin:8px 0 0">Open beta: everything below is free while we build accounts. Prices start when Pro opens.</p>
+  app.innerHTML = `<h1>Plans</h1><p class="muted" style="font-size:18px;margin:8px 0 0">${C.pro_gating ? 'Start free. Upgrade when you want every industry.' : 'Open beta: everything below is free for now. Paying early supporters keep Pro when it switches on.'}</p>
   <div class="plans">
     <section class="plan"><h2>Free</h2><p class="price">$0<small>forever</small></p><ul><li>The core of the AI chips map</li><li>Share price and quarterly results for every company</li><li>Latest headlines</li><li>Baltic tanker tracker</li></ul><a class="btn ghost" href="#">Open the map</a></section>
     <section class="plan pro"><h2>Pro</h2><p class="price">$19<small>a month, or $180 a year ($15 a month). 14-day free trial.</small></p><ul><li>All 5 industries and every company</li><li>Every connection, with its source</li><li>News for every company</li><li>Watchlist with email alerts</li><li>Spreadsheet download of any map</li></ul>${pro}</section>
@@ -326,6 +328,14 @@ function viewLegal(kind) {
 }
 
 // ---------- router ----------
+function viewLocked(I) {
+  app.innerHTML = `${industryChips(I, '')}<section class="box locked"><h1>${esc(I.title)} is a Pro map</h1>
+    <p class="muted" style="font-size:18px">${I.companies.length} companies and ${I.edges.length} sourced links. The AI chips map, every company page and the news stay free.</p>
+    <p><a class="btn" href="#pricing">See Pro</a> ${SMAuth.user() ? '' : '<button class="btn ghost" id="signin2">I already have Pro: sign in</button>'}</p></section>`;
+  const b = app.querySelector('#signin2'); if (b) b.onclick = () => SMAuth.open();
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+}
+
 async function route() {
   if (!menu.length) menu = await get('data/industries.json');
   if (!lastId) lastId = menu[0].id;
@@ -358,11 +368,17 @@ async function route() {
   else if (sub === 'c') viewCompany(I, parts.slice(2).join('/'));
   else if (sub === 'news') viewNews(I);
   else if (sub === 'tankers') await viewTankers();
+  else if (window.SMAuth && SMAuth.gating() && id !== 'ai-chips' && !SMAuth.isPro()) viewLocked(I);
   else viewMap(I);
   app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
   if (sub === 'c') scrollTo(0, 0);
 }
 addEventListener('hashchange', () => route().catch(fail));
 function fail(e) { app.innerHTML = `<p>Couldn't load the map data (${esc(e.message)}). Try reloading.</p>`; }
+if (window.SMAuth) SMAuth.ready.then(() => { if (SMAuth.gating()) route().catch(fail); });
+if (window.SMAuth) SMAuth.onChange(async () => {
+  if (SMAuth.user()) saveWatch(await SMAuth.pullWatch(watchList()));
+  route().catch(fail);
+});
 route().catch(fail);
 }
