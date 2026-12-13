@@ -172,6 +172,18 @@
   ]
  },
  {
+  "id": "e0139ea39014",
+  "title": "WikiLeaks Founder Julian Assange Warns Anthropic, OpenAI and Google Are Supplying 'Unaligned Killer AI' to US Government",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUFwSFRXbkhEVUVaSFRpMm93bkdrRTRpYWdwU1ZnWWZYZ0Iwc3hkRnVmWnJBTTgwdTZZNkFRSXMtUERmYzR4WktCYzdDTVlBb2VKQjFuYUxNNC1VY2xRWmZtZGhjN3VJbUhNVVpOZm5yYjhiX0h5YWRrcEhXM3BqUzFHQ2JrSXA4M3VhV2kyOGthVV9NNzM1ZHNqajFfMDA?oc=5",
+  "source": "Yahoo",
+  "time": "2026-12-13T19:30Z",
+  "companies": [
+   "Anthropic",
+   "Google",
+   "OpenAI"
+  ]
+ },
+ {
   "id": "fc19705d2713",
   "title": "At G-20 in Florida, Trump and Xi prepare to meet again amid Nvidia fallout",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajBXa2ZvQVI1MERDNjFnQ21ZeFJ5VDRFUFlIdTVFbTh6MDJvSXZ0RXRQajBJOGdYWGhrOG9tX1VHZ1JBdU5mdEVsd0lIZDlPMnF0bzRoWGlKbHpNSjk0WHA2LWV5bVBYSHMzVm5vc196ZkQtTUJtS0puTS1kVnNuWFpSYmNOREF3dlFNN2o5UjV5UXFPTFZfWXU3LUZyR0JNUGl3RHlpQ1Z3bDI0R3ZkYTlR?oc=5",
@@ -273,6 +285,16 @@
   "companies": [
    "Amazon",
    "Intel"
+  ]
+ },
+ {
+  "id": "61c3064c150f",
+  "title": "Still looking to pick a hot stock? Let Nvidia be your wake-up call",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTBfSVo0NE9aY05xMEZ2REMyanBYd29RcHA5ZEpnSmxqU0pJTWNueXpqTy1fYUNpR05nNkpFaGoyaXVMWUVBc0ZBZEU2eWx3VVBiM2VqcnR2dUcwX0xyeUhxUEtKV19vdjEzRDFrVTN3SjdRWGxTUk1GUVhLZC02VEpwQ0pCeVBNQnZ2VXpWNVFrLWpkdHZFOXBRdXV1WTJTREZHeWxYbHJTLTRkdzBfZnBBbjRhQQ?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2026-12-13T18:53Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -585,8 +607,8 @@
   "source": "jawlah.co",
   "time": "2026-12-13T17:48Z",
   "companies": [
-   "OpenAI",
-   "Anthropic"
+   "Anthropic",
+   "OpenAI"
   ]
  },
  {
@@ -627,6 +649,16 @@
   "time": "2026-12-13T17:35Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "78731a89d0f5",
+  "title": "OpenAI revenue slowdown poses new challenges as product sales decline",
+  "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1PYU16N3NBMV9lbFZJOXdZd3ZvWmlhV2FDTDgydWVxTTBIbWZpc1hWSlhocU96Y2pyeHpuMUY0UQ?oc=5",
+  "source": "jawlah.co",
+  "time": "2026-12-13T17:33Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -1658,16 +1690,6 @@
   ]
  },
  {
-  "id": "0e29c39d865b",
-  "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-13T14:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "8718266a232b",
   "title": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZDhDR0R1RndJbERyeUZIVTJ3amNoM2RpTHlCcWVqX2ZyUk4zR0V4LUlxc1lEMDlDWjdnbDh6UXpTUlhRc2ZQZTMtNFpMWVMtUkR6aU4tSHQ4UDJ3ZmpkX0NBcERzUGtZb0VrZFpWaF9DM1dRc3M4cVJLRTZFdnJsX3BpYkhtTzdZTU5ibi1FSHQ0c0tmTEtaZ01YVGIxaEowWkZlT1pkamJfY0p4TWVZa2V6Zk9yUmxLYUNrczNENFBPSFZOcmcyaHNaWXIwdVBoRHZ4ekh2YXB1TWNSTk1ETzh0XzVuWTA?oc=5",
@@ -2438,6 +2460,16 @@
   ]
  },
  {
+  "id": "f2da2126fe75",
+  "title": "Anthropic Is Near Its High. Rosenblatt Sees Another 19%",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnpiWGpzVi1HMmdLeUt2OVFNVHVZMkl1dElwNFRTeThCRExnQ29Wc0VBTlZpVmNSRUZOTTdUMDFkV3BmbXhMS1lONkNNNHprM2lmR0p1NVlseDdtLXVIN3Z5WVNyclB5QWlmZWl1WFNWTnZycWFjb1lMZEJkcXNuV0gwdEpWYm8?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-13T12:00Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "1479b56610ba",
   "title": "OpenAI is making AI gadget with no screen, all your questions answered in 10 points",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOTJLd3dvUDF3a3dZV3hVNFVxU2MyU256RGxPQ21IOWwyTmIzSUFZeDEyUVpWdDlGRzVTZkszb0FwM3BTcEFTZTE5QVVONzdfVHNPVGdqbTgxV0FDeWh4NmhXT3Zxc0xiajM2WjlWOFJYR1lPNGVMcDNyR0JuX2FZNnNWSzNfQ29FMl8yTU9rN1NDTEIwZW44Z2xhQkQ3V3REbDlPaVpMbURPbWtFYlQxMWJjN1JvV3g1SXJxcVNmOXBCN3JQa3NQUVNmRmkwcmFJWmlxRGtSb3ZhR2p2VW8xMWdGUdIB6AFBVV95cUxOc044RmljVU5fOEtzdkpLNnRmRkRCVGl5bVgzbi1oQWt1dTd6eXJkeEd2MWF0VVM0VDZFazBqbTdqMGw2NmJwQUZYQ2Fva2xiblMtMU5iM2ludnFzeFJxc1NOclNVZXNYSnZIVnhVbm9jdUxoUHlJa3VtcWxvWnhmR1R2R1V5Q0JMeDdiRXFLUnM4YkhoMXpTQzZiemtHRjhScm5ZWFlmbWtYMWp2OGZ5WWJqUk52UHp2OW9zSmg0S2diU1Q2U3loVUdhcUc2X1lzaW8ySE1HMEIxQkNwNzdENEZ2aFp6RXho?oc=5",
@@ -2707,16 +2739,6 @@
   ]
  },
  {
-  "id": "ee418aab0ad4",
-  "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEtwMEVreHFLcjhENGd1cDRUS3JaZXh5dlFDSVRTbzNTcElUTGdCYTR2cGwzb2t1dUZUczAwVkZiaDRZT1F6TUhFSEFEbFlFTUVaMGpmNmJGaWZPY0Rpamg2MHEwejhzbEFlWXBTZDljUWJqTENqQXhrMUE3bHZpZUI2Q2dfbnJqNy1WemJEVU1Tdw?oc=5",
-  "source": "CineD",
-  "time": "2026-12-13T10:52Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "3e29e4e30bd2",
   "title": "Opinion: Anthropic Is Going to Launch “a Windows Mac OS Competitor,” per Jason Calacanis. Microsoft and Apple Should Worry",
   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdWZPSk1jaDV4UGJPS0t6VXp1bXpKZXZIbDZHVG5mTUJpbGUwblJrWXVadXJaY2xwc2I2WkV4aGpJdEF0ZlNEM0RfcnFuNVZqRXlJYWxyY0tOR2k3dGRMeEZXbjlxQjdMZXlXOGVhSlNMQzhGaGRRR3FxSjl6MVdpRDZGVjRNQm12REpyRHlvQmdCdXY5d1ZmV2NTZDVLNlNMQjE1SjhwQTZlNW1zeThLdzJRNHh1WTlGU1hOOWRhQmgtRDBrZVZMSjhEN05HM1ZiSEFpSm16WG9RdHNWWW4yRVlOYWVTd0c1OFp3T0RxNTNsMXlJU3lSNll5VVhxTmhNamo4d1JfazJsX2hzUEpzbnFB?oc=5",
@@ -2798,16 +2820,6 @@
   ]
  },
  {
-  "id": "a7c6cd775035",
-  "title": "OpenAI pushes AI hardware reveal to 2027, misses 2026 unveiling plan: Report",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTU1RRVBHNG52c19SZHVfcW9VS3lLRkhwbXpqYzM1SGUtS0kxUWlqY1Q5WnROQ3JXNXd0c1MxNGU5V2hXNTNJS3BEOTFzWWZkZ1hUMGZlR3ZXdlZyVERZMEY0MXFXaDJJMVhGVHRQUVd3Q1hCNDZuODd0dVRwYWdIYzJNT1hYX1BJMzVNaklzdHZTdFpDYi05elh1X0JiNkRLTFVNQWpSQkJLcGlpMVktSmtxUFc0ZTdnUUtTWTFHc9IBxAFBVV95cUxNazhQMjhRY2c5U2xhRXphV2JPVWp4RzVFMTQ2Y2ttWUtFZE0wRDh4NXZfMFhhSGQ2Y3JFNnZ3WDczcVZON0h1X3ZNZkJzcGRzSGdBZ01Cay1abGlfRWQzS0IzX1VsMHNfUUR6T1d0QWstOGRycllQSkhOck5MeklnYnNVYWdtVk03WEV0Ync3NTIwczNLOVFQa3RBcjJuOUVyLUtBT3NBWEQwaVpVNHh3WDBKVFhRZDdCbmJsNUtBamNWdHZf?oc=5",
-  "source": "Storyboard18",
-  "time": "2026-12-13T10:31Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "24f8c0c8bdee",
   "title": "KOSPI's Battle for 5,000 Hinges on Oracle and Micron Earnings as Rebounds Face a Test",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MlFBLUxJNFpWdDN3Vkx2ekFQWGlBQldoeS12Q1ZQTlVTQzRKUEdLMDVlRWRsRzNBTzc4TGFLd2ZTQnpMVXIxcUFlYzRfQzV2V3lmTlc1Umg3OVJYaUVnVExtSUxDNE5KZi14SExFT3FudE9fbWc?oc=5",
@@ -2856,27 +2868,6 @@
   "time": "2026-12-13T10:19Z",
   "companies": [
    "SK hynix"
-  ]
- },
- {
-  "id": "d7af713bedd6",
-  "title": "OpenAI Unveils GPT-6.3 Astra As It Seeks To Keep Pace With Anthropic",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0c9IBvwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0cw?oc=5",
-  "source": "Deccan Chronicle",
-  "time": "2026-12-13T10:16Z",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
-  ]
- },
- {
-  "id": "4e7e9b8282a4",
-  "title": "Anthropic CEO Dario Amodei Takes Aim at Huang and Zuckerberg on CBS‘ ‘60 Minutes’",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5",
-  "source": "Barron's",
-  "time": "2026-12-13T10:15Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -3540,16 +3531,6 @@
   "time": "2026-12-13T06:06Z",
   "companies": [
    "Dell"
-  ]
- },
- {
-  "id": "512cc7cf6dda",
-  "title": "Google suspends work with $20-billion AI firm Mercor: Report",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY01FRC1PRGl5SlktaEVjWHhmV19pU0JPU3pYTmd2VmRJZHBaNmZwOVVoYjFMamo0bi1RRUZIVTVNd0x3dTNMajJ3b3NYS3lLTWhjaDdGUTVCRlF0UE5UQWlkZzhidV9TZlo2dEc5UEs3Q1hLeldJS1FIR1hqTGlrOWMtVTlWSWxnRzJURWdsTlhHMV96RlFsUVdMT09WaVQ3NkEwcU1n?oc=5",
-  "source": "Inshorts",
-  "time": "2026-12-13T06:03Z",
-  "companies": [
-   "Google"
   ]
  },
  {
