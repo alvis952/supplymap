@@ -149,6 +149,19 @@ const SORTS = {
   today: ["Today's move", ({c, I}) => { const q = c.ticker && I.quotes && I.quotes[c.ticker]; return q && q.change_pct !== null && q.change_pct !== undefined ? q.change_pct : null; }],
 };
 
+// ---------- spreadsheet download: every link on a map, with its source (opens in Excel or Google Sheets) ----------
+function downloadCsv(I) {
+  const cell = v => { v = String(v ?? ''); if (/^[=+\-@]/.test(v)) v = "'" + v; return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const kind = {supply: 'supplies', rival: 'competes with', stake: 'owns a stake in'};
+  const col = Object.fromEntries(I.companies.map(c => [c.name, c]));
+  const rows = [['From', 'From ticker', 'From stage', 'Relationship', 'To', 'To ticker', 'To stage', 'Detail', 'Source', 'Source link']].concat(
+    I.edges.map(e => [e[0], (col[e[0]] || {}).ticker, I.columns[(col[e[0]] || {}).col], kind[e[2]] || e[2], e[1], (col[e[1]] || {}).ticker, I.columns[(col[e[1]] || {}).col], e[3], e[4], e[5]]));
+  const blob = new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], {type: 'text/csv;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = `SupplyMap ${I.title} ${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
 function viewMap(I, pick) {
   const i = menu.findIndex(m => m.id === I.id), prev = menu[(i - 1 + menu.length) % menu.length], next = menu[(i + 1) % menu.length];
   app.innerHTML = `<div class="carousel">
@@ -159,7 +172,12 @@ function viewMap(I, pick) {
       <button class="side" data-go="#${esc(next.id)}">${esc(next.title)}</button></div>
     <p class="car-sub">${I.companies.length} companies in ${I.columns.length} stages, ${I.edges.length} checked links</p>
     <div class="bmhost" id="bm"></div>
+    <p class="dl-row"><button class="btn ghost" id="dl">Download spreadsheet (${I.edges.length} links)</button></p>
     <section class="watch" id="watch"></section>`;
+  app.querySelector('#dl').onclick = () => {
+    if (window.SMAuth && SMAuth.gating() && !SMAuth.isPro()) { go('#pricing'); return; }
+    downloadCsv(I);
+  };
   const P = pick && I.companies.find(c => c.name === pick);
   SMBubbles.mount(app.querySelector('#bm'), I, {dayOf: c => dayOf(I, c), priceOf: c => priceOf(I, c), badge, stage: P ? P.col : -1, pick: P ? P.name : ''});
   if (P) app.querySelector('#bm').scrollIntoView({block: 'center'});
@@ -305,7 +323,7 @@ async function viewPricing() {
   app.innerHTML = `<h1>Plans</h1><p class="muted" style="font-size:18px;margin:8px 0 0">${C.pro_gating ? 'Start free. Upgrade when you want every industry.' : 'Open beta: everything below is free for now. Paying early supporters keep Pro when it switches on.'}</p>
   <div class="plans">
     <section class="plan"><h2>Free</h2><p class="price">$0<small>forever</small></p><ul><li>The core of the AI chips map</li><li>Share price and quarterly results for every company</li><li>Latest headlines</li><li>Baltic tanker tracker</li></ul><a class="btn ghost" href="#">Open the map</a></section>
-    <section class="plan pro"><h2>Pro</h2><p class="price">$19<small>a month, or $180 a year ($15 a month). 14-day free trial.</small></p><ul><li>All 5 industries and every company</li><li>Every connection, with its source</li><li>News for every company</li><li>Watchlist with email alerts</li><li>Spreadsheet download of any map</li></ul>${pro}</section>
+    <section class="plan pro"><h2>Pro</h2><p class="price">$19<small>a month, or $180 a year ($15 a month). 14-day free trial.</small></p><ul><li>All 5 industries and every company</li><li>Every connection, with its source</li><li>News for every company</li><li>Watchlist saved to your account (email alerts coming soon)</li><li>Spreadsheet download of any map</li></ul>${pro}</section>
     <section class="plan team"><h2>Team</h2><p class="price">Let's talk<small>a yearly contract for funds, banks and research desks</small></p><ul><li>Everything in Pro, for your whole team</li><li>Portfolio exposure: the suppliers your holdings share</li><li>Alerts when a company gains or loses a supplier or customer</li><li>Full link history, Slack and Teams alerts, a data feed</li><li>Shared watchlists and notes, priority support</li></ul>${team}</section>
   </div>
   <p class="note" style="text-align:center;margin-top:1.5rem;opacity:.75">For information only, not investment advice. SupplyMap never recommends, buys or sells anything, and portfolio exposure only shows how the companies you enter are connected.</p>`;
