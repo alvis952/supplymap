@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-14 12:50 UTC",
+ "updated": "2026-12-14 13:00 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 103,
+   "tankers": 104,
    "likely_loaded": 14,
    "moving": 41
   }
  ],
- "heading_to_russian_oil_ports": 39,
+ "heading_to_russian_oil_ports": 40,
  "by_russian_port": {
-  "Ust-Luga": 23,
+  "Ust-Luga": 24,
   "Primorsk": 7,
   "St Petersburg": 6,
   "Vysotsk": 3
@@ -39,9 +39,9 @@
    "destination": "BEANR",
    "russian_port": null,
    "draught": 12.2,
-   "lat": 60.311987,
-   "lon": 25.556912,
-   "speed": 0.1
+   "lat": 60.312025,
+   "lon": 25.556937,
+   "speed": 0.0
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
