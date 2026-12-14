@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 05:33 UTC",
+ "updated": "2026-12-14 05:43 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -10,14 +10,14 @@
    "moving": 36
   }
  ],
- "heading_to_russian_oil_ports": 40,
+ "heading_to_russian_oil_ports": 39,
  "by_russian_port": {
   "Ust-Luga": 22,
   "St Petersburg": 6,
-  "Primorsk": 9,
+  "Primorsk": 8,
   "Vysotsk": 3
  },
- "no_declared_destination": 21,
+ "no_declared_destination": 22,
  "tracked_ships": [
   {
    "mmsi": 538005401,
@@ -39,8 +39,8 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 7.1,
-   "lat": 60.312002,
-   "lon": 25.557,
+   "lat": 60.312027,
+   "lon": 25.556972,
    "speed": 0.1
   }
  ],
