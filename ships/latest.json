@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:20 UTC",
+ "updated": "2026-12-14 13:30 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -39,9 +39,9 @@
    "destination": "BEANR",
    "russian_port": null,
    "draught": 12.2,
-   "lat": 60.310582,
-   "lon": 25.559865,
-   "speed": 0.9
+   "lat": 60.308445,
+   "lon": 25.560462,
+   "speed": 2.4
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
