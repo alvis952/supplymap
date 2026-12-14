@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:51 UTC",
+ "updated": "2026-12-14 14:01 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -17,7 +17,7 @@
   "St Petersburg": 7,
   "Vysotsk": 3
  },
- "no_declared_destination": 23,
+ "no_declared_destination": 22,
  "tracked_ships": [
   {
    "mmsi": 538005401,
@@ -39,9 +39,9 @@
    "destination": "BEANR",
    "russian_port": null,
    "draught": 12.2,
-   "lat": 60.272913,
-   "lon": 25.552265,
-   "speed": 9.5
+   "lat": 60.246822,
+   "lon": 25.571197,
+   "speed": 10.1
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
