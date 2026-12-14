@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14 11:38 UTC",
+ "updated": "2026-12-14 11:49 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 105,
+   "tankers": 106,
    "likely_loaded": 15,
-   "moving": 39
+   "moving": 40
   }
  ],
  "heading_to_russian_oil_ports": 39,
@@ -36,11 +36,11 @@
    "imo": 9392470,
    "name": "TORM LILLY",
    "company": "TORM",
-   "destination": "FIPRV",
+   "destination": "BEANR",
    "russian_port": null,
-   "draught": 7.1,
-   "lat": 60.312007,
-   "lon": 25.556912,
+   "draught": 12.2,
+   "lat": 60.312043,
+   "lon": 25.55686,
    "speed": 0.0
   }
  ],
