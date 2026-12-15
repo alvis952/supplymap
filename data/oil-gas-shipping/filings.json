@@ -593,5 +593,19 @@
     "accession": "0001213900-26-129095",
     "url": "https://www.sec.gov/Archives/edgar/data/1701605/000121390026129095/ea0315291-8k_baker.htm",
     "company": "Baker Hughes"
+  },
+  "Equinor_0001171843-26-008045.txt": {
+    "form": "6-K",
+    "date": "2026-12-15",
+    "accession": "0001171843-26-008045",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140625/000117184326008045/f6k_121526.htm",
+    "company": "Equinor"
+  },
+  "Petrobras_0001292814-26-005542.txt": {
+    "form": "6-K",
+    "date": "2026-12-15",
+    "accession": "0001292814-26-005542",
+    "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005542/pbr20261214_6k.htm",
+    "company": "Petrobras"
   }
 }
