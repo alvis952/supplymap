@@ -1,5 +1,55 @@
 [
  {
+  "id": "4806ad37040f",
+  "title": "Pfizer",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fQ0JjOXdkOE84dExLWDB6T2NESzY2TUlCOTNnQUFCQ3pMcDVhQmpGMGtOLVBwbUR0ajMzOG1tY1RuNTJBM1ZB?oc=5",
+  "source": "Ticker News",
+  "time": "2026-12-15T14:47Z",
+  "companies": [
+   "Pfizer"
+  ]
+ },
+ {
+  "id": "bc51709c0cc0",
+  "title": "Eli Lilly shares have room to rise as drug launches expand",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnlFMUhhT29DdngwYlhQTzdDc1g5MzdPV1dUVDVzUEJreFhfb24zTXhhQkRCX3M0Tk1sZUVkb2JDWmEwYUUyLU84bnlQOHEtMEI0ZlVHOFBETWprekdKV2oyRmZrSlFMMUdabnZOZjM2RVBZQXh6dTB1Q2N2dHdIR3YtZFcyQTNVTm9xRktzWHc5dw?oc=5",
+  "source": "Traders Union",
+  "time": "2026-12-15T14:44Z",
+  "companies": [
+   "Eli Lilly"
+  ]
+ },
+ {
+  "id": "52784cfd95f1",
+  "title": "Roche announces Phase III success for Lunsumio-based combination",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFY5cTNuRy1kMl83WUNnS0pTYUlTMFI1amdDeE9JY2xqelZqR2dVX25DLTBkVVVGQnQzYktXcHlUM2s5X3JFU29kZVp4cEVkbE9fYmk3ellVdjk0TUVOb3d0R1Zza19ldk1RRHdGSkJmWURRODI2c2taVWhnNmtCaklDeU0xU3Zad0M4eWxNNk5xZ3JXTXlycDZGWmNZQmxFMGE2aTllc1VXUE9vZ293WlZUYjNsX0Vy?oc=5",
+  "source": "marketscreener.com",
+  "time": "2026-12-15T14:44Z",
+  "companies": [
+   "Roche"
+  ]
+ },
+ {
+  "id": "f15d4b687db5",
+  "title": "Novo Nordisk stock forecast: Sideways price action likely with risk near $38.22 support",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUtXLTE2TGE0ZEg2OTlZOV9VRTBmR3RXRmdtOWhSRFkyTG82bkRtSHlGUG5KUDMwM2dwSE1ONWdUV1VkMWs2eTJKVmJDdHV4RFpqdThfSEpBei1wT3Nmc0l3MWZkU0hxSmFhUnRHbFphX3U3UFUtMkk0ZUViMFZxN3lFSUtDWC05bFZLZw?oc=5",
+  "source": "Traders Union",
+  "time": "2026-12-15T14:41Z",
+  "companies": [
+   "Novo Nordisk"
+  ]
+ },
+ {
+  "id": "05a7ea756dd3",
+  "title": "Here's How Much $1,000 Invested In AbbVie 10 Years Ago Would Be Worth Today",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNG5GM0NvN3hMclNieGkyLUVqS3VZc3FYVnB0TElwaWdrbHlpSUJoejlIQmxaaXU0SGtzeS1kekdLbFlKV01ld2Iybk1Xb2dVUElqSElEVm1MUUVfMm4wSjF6b1R1aDFpMDF5UEtqT3RWQkc2cmJIWGJoRm90VEdVeXRITGwxWk5EYUo2aWM2OGpFeExxbjRFdEtnb21Ba3BvOHMzNXRQZWtJR19UdGdaYXhjWHlKb0xf?oc=5",
+  "source": "Benzinga",
+  "time": "2026-12-15T14:40Z",
+  "companies": [
+   "AbbVie"
+  ]
+ },
+ {
   "id": "9cffbdc0dc98",
   "title": "Sanofi faced little competition in quest to buy Insmed for $41B",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWxIZ0M5YTY4ZkVadkNYNTZMV04wekRYRmh2QUYzTnBKbWRiR2tDVWVFZWlyRlkxdnBhMkptbV81WnFPQ0FHdHFvSU1TTWYtbG9kNkt5SzB3cVRZU2xYeGNfNVM0M3VnYndnR2Nwd1ZERlNOdzI5WXB1a0RScXgyYTMxVTZtSTRXYTVzV2RWX0ZldnBBenE2SE5jSWE?oc=5",
@@ -10,10 +60,50 @@
   ]
  },
  {
+  "id": "51063bab2181",
+  "title": "Pfizer anticipates a decline in 2027 results amid loss of exclusivity",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUlxT2pOTWdBSDBwZ3BFQzkycHBPaFFNWmJHY2pxNmlNZFY2dl9OSEU3M3dxTlFTMl9nZ2g5TmFzUnhVYkxBbmpTUU5KVEdEb1Rpd2JzZmluOWNBck5xU3NCUVVNUUhNSWxYX0NPS0dSV2lsOUI4QW5HRWZKdFVYYWViTUZlR0swb1RJWlVOLWMzZVFiSGE0WnlrMGFobVIyTzhnZTdmR0xVUlY4YzRwd1RwUHJSVE43TmhzOVEwaw?oc=5",
+  "source": "www.marketscreener.com",
+  "time": "2026-12-15T14:36Z",
+  "companies": [
+   "Pfizer"
+  ]
+ },
+ {
+  "id": "6f8a3c9cbd2b",
+  "title": "Catalent Inc Launches OneHub Mobile App",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHBQZ0FuU0lYZkl0SEtuRVdpcl9HYzRXclVtUzNFaDRUSExuUGh3TzA5S09MbUU4Y2tDanh1cXhjMU1wN0NSNlpuVjBFaHp3a3B3YXZmRldsQVdLcC1hTUZ2ZmktSVQxeC1NbjgyN1BhRlU4QURraE1Od3BRaFVNTVdYeXR4dHB2N0Y5akgtS2d4Uk9fb1JZ?oc=5",
+  "source": "www.marketscreener.com",
+  "time": "2026-12-15T14:35Z",
+  "companies": [
+   "Catalent"
+  ]
+ },
+ {
+  "id": "e9bca2b33cc9",
+  "title": "Cramer's Mad Dash: Pfizer",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYc2xobG93Umh4NnRXYTI0bDE1Y1p5aDd1MjlNV0o1TzNHQlVmUFBETGI2OEhYalozVjdONk9CT3NVZHVBS3htZzNsOUE2d1k1T2ZUZlZGMWZDX2dPcFBFYzFxb0xZbUNyc0lqdjg5ZV9qREJy?oc=5",
+  "source": "CNBC",
+  "time": "2026-12-15T14:35Z",
+  "companies": [
+   "Pfizer"
+  ]
+ },
+ {
   "id": "e6b7b19316de",
   "title": "AstraZeneca to cut workforce by more than 600 in Delaware",
   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQlJwWGFhVmFmNmhWVXRsS0Z3VE5wMjl4SkNyU2pWd05ILUltWmYzQXBiOVQwQzkxVVg1N0M5aG5CbXZDcmZQdWYyZHluOGZsZ0hSUG1xQ2YxeFdETVl2bU5adENTa1JvLTl0R0NRYk96ZnhGMFMzOUdvekJoT2JkazB1dEF5RXdVb1JxTm8tdDhvZ1ZQMHRrRVEtYnZXY2lMbm5sc2JsVnpsRUxNdkUyUnZ3TUtMNExZN1lQcmd4cFlhZU9MWEZVMjlyN0ZGMzFKdWs2cEZ2UFZzM3BoRzdaUTNMc3FhSnpPb0dMUWdNVzlRbW9tQVVqdGhR?oc=5",
   "source": "Delaware Business Now",
+  "time": "2026-12-15T14:30Z",
+  "companies": [
+   "AstraZeneca"
+  ]
+ },
+ {
+  "id": "c524511c2dfc",
+  "title": "THE BIOTECH GROWTH TRUST PLC Holding Faces $10.1B AstraZeneca Acquisition",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkVjUWxqMGVfUnA4aElVLWZTQXhJY0o3Z1A2NG4zd3ltaWdmaUJjMkE0aFlBUTZLTXVDTThISXBOeTVDQmhNX0FBX25HVDdHV2I1RkxpNkJHd0RjX0sxZjF0TnFybDZ5aU9rYlh1anpJaUJXMXhrMzJsNTIwLU9lVlN5bGh1d1YxYkxnY0RIRFlFTTRMQ2kwVEFSQUVJZ3B0QUxaaWgwRUF6alNnYjREdlFnbGZqcXJiZFZITW9qX3Y0MjN0blZldkdwT1ZHVUk?oc=5",
+  "source": "TradingView",
   "time": "2026-12-15T14:30Z",
   "companies": [
    "AstraZeneca"
@@ -71,6 +161,16 @@
   ]
  },
  {
+  "id": "519230943485",
+  "title": "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTE2V25qMkZBLVVTVmduN1N3WTdYUGR2dUFXdXJxQ19ZM21hbXMwU2E3NVNhTE9QVV9BRk82MjFzc25KQnZjQzA2a3EtOUFpekptdU1fMHdHWGp6cm1YcElIWEQzb2J4WDMzZzRqd0VyR25xRVQ1UW9EX3d0N2ROb2Z5b3gxdzVfOFNQMmtxWjduNTlZcTRXZU1IVy0tSDh0engzNzVSYkVJT28?oc=5",
+  "source": "Investor's Business Daily",
+  "time": "2026-12-15T14:16Z",
+  "companies": [
+   "AstraZeneca"
+  ]
+ },
+ {
   "id": "a0e8b4840759",
   "title": "Pfizer reports 59% lower progression risk with ELREXFIO",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQm9ia0J6Uk15RG4xNUpYT0Y1czN0c0VpOWc0MGlZU05wYU1LQzlzb0ZTMG16aTNKOHNxejRnNVFEeEVfNGVhMERXSjZ4S2J1aGRPMDlYX281aS1VdjZRSjJzSkVXc1lxOXBZRlBCSHBRTmdSdFB6YTVQSWMzTGdOWHBjUWo0SFc4OGY2c2g3LXVOTnlKS0JzSHR3?oc=5",
@@ -111,6 +211,16 @@
   ]
  },
  {
+  "id": "8ac6e00ac331",
+  "title": "Pfizer Forecasts 2027 Earnings Below Expectations as Patent Expirations Expected to Cost $5 Billion",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFdtSmhNRUhPbExFUVZ2ZFRVQTI1Z0VURHZKcGtXNmt5YUIwMjN2N2tyYk1aMVp5S2h4RXFXai1YY0RGTjkycEV6aTF5WVFzcTZ5cEM2Um5BWG52bEY5NWVLX1phc3NDMHdTM1lGQUtqTm15SkYybE9vSHc3bmMxVzRZWF9qSk1yTF8tLTkzLVRmSFFHUUpXVGNXZzlKQQ?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-15T14:01Z",
+  "companies": [
+   "Pfizer"
+  ]
+ },
+ {
   "id": "101e0f5afcdd",
   "title": "The zombie storefronts of San Francisco: Why Walgreens stores died and how to revive them",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMklHNTE5NktHSzI3N2pFQXA0SkQzcmI4am1UQnVrcFJqZ25hUHV5YWx5dnZEUlNZN2xVbFNPZWNaTlY0a3VQc282MHZzeThjdXhSSXpaQXRjTDJMbzlybm1TSWtTMXh3RF9GRmozM1B1Z19abU90NTZKQXdfbzlBUFI3M2hjWGp4VlVoaVVR?oc=5",
@@ -139,6 +249,16 @@
   "companies": [
    "Cardinal Health",
    "Cencora",
+   "McKesson"
+  ]
+ },
+ {
+  "id": "de8cf772c604",
+  "title": "What Keeps McKesson (NYSE:MCK) in a 5.58% Band Width Following Its Raised Fiscal 2027 Outlook?",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0dwMlp4WDJIa2wtNDVRNWdua3Q5Z1dzdVFJbUpfZVI0NDZta0MzOTczRV9oelc4ajdfRGhtUDYwQ1l5MWVDMjEwZkhiSVZUSURqZGc0bUQtMENKYmJfMV85TnpDMmdMb3R6NjJMdUVpSGZER3hrZEcxTTFuRDM5cWoyR29FNC1XazdyZmkwaW5QanYya3V6MEMzYzZPaUYwaTNsVkJBc3UyN3Q3S21JRVkzaHFWQ2hlWF9Td3NrZmpzTVpVLXc?oc=5",
+  "source": "Kalkine",
+  "time": "2026-12-15T13:57Z",
+  "companies": [
    "McKesson"
   ]
  },
@@ -654,6 +774,16 @@
   ]
  },
  {
+  "id": "223b8a79cc8a",
+  "title": "Amgen Inc. (AMGN) is Attracting Investor Attention: Here is What You Should Know",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnFuVWNsVVQtdUE2aGpQMkI5YU9vb082aDF5YjhMcmRLLThlVEJkZldtOEdPVUFRRVg3ZHJfcXhTQ0g3MmZYbDJrbFEzMlEzQW12Vjd4TVZRVlhxWnRuNjJld3RMUVNhTXl6djJ1eUVNV0pocTdvQ2l4b1dOaUpzQTZBZTRFUlRSYmw1UFJNMmdJRFc1MU1QOGZ2UFIyQ0s4?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-15T13:00Z",
+  "companies": [
+   "Amgen"
+  ]
+ },
+ {
   "id": "d1cdfac3a20b",
   "title": "AbbVie’s Skyrizi Is Dosed Quarterly. Oruka’s Once-a-Year Data Is “A New Treatment Paradigm”",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVnVSSW04ZW9Jd0hfbUpWemdTdVAyRFE3b1QwUzR3REJ4MEtWRDI5MVVlaVZuT0hvU0FrLUdrMUlHVXFHQm0tZzRsaE1jU1FzR09mellQY0JhYXVYUGIySmRLLUktajJDalRRdmlMSDZ0dDg2ZktsQjlUcHRpN3E2enN1UFY2NHI3RXNMXzJDYlJaVGRKVW1aUVFCeEFkZ1pxRVgxdlFUV1dxNXRBMDFuOTRNR3hRWDlCSzl5TUxsdXZuWmxjeGNFNXFQN3FTa1NrNHpsMmpZUWxsYWljdVVjZ29sNzA1SkRp?oc=5",
@@ -844,16 +974,6 @@
   ]
  },
  {
-  "id": "da323d98b3b2",
-  "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXRPM0gtQjVYLVhUa2ZtTlFYLTc4Mzk2T3Nzb2NsU3RadEZpTW4yQ2tnU1lQTmEzM1QtN29wZzVVN01ybnQ3M2pwX3p1eXNSOXFZd0U4cHpkTEF3SnN4elA0WjBXc3BUNmItQ2FqanpDYnNyTWF4ZmxRMzVKblZWZFRqc183M3ZkUVRnVTc2Z01BUnZFMEszUUFQVFFrdFBGeExTSHBlOEtkNzdJbG9fdm40N0NLT2N6NG5xdXQxempxYzRO?oc=5",
-  "source": "MarketWatch",
-  "time": "2026-12-15T12:34Z",
-  "companies": [
-   "Pfizer"
-  ]
- },
- {
   "id": "0a7cbf360052",
   "title": "AstraZeneca to buy Rhythm for up to $11.2B",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TUU1ybW1sVXlkWEVQNEkzbFpHMHBNNlBwSzV5Q3NBdE9rcmNvMjRtRWJzeXV4aTNvUjVCeVdHdmFzQVByaGRJYVI4RFU0aEJtN2R3?oc=5",
@@ -861,26 +981,6 @@
   "time": "2026-12-15T12:33Z",
   "companies": [
    "AstraZeneca"
-  ]
- },
- {
-  "id": "7b7e4b64dae5",
-  "title": "Pfizer Projects Lower 2027 Revenue as Patents Expire",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bXB2OHIwNzdQcjFjdkRwcWJxdmRtQUJQZkJFa0FsUnhMdG15MG91Q0owaEJTQmhjaTA3MWNvckQ2UFgwSUJVdkVfXzltdXdvQmN3bXNGWlBrN0ZGSkg3c3RJeXdDY0N2WTJfdVU4MA?oc=5",
-  "source": "Peradaban.id",
-  "time": "2026-12-15T12:33Z",
-  "companies": [
-   "Pfizer"
-  ]
- },
- {
-  "id": "63af82b272c4",
-  "title": "Pfizer Forecasts Lower 2027 Revenue Amid Patent Expirations",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jY0p1WWphVFJRVnUwcU5LdXU0c0xzcUl1cVhlVXk5X3UyRVh0UG5oOXlGY2gxaUVUUjJxVF9mdUVHUTdBV3VIVmI3YlBQd0MySmIzb2pTVXgzVHB0RHpES2Yzd1RaVDZDOGZzMGNhMWlFSW8?oc=5",
-  "source": "Limapagi",
-  "time": "2026-12-15T12:32Z",
-  "companies": [
-   "Pfizer"
   ]
  },
  {
@@ -921,16 +1021,6 @@
   "time": "2026-12-15T12:31Z",
   "companies": [
    "Bristol Myers"
-  ]
- },
- {
-  "id": "6d61fe661e03",
-  "title": "Pfizer Projects Lower 2027 Revenue, Profit",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTldxMzdIaEJITXZyanJQdm1mTWFxdkVybGJ1VnZoTXl6aVdRT3VQWGtoQmgtNEY3SGxobDJaN1d2NTJVRDZlN3Z6c0YwUmVYTGRvWk9nWm5NQ1ZGTDhHMlJaV0Ztdk53eFNnbHpHdm5tanBTZ1drU1JyYVMwUWtMQkVURGF6UkF0SnRYd1cybGphQQ?oc=5",
-  "source": "WSJ",
-  "time": "2026-12-15T12:30Z",
-  "companies": [
-   "Pfizer"
   ]
  },
  {
@@ -1536,6 +1626,16 @@
   ]
  },
  {
+  "id": "cfd9f8ff9304",
+  "title": "UnitedHealth Stock (UNH) Is Edging Higher in Premarket After Medicare Lawsuit Dismissal",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkhVWTB4RmV4UXhTc09MTWhyMVl3NlRnN1NheUE1YWFvUk9oZ0Q4WGpCbkhwdTFlVTI1VDBGTUJ6blpDR2c4OVNaZnNMWkswc3NkV3RHd0JmZXRhOHVSX1FJbzRjZmpRdDZ2RFl5Y2JzamF2WEtvdXQySVdLcXBQT091b0NoUWxHYkdmVHV3Z3JBeks1Z19SSS1IajFEM19ySUdaTHRZaVVaZlU?oc=5",
+  "source": "TipRanks",
+  "time": "2026-12-15T11:02Z",
+  "companies": [
+   "UnitedHealth"
+  ]
+ },
+ {
   "id": "b8a531b37aaf",
   "title": "GSK (LSE:GSK) Leads Blue-Chip Gainers On A Shingrix Heart Trial",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1lEU21pVVNkaXNyWWJPMFY4aVdjMmFIT05wd2lIN3oxZUI5Ri1LUjdoR0g4NVFRSFZIaXJnd0d1WVpDemlCOXQyUGhkN3BBREU0b3duTTZqTUctcFJPR0lySjBqWW93NlJCWjA4WGtfM29DcWJoOTB0ZjlkOHVlRDZPMFpyMzJQdk5FNlA3WDZ2MURYQ3BGSWV6ZENPOVNWTXVpbDdydw?oc=5",
@@ -1546,16 +1646,6 @@
   ]
  },
  {
-  "id": "eb5970310860",
-  "title": "AstraZeneca to Buy Rhythm for $11.2 Billion as Rare Obesity Becomes New Weight-Loss Battleground",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNl9oLTR6SUNOczgxb216RXd0ODF0VV9sWWFEb3RfMnh6dk1zblk4UkZIMUpoY1pOT2xVYjV4Qy1FR1VKekgycUQ5MDBLNE5JUm1lbVJwVmllc0VMSXlSN1R5bUp1Mi1OY1V3WVVZeXludkZ3NlE?oc=5",
-  "source": "BigGo Finance",
-  "time": "2026-12-15T10:55Z",
-  "companies": [
-   "AstraZeneca"
-  ]
- },
- {
   "id": "864fabc608af",
   "title": "Novartis Secures FDA Approval for Khondaya to Treat Severe Sjögren’s Disease",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWEw2dzluQU1uYUJWNzVaWW1ENmplVzFySkdUVTJuV3N0SXQxZnVCb3Y0RHprVTR3ZmxVQmxveG1Wc0FQUVRwUmttSmtmbkFLS0Jib3BXcVFuWXdKYVVvOUhYNFF1ZVdydk9YVUgxVXJ0NE5aNmptZDVmd2JFTTJMOW9MUl9SWW5DdVdYUFB5WTFwRmZFc05ZVmxiWjhyVVNn?oc=5",
@@ -1563,16 +1653,6 @@
   "time": "2026-12-15T10:54Z",
   "companies": [
    "Novartis"
-  ]
- },
- {
-  "id": "80faccd698ee",
-  "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnhwLWNEU3RtZ2ZOQUMzci0zaGxXcnBEN01iXzI2OHhMM0RKTHU1eFMzYzQyU0ljNVJVS3MyMWdVN05xVjRYWmJaQVhNOV9jaWgxWkg2SUt1NXMwVktaRk1GV2ZUOEZBb0V3Ui1CVkxSYmtIU2IyV3lKTnFNYzU0cWx6R3BrZ2JmUTlUTC05SzZJMWJWQWxoSlZDY0RmbDU0NEtjRXlRZzZGbG5T?oc=5",
-  "source": "The Guardian",
-  "time": "2026-12-15T10:53Z",
-  "companies": [
-   "AstraZeneca"
   ]
  },
  {
@@ -5348,16 +5428,6 @@
   ]
  },
  {
-  "id": "bce9cd3e8bf5",
-  "title": "Nxera Pharma Co., Ltd. Receives $100M Upfront Payment From AbbVie",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDhtMVJjUjJxTUlZNVJCOE5TRlFyNHJ5azc5X0JJYjNLVVJtb3p3bHNNTUpabmtONW1GeWtyTXZnX1RubUlzZExyMm5USnFkWXNTVVJQcWdhLXFJa1VVTTJJd0IyNk5tQjQyRzg0TmpmN0MxcGZFaldmTHBoT0V0UDhQX2ZHaDFVWnYtem5sbW5WNkJQN2RnaE50UFdvZGJScFNrNUZBVkZzenBPMDdoYWdlRFNESk1zWklfcDBGSzg?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-14T08:31Z",
-  "companies": [
-   "AbbVie"
-  ]
- },
- {
   "id": "98f617488e34",
   "title": "FDA approves Roche’s Gazyva/Gazyvaro for systemic lupus erythematosus",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1dSVFNJYkMxSXotUnlWY3ZLQk9tZXA3UUFNOTMzQXNqellTcllfRzlDRzI5b1NyWnVLSERWTGQ5TGsybktFRzJhckNITHV1STdieUpGLWVxQjljZHgxOTd1QjJ1QS1tUC15US1oVTVWSGhWbUNFcjdDNFRQenVCeGNKdTNhUkdHMWJVdVcwTW9DQ21EaW8wZmx4VmFoOTV5bUEybmt0b1RHU2M?oc=5",
@@ -6024,16 +6094,6 @@
   ]
  },
  {
-  "id": "0d26a12161e4",
-  "title": "Torrent Gets Relief as Delhi HC Rejects Novo Nordisk's Semaglutide Injunction Pleas",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS01ZYmd6OU9JZ1YyclZxMlJNbjc1VW5JcEZ2eE1JXy1RNlIwNk9aUXpFcFRscTV5YWk3NFQtZlBqenVkdXpaYXZDLWozUDBQOVozQ0pCcHg4a19iTjMwQUR3UU1rOEVkYkFzZFRXOVFodmFDS1Y4NWowWDQ2b29ybHhDSmZzRTZKX2VrMmFIVmp1R1NIOXJqSVJBVEg5S2Y3QmU2NFR5MGtWRk00Y3duZW1qUWhuXzR3TU04dVJhSlVpYS1yWWNMSUtqLUw4bE9yckw4cNIB2gFBVV95cUxQZjVYMGp0cWZ6ME1vcEVtdl9lMDFCRWM4dTNZSzcxeDhEY2sySlIyY3h2dnZzU3Uwd1pCSVpfNkhZLUdHT1hNRXJtSUM4cnI1el9oa3RhTFJIWlRUV0d2ZTMtSnFmSlhJZUIzSnZtUGZJNy1ET05VU0dTVlh5bUpXckYxRjdVWmZaWHVMRXdSZVZ6eTVRQmE1a1cyNTFWby1aM2ctcFRCMWJBUWxwckZLYUZtenRWNlZodXo2eWV0Z0phNTg3enBaYV9OR2RwYXdTbmxkU1U2a0Zndw?oc=5",
-  "source": "Medical Dialogues",
-  "time": "2026-12-13T14:15Z",
-  "companies": [
-   "Novo Nordisk"
-  ]
- },
- {
   "id": "ad8ad9a30112",
   "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY1d4Z2RUdjBfLTRxeDl0a01SMlhNb1lzN3psMG1TcFJESGZ3VURqQ1JSeTFvWGNSVEhXOGtpM2d6QzV4MFJsaHRCWGpxT1prTEw5SjdhWU9lWXBhRkdNRlhlczI1cTdZZVliOGxCcWVtSDE3NlNEN0VrWi0zZUtabU1uTHFNYnd4VkxhYjY5bXBEOGlXbkxkR3VjOXBPeXNFUVl3R1gyYmgxdXRMQTBOSXYyTEEtZ0VBdVMzNUdSNkNxTFB1dnd0RmdnbWV0NXRjZ1N0WFE0R01hUXZMcGc?oc=5",
@@ -6273,16 +6333,6 @@
   "time": "2026-12-13T06:08Z",
   "companies": [
    "CVS Health"
-  ]
- },
- {
-  "id": "a168add15063",
-  "title": "Roche’s Gazyva wins positive EU recommendation for rare kidney disease",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX19Lc214cFhObUhENG9ZdWRnUXJ5RUhJX0o5YzYtRWhIVkljNzUxNEpxTVRFWE1fVENSVEFZYVpEVlBVVkN4R1BnQzVzSDJ1Y1l5NGxSYTQ4X3NHYlFmeExmUF9YY2NpX1ZXWlgtdkIzaUROWmxtUjRHZVRtWV85N3BxUmpNc1BXNVB2VFgzVnVXeF9uUTN4N21YcUtfZHlNNXRQU25HODF2T0xiVDQwVUhTMNIBwgFBVV95cUxPbGFTdnZPVzZCX3J0UXRVNEdhWTVIMGs5enBWcjF0TFczYUw1OGNGUEh3UmxQSmoxbHZlVUVwaDJpQ1ZTNE9LRGRNMTZRcE1XSmpma0lZaElzVzlCT211dEwwcnczQ181d19IUllpSXIxNldzbzJmZHlKMkt6XzY0R3Z3aFByZWJ6SHhxUjZXZ1ZIQ0djZHdET3NpUzZGTVhxSzIxQ1hFV3duWEtoMlQtYU5Lc29MazlUcEwyZ043dS1Tdw?oc=5",
-  "source": "Indian Pharma Post",
-  "time": "2026-12-13T05:57Z",
-  "companies": [
-   "Roche"
   ]
  },
  {
@@ -8727,16 +8777,6 @@
   ]
  },
  {
-  "id": "a151394c2b5a",
-  "title": "UnitedHealth Group (UNH) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2xJLW5YOTBQd0I4MThrQkJEYXF4VkU2R2J5SWxwSXdjbzZhcUpPQ2JIRldJSk8tQzd0SnNwWGdaWXFHM1pmNDFyWjVRSE8wcjhyVmZKWTRyS3RyU2l0OHJuSzFET0lKS2dqVDR3OERPczNNRVEzM1c3S2k1YldjTzR2SnA2WkwyYTkwcUJqS1NwZFBIbnZraHNhTzkzQQ?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-10T21:50Z",
-  "companies": [
-   "UnitedHealth"
-  ]
- },
- {
   "id": "b82c45c6d90d",
   "title": "Cigna Group stock outperforms competitors despite losses on the day",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRfM2cwVFBuZ2xLMjBKTHNTLVFKWlJLODM3ekotNnpLWHJGdjhrY0NMOVFSNnpXbS1OR1pmN05fUXh6TlBLVzdWS3hJcnZyWUllU0Z4NURKdzc2aGREOUN1NjlpM24yYjQ4R1FFX243RlkwTGZtRjJPWlpBS3dmOFlJVFlZM2N0X1VMS19qNklWUWJETTlyS1V0WmV2T1BPNTBDbHI0cHhOdktXSnd5elRRUXQ1WEgtZWZ5NzFQaFg1M2tlWkE?oc=5",
@@ -10089,16 +10129,6 @@
   "time": "2026-12-09T17:05Z",
   "companies": [
    "GSK"
-  ]
- },
- {
-  "id": "ec66e0f71017",
-  "title": "Biologic patent fights now end with a launch date, and Amgen holds one for Opdivo",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFdNem9LMXFNWDg2SHFMSTVvLTBMZjZnMS1jNmc1dG83THZaLVk1aEhVYlJ1OERTeDhvVWJJbFA5bk5pVkE0U1V3Z3puTzFoTkd5RWNzWEtzWEtXeVA4aFg0WE9ScnQwWVdBZzMzT2RoUWRScHNwVndmdXRQSGN2MDl6Tk9kMGo1YTlTbHAyRmhXTFE4RnFrVG5XNlYxcUJWdHRKWFYybmhmdVBzUnZIT1RYMmlHQQ?oc=5",
-  "source": "Quantisnow",
-  "time": "2026-12-09T16:40Z",
-  "companies": [
-   "Amgen"
   ]
  },
  {
