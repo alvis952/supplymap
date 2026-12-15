@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 00:21 UTC",
+ "updated": "2026-12-15 00:31 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -7,7 +7,7 @@
    "zone": "Gulf of Finland",
    "tankers": 114,
    "likely_loaded": 14,
-   "moving": 52
+   "moving": 54
   }
  ],
  "heading_to_russian_oil_ports": 46,
@@ -17,7 +17,7 @@
   "Primorsk": 6,
   "Vysotsk": 3
  },
- "no_declared_destination": 23,
+ "no_declared_destination": 24,
  "tracked_ships": [
   {
    "mmsi": 538005401,
@@ -39,8 +39,8 @@
    "destination": "BEANR",
    "russian_port": null,
    "draught": 12.2,
-   "lat": 59.396157,
-   "lon": 22.228045,
+   "lat": 59.375938,
+   "lon": 22.180433,
    "speed": 12.6
   }
  ],
