@@ -46,7 +46,8 @@ def page(title, desc, canonical, body, depth=2):
 {body}
 </main>
 <footer><p>SupplyMap shows public information and is not investment advice. Every connection comes from company filings or public reporting, with its source.</p>
-<p class="links"><a href="{up}">Open the map</a><a href="{up}#pricing">Plans</a></p></footer>
+<p class="links"><a href="{up}">Open the map</a><a href="{up}#pricing">Plans</a></p>
+<p class="copy">© 2026 SupplyMap. All rights reserved. Company data comes from public filings and reports, each linked to its source.</p></footer>
 </body>
 </html>
 """

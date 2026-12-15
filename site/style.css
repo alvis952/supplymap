@@ -214,3 +214,4 @@ body.has-band .top{padding-right:calc(max(4vw,16px) + 58px)}
 .sm-go{margin-top:18px;font-size:16px}
 @media (prefers-reduced-motion:reduce){.sm-band,.sm-pop,.sm-conf span{animation:none!important}}
 .dl-row{text-align:center;margin:4px 0 0}
+footer .copy{font-size:13px;color:#6b7385;margin-top:10px}
