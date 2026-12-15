@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 09:10 UTC",
+ "updated": "2026-12-15 09:20 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -7,7 +7,7 @@
    "zone": "Gulf of Finland",
    "tankers": 115,
    "likely_loaded": 14,
-   "moving": 43
+   "moving": 45
   }
  ],
  "heading_to_russian_oil_ports": 49,
@@ -27,8 +27,8 @@
    "destination": "BEANR",
    "russian_port": null,
    "draught": 12.2,
-   "lat": 57.966237,
-   "lon": 20.240643,
+   "lat": 57.951513,
+   "lon": 20.227143,
    "speed": 11.8
   }
  ],
