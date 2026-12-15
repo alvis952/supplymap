@@ -509,5 +509,12 @@
     "accession": "0001193125-26-496757",
     "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm",
     "company": "General Motors"
+  },
+  "Ford_0000037996-26-000222.txt": {
+    "form": "8-K",
+    "date": "2026-12-15",
+    "accession": "0000037996-26-000222",
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000222/f-20261215.htm",
+    "company": "Ford"
   }
 }
