@@ -119,6 +119,13 @@ jobs:
           fi
           git push
 
+      # Runs started by this workflow don't fire the Pages "workflow_run" trigger, so publish explicitly.
+      - name: Publish the website with the new data
+        if: success() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
+
       # Only after a clean run, so a broken run sends one email instead of one every 10 minutes.
       - name: Start the next run in about 10 minutes
         if: success() && github.ref == 'refs/heads/main'
