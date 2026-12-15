@@ -1,5 +1,35 @@
 [
  {
+  "id": "090733ee46cd",
+  "title": "QCOM Stock: Amazon custom AI chips and 1.6T optics",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xMGktd0d1QlczMVl0c2VvTHZCaTJGMXFlNGpZNWJieVg4MmVJdE4tNzExNG82R1p5d1dmMzk4bHZ4dVNybklmbDgzUTVkWG1WODFN?oc=5",
+  "source": "شبكة تواصل الإخبارية",
+  "time": "2026-12-15T02:23Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
+  "id": "2b6c37527c69",
+  "title": "CPS rolls out web filter to block Google’s built-in AI features",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MdFhhclpyUWJwNFN1djItNjFXTFdwR3R4dUJlYXl3ZjEzWnVhYXFzSDZ4RWgyY0hQOV9FbF9RLUhlUV9ZR096Z3BLSl9kRTBPYXdXdHJzQXMzYmZIVWQyekpWd05mYVdzUHZ5Q1pISF9UeE96Z2hVUUZGZGw2dw?oc=5",
+  "source": "Chicago Tribune",
+  "time": "2026-12-15T02:20Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "2c372317fa4c",
+  "title": "‘It Really Matters’: Dario Amodei Ties Father’s Death to Anthropic’s Push for AI-Driven Medical Breakthro",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmpWTUdMUHR4RnBRcDJlVE1CMFR2cHdMY2E1WDJvNXRRUW9NS0h0VHQ0UmhYb2gyLWtoWlpPbWpfMHNmbThZUENTdWpkWVRkY2RQNkRiM09ldVNPM1p4ZkZSbFF4UG5lX2RMQmpmS3FuSS1jbmt4MmdFMXpDOTlHZC13UnFHUTVBUVl6NnBZZw?oc=5",
+  "source": "Benzinga",
+  "time": "2026-12-15T02:17Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "3e5a870cd248",
   "title": "Microsoft is Rewriting the XBOX App in Rust",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcHpQdkoyUGl0MGpMVVptRXhyMEhKSkpuam5jLWN1TFFiRDZTMlZwN2I3Q29fS0tSaTY2UjMxODF6V0FGWnpPaVhSR3kxR1ZGS2xnakdQRjhlSDRYR3BLZDZXVjdjYUI4VGlBNWRzMl9QS1RSSlBsY2djc01zYmpZbDNHeUJ0Zmkxd0ZuZlNoRQ?oc=5",
@@ -7,6 +37,16 @@
   "time": "2026-12-15T02:15Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "5b08639ecba7",
+  "title": "OpenAI plans $8b data center campus in Texas",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmJxSktrSlkzSWxrRWhiSm5SREpycnBmYklMcmcwbHRGcUI1T1dlX1FuV0JmdmZ1c1VBcW5qZlZna2ZxaDYxWUdLeGlCa0llSXdxRC1qNU52QnRaVjE5X1pEamxzN3ZIeE1Haldjc3BNbUJmcnlZalR3Z0cxNWtOSw?oc=5",
+  "source": "Tech in Asia",
+  "time": "2026-12-15T02:15Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -40,14 +80,24 @@
   ]
  },
  {
+  "id": "a2d9de1b6e91",
+  "title": "US Equipment Licenses Near Expiration for Samsung, SK China Plants… Concerns Over Advanced Process Setbacks",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53ZG1ScUlhaVlyclpHZW5mUDlWekpiOHZXeVVCeDZZbjQtRjFaV1docG9nRWpUQzhfeW1LRkN2WkY1cWVHSUMyRFJnZDZPOEZYaXRxU29zQkFsVEp1Z3NWNnNVUTVoN3d2Z18xd0xwN3ZoRFpWdXc?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-15T02:05Z",
+  "companies": [
+   "Samsung"
+  ]
+ },
+ {
   "id": "851a3d6a460c",
   "title": "Samsung Foundry's No. 2 lead shrinks to 0.3pp in 3Q26, SMIC closes in",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNWxUY0NPNnBrVF95bVp3MURrQVFLN1BhVHU2VmZjMk9XZzIybUlrbVNGM3hUejVVZzZEamc1UGVMLXF1MDlMSlZQWXpXZzZSVW5zMnJ1dGN6YXdWdUs5aGxaMXNaa3d1TnpUVGpVWU9KR25vWDlxR0xLNzZpRkxjTXR6ZTA3eGxGZFJyMC0zUEpGMmdZVGc?oc=5",
   "source": "digitimes",
   "time": "2026-12-15T02:04Z",
   "companies": [
-   "Samsung",
-   "SMIC"
+   "SMIC",
+   "Samsung"
   ]
  },
  {
@@ -242,6 +292,16 @@
   ]
  },
  {
+  "id": "9dde87f3982b",
+  "title": "Oracle Shatters Wall Street Estimates With 80 Percent Cloud Revenue Jump | Oracle earnings - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80aFl1UnJXN0RFdWRUN2k2dmVDSEFsMzJRMHlQNUFOMWFyMGxQcEc5b195Ml8xODRpYTRz?oc=5",
+  "source": "Howl.Link",
+  "time": "2026-12-15T01:40Z",
+  "companies": [
+   "Oracle"
+  ]
+ },
+ {
   "id": "f242d79965f8",
   "title": "Server Maker Wistron Now Sells 99.8% as Much as TSMC",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlpQVFl1R2FvazVMMWhkT3NxQVpHbHVrSXd4RVM0WEJITnR5c2JEeDk2MENvNUk2YXFKSzBJekExQWpwcFNnemdPZG0yNHNlZUs3V3ZvQTQ4TzFmbjRhSFdESGxCSnpzNFJGSEgzamNNWmxzOW9Lc1U4Um5XSUdPbmhlOU93UQ?oc=5",
@@ -269,8 +329,8 @@
   "source": "digitimes",
   "time": "2026-12-15T01:36Z",
   "companies": [
-   "NVIDIA",
-   "Huawei"
+   "Huawei",
+   "NVIDIA"
   ]
  },
  {
@@ -312,6 +372,26 @@
   "companies": [
    "Huawei",
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "9c61b5f38cf9",
+  "title": "Can Cadence Sustain Growth With Accelerating Agentic AI Demand?",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3lvRm90ZldJbzI5Q1NtLXI2eWViXzdtRmxSbThseTFkYnl0UzNRU1VEUFR1TlhKWFFac0dSZC1vb2Jzby0xR0pQSGM1a2ZpeU5Ea3dGMGI2MzJxdzZPd1V5bVZHY2FNTm9BN08tdi1JaExfQU9lb21BUFhSUWF3ZHVHNA?oc=5",
+  "source": "qz.com",
+  "time": "2026-12-15T01:30Z",
+  "companies": [
+   "Cadence"
+  ]
+ },
+ {
+  "id": "9610f695dbd9",
+  "title": "Nikkei: SK hynix to Build Chip Packaging Plant in Japan's Miyagi",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0xUbTZvNTBjdnlicElrYkdOWndKaThHbjNyWUFnejlrcld5aVVxWVQ4RmZUQklqWkhrZlRJY194cnFRdFhIckF4MTR5QWRQaDk5QlhtbF9NbkRyZWNRRDdLZ0Iyb185N0ZmTWRCQjlGX1p5aG5nMjZCakNhMkR1TnZMdmV3WkRwRVIwdTZMOU5Sb3dEN3BybGRURQ?oc=5",
+  "source": "Seoul Economic Daily",
+  "time": "2026-12-15T01:26Z",
+  "companies": [
+   "SK hynix"
   ]
  },
  {
@@ -417,6 +497,16 @@
   ]
  },
  {
+  "id": "d38dc3c1dbbc",
+  "title": "What Oracle (ORCL) Said on Its Q2 Earnings Call",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnU3MlFhSjkyM0NPWVp5U3ZIUjg0VzgyS0V3SlN0aFRFUnVBTFdEZG1EMkhsaHMxTzNvbndma05fYVQxOHNLcGw2UHh4WHFEbENJLUZQdTNnNXhUMlhyVDMtdzlBeDRjbndELXBpVDNpQmt5T2JpTUxoR2VsdU9kbkRkM0dIRUp3U1daR3puZmpTdFd6Z09qLQ?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-15T01:12Z",
+  "companies": [
+   "Oracle"
+  ]
+ },
+ {
   "id": "8f6492087f53",
   "title": "SK Hynix plans first chip plant in Japan, eyes Miyagi",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11UGhDN2l5WVNsSWgtMU5lcTNSV1BOT3dFb2ZXWFBNQnN5cm1pb0pydXA5NV9oOFpUMnIzdjFERGthMy1XUHI4czNuUjVYcUZDOGt6UlBEWldSM2VWTVl1Nl92THNZWEw3dXFPTDVCY0VlZmR6QzV2ZHcwVms3UE0?oc=5",
@@ -481,6 +571,16 @@
   "title": "SK hynix Eyes Major Japan Expansion With Planned Semiconductor Plant in Miyagi",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ibFMwNi1jYUNjcmRGN1VCbTgwdm5UbFVKTXM4aHBDT1NoZFBOcTdZcWZ4RkNNZ2stSXRweHQySTdQQWtuM1VkQkwwaTRuaG54N05odUJlQWNKRnlHc2tFUlNBbUtscXhFMHVnMFNKTGVBeC1R?oc=5",
   "source": "Businesskorea",
+  "time": "2026-12-15T01:04Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "fa46b441e1b7",
+  "title": "SK hynix eyes back-end fab in Japan's Miyagi Prefecture",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZ2k5RDFuTVA0TUNkb2FrUDl6TTNycExXdE9TTlpueTB0dkdnbDBMWEt4QUR6cmFXMDYzMFJIUHNwUlV4emZzQ0NfdklwVU9vX04xM2pNaw?oc=5",
+  "source": "헤럴드경제",
   "time": "2026-12-15T01:04Z",
   "companies": [
    "SK hynix"
@@ -1417,6 +1517,17 @@
   ]
  },
  {
+  "id": "5e3e2c3e5b20",
+  "title": "Barclays Ranks Nvidia 1st of 4,078 Stocks; Intel Up 90%",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDBKMTBSTXJyNVBnU3Y3RWl1MUtfSVE5V2tkcm5pN01tb3JKS2lUeXRoYWozUWJQaW1kVWJFTnR3R1hNNE5peTUyOWRnM25rQlptMTh3Wm5fWHVHZERGYzU4NmY1SUk5d2ZJT0JURXU3UXdJTDN1X3UtME1HTXdQVEJwbWM0a1k?oc=5",
+  "source": "FourWeekMBA",
+  "time": "2026-12-14T23:37Z",
+  "companies": [
+   "Intel",
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "69cb695b8a70",
   "title": "Google Weighed Nscale Stake Tied to Chip Sales: Reuters",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzFTdlRSQlN2RjY5Ukc3VUFKZkV3bU5fSWFMUzU3UFh4azJFcVppaTU0OE5aVF9OTkxKODdTYXJMVVZrTjVabzhrV2FpMmhQdkpUOFc0MTN5Z0haUkFZZjZZNjNNel83YlZoQ0RiRlU5aUtXX3NxNFNfaVVmSlVhaURHeDJON1hNR1hYajJmZjZFdw?oc=5",
@@ -1789,6 +1900,16 @@
   ]
  },
  {
+  "id": "a240b0f094fc",
+  "title": "Tapper questions CEO on his company’s pending sale to Nvidia",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUpYZFhSMWtLRXhvbGwyWlhuWVVUMGo5T05YbERORlRndFUxLW8wVDA4UGVRVFIxRjc4Q0ZicWlud2VKV3FvTzZKT1VlT3FLelUzbFJiLXl4V2NVd1hNbkVUbk9lWkhaMVhjcFRDRnFYNG9BaTZESnVjRk1LejU4MzZtVUVleXF4SFdGeXpBeGR4ME1jVGp3S0NlcjVUb0NEZGZwSVllRF92eFlodWpOSFVGUGN5VmgwSDg3SnVsV3JOZw?oc=5",
+  "source": "CNN",
+  "time": "2026-12-14T23:12Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "e67095431abf",
   "title": "How the White House Persuaded Nvidia to Bring Back Jensen Huang",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVLRVVGMnUyOG1WLWpUajYyQWtOZGdRSG9BYjNEXzFCRUZBSGdtN2hxSm9KY0RIUUM2SXVOeFZXRFZWdV8wcTgyZFp3QmhFOExxUHVXbGpvZVh2MXlKTG5NRHZCNllqYTdvUjhQVkFyNXdrSm50WmFBZjUzLVdQMHpaRmVlSW8wWDluY1pCZ0tOUQ?oc=5",
@@ -1998,16 +2119,6 @@
   "companies": [
    "SK hynix",
    "Samsung"
-  ]
- },
- {
-  "id": "a8186efab9c5",
-  "title": "Oracle's Second Chance At Becoming A Major Cloud Provider (NYSE:ORCL)",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWlJVDlrZzNUSk83Rjlfd1pqMzNzMURxX0tWalF1TEM4Z2F3a0VGZTVidVVueTlfZl9tdzRTcmxZNE9NdTlkb2RtbFJDSUdJNHFUaXJjN2N1SUlRd3hFZkg4UjB2V09TX0JQejRpenBnV3lCX1VKcERhWGpZUzFxcjZfakx5dHBLbkhLU2hSa051d0tqQnU5WGNGOWE?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-14T23:00Z",
-  "companies": [
-   "Oracle"
   ]
  },
  {
@@ -3125,16 +3236,6 @@
   ]
  },
  {
-  "id": "d585aae2036e",
-  "title": "OpenAI launches Skydive for real-time computer use on Mac",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3BmZWdIVUlVYXpONHJrbHhTcG5XQTRpd2c3cWVrdkVPMUJmc1hxeDRXaG94RXByU2cxaFVIQWQzWFNyVWhmcHJyQVdLWVJhbDMwejRSa2dEbDVESk40Y1JCc2EtNTgwRGhUQm1sWEdheHRjS21fWDVjUzktZ1REek9BRjBGaGxOTzk2VFdmSF9kT2M?oc=5",
-  "source": "TestingCatalog AI News",
-  "time": "2026-12-14T21:32Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "b241ab09afa7",
   "title": "Hackers use AI to exploit Microsoft flaw, breaching NASA and dozens of other agencies",
   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3VoWTU2Qkt0WnNTN0VTTkJha1otbmVoRkFYcjgySTZReDRmRTBNOW9xSTRJWUNtWDI0bEFremh6TV8xRW5rM0s5V3dyRXRyaWpadXZHNEJsMWdhbVpIVlpJU0JVd2lqazgtYkhzZlNlRVJnTXM5TGItR2pEdVZXdTZhNWFndGNFTG9RWjJPVFM5VkdGUHNKREQ0aS1jSXNTUlgwOHlvS25CYXk5R191UUxuU0FEa0FqUEhPbk15a2VhVWFTUGFkaE1zSXdnRG9ZbUtkSTU1ZG1IeXJJVmNaR1NPQnJYLTV1eGZVZVJiMjRBRWpwNmxlT1IxQjBLenpHbDcyMHpnMVVFQ2lRd0E?oc=5",
@@ -3272,26 +3373,6 @@
   "time": "2026-12-14T21:21Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "2b14c90dee26",
-  "title": "Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZXM0JBVlBydkhZMW1wdk9TZENXMER1TmdsYl80eWtsaUt5a2E0VDF2VWhvOXo5am43eWN0ZkN2NmdDSkFWS280cVR2X251UGVOeHBCa28tTkVHN1lEbmhibXFRTWxvUWt4dDRycWxRSW02Q2N1MjdJYkltMEVreEN1ajVKb0p0TlNqYjU4dFZ6VVB6cjFPcVRYcHdMbm8?oc=5",
-  "source": "Reuters",
-  "time": "2026-12-14T21:20Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "b1963897ec1e",
-  "title": "Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTDVNRS1wb1RReWFmVEFrdWhPSGV6RElfSXc1ZjJEUjNWeFIzaW5qZWtMa2I4Vnl3Y3EwWi1jOHBuS25zQnI0ZWpCTDJwQ2tXNEJ5YS1uTXpjaXVqNzZDcDV1ellYR25lQXlZY1BnZnhXTUh3OUxsUlFmbk5lX2VuTVJxNE1GZmRiSi1qMVZ6MFFSTk1DMnpPTmNiODZOdk9sX29rWEd5VlZfV0lKNkRFYTd3NUYtdEw2Y1I0QWtZQjBIeGlRdFUtNlBuanZ6bzZQR3haM2tzMA?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-14T21:19Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -3565,16 +3646,6 @@
   "title": "The Anthropic effect: Months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2stVWx5c05uMWctYkNob2N2Y2JHeUlaVWtWUHB6dmdocW9Ddk5EQ2twMHZGRDNsOTRYZURpNnV0VV9TMUNMbUJmaEpTcl9jS3lWSl9CYnVEZGFiTWkzeG11VE9DWGxnWEIyUW1HTFVSdlA2ZWtGX05PTXpFQVowRW12dXQzMkRnMEFaMnM1Ym9VSnpubHo3bzF0aUhzQkhFdEd2ZHF3?oc=5",
   "source": "Business Insider",
-  "time": "2026-12-14T20:52Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
-  "id": "8fe6e95f627c",
-  "title": "The Anthropic effect: Just months after raising $3 billion, Menlo Ventures is launching a new $2 billion fund",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ2dtdnUteXA1WW1nSjFXTGQyZ21qVk5fSXBQVUdBTHFEdGVrZmc0Nk4zOXl2N3l4RzZ4LUk1TmkzUDZLeVg5ODlCcFRLQVhKSFVIR1dJemJqaGQtRGhiWXlsRWxjWFVZQlJJWEhTYmdoZjJ6Zm16VzNnXzRhNVBnZWNNdzU3TzBPSV9JS2RDdzZKN0d0OVA1bXF5YlpuTDE1QmNOVm95RVZZdHVydjhFMEhFRnhvZ3JLWG1OQk9WWFlXVHpFNTVr?oc=5",
-  "source": "Business Insider Africa",
   "time": "2026-12-14T20:52Z",
   "companies": [
    "Anthropic"
@@ -4051,16 +4122,6 @@
   ]
  },
  {
-  "id": "3b299ba60b05",
-  "title": "“More Than Half of Everything” Korea Exported Was Memory Chips, per Morgan Stanley. SK Hynix Now Carries a Country",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc282VFpXd2xjbTFuQUVzM2NtTXNlbjJqYzctTmN1eG9IUEVSekRhSGlsaTdhbjNwTnVXYXlhN05rQ00zaER6dkE3eFh4cDRhTzJ4N1RPN29OV25OSkVDeHUwNXk1NWozVTYzQUU0dHU5aTlhX29JTDBHQWV1amJ0aUpadkZqMnc5Mm9TZ1RVQTk4eUVzZlI3Uk5zMlV2alVyeTltSGEwN3RPNHlOQVc1ZlZlZjNxZk0yUVhUaFV2TG12bUtFQmZIVGtUOE1oUmVyTDdYNjRQbU9Ea0d5OW94RHYyYw?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-14T19:41Z",
-  "companies": [
-   "SK hynix"
-  ]
- },
- {
   "id": "4c9b9b9bdc64",
   "title": "Exclusive: Lenovo's first Intel gaming handheld is a Legion Go Gen 2 with up to Arc G3 Extreme, the same 8.8-inch OLED and new TMR sticks",
   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMTREZi1wZTA3a2lmallRX0trSWZHMWg3eTBrSUl5anJhQ0tiYll2SkNwSnhhV0VXeDRWVFF3Vy1vc04yczVRM0k4ckNaN2xCMlZGUDVJbWZabGl6VnpsbDEzelJ5Q1l2d2NuTVBfZmc4bjFUYjE4b3ZrNXotZkJVc3pFTFc5NlJUSEV0T3NUTGExTGtWb19UTjl0eFQ0dGo0NjFMbTFHbzNHYjNHM21aTTJjRGoyYXVPc3VnaHRxU3NfZmJxSEhXbldtZE4tTnVrczc2UGpYUUlpUG94SzZUMlJBMlM0SlNuUnphX3c1VnM2YVhWMUdSLTExTjBwR3FEMTRpbWdPYw?oc=5",
@@ -4286,17 +4347,6 @@
   ]
  },
  {
-  "id": "1eeb16fdb358",
-  "title": "OpenAI and Google Unveil AI Agents That Control PCs and Payments",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1EwR01ZcjFmWUc4WS1rb191WWpCVEZndS1IQVA1MkJXWVJDM01aQ3JmbGhiUmlUVGFQUTdPc3p3TnZDX1Ezb1B0OFlvbnczeVhUNExhRFZULWFtajQ0ZEhTUl9kYUFDc2RwaFpMdXJVZncybWdwcWdVaXBEWVRRZTZwVGgwS0xr?oc=5",
-  "source": "조선일보",
-  "time": "2026-12-14T19:06Z",
-  "companies": [
-   "Google",
-   "OpenAI"
-  ]
- },
- {
   "id": "4a96a4801bdd",
   "title": "Amazon AWS Reaffirms Plan to Invest S$12 Billion More in Singapore by 2028",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSDBudGdVMU9lQXhJb0FFUmVCN0w3OC1aNm1fblM3cGZ5MVA4aS0xMTBYb3FaTUM4eWU4XzRrMXgzZWFtbjRsOUV0ek1nRHRtT0NtUg?oc=5",
@@ -4375,16 +4425,6 @@
   "companies": [
    "Micron",
    "Oracle"
-  ]
- },
- {
-  "id": "b8f3e85ae79c",
-  "title": "1 EUR to SKDDB - Euro to GraniteShares 2x Short SK Hynix Daily ETF (bStocks Tokenized ETF) Live Exchange Rate",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MZjVOc2hSMHZjS1hJeXhsamlFVm9sLTlFNXF0dnU0eEd0UTJiTWNJc2pORkdYS3ZnY1FURFpWUGJEaVgyc0d1cVlOZ0F4alZqeTBuaFlNOFZjbzN6OFE?oc=5",
-  "source": "Bleap",
-  "time": "2026-12-14T19:00Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -5506,16 +5546,6 @@
   "id": "9dbfb3fcceb6",
   "title": "1 GTA 6 to ETH - GTA 6 Intel to Ethereum Live Exchange Rate",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXcXVmUDV3Z3RzQmlnNk5VTUx1ZmgzRTNDSi02Q1NCd09ZaF9vdjlvNVJrV3l3U29vTjJEVU4tRC16Wi01Y2RaSXFFYVpteHl1QzhQZE4zOEtKTGdtVDVWVi1rdTZrSkdHeWRReERmeTg3LUNL?oc=5",
-  "source": "Bleap",
-  "time": "2026-12-14T16:18Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
-  "id": "5afceaeaf95a",
-  "title": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMlJHWnpxbUVFTEZaVXhPWWZjRXpPbXRMSUgwaldtNFU3bFE4ZzhOTDVVb2VMUkYyYVdXcDZPallGOHM4NGR2UHF5dXg3MVM3ZXpTaXpFZUw3aF9kMUNfc25GTGF4blYtU0VpalRud3dZMlM0?oc=5",
   "source": "Bleap",
   "time": "2026-12-14T16:18Z",
   "companies": [
@@ -6722,6 +6752,16 @@
   ]
  },
  {
+  "id": "c2b1a8cb59de",
+  "title": "Lightedge Delivers Secure, Compliant, Managed Hybrid Cloud with Broadcom’s VMware Cloud Foundation",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUkyWGtxY3VjdUNtbEgyenpDS2k3UFROSWd5RkF6TFVrdnNCWGtCak1INUtZM0ZMcllYaTZMWk5oYUVUZDFYb2I2N2h5RXVQcGZjajJWWm1wVlh3ek5JczlGeTNVblp2ZHRhZzNveWg5UEw3X0lvRk03bVNzN0tXLVduNTVENFFjOW43Tmg1WUlwd0VCMHRLOTRYcTcyRDVZbDhCcVlFTmVsWFBobUlMdEVjajZVbTRBejE4N3ZQbUlFdnM?oc=5",
+  "source": "Broadcom",
+  "time": "2026-12-14T12:52Z",
+  "companies": [
+   "Broadcom"
+  ]
+ },
+ {
   "id": "021a8da1d8d8",
   "title": "Anthropic’s First Major Investor Wants a Training Pause. That’s Bad News for Broadcom",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkpUZzN2UWoyQ0FUUk0wSVlOS3QyQlZya19sbU9YbW5vUzNjVk5PZ3hDYXphQnFOYnFPWjQyVDAwZmZGRjNvalJDcWY4bUNJWmN2QmVwRXBNS2xWTDMtbWNoTmI5N1hYUjZubUx3ZDd3WGUzaDI5WUNTYVNJTEZES1RtREtzMUxHM1MzRGdsTFd6amdtb0tRQUxCd1pHM09ZeVNfb2tHY2pKOUpBeFE?oc=5",
@@ -6804,17 +6844,6 @@
   "companies": [
    "Broadcom",
    "Microsoft"
-  ]
- },
- {
-  "id": "16524a90165e",
-  "title": "Nvidia Faces Financial Risks as Broadcom Expands AI Revenue",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QZWVWbDdXVEl6WFI5SDVxbmpwNjl0SnpJb2FMcGZ6ekRxTi1lNGttck14anVoRU80Q21fdUdmNjMwYTY3bWpXRWRMeVFpc2dwR2F3bGRWb3JQRDlZcFdyaDFKdkV4Snl6?oc=5",
-  "source": "cwibc.co.id",
-  "time": "2026-12-14T12:21Z",
-  "companies": [
-   "NVIDIA",
-   "Broadcom"
   ]
  },
  {
@@ -7692,16 +7721,6 @@
   ]
  },
  {
-  "id": "7002e1dfad6a",
-  "title": "Samsung may use more Exynos processors as Snapdragon chip prices rise",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTI3NVNWcUtBdTJCN1I0MjJxM0Z5QkNZOVA1MGdENFQyU1g4clMtX3RXdWZnMlROeGhvSFdvbERMUWZNVWtuUk82MEZLWWFwWkJDMVE2V1F0UEV1UmNPVmRCTk1fTUxFVXBtUzFTUmV4a19QbzB3UHl4U19DTkg0QmRR?oc=5",
-  "source": "GIZGUIDE",
-  "time": "2026-12-14T07:42Z",
-  "companies": [
-   "Samsung"
-  ]
- },
- {
   "id": "44462cb06049",
   "title": "Amazon Web Services to get additional 100 MW of data center capacity in Singapore",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDZnZTlNU21YdFBvMmRSR2owem5iMlRRUjNjUlA4alpmSE53c1ViZmZCekRVNXQ1SGE1d2JiYlRnYWp2VWhiQmwtQ29pRDhVdFFZU0wxeXFvckMyb0xnTUdWUGtfQUEtVVRBbk9oV09QQW9YZTFoYXlyalpXTlpQaXdKRWk1Wm8xMDdJQ2xaV3FBd2lwNENic2NHWFA0SUtvY29sTUlxdmtycjByRHNxaTN3OWk2REZEekswTG5XR29iUHpyZFZBNw?oc=5",
@@ -7748,16 +7767,6 @@
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEFVTnhBaTU5RVlqSWhaTnhpakFWcHZmQmVKSExjdlF1LTdfbEJwRmpfWERzQzBtNWVnMjlfbDIySXBNcFotOXpMZ19udy1Eb3RfTFlZM0F4bll1Uk8xTy1IdzVXNzdEa053czBkaVdWWVZiRW55eTdUcjJER0Fld2oxUmZJbzUwNVJTLTAzbzR6QXc2MW9rS2ZRRTllaFF1X3RTYkY0QUtlMmVBN2JZRQ?oc=5",
   "source": "Kursiv Media",
   "time": "2026-12-14T06:59Z",
-  "companies": [
-   "Amazon"
-  ]
- },
- {
-  "id": "917b8bee0fcc",
-  "title": "Kazakhstan moves to build hybrid cloud with Amazon",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBobHVHV3Z4ZVI1NnRxQ0Rwckl4OWp3MUZuek9FT3BtNGZObl82OXFWckpSVmx2TlJsQ2RRdFdtLTY5TUVmRnR2TkdxRkxsRGZZc3Q3SGNRQTBadUE?oc=5",
-  "source": "Aju Press",
-  "time": "2026-12-14T06:56Z",
   "companies": [
    "Amazon"
   ]
@@ -9263,6 +9272,16 @@
   ]
  },
  {
+  "id": "3e7f3b6bb46c",
+  "title": "Dell Technologies Inc. (DELL) is Attracting Investor Attention: Here is What You Should Know",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMFlRTF8wcUhIUXplYmF0MHphZ3BnMWlKUFB1aGpVVG5HdXdhNzVJaHBvUTRCZlV4a0dSck0wcTNuamViNm1CWEFiSlFoWXo3SXNlaWlaVUlOZDVwWWhjSWxsYUZVdzFaSXlONFVicDZFcnJYTFREcTQ4eWJmQk1oUjVNLUNxWEtLYjF2djZOZzZWb0xrU0RZdjZsckg2S1hGQ0ltQW1CNE5zTTVLNHNYNU1JaDlQd0ZvZFR1YzhiUjZnYVJhTHI0WWQtRjFuQlNhd2FvT0dJLXhDeGxCNTFZQmczU09aV1ZabEN1aTdDTC00NVpGVjVr?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "time": "2026-12-12T06:48Z",
+  "companies": [
+   "Dell"
+  ]
+ },
+ {
   "id": "5795ad73177f",
   "title": "Dell Technologies Inc. (DELL) Stock Forecasts",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMy1NTHVpRk5jb2drLXZBODJPTVhmTnF6MC1vbjdCR2s0S19iNmI1ZEQwSkFQc1g0NHNGc083SWZ1VThLOEJWX3hYX2JxQ0JfLVhvM1FYMWJ4WU5vVFprcjNkUUpHS2ZfRDQxVVFMTVhOcTVxNW0xc2FMWmNYSEZnZ0x6RHl2ZUpKZnlBcw?oc=5",
@@ -9867,16 +9886,6 @@
   "time": "2026-12-11T21:00Z",
   "companies": [
    "Super Micro"
-  ]
- },
- {
-  "id": "2d9851441aff",
-  "title": "Dell Technologies Officer Sharp Proposes 1,177-Share Sale | DELL SEC Filing - Form 144",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelV3WmxFVW5fWHdaanRLTnhLbFlPT0lPdmx6aEVkWVFRVUdzV1Jka29hSEJOM3FMaFFfdXJSdnR2eHVZNmFhT05oa2lTOGE4bHRDTlhseXVxdjZlczRUOGc3NUVLNFVtZGtzU24yNEMtcVZOa0VPUFBWZS1kWnlReTdiNE04b1FBYjBYbWVwNHVZel9IY2FiVU9sdnNVOWc?oc=5",
-  "source": "StockTitan",
-  "time": "2026-12-11T20:49Z",
-  "companies": [
-   "Dell"
   ]
  },
  {
