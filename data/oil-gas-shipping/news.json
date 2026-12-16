@@ -1,5 +1,35 @@
 [
  {
+  "id": "2fe34b4f74a7",
+  "title": "Golar LNG filed a 6-K with the SEC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1207179/000117184326008081/f6k_121626.htm",
+  "source": "SEC EDGAR",
+  "time": "2026-12-16T14:08Z",
+  "companies": [
+   "Golar LNG"
+  ]
+ },
+ {
+  "id": "68de3ec5a9c2",
+  "title": "Putin Extends ExxonMobil Sakhalin-1 Stake Sale Deadline to 2028",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFRCSFZrVkFEUFc1Zm9ENVdLWE1DWnpxZFhKOE9HdDVmNHVmeEl6dVBkYXNSQlZhelpoc2lDZktiYVNDdWR3TktKSkQzOV9FeVZxV3lkRi1WNm8xdnRsVHBYdjVpaEQyVUl2WU1wYnZWQlpQZ1UtMnUtY1Y0aGlDSDN2bHdCVnRmZ201T3hPUzRBT1djSHVkLUR2TFpvS3BGYkhF?oc=5",
+  "source": "Global Banking & Finance Review",
+  "time": "2026-12-16T14:07Z",
+  "companies": [
+   "ExxonMobil"
+  ]
+ },
+ {
+  "id": "db47dc020fb4",
+  "title": "Exclusive: Why Shell Veteran Left Big Oil To Scale Carbon Capture",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGdmMjhHZ0JtS050RjNLUnJxTVV1LWhZZVRIeTB3cEVpTE4zV2lXUG5USnRVeVpTMENqNU5veWJfMndKWWlmMC1OaTdkekR4dDhLRy1mXzZBUUEzVXgwRkZ5ZmlTdFJiT0stVHdtRmw2U2V3Rm5TV0lXRDFYRW9iSU9yLW1GR29WWWR3QjhoMjVvcjFn?oc=5",
+  "source": "Carbon Herald",
+  "time": "2026-12-16T14:06Z",
+  "companies": [
+   "Shell"
+  ]
+ },
+ {
   "id": "2b056ee1c642",
   "title": "Are ExxonMobil and Chevron Sinking With Oil After a 3.04% Fall as WTI Reaches USD 76.08?",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkRHVzFvbnllUWRnSGJEVkNsLVpqbl9fbjZ6YUFiUW9YQkFLNGxfYkpMeTk5b2JDOUZsNEpfSzJIOS1VVWRkeTN4RjBfakQyaklOQjRJWkxQa0dLc1daQW5FWFA3WjI0NlJTS0Z5SFRWeGYwRGR6b0lJVWdldzJmNUVQT0YzUzdRNUtnUG1iZnlJNEJJS1NzcGp0N2ViSmlNX0dRUTU0ZHJSZTMwd1g1SllxQXFvTE4tWDY0?oc=5",
@@ -17,8 +47,8 @@
   "source": "Türkiye Today",
   "time": "2026-12-16T13:54Z",
   "companies": [
-   "ExxonMobil",
-   "Chevron"
+   "Chevron",
+   "ExxonMobil"
   ]
  },
  {
@@ -34,6 +64,17 @@
  {
   "id": "d2123adc5452",
   "title": "Shafaq News..ExxonMobil and Chevron sign Basra oilfield terms",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFRNTFRKNjNKSmdNM0NfRk51SVlyUndWdEs2V2h4V1ozaFU1QUlqM19ZWmkzS0dfR0FpWWFwNkt5OHhaZWNPVy1EZlBPNFJjSWI4WlhiNnBudFJUc2JTWEUxZUFMY3p4Y3o2MzJ0Tk1kMFNka1VJX3pBdGNtaVJGYmw4TVE?oc=5",
+  "source": "شفق نيوز",
+  "time": "2026-12-16T13:44Z",
+  "companies": [
+   "Chevron",
+   "ExxonMobil"
+  ]
+ },
+ {
+  "id": "636c54349260",
+  "title": "Shafaq News..Iraq signs oilfield term sheets with ExxonMobil, Chevron",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFRNTFRKNjNKSmdNM0NfRk51SVlyUndWdEs2V2h4V1ozaFU1QUlqM19ZWmkzS0dfR0FpWWFwNkt5OHhaZWNPVy1EZlBPNFJjSWI4WlhiNnBudFJUc2JTWEUxZUFMY3p4Y3o2MzJ0Tk1kMFNka1VJX3pBdGNtaVJGYmw4TVE?oc=5",
   "source": "شفق نيوز",
   "time": "2026-12-16T13:44Z",
@@ -3036,16 +3077,6 @@
   "time": "2026-12-15T16:30Z",
   "companies": [
    "Baker Hughes"
-  ]
- },
- {
-  "id": "1611e9c49af7",
-  "title": "Exxon told senators an oil windfall tax would raise fuel costs",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGgtNnpuWmxlTmEwX21paXFJUENtZ0lUcklzVGZIRWJLaXVKbkNfU3pCV0xRcUsyTVVRUE1fYm1nRHRXZVpRclNBVkRPOEpBdnB3T2ZPcExsN1VQZnlmMnlCOE11TTJ3Y0ttX3QyRm94OXQ3NEZwYnMzSmdQalZGQ0NNSUxBbllYM2NB?oc=5",
-  "source": "MLQ.ai",
-  "time": "2026-12-15T16:24Z",
-  "companies": [
-   "ExxonMobil"
   ]
  },
  {
@@ -10140,16 +10171,6 @@
   "time": "2026-12-10T11:10Z",
   "companies": [
    "Golar LNG"
-  ]
- },
- {
-  "id": "2295a79455cc",
-  "title": "FTSE 100 Major Shell (LSE:SHEL) Earnings Jump and LNG Canada Expansion Put Returns in Focus",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTndPWUZiMzhzMEt5T3J0TDVpSFk4cElEOE9lYl9wV21aSGxYaHFtLWhLTVRWZldYWmp2TlcxZFE3YmhRRFlIb0JkYVA4LThJSU9zU3Rua3VOUUw0RndCSXM3OWdJdVdOTW9FdWtiRUxabmxxNk5pZVM1TGR6RElvRnFTTm4tQ2lMM3N1UXNrQkdXVmMwWnhqeUdrWUpGeTFBdk1lNW1LZ29HblNfeGdFRDFRYmo4WGNBRktiYXNOdXVtSDZab1pDTDBjOA?oc=5",
-  "source": "Kalkine Media",
-  "time": "2026-12-10T11:02Z",
-  "companies": [
-   "Shell"
   ]
  },
  {
