@@ -691,5 +691,12 @@
     "accession": "0001193125-26-497485",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
     "company": "Oracle"
+  },
+  "TSMC_0001046179-26-000876.txt": {
+    "form": "6-K",
+    "date": "2026-12-16",
+    "accession": "0001046179-26-000876",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+    "company": "TSMC"
   }
 }
