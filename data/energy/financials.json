@@ -1472,6 +1472,11 @@
   "url": "https://finance.yahoo.com/quote/CCJ/financials",
   "quarters": [
    {
+    "end": "2025-06-30",
+    "revenue": 877016000.0,
+    "net_income": 320888000.0
+   },
+   {
     "end": "2025-09-30",
     "revenue": 614555000.0,
     "net_income": -141000.0
@@ -1485,11 +1490,6 @@
     "end": "2026-03-31",
     "revenue": 845365000.0,
     "net_income": 130751000.0
-   },
-   {
-    "end": "2026-06-30",
-    "revenue": 813772000.0,
-    "net_income": 25219000.0
    },
    {
     "end": "2026-09-30",
@@ -1692,11 +1692,6 @@
   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439&type=10-",
   "quarters": [
    {
-    "end": "2024-11-30",
-    "revenue": 14059000000,
-    "net_income": 3151000000
-   },
-   {
     "end": "2025-02-28",
     "revenue": 14130000000,
     "net_income": 2936000000
@@ -1730,6 +1725,11 @@
     "end": "2026-08-31",
     "revenue": 19345000000,
     "net_income": 4760000000
+   },
+   {
+    "end": "2026-11-30",
+    "revenue": 22089000000,
+    "net_income": 4958000000
    }
   ]
  },
