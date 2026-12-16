@@ -5,9 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SupplyMap: who supplies whom</title>
 <meta name="description" content="A free map of who supplies whom in AI chips, energy, medicines, electric cars and oil, gas and shipping, built from companies' own filings, with share prices, quarterly results and news.">
+<link rel="canonical" href="https://supplymap.app/">
+<meta name="theme-color" content="#6b55d6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SupplyMap">
+<meta property="og:title" content="SupplyMap: who supplies whom">
+<meta property="og:description" content="Free map of who supplies whom in AI chips, energy, medicines, electric cars and oil, gas and shipping. Every link sourced from filings.">
+<meta property="og:url" content="https://supplymap.app/">
+<meta property="og:image" content="https://supplymap.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SupplyMap">
+<link rel="apple-touch-icon" href="icon-512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://supplymap.app/#org","name":"SupplyMap","url":"https://supplymap.app/","logo":"https://supplymap.app/icon-512.png","email":"hello@supplymap.app","sameAs":["https://x.com/SupplyMap","https://www.reddit.com/user/SupplyMap","https://www.youtube.com/@SupplyMap","https://www.instagram.com/supplymap.co"]},{"@type":"WebSite","@id":"https://supplymap.app/#site","name":"SupplyMap","url":"https://supplymap.app/","publisher":{"@id":"https://supplymap.app/#org"},"description":"Free map of who supplies whom across AI chips, energy, medicines, electric cars and oil, gas and shipping, built from company filings."},{"@type":"Dataset","name":"SupplyMap supply chain links","url":"https://supplymap.app/","description":"Supplier, customer, competitor and ownership links between 206 public and private companies in five industries, each with its source (SEC filings and company reports).","creator":{"@id":"https://supplymap.app/#org"},"isAccessibleForFree":true,"keywords":["supply chain","suppliers","customers","AI chips","semiconductors","energy","pharmaceuticals","electric vehicles","oil and gas","shipping"],"license":"https://supplymap.app/#terms"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap"></noscript>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='7' y='7' width='16' height='16' rx='4' fill='%236b55d6'/%3E%3Cpath d='M11 3v4M19 3v4M11 23v4M19 23v4M3 11h4M3 19h4M23 11h4M23 19h4' stroke='%236b55d6' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
@@ -15,11 +28,10 @@
 <nav class="top">
   <a class="brand" href="#">
     <svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><rect x="7" y="7" width="16" height="16" rx="4" fill="#6b55d6"/><path d="M11 3v4M19 3v4M11 23v4M19 23v4M3 11h4M3 19h4M23 11h4M23 19h4" stroke="#6b55d6" stroke-width="2.4" stroke-linecap="round"/></svg>SupplyMap</a>
-  <div class="tabs" id="tabs"></div>
-  <span class="beta">Open beta: everything is free for now</span>
+  <div class="tabs" id="tabs"><a class="tab" href="#ai-chips" aria-current="page">Map</a><a class="tab" href="#ai-chips/companies">Companies</a><a class="tab" href="#ai-chips/news">News</a><a class="tab" href="#pricing">Pricing</a></div>
   <span id="acct"></span>
 </nav>
-<main id="app" aria-live="polite"><p class="muted">Loading the map…</p></main>
+<main id="app" aria-live="polite"><h1 class="intro-h">Who supplies whom, with sources</h1><p class="muted">SupplyMap is a free map of 214 companies across five industries (AI chips, energy, medicines, electric cars and oil, gas and shipping), showing who supplies, buys from, competes with and owns a stake in whom. Every link comes from company filings or public reports. Loading the map…</p></main>
 <footer>
   <p>SupplyMap shows public information and is not investment advice. Connections come from companies' SEC filings and public reporting, each with its source. Share prices and today's moves from Yahoo Finance; charts by <a href="https://www.tradingview.com/" rel="noopener" target="_blank">TradingView</a>. Quarterly results from SEC XBRL data, or Yahoo Finance for companies outside the SEC. News headlines via Google News. Tanker positions from Digitraffic (CC BY 4.0).</p>
   <p class="links"><a href="industry/ai-chips/">AI chips</a><a href="industry/energy/">Energy</a><a href="industry/medicines/">Medicines</a><a href="industry/ev-batteries/">Electric cars</a><a href="industry/oil-gas-shipping/">Oil, gas and shipping</a></p>
@@ -27,9 +39,9 @@
   <p class="links"><a href="#pricing">Plans</a><a href="#terms">Terms of use</a><a href="#privacy">Privacy</a><a href="https://github.com/alvis952/supplymap" rel="noopener" target="_blank">Source and data on GitHub</a></p>
   <p class="copy">© 2026 SupplyMap. All rights reserved. Company data comes from public filings and reports, each linked to its source.</p>
 </footer>
-<script src="bubbles.js"></script>
-<script src="band.js"></script>
-<script src="auth.js"></script>
-<script src="app.js"></script>
+<script src="bubbles.js" defer></script>
+<script src="band.js" defer></script>
+<script src="auth.js" defer></script>
+<script src="app.js" defer></script>
 </body>
 </html>

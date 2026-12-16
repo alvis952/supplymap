@@ -64,7 +64,7 @@ function mount(host, I, opt) {
         }
         return `<span class="slot" style="left:${sp[0]}%;top:${sp[1]}%;width:${(G.slot / (2 * rx) * 100).toFixed(2)}%">${items}</span>`;
       }).join('');
-      return `<button class="bub" data-stage="${i}" aria-label="Open ${esc(name)}, ${list.length} companies"
+      return `<button class="bub" data-stage="${i}" aria-label="${esc(name)}, ${list.length} companies"
         style="left:${pc(cx - rx, G.VW)};top:${pc(cy - ry, G.VH)};width:${pc(2 * rx, G.VW)};height:${pc(2 * ry, G.VH)};animation-delay:${i * 55}ms">${blob(i, 'bf', '.07', 3)}
         <span class="bt"><b style="font-size:${cq(G.fs, G.VW)}">${esc(name)}</b><small style="font-size:${cq(G.fs * 0.62, G.VW)}">${list.length} companies</small></span>${slots}</button>`;
     }).join('');

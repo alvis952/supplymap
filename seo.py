@@ -38,6 +38,10 @@ def page(title, desc, canonical, body, depth=2):
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{E(canonical)}">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://supplymap.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SupplyMap">
+<meta name="theme-color" content="#6b55d6">
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body>

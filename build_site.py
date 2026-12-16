@@ -30,6 +30,29 @@ def load(path, default):
         return default
 
 
+LOGO_EXT = "png"
+
+
+def shrink_logos(src, dst):
+    """Logos show at 40px at most, so ship 96px WebP copies (sharp on 2x screens, a tenth of the bytes).
+    Without Pillow the original PNGs are copied as they are."""
+    global LOGO_EXT
+    dst.mkdir(parents=True, exist_ok=True)
+    try:
+        from PIL import Image
+    except ImportError:
+        for f in src.glob("*.png"):
+            shutil.copy2(f, dst / f.name)
+        LOGO_EXT = "png"
+        return
+    for f in src.glob("*.png"):
+        im = Image.open(f)
+        im = im.convert("RGBA") if im.mode not in ("RGBA", "RGB") else im
+        im.thumbnail((96, 96), Image.LANCZOS)
+        im.save(dst / (f.stem + ".webp"), "WEBP", quality=88, method=6)
+    LOGO_EXT = "webp"
+
+
 def industry(name, logos, prices=None, hist=None):
     prices, hist = prices or {}, hist or {}
     companies = load(ROOT / "industries" / name / "companies.json", [])
@@ -45,7 +68,7 @@ def industry(name, logos, prices=None, hist=None):
         "companies": [{
             "name": c["name"], "col": c.get("col", 0), "role": c.get("role", ""),
             "ticker": c.get("ticker") or "", "domain": c.get("domain", ""),
-            "logo": f"logos/{c['domain']}.png" if c.get("domain") in logos and c.get("logo", True) else "",
+            "logo": f"logos/{c['domain']}.{LOGO_EXT}" if c.get("domain") in logos and c.get("logo", True) else "",
             "sec": bool(c.get("cik")),
         } for c in companies],
         # only links whose two ends are on this industry's list
@@ -69,8 +92,8 @@ def main():
     (OUT / "data").mkdir()
     logos = set()
     if (ROOT / "logos").is_dir():
-        shutil.copytree(ROOT / "logos", OUT / "logos")
         logos = {p.stem for p in (ROOT / "logos").glob("*.png")}
+        shrink_logos(ROOT / "logos", OUT / "logos")
     found = [p.name for p in (ROOT / "industries").iterdir() if (p / "companies.json").exists()]
     names = [n for n in ORDER if n in found] + sorted(n for n in found if n not in ORDER)
     menu, all_data = [], []

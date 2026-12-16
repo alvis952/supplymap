@@ -18,7 +18,7 @@ h1{font-size:clamp(30px,4vw,44px)}h2{font-size:21px}
 .tab[aria-current=page]{background:#f1effc;color:var(--accent-ink)}
 .beta{font-size:13px;font-weight:700;color:var(--accent-ink);background:#f3f0fd;border-radius:999px;padding:6px 12px}
 
-main{padding:24px max(4vw,16px) 48px;max-width:1240px;margin:0 auto;min-height:70vh}
+main{padding:24px max(4vw,16px) 48px;max-width:1240px;margin:0 auto;min-height:calc(100vh - 60px)}
 footer{border-top:1px solid var(--line);padding:22px max(4vw,16px);font-size:13px;color:var(--muted);max-width:1240px;margin:0 auto}
 
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:18px}
@@ -95,7 +95,7 @@ aside.panel{flex:1 1 280px;background:var(--soft);border-radius:24px;padding:22p
 
 /* bubble map (bubbles.js) */
 .carousel{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.2vw,28px);margin:4px 0 2px}
-.carousel .side{all:unset;cursor:pointer;flex:1;font:600 clamp(14px,1.8vw,21px) Nunito,sans-serif;color:#9aa2b2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.carousel .side{all:unset;cursor:pointer;flex:1;font:600 clamp(14px,1.8vw,21px) Nunito,sans-serif;color:#6b7385;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .carousel .side:first-child{text-align:right}
 .carousel .arrow{all:unset;cursor:pointer;display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:999px;border:2px solid var(--line);font:800 20px Nunito,sans-serif}
 .carousel h1{white-space:nowrap;text-align:center;animation:bmFade .35s ease-out both}
@@ -215,3 +215,5 @@ body.has-band .top{padding-right:calc(max(4vw,16px) + 58px)}
 @media (prefers-reduced-motion:reduce){.sm-band,.sm-pop,.sm-conf span{animation:none!important}}
 .dl-row{text-align:center;margin:4px 0 0}
 footer .copy{font-size:13px;color:#6b7385;margin-top:10px}
+.intro-h{font:800 clamp(26px,4vw,40px)/1.15 Nunito,sans-serif;margin:8px 0 10px}
+#acct{min-height:36px;min-width:84px;display:inline-flex;justify-content:flex-end}

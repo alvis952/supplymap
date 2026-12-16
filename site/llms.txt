@@ -1,0 +1,21 @@
+# SupplyMap
+
+> SupplyMap (https://supplymap.app) is a free map of who supplies whom across five industries: AI chips, energy, medicines, electric cars and batteries, and oil, gas and shipping. It covers 214 companies (206 unique) and shows which companies supply, buy from, compete with or own a stake in each other. Every link cites its source, mostly SEC filings (10-K, 10-Q, 20-F, 8-K) and company reports. Company pages add the share price, today's move, quarterly results and news. SupplyMap shows information only and is not investment advice.
+
+## Industries
+- [AI chips supply chain](https://supplymap.app/industry/ai-chips/): tools and materials, chip factories, packaging and testing, chip designers, server builders, AI companies
+- [Energy supply chain](https://supplymap.app/industry/energy/): power equipment, uranium and new reactors, grid gear, energy storage, power producers, utilities, big power buyers
+- [Medicines supply chain](https://supplymap.app/industry/medicines/): suppliers to drug makers, drug makers, distributors, pharmacies and insurers
+- [Electric cars and batteries supply chain](https://supplymap.app/industry/ev-batteries/)
+- [Oil, gas and shipping supply chain](https://supplymap.app/industry/oil-gas-shipping/): oilfield services, producers, pipelines and LNG plants, tankers, refiners, traders and LNG buyers
+
+## Company pages
+Each company has a plain page listing its suppliers, customers, competitors and ownership ties with sources, for example [NVIDIA](https://supplymap.app/company/nvidia/) and [TSMC](https://supplymap.app/company/tsmc/). The full list is in the [sitemap](https://supplymap.app/sitemap.xml).
+
+## Plans
+- Free: the AI chips map, price and results for every company, news.
+- Pro ($19 a month or $180 a year, 14-day trial): all five industry maps, every sourced connection, a synced watchlist and spreadsheet downloads.
+- Team: for funds and companies; contact hello@supplymap.app.
+
+## Contact
+hello@supplymap.app · X @SupplyMap · Reddit u/SupplyMap · YouTube @SupplyMap · Instagram supplymap.co

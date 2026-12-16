@@ -336,7 +336,7 @@ async function viewPricing() {
 }
 function viewLegal(kind) {
   const T = {
-    terms: ['Terms of use', `<p>Last updated December 9, 2026. SupplyMap is in open beta and free to use.</p>
+    terms: ['Terms of use', `<p>Last updated December 9, 2026. SupplyMap has a free plan and paid Pro and Team plans.</p>
       <h2>Not investment advice</h2><p>SupplyMap shows public information: who supplies whom, taken from company filings and public reporting, plus share prices, results and news from free public sources. Nothing here is a recommendation to buy, sell or hold anything. Do your own research and, if you need advice, ask a licensed adviser.</p>
       <h2>Accuracy</h2><p>We check every connection and show its source, but filings and news can be incomplete, out of date or wrong, and prices can be delayed. We don't promise the data is complete or correct, and we aren't liable for decisions made with it.</p>
       <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>

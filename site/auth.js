@@ -42,12 +42,11 @@ window.SMAuth = (() => {
   // ---------- header button and panel ----------
   function paint() {
     const el = document.getElementById('acct'); if (!el) return;
-    if (!S.db) { el.innerHTML = ''; return; }
+    if (!S.ready) { el.innerHTML = ''; return; }
     el.innerHTML = S.user
       ? `<button class="acct-btn" id="acctOpen" aria-haspopup="dialog">${isPro() ? '<span class="pro-dot">Pro</span>' : ''}${esc(S.user.email.split('@')[0])}</button>`
       : `<button class="acct-btn" id="acctOpen" aria-haspopup="dialog">Sign in</button>`;
-    el.querySelector('#acctOpen').onclick = openPanel;
-    const beta = document.querySelector('.beta'); if (beta) beta.hidden = gating() || isPro();
+    el.querySelector('#acctOpen').onclick = async () => { if (await connect()) openPanel(); };
     ribbon();
   }
 
@@ -140,10 +139,10 @@ window.SMAuth = (() => {
     try { const u = new URL(url); u.searchParams.set('customer_email', S.user.email); return u.toString(); } catch (e) { return url; }
   };
 
-  async function init() {
-    try { S.C = await fetch('config.json', {cache: 'no-cache'}).then(r => r.json()); } catch (e) { S.C = {}; }
-    if (!S.C.supabase_url || !S.C.supabase_key) return;
-    try { await loadLib(); } catch (e) { return; }
+  // The sign-in library (~50 KB) loads only for visitors who are signed in, arriving from a sign-in link, or clicking Sign in.
+  async function connect() {
+    if (S.db) return true;
+    try { await loadLib(); } catch (e) { return false; }
     S.db = window.supabase.createClient(S.C.supabase_url, S.C.supabase_key, {auth: {flowType: 'pkce', detectSessionInUrl: true, persistSession: true}});
     const {data} = await S.db.auth.getSession();
     S.user = data.session ? data.session.user : null;
@@ -154,9 +153,21 @@ window.SMAuth = (() => {
       if ((u && u.id) === (S.user && S.user.id)) return;
       S.user = u; await loadProfile(); forgetWelcome(); emit();
     });
+    return true;
+  }
+  function hasSession() {
+    try { for (let i = 0; i < localStorage.length; i++) if (/^sb-.*-auth-token/.test(localStorage.key(i))) return true; } catch (e) { /* storage blocked */ }
+    return false;
+  }
+  async function init() {
+    try { S.C = await fetch('config.json', {cache: 'no-cache'}).then(r => r.json()); } catch (e) { S.C = {}; }
+    if (!S.C.supabase_url || !S.C.supabase_key) return;
+    S.ready = true;
+    if (hasSession() || /[?&]code=/.test(location.search)) await connect();
+    else emit();
   }
   const ready = init();
 
-  return {ready, isPro, gating, pullWatch, pushWatch, checkout, open: openPanel,
+  return {ready, isPro, gating, pullWatch, pushWatch, checkout, open: async () => { if (await connect()) openPanel(); },
     user: () => S.user, onChange: f => S.subs.push(f)};
 })();
