@@ -698,5 +698,12 @@
     "accession": "0001046179-26-000876",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
     "company": "TSMC"
+  },
+  "Broadcom_0001730168-26-000094.txt": {
+    "form": "10-K",
+    "date": "2026-12-16",
+    "accession": "0001730168-26-000094",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "company": "Broadcom"
   }
 }
