@@ -376,7 +376,7 @@ def export(out=None, companies=None):
              for c in companies if c["name"] in linked]
     facts = [[a["company"], a["detail"], a["source"], a["url"]] for a in approved if a["type"] == "fact"]
     news = [[n["time"], n["title"], n["companies"], n["source"], n["url"], n.get("summary", "")]
-            for n in load_json(DATA / "news.json", [])[:400]]
+            for n in load_json(DATA / "news.json", [])]  # news.py keeps the last 30 days
     fin = load_json(DATA / "financials.json", {})
     financials = {n[0]: fin[n[0]] for n in nodes if n[0] in fin}
     meta = load_json(INDUSTRIES / INDUSTRY / "industry.json", {})

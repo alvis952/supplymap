@@ -133,7 +133,7 @@ async function allData() {
     I.companies.forEach(c => { if (!seen.has(c.name)) { seen.add(c.name); rows.push({c, I}); } });
     I.news.forEach(n => { const k = n[4] || n[1]; if (!news.has(k)) news.set(k, {n, I}); else { const o = news.get(k); o.n = o.n.slice(); o.n[2] = [...new Set(o.n[2].concat(n[2]))]; } });
   });
-  return {id: 'all', title: 'All industries', rows, news: [...news.values()].sort((a, b) => a.n[0] < b.n[0] ? 1 : -1)};
+  return {id: 'all', title: 'All industries', rows, byId: Object.fromEntries(Is.map(x => [x.id, x])), news: [...news.values()].sort((a, b) => a.n[0] < b.n[0] ? 1 : -1)};
 }
 
 // ---------- ranking: size from the last four quarters, in US dollars ----------
@@ -282,11 +282,94 @@ function newsList(items) {
     : '<p class="muted">No news in the last few weeks.</p>';
 }
 
+// ---------- connections as a picture: suppliers → company → customers, rivals and owners below ----------
+const CONN_SIDE = {'Gets from': 'in', 'Sells to': 'out', 'Competes with': 'rival', 'Money ties': 'stake'};
+function connVisual(I, name, G) {
+  if (!G.length) return '<section class="box"><h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p></section>';
+  const by = Object.fromEntries(I.companies.map(c => [c.name, c])), g = Object.fromEntries(G);
+  const chip = (t, i, [o]) => { const c = by[o] || {name: o, col: 0}; return `<button class="cchip" data-g="${esc(t)}" data-i="${i}" aria-haspopup="dialog">${badge(c, 30)}<span>${esc(o)}</span></button>`; };
+  const col = (t, label) => `<div class="ccol"><h3>${label} <small>${(g[t] || []).length}</small></h3><div class="cchips">${(g[t] || []).map((x, i) => chip(t, i, x)).join('') || '<p class="muted" style="margin:0;font-size:14px">None found yet</p>'}</div></div>`;
+  const arrow = '<div class="carrow" aria-hidden="true"><svg viewBox="0 0 40 16" width="40" height="16"><path d="M2 8h32M28 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
+  const row = (t, label) => g[t] ? `<div class="crow"><h3>${label} <small>${g[t].length}</small></h3><div class="cchips">${g[t].map((x, i) => chip(t, i, x)).join('')}</div></div>` : '';
+  const c = by[name];
+  return `<section class="box conn2"><h2>Connections</h2><p class="muted" style="margin:4px 0 16px;font-size:14px">Tap a company to see the link and its source.</p>
+    <div class="cflow">${col('Gets from', 'Buys from')}${arrow}<div class="ccenter">${badge(c, 52)}<b>${esc(name)}</b><small>${esc(I.columns[c.col])}</small></div>${arrow}${col('Sells to', 'Sells to')}</div>
+    ${row('Competes with', 'Competes with')}${row('Money ties', 'Ownership ties')}
+    <div class="cpop" role="dialog" aria-modal="false" hidden></div></section>`;
+}
+function wireConn(root, I, name) {
+  const pop = root.querySelector('.cpop'); if (!pop) return;
+  const G = Object.fromEntries(groups(I, name)), by = Object.fromEntries(I.companies.map(c => [c.name, c]));
+  let openBtn = null;
+  const close = () => { pop.hidden = true; if (openBtn) openBtn.setAttribute('aria-expanded', 'false'); openBtn = null; };
+  root.querySelectorAll('.cchip').forEach(b => b.onclick = e => {
+    e.stopPropagation();
+    if (openBtn === b) { close(); return; }
+    const [o, verb, es] = G[b.dataset.g][+b.dataset.i], c = by[o] || {name: o, col: 0};
+    const p = priceOf(I, c), d = dayOf(I, c);
+    pop.innerHTML = `<button class="x" aria-label="Close">×</button>
+      <div style="display:flex;gap:12px;align-items:center">${badge(c, 44)}<div><small class="muted" style="font-weight:700">${c.ticker ? esc(c.ticker) : 'Private'}</small><div style="font:800 20px/1.1 Nunito,sans-serif">${esc(o)}</div></div></div>
+      ${p ? `<p style="margin:10px 0 0"><b style="font-size:18px">${esc(p.big)}</b> <span class="${d.cls}" style="font-weight:700">${esc(d.txt)}</span></p>` : ''}
+      <p style="margin:10px 0 0;font-weight:700">${esc(o)} ${esc(verb)}</p>
+      ${es.map(x => `<p class="d">${esc(x[3])}${x[6] ? ' (estimate)' : ''} · <a href="${safeUrl(x[5])}" target="_blank" rel="noopener">${esc(x[4])}</a></p>`).join('')}
+      ${by[o] ? `<a class="btn ghost" style="margin-top:12px" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">Open ${esc(o)} →</a>` : ''}`;
+    pop.setAttribute('aria-label', o);
+    pop.hidden = false; openBtn = b; b.setAttribute('aria-expanded', 'true');
+    // sit under the tapped company (a sheet at the bottom on phones, via CSS)
+    const r = b.getBoundingClientRect(), R = pop.parentElement.getBoundingClientRect();
+    pop.style.left = Math.max(8, Math.min(r.left - R.left, R.width - pop.offsetWidth - 8)) + 'px';
+    pop.style.top = (r.bottom - R.top + 8) + 'px';
+    pop.querySelector('.x').onclick = close;
+  });
+  pop.onclick = e => e.stopPropagation();
+  const off = () => close(); document.addEventListener('click', off);
+  const esc_ = e => { if (e.key === 'Escape') close(); }; document.addEventListener('keydown', esc_);
+  window.addEventListener('hashchange', () => { document.removeEventListener('click', off); document.removeEventListener('keydown', esc_); }, {once: true});
+}
+
+// ---------- news: last 30 days, 20 a page, numbered pages that swap only the list ----------
+const NEWS_DAYS = 30, PER_PAGE = 20;
+async function monthNews(I) {
+  const ids = I.id === 'all' ? menu.map(m => m.id) : [I.id];
+  const lists = await Promise.all(ids.map(id => get(`data/${id}.news.json`).catch(() => null)));
+  const cutoff = new Date(Date.now() - NEWS_DAYS * 864e5).toISOString().slice(0, 16) + 'Z';
+  const seen = new Map();
+  for (let k = 0; k < ids.length; k++) {
+    const Ik = I.id === 'all' ? (I.byId[ids[k]] || I) : I, L = lists[k] || (I.id === 'all' ? [] : I.news);
+    for (const n of L) {
+      if (n[0] < cutoff) continue;
+      const key = n[4] || n[1];
+      if (!seen.has(key)) seen.set(key, [n, Ik]);
+      else { const o = seen.get(key); o[0] = o[0].slice(); o[0][2] = [...new Set(o[0][2].concat(n[2]))]; }
+    }
+  }
+  return [...seen.values()].sort((a, b) => a[0][0] < b[0][0] ? 1 : -1);
+}
+function pager(box, items, label) {
+  const pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
+  const nums = p => { const out = [], add = x => out.includes(x) || out.push(x);
+    [1, p - 1, p, p + 1, pages].filter(x => x >= 1 && x <= pages).sort((a, b) => a - b).forEach((x, i, a) => { if (i && x - a[i - 1] > 1) out.push('…'); add(x); });
+    return out; };
+  const show = (p, focus) => {
+    const from = (p - 1) * PER_PAGE;
+    box.querySelector('.nlist').innerHTML = items.length ? newsList(items.slice(from, from + PER_PAGE)) : `<p class="muted">No ${label} news in the last ${NEWS_DAYS} days.</p>`;
+    box.querySelector('.ncount').textContent = items.length ? `${from + 1}–${Math.min(from + PER_PAGE, items.length)} of ${items.length} stories from the last ${NEWS_DAYS} days` : '';
+    box.querySelector('.npages').innerHTML = pages < 2 ? '' :
+      `<button class="pg" data-p="${p - 1}" ${p === 1 ? 'disabled' : ''} aria-label="Newer stories">‹</button>` +
+      nums(p).map(x => x === '…' ? '<span class="pgdots">…</span>' : `<button class="pg" data-p="${x}" ${x === p ? 'aria-current="page"' : ''} aria-label="Page ${x}">${x}</button>`).join('') +
+      `<button class="pg" data-p="${p + 1}" ${p === pages ? 'disabled' : ''} aria-label="Older stories">›</button>`;
+    box.querySelectorAll('.pg[data-p]').forEach(b => b.onclick = () => show(+b.dataset.p, true));
+    if (focus) { box.scrollIntoView({block: 'start', behavior: 'smooth'}); }
+  };
+  box.innerHTML = '<p class="ncount muted" style="font-size:14px;margin:0 0 10px"></p><div class="news nlist"></div><nav class="npages" aria-label="News pages"></nav>';
+  show(1, false);
+}
+
 function viewCompany(I, name) {
   const c = I.companies.find(x => x.name === name);
   if (!c) { app.innerHTML = `<p>That company isn't on the ${esc(I.title)} map. <a href="#${esc(I.id)}/companies">See all companies</a></p>`; return; }
   sel[I.id] = name;
-  const G = groups(I, name), facts = I.facts.filter(f => f[0] === name), news = I.news.filter(n => n[2].includes(name)).slice(0, 15);
+  const G = groups(I, name), facts = I.facts.filter(f => f[0] === name);
   app.innerHTML = `<a href="#${esc(I.id)}/companies" style="font-weight:700;text-decoration:none">← All ${esc(I.title)} companies</a>
   <div class="head"><div><div style="display:flex;align-items:center;gap:14px">${badge(c, 56)}<h1>${esc(c.name)}</h1></div>
     <p style="margin:6px 0 0;font-size:18px">${esc(c.role)}</p>
@@ -296,17 +379,19 @@ function viewCompany(I, name) {
   <section class="box" id="chart"></section>
   ${finBox(I.financials[name], I.fx)}
   ${facts.length ? `<section class="box"><h2>Key facts</h2>${facts.map(f => `<p style="margin:10px 0 0">${esc(f[1])}. <a href="${safeUrl(f[3])}" target="_blank" rel="noopener" style="font-size:13px">${esc(f[2])}</a></p>`).join('')}</section>` : ''}
-  ${locked(I) ? `<section class="box locked" style="padding:26px 20px"><h2 style="margin-top:0">${G.reduce((a, g) => a + g[1].length, 0)} connections, each with its source</h2><p class="muted">Who ${esc(name)} buys from, sells to and competes with is part of Pro. The AI chips map stays free.</p><p><a class="btn" href="#pricing">See Pro</a></p></section>` : `<div class="conn">${G.map(g => `<h2>${esc(g[0])}</h2>${g[1].map(([o, verb, es]) => `<div class="item"><p><a class="link" href="#${esc(I.id)}/c/${encodeURIComponent(o)}">${esc(o)}</a> ${esc(verb)}</p>${es.map(e => `<p class="d">${esc(e[3])}${e[6] ? ' (estimate)' : ''} · <a href="${safeUrl(e[5])}" target="_blank" rel="noopener">${esc(e[4])}</a></p>`).join('')}</div>`).join('')}`).join('')
-    || '<h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p>'}</div>`}
-  <h2 style="margin:26px 0 10px">News</h2><div class="news">${newsList(news.map(n => [n, I]))}</div>`;
+  ${locked(I) ? `<section class="box locked" style="padding:26px 20px"><h2 style="margin-top:0">${G.reduce((a, g) => a + g[1].length, 0)} connections, each with its source</h2><p class="muted">Who ${esc(name)} buys from, sells to and competes with is part of Pro. The AI chips map stays free.</p><p><a class="btn" href="#pricing">See Pro</a></p></section>` : connVisual(I, name, G)}
+  <h2 style="margin:26px 0 10px">News</h2><div id="cnews"><p class="muted">Loading news…</p></div>`;
+  wireConn(app, I, name);
+  monthNews(I).then(L => { const box = app.querySelector('#cnews'); if (box) pager(box, L.filter(([n]) => n[2].includes(name)), name); });
   chart(app.querySelector('#chart'), c, I);
   const wb = app.querySelector('#watchbtn');
   wb.onclick = () => { if (watchLocked()) { go('#pricing'); return; } const on = toggleWatch(I.id, name); wb.textContent = on ? 'Watching ✓' : 'Watch'; wb.classList.toggle('watching', on); wb.setAttribute('aria-pressed', on); };
 }
 
 function viewNews(I) {
-  const items = I.id === 'all' ? I.news.slice(0, 80).map(x => [x.n, x.I]) : I.news.slice(0, 60).map(n => [n, I]);
-  app.innerHTML = `${industryChips(I, 'news')}<h1>${esc(I.title)} news</h1><p class="muted" style="margin:8px 0 18px">Headlines that name a company on the map, newest first, in your local time. Checked every 10 minutes.</p><div class="news">${newsList(items)}</div>`;
+  app.innerHTML = `${industryChips(I, 'news')}<h1>${esc(I.title)} news</h1><p class="muted" style="margin:8px 0 18px">Headlines that name a company on the map, newest first, in your local time. Checked every 10 minutes.</p><div id="nbox"><p class="muted">Loading news…</p></div>`;
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  monthNews(I).then(L => { const box = app.querySelector('#nbox'); if (box) pager(box, L, I.title); });
 }
 
 async function viewTankers() {

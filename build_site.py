@@ -15,6 +15,7 @@ and writes, for the page to read:
 The pages workflow (.github/workflows/pages.yml) runs this and publishes _site/.
 """
 import json
+from datetime import datetime, timedelta, timezone
 import shutil
 from pathlib import Path
 
@@ -74,7 +75,7 @@ def industry(name, logos, prices=None, hist=None):
         # only links whose two ends are on this industry's list
         "edges": [e for e in m.get("edges", []) if e[0] in names and e[1] in names],
         "facts": [f for f in m.get("facts", []) if f[0] in names],
-        "news": m.get("news", [])[:400],
+        "news": m.get("news", []),
         "financials": {k: v for k, v in fin.items() if k in names},
         # latest price and today's move per ticker, and US dollars per unit of each currency
         "quotes": {c["ticker"]: prices.get("quotes", {})[c["ticker"]] for c in companies
@@ -101,7 +102,12 @@ def main():
     hist = load(ROOT / "data" / "price_history.json", {}).get("series", {})
     for n in names:
         data = industry(n, logos, prices, hist)
-        (OUT / "data" / f"{n}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+        # the month of headlines lives in its own file (loaded by News and company pages); the map gets the newest 60
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%MZ")
+        month = [x for x in data["news"] if x[0] >= cutoff]
+        (OUT / "data" / f"{n}.news.json").write_text(json.dumps(month, ensure_ascii=False, separators=(",", ":")))
+        (OUT / "data" / f"{n}.json").write_text(json.dumps(dict(data, news=month[:60]), ensure_ascii=False, separators=(",", ":")))
+        data["news"] = month
         all_data.append(data)
         menu.append({"id": n, "title": data["title"], "companies": len(data["companies"])})
     (OUT / "data" / "industries.json").write_text(json.dumps(menu, ensure_ascii=False))
