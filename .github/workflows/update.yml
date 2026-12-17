@@ -103,6 +103,16 @@ jobs:
         run: |
           for d in industries/*/; do python pipeline.py export "$(basename "$d")"; done
 
+      - name: Daily watchlist emails (once a day, from 12:00 UTC = 9:00 in Argentina)
+        continue-on-error: true
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          last=$(python -c "import json;print(json.load(open('data/alerts_state.json')).get('sent_at',''))" 2>/dev/null || echo "")
+          today=$(date -u +%Y-%m-%d)
+          if [ "$(date -u +%H)" -ge 12 ] && [ "${last:0:10}" != "$today" ]; then python alerts.py; else echo "Not due"; fi
+
       - name: Save results
         run: |
           git config user.name "supplymap-bot"
