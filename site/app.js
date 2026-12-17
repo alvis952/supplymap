@@ -428,7 +428,7 @@ function viewLegal(kind) {
       <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>
       <h2>Contact</h2><p><a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`],
     privacy: ['Privacy', `<p>Last updated December 9, 2026.</p>
-      <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
+      <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. We count visits with Cloudflare Web Analytics, which uses no cookies and does not identify you. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
       <h2>Others who see your visit</h2><p>The site is hosted on GitHub Pages, which keeps standard server logs such as IP addresses. Fonts load from Google Fonts and share price charts from TradingView; those services receive your request when the page loads. Their own privacy policies apply.</p>
       <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>
       <h2>Contact</h2><p>Questions about your data: <a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`]

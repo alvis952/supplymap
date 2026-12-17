@@ -15,6 +15,7 @@ and writes, for the page to read:
 The pages workflow (.github/workflows/pages.yml) runs this and publishes _site/.
 """
 import json
+import re
 from datetime import datetime, timedelta, timezone
 import shutil
 from pathlib import Path
@@ -86,6 +87,23 @@ def industry(name, logos, prices=None, hist=None):
     }
 
 
+def add_analytics(out, token):
+    """Cloudflare Web Analytics (free, no cookies). Off until site/config.json has "cf_analytics_token".
+    The beacon loads after the page has finished, so it never slows the first paint."""
+    if not re.fullmatch(r"[0-9a-f]{32}", token or ""):
+        return 0
+    tag = ("<script>addEventListener('load',function(){var s=document.createElement('script');"
+           "s.src='https://static.cloudflareinsights.com/beacon.min.js';s.defer=1;"
+           f"s.setAttribute('data-cf-beacon','{{\"token\":\"{token}\"}}');document.body.appendChild(s)}})</script>")
+    n = 0
+    for f in out.rglob("*.html"):
+        t = f.read_text()
+        if "</body>" in t and "cloudflareinsights" not in t:
+            f.write_text(t.replace("</body>", tag + "\n</body>", 1)); n += 1
+    print(f"analytics: {n} pages")
+    return n
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -116,6 +134,7 @@ def main():
     import seo
     base = load(ROOT / "site" / "config.json", {}).get("site_url") or "https://alvis952.github.io/supplymap/"
     print(f"search pages: {seo.write(OUT, base, all_data)}")
+    add_analytics(OUT, load(ROOT / "site" / "config.json", {}).get("cf_analytics_token", ""))
     print(f"site: {len(menu)} industries, {sum(i['companies'] for i in menu)} companies, {len(logos)} logos -> {OUT}")
 
 
