@@ -131,7 +131,7 @@ def digest(watch, found, everything=False):
     n_co = len([b for b in blocks if b[2]])
     subject = f"SupplyMap: {count} update{'s' if count != 1 else ''} on {n_co} watched compan{'ies' if n_co != 1 else 'y'}"
     h = [f'<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;color:#1d1b26;line-height:1.5">',
-         f'<p style="font-size:20px;font-weight:800;color:#6b55d6;margin:0 0 4px">SupplyMap</p>',
+         f'<p style="font-size:20px;font-weight:800;color:#6b55d6;margin:0 0 4px"><img src="{SITE}icon-512.png" width="32" height="32" alt="" style="vertical-align:middle;border-radius:8px;margin-right:8px">SupplyMap</p>',
          f'<p style="color:#6b6880;margin:0 0 20px">What changed on your watchlist since the last email.</p>']
     t = ["SupplyMap: what changed on your watchlist since the last email.", ""]
     for ind, name, items in blocks:
