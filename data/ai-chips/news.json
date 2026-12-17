@@ -1,13 +1,103 @@
 [
  {
+  "id": "be8fe77c99ab",
+  "title": "Skydive: OpenAI's new computer use feature",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSSGRuNDdUR29FTzQyNzQtRmVWbURQMlJZNzBtTXdMa0I3LW9lNDlOVVZQUmdWYXVpU29LRFpzbXMzMHlLeGNpM2VId3RIVXVuVUZOVnBCbUVGdWJ3UTJDNG5UVW42X0pHVzFqaTlNMkh3b19E?oc=5",
+  "source": "CNBC",
+  "time": "2026-12-17T14:49Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "845448f999af",
+  "title": "Google agrees to $1 billion fine for requiring AI search for children",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqS2JZd3EtZkdqNnF2QTlCWG9XN3ZtSldNV0trSDVLRS1rZER0ZnU5b0M4NUhLakpxcVRDcExyUmZ4cU82Tmo2dUlZQUVfMDd3ZmxXUWFQUTBJdw?oc=5",
+  "source": "The Record from Recorded Future News",
+  "time": "2026-12-17T14:42Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "956133f57b88",
+  "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+  "source": "AP News",
+  "time": "2026-12-17T14:41Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "14818980b7b3",
+  "title": "MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDNRVGRCQ21CdkFzUXRpa25jLThzNWViUVFyVF8tVVdoWUpOUHRmVTNUVnVGNnpRVmdLdWZYdzZKQVBJUWxIOU1rM3E0MmRwNVMtZFhvTGtJb0xiOE1kbU8zTXVNUFJUX0k5MHZRU3dpZWdZTU5ySkZ3dWZQb2g3czl1STZrQzVHd2NMS2MwNjR6Z2VHOUQtYUxOWUFhRlVpa2Nkdkw1Tk1Cb2xYWmI2bTM1eEJvbjZUa0lNTmVWaExMdGxUSnUw?oc=5",
+  "source": "PR Newswire",
+  "time": "2026-12-17T14:41Z",
+  "companies": [
+   "MediaTek"
+  ]
+ },
+ {
+  "id": "d52a21ff33fd",
+  "title": "Google’s $1 billion settlement lets schools opt out of AI-powered search",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXhMZzBVdDRmczBZaVZGd3V3NjBEdGpEUl9KZGdZMXFIcFpObUJZbmdhLU44RkZWSXdqSE00UG4wLUJCZzBwYVM4a1pQNXJ6NWFGZktFc2dNUWt2TEs1TW1tNnRtckRtdGVVajk2VW9YcTI2RXFQaUpVSVF1UkFudHUyeVd0OTdPZnBNZlhyVnhqc3JuQU13THF2TllrQjFtamVmZzJobzFiT3pOejVyY2N4cm1MQQ?oc=5",
+  "source": "The American Bazaar",
+  "time": "2026-12-17T14:41Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "c0b2fa7d29a0",
+  "title": "$1M gift from Google AI for Science will fund Thought Summits +",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHlVdmphX2RqbEF6elZkTXEzd2JUUS1CQ19iVXF3eDh3UEJYaDVTbFBjRTVyWWhuSDVKbFFOWGp6a0luVU9BVEJmMzdpYzdzQ052QllHMmhCV0xfcF9NOHNialBFbDdPTTlMWkxVVTdLWWhkaG90Y01RbEVvaTdmY3pBTlkwejlqejkyN2pzMXlRdHNaMTJB?oc=5",
+  "source": "Cornell Chronicle",
+  "time": "2026-12-17T14:40Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "7bf4df324244",
+  "title": "Michigan Recruiting Intel: The latest on Top 100 DL signee Xavier Muhammad",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNUp1TnZEeFdkejNwbktUc2RPRHlBbFZJMkxlTUVtWGZnUkRvUWNnM293WUJZcFhzaUw3b0l3eXFoZzdrQV9zUU93d0VpSVJQMXBoNTV6RnNPcmYwWElYdGFEQlA1ZGxQWlY0NGh5S2pzZ1Ezbk0tUUpNWVNVYUc4REpZZVl2aHVUdk90N3ZzUmdrT3NOaWVtWWwzRHRRRDBISHB1OG5YQ2xkWnAxalYtbDhzOGFJQzlpMmJhQ1VnU1dZcWM?oc=5",
+  "source": "On3",
+  "time": "2026-12-17T14:39Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
+  "id": "1e6b31635bd4",
+  "title": "Cantor Says “Don’t Sleep On” Nvidia, But This Firm Sees NVDA Stock At Just $100",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-17T14:37Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "029d28cc5980",
   "title": "Apple and Micron agree US$8.5 billion memory chip deal",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGVpN1NSTEZsZGpsRXpUQ0xyT1hfbWhBN241YlN4WTFtWFRDMnFUY3RnWVlLRTRSMHdTaVpHX3lRQTJ3eGthQTNLWHdDb3VtLWlodlA4WnpSYnh0QlFWZHA2QlJuY0NMWmd6cnRvelhTOEZYOHRmTGlEZ2dvZnAzNTRKeUMwcWRadUExdkt1b19UX2VPT0E?oc=5",
   "source": "grafa.com",
   "time": "2026-12-17T14:36Z",
   "companies": [
-   "Micron",
-   "Apple"
+   "Apple",
+   "Micron"
+  ]
+ },
+ {
+  "id": "8ed1ea6949be",
+  "title": "Micron plans $25 billion memory packaging site in Marcy",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT2JaVUl3QktFTHpJRDUyc1dfeEtMaXNQZG05ZFRQekttalE3cm5SRHJxVng4VVlCck5LXzR4VHpQNGFmZmtNTXhiV2pia1VZd1pPLUw3d3pQSE5FbUphTG0zdlFfanNWTDJCbERNdWw5TFd1M0pTUDREVW81Zjh2SnR5RHN0UnZLZ05zbTRuSQ?oc=5",
+  "source": "WWNY",
+  "time": "2026-12-17T14:36Z",
+  "companies": [
+   "Micron"
   ]
  },
  {
@@ -28,6 +118,16 @@
   "time": "2026-12-17T14:34Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "f5fe77a25e95",
+  "title": "Huawei’s Pura X Max has one big advantage over the iPhone Duo",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnZEM3VLNGZDMTdrM1VPSUsteXRIMDUzZzI4dnpZUHNqakZnWW1RLXhVbWI2c05FdERVN3laTm10YzlHbWpWMjcxN3RrTUpsT1ROQ3E1WVpIQW1VX2liMjJxMlVGc3hJcFFOTDFNdDUzUi1BcXNYSlhBc2p0TzNKbEk5SzczQy11a19ick9taDBxSHh1dXdNWng1d21Sa2dFMWFv?oc=5",
+  "source": "PhoneArena",
+  "time": "2026-12-17T14:34Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -58,6 +158,16 @@
   "time": "2026-12-17T14:30Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "a7f1fcc35ecb",
+  "title": "Inside the Intel 8087 chip: logarithm algorithms",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQTZ3VHhlV2ludHkzRm03SHZLdEVmdExUM1BwZmI0cDlrQVJiM1p3S0U4bjU3blhzOS1lLXlVUGRvWUJOSndCbjFwb21TWWVJNTBpOVZ2RFp6TGF4V0xNMDc5Uy1sa19fLTBQSzRfUlljcEtNV0JGODFkMl8zYW1TNmxRdjJuRjRaY0F3aFpR?oc=5",
+  "source": "Adafruit",
+  "time": "2026-12-17T14:30Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -121,6 +231,26 @@
   ]
  },
  {
+  "id": "3e503adfa998",
+  "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHpLcWUxV2VoTGtkTURQVVlJMDcwTGt5YzRxUjFsbG11Q3RyTjdyVVpuR3ZuV1VkMFdYNGotaTRLVzI2RklNUDVHbzZBR3Fkckg2QmE1MWpTUnRZS25UQk1ZY2RtRk1nTFZKSDNEVk5rbmpjUUhJejdVMDdaWmg5UTJBVVdKbHFTNDQyX2ZpN0VLUDA4eVE?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-17T14:20Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
+  "id": "06e4fc462ddb",
+  "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmNlbzd5bmZyRGFKNXZQeENDOWwzY2FQNFBBbzdMR1pkaVJ6LTJEbzBzOVFNNHBwSmR0dFFlRWt5bm5PTTZTWkluZFdvQXJmaGxNTnZWTDFBWG9wYnV6UThxYlBOVVNZdTd3Z1BBdkhkaXh2Y29EbjZldl94TDNtbXpRVUhQN1RUTldFX0NZS2xEdFU?oc=5",
+  "source": "Nasdaq",
+  "time": "2026-12-17T14:20Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "89f8fcc4186c",
   "title": "OpenAI’s First Consumer AI Device Slips Past February: Report",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlVQTEdpSWQ1ektlZmQxY2V0aHhFMUZHQVlyY2pGTjU3eW9ydkxCN1FzTkpVU01oTTVFZ2doRTNhZVc5RGtNOFozUlc0Q0QteTZOR1hhQWx6QzVMZDA1NExNMXRTOG8zWTBDODA4bXpGaFZTUHgzYXlSY2dzOHgzaGNBeGJja3RmaHZOZ1NQLUt3UDhra3oySzV3?oc=5",
@@ -158,6 +288,16 @@
   "time": "2026-12-17T14:17Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "6b31e4974491",
+  "title": "Michael Burry Is Eyeing the 'Other Side' of Cathie Wood's NVIDIA Sale, and the Stock Is Climbing 5%. Here's What It Means for a 65-Year-Old With $250,000 in NVIDIA",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPdlFvcmNuemI0b19GUW51eTJoQ1lqSjh2SVQzdlFwdkY4NW5ISTdTTGJ4ckFpSkdSTGNndXEtYjBLMWx5N0VnMThPbXhoSy1uMWpYNnl4VGFhNHZXMFFyQjBhVW01Vm9mRDc0SlVSbGJMVlJYYkpmV3oxXzZHLTBhRVU3TTRpcTVVbmlYS2x4TnI4MGlLbVFyWEFpcS1KVkhpN0dNWkhfZGxtbDNHeW1lbHA2Yjk5UlpjWHBNcnMzMEdJTXZRRjRpSUU5dGpaZC1DQkhnU25OcXF1TjZDR1p5YjI0OWhYZmV1c1BlYXpyejlQR09qQ25YSHphdmJ5ZTVFV19LNDd6dWZDZS1GcGgzazJGR2gxazdLUFVDT1ZfTnQ4dEcw?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-17T14:17Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -289,6 +429,16 @@
   "time": "2026-12-17T14:06Z",
   "companies": [
    "Qualcomm"
+  ]
+ },
+ {
+  "id": "872c0fd66d92",
+  "title": "Microsoft Boss Issues Warning for 2027 as Trump Expands AI Accord",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjRtME00dkxibVVaTGF3cVZwWmlNbFE2RG9tc3FFQWV3dV9oUWFCeWhhUklwRjZyZTZ5SmFUYUc2bHB1eXBKek5CRXpDLTg0N0c1d2gwcnloemcxYzhrOXZqN016al9ZVmpnRzZ3UTJIeDd4VjRtdF9NcElGQkZJTWV4NndtY1BUMGFzeFhVcjZadk1TaGJn?oc=5",
+  "source": "Newsweek",
+  "time": "2026-12-17T14:06Z",
+  "companies": [
+   "Microsoft"
   ]
  },
  {
@@ -533,6 +683,16 @@
   "time": "2026-12-17T13:57Z",
   "companies": [
    "Huawei"
+  ]
+ },
+ {
+  "id": "c1c0a2f7d0ab",
+  "title": "Wall St set to rise at open as chip rally rolls on; Lutnick Nvidia testimony awaited",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+  "source": "Reuters",
+  "time": "2026-12-17T13:57Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -1050,6 +1210,16 @@
   ]
  },
  {
+  "id": "4b0185ee0020",
+  "title": "XLK Owned Nvidia All Along. $10,000 Became About $71,000",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnJkT2FvMFplTlRtd0FOTFN2di1JalNpbjJWOUFWXzI4dnhRSnF2XzhSNzJ4NDVtUERmR09oeTd2NnhFM1JUZTM4S2h6Tnk2MWc1NndDUWZjc2cwNFQ5TXhTQkVnTmJNMjhkc3BjSUJaMjZITTdFMG5hWGpsRElKN3pvQ19zWmlBVExqUFo1ckxhTEwwN1g2bXFOTVdOMlFZTVdLelk0MHZoeXozR21Wa0J2cm1vSlQzd1RQaWR3?oc=5",
+  "source": "Trefis",
+  "time": "2026-12-17T13:21Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "2166f4e664fc",
   "title": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1kxVndJTXctckUyMVNiWXhJcWQ2SUdKQ21qY3hRcWQyQ3JYa3E5X1ptV2JhMDFWV0FJNWVpb2ZoYXpZMmRFN0RMeGo5d3ZGNFYyaVRwdnVMbm5Bdm8ydWF1VUl5bmpVdGlzX1pua1N6Y0dETFRrM2p4WkY2NzJmX2s5d1BYSTVMbXJFSC1iQmZWTEZfd0U0X3EzbjYzSzZpMDdSWk9ZeVpWZmdtLTNWanA0UU9DVVFRaThSdGhFY3ZTaENyZnc?oc=5",
@@ -1225,6 +1395,16 @@
   ]
  },
  {
+  "id": "23d7b0c190a5",
+  "title": "Micron Stock Faces an Earnings Test. Massive Buybacks Could Be the Wild Card.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5",
+  "source": "Barron's",
+  "time": "2026-12-17T13:07Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "cc33d44a5f86",
   "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM2pYZWFDcjNScWNZeGpjckJacWZUMWNzeU1EY2dOT3VfOWpMMDdwbk9NV1h0X2RxdUxFdW1WamFTWW9XaVpTMXZ4a3Bxd2hQLU9QX0hvaWRvajkxSklqMnVvRFkwVW1aTW9GTW5zaXpSSXY2UzZUMmJjUV9HM1ZoeC1SVDNFMWRwLW5LRW81YVdPRHpoVXg0dExpakc1aXhsSFhvXzU0X0VGZWxhdWFldHk2Y2hpNjlxaVJCMzVVeGdiSXpyNjhucEZLTGE?oc=5",
@@ -1323,6 +1503,16 @@
   "time": "2026-12-17T13:00Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "d926878acb87",
+  "title": "ASML Holding N.V. (ASML) is Attracting Investor Attention: Here is What You Should Know",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVVnc1ZpSWhNQjhUMTVDbW1JOHY0MGphZmRvU2l2Sk9kV2NkOU40MmxzRlEtRFUwZTRyZUhsdlFId19IMXV4bnp3a2hHRVM4RWhzeGFtUTFNbnI0dkc1ZzNqWHFIbzN5d1Q2cHpEUUNqNFBKZVBEZ2V3RExTN1dmdG1wWWJfWXBCVFk0S29tcw?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-17T13:00Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -1884,6 +2074,16 @@
   ]
  },
  {
+  "id": "05bff7a3b398",
+  "title": "Why is NVIDIA stock surging today?",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTlhWjFGS0RsX3k0bVR3MmhLYmVTVmlHWmkyWFNiSXREZzNiVURTOWpMY3I0S0JTemdnc05oVVk0eWZ4TWZZWHBHQkVPWjBBdVlTQ3hUMmlYWWtEZDdwRHduR1dsRlRyTGd6dHE3cXRyRjhVSFRaa0xsNkUzaEd5QnJacXAtZEJFa2FqUDlURlMxekFPOHBTQ0Y3TQ?oc=5",
+  "source": "Investing.com",
+  "time": "2026-12-17T12:22Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "414b7f0bb8ab",
   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHRkeXFtQnprb21PUy1zU2d4ZTA1MF8yX0R0ZHhHYUVGemY0LWZTaG5MY282ekpEdHc4V0xZeXluU1RKOU5KRFBhRGpFbnZzQVR0UkZhUHZNeGc0S1NPU1Q2eldZTFhRLW9MUVlrQ0lfakxGYUNZUWNvRXBUN05KTFdTYUhjVzBfd3V0eVROWWxSZXVhNXVuenNKTVZiZTBNdlBiZVJEUkM0YWdsNjNQYUNB0gG3AUFVX3lxTE9ST0VTQUFneDNUVWlSRjdsYXVGdnh3ZEVzTkFNdHNmdUZEVmVhMVlERTVHNFlCYWh4cUFOV0kxYmNyNzk1djEzVkF1R2pjQmpOUjMxMXdwaEthTUZXZzFPN19lM2lKV2xFSWJ5ZzNpekFvY21hTHc1VVFxR1FpSzJWWHBPWERvNXpBVmxfS1VQLVJFblVvTzFtN3EwakZ3RmFidS02S2JzZW44R21pMGEzYXNOQ0Vycw?oc=5",
@@ -2229,26 +2429,6 @@
   ]
  },
  {
-  "id": "7ac64669b71c",
-  "title": "Is Nvidia shielding executives from its recent stock price decline with one-time equity grants?",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDhfZ2ZnOUo0RXZXWGUwNW02UnFzRzY4bFh2d2JlWlc4VFBYY3RsckpCd09zZ2ZXejhTbVBvVEhMSXFSSDdtcG9ZemdZRTJxODJSLU9YU1NZdjdDRlVGNGU2VmQ3dnBFTE1IQnBicEpPdUdVZTFDekZaanMtc1o5TjExZmtZSWM0UFJMVzhrZGFscVBu?oc=5",
-  "source": "Fortune",
-  "time": "2026-12-17T12:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "2ff994f62bd2",
-  "title": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYklPN3hyX2pLVkEzamNFZWxQREJtNWxTWE9CSjVNTTc1MjFwc1lLWlVxTk9NSjh3Uk00aUx6eEF4MG1OVVJFYVBSMFNHQ1dSMHNuOWRsVExMTnF3VkhYTFp4NzFqdWI5TTl2Ymo0dHFIbmladDh3cWV3TG9GbmZOWUJEOTVjUk1CbnlRR3B5WlhmdnVQMEJ0NlhXMkl1R1pweUxFOHRQdGJKeFZBT0lpR0h5WEFjNTNsdzFZdU9hUDgwSG8yaG43SGl1emxDUjRyYWNTWWxYUENjQ3plT2FlZlBFcEJKOFRXT1NURTlB?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-17T12:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "f417ec424b0a",
   "title": "Anthropic is joining the Nasdaq 100. What does this mean?",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUFEajJGOTZXUFZOMUY5Z1hUY3I2dVVpOGdrSTRfTjlDZkhZM01qLWZVVENidFpNdE9UcWY4Z1FhQ0VhUUh3NHJmQWFnakRwYWktNk5aVlA3X0dVUFdmWE1BVV9BUGRUYVZEelZFNmhDWFBpSWc3ZkJ3SWF4NklVd05BU3l0MGo3TkFjTWdRV1BkUC05dkh5OFg2d2p5WTJPMFZtWmdXT2hwdWE3R0xad3F5dmxTYllKX3c?oc=5",
@@ -2256,36 +2436,6 @@
   "time": "2026-12-17T12:00Z",
   "companies": [
    "Anthropic"
-  ]
- },
- {
-  "id": "2b14c90dee26",
-  "title": "Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEpEX0xha3FWUWNyQUR6Q3lrOTVKUFNmN1ZYTTR0ZWdlbGhWU3E5MWcxLVFjYkVKTTNzWUpBNmZsMTBwVkhQUmNlODdvY0ZGT2UybGR6UDA3eVZOdUU3dHZjVGE1Q1N5NjQwQ2VYVjZzdG1DNlBmQ0I4TDdRZk9qR1QwMExUTUdpS1Z0eVFkLXV4aDVRZ3EtTjZKam01S2pSMGMzc3hYYlJUeTQtVVV2NUxfZkNaQQ?oc=5",
-  "source": "Reuters",
-  "time": "2026-12-17T12:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "5d7684a15008",
-  "title": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EMFJoZDlVZll4a1ZWTktrbmdJbFZYR0hQOWl2WHVITTBFTFNSQTh0amFmaFdtUklWcjY5dGlabnFPUTExcWw5WlllX2RGeGF5LXp0T3MtdGM3RzEtelRvME15bDFnUEc2QVBMMU5vNW1CeEZDQjlHVklMRng?oc=5",
-  "source": "Axios",
-  "time": "2026-12-17T12:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "52759572a235",
-  "title": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Another $5.3 Million Worth of Shares",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelRLQzh6NldQYjlOYWVsbzlGZTFUamRDZ2hWTzM2ckdmejZrLU1ZVFdDb3BrTVBQMFZ6Xzl4dlkxQjVOQXUtbEFwZUVXZUptTVhDUDhSR0FNTmZEbEpJNnNfWDFTM1FoY1hGWks1cW91cXV0d081UlZremF6RV84UnliLWx0NnBMeURlRWFxNG1wNEZqYzJ0VkVoc1Bydw?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-17T12:00Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2323,6 +2473,16 @@
   "id": "5aed7c085496",
   "title": "AI-Powered Hackers Breach U.S. Justice Department Through Critical Microsoft IIS Vulnerability",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZlZteEotaGlJenNQeDB2djI2c1VwaDVrQjdJVm5fVHcweUR2VjBQN3pUVzluQ3NFWWp0QWU3WGlUVnUzMElJNktTN1hudFJhbEVIVTFDR2lnRzlIYWhZbEt3YkI0dl9JMEMzaEd0cS1SOTk5ekJ5dDVnWdIBgAFBVV95cUxPOVBjaXd5dnFGRFpmbXJudG16VTF5R29XRERFLXN6dDRabURGcnpYS2taaTR1czhqWWFEeWRuUDBPUWNlbUx4T3JfMEMzYUcya0g0enJGRU5Vckpjcm56aUV4Wk10ZnhJMGlRaFNtemRNc1FXYlY0Zl9tS3VKajI1Xw?oc=5",
+  "source": "GBHackers News",
+  "time": "2026-12-17T11:58Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "2df97a0774cf",
+  "title": "Microsoft to Disable SMTP AUTH Basic Authentication in Exchange Online Starting January 2027",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenNFOXdkMDVCMDlTYVdkVXVWaHdkU3FMVVY4VGdwSmswODR3TnZzNkcwVkc1RXFYZHpVR0tKR3NwbVZ2SmtadzZtajJPUk8zM29wTDk0ZGlpTEhDMnk5LURhRXN1ZllreTB2TVZHQk9LTnpnY2JxdS05NW1xWEx1UWZZV2tmZHRhemQ4WUVOaEQ4aVRvRG03MdIBngFBVV95cUxPS01SN0JtYzVYajJ0eUdaZ29EQUdlVElCVXY2VmpDY2NaMjc1cnpzU0tGZy1DQ3g3OGR0bWZiVzgzWmQtOGVEc0UxNXRGRE0tMDBveEUwX3VhQWVyNnZET2FVMnhtenQwWmEzRGx2ckpkRFRaVElnbUFma05zOFlhdEZZU1loX2V6cy1ITFRzc1V2Zk90UlRxdHZ3SlQxQQ?oc=5",
   "source": "GBHackers News",
   "time": "2026-12-17T11:58Z",
   "companies": [
@@ -2398,16 +2558,6 @@
   "companies": [
    "Anthropic",
    "OpenAI"
-  ]
- },
- {
-  "id": "76d1357c1e60",
-  "title": "Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2VFeGM4U1dzUWZrVGpHV2pEaUlEWTZmSElQelFDY3dOaGp1bWR6ZWRVNHE0bWdfdUVBUWpDbHpMb2JMc2xWQ2RMbXhwXzRLOGttWVBacU1QSjk0TzhyQTY0N3ZybEgwN1VER3ptaDFkOTRSeGZYUXh6dlJOdjhjQkl6ZjZRMUFfUEVJU3pFN2JwTU5FbmVRTHJ5akFvQQ?oc=5",
-  "source": "Nasdaq",
-  "time": "2026-12-17T11:52Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2696,6 +2846,16 @@
   ]
  },
  {
+  "id": "0dbcecbcec77",
+  "title": "Florida lawsuit against OpenAI, ChatGPT moved to Hillsborough County",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPekF0LTVwNk5fQ05UWF9DdmpMQjVlUm1ZT0pZVjdiVndlTWZkQ0pISHMtNWNBRnpOZzU4Q25rS2V0MmdPVEp1aUl3RHpZTDRKVml3SjExbEc3WWlRNlZsanlaeXNqU0szZktaZ3g2WURMOVZHUWgwLThMem9PbHpPSGZzVE9LbkhoRjhTaWZFRnpuTXpIbXpNR1huMlJOb0lTeFJITDhSbS16elFiR1ZqRUZGVXVxaXdxbEItd0VfRFdMRmRMMWlCRw?oc=5",
+  "source": "Tampa Bay Times",
+  "time": "2026-12-17T11:25Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "3be4bc554848",
   "title": "SKHY: SK hynix says no decision yet on a Japan chip plant",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjX1ZabmhLU3lBdnYtUDlVYXhFbVp1YXZSS3hraFdZVUxQUWI1ZmJIZ2V1Z1F1Sl8weGdoQTllRmVsNDU3X3VTQzk5c2ZWS19vVnZLYTlQQ1BkU09ydkhLNUd0YnZUMkNhM0wwSk8yVkRpWE9sWXI1c0piMk5hUQ?oc=5",
@@ -2741,16 +2901,6 @@
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTdVRmlyUEhFT2VHd1g3RU4zV2tSVEJ6N2xKZTcyVmVxYzRkUnE5Sk9fRnFNUHI1a01vOVJiQUl0aDVTNWZTMEJtT0x5eHMxc3I3VjVhZGtQNlRRbzZxbHNBR2k2cWsyWXJkUTUxbXp4ekFWVnRzelRZVEswMUNDN05nRDcxckVoNW44bU9Hd2F2UQ?oc=5",
   "source": "Yahoo Finance",
   "time": "2026-12-17T11:20Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "ef3fd2352611",
-  "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTlvMVZJWHhpZDgzUl9hamcxcS1EVUdOQ2RjZVhsYnd5RE0xZ1l5M01tTmI5TjV3MjhTXzZWQVVkenN6OUlib25nRmoxbDVQUXVHR0hNdzE4czl2MGNTcVF0Yk0zeFRYR0JqSXB1ZENXYk1xS2xmNzVCUHZUb2FYdmhsTFJjWXpNdUExN29FajhhRmM2TV9lZV9TLWFXTHNqWFFZRTVfbWduSnkyMVHSAbMBQVVfeXFMTmdKcklhUERZNThGb042YjdITzlJYVVZZ0ZhV0oxcEV1MGhLOEdJakJ3VGEzRVhMU3RhVVVZVGN5LWd4VkdZSkJDMUY5QTZWQzRxVWxHdU5uQ0YyQWwzelpEQllMdE9SaFpMTmZPNGRERzhJWkVRdGhqWk5hVDhVNEpFUU1zMHR0NVRka3VmeWxFbkJhYlk5NGk3SjV4YTFGdC1hMnVSbHBqc3ptM1Z1VnRNQTg?oc=5",
-  "source": "BleepingComputer",
-  "time": "2026-12-17T11:19Z",
   "companies": [
    "Microsoft"
   ]
@@ -2854,16 +3004,6 @@
   "time": "2026-12-17T11:09Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "431965426836",
-  "title": "Microsoft Probes Sign-in Issues Affecting Microsoft 365 Apps",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRktieTEzbUpDemdNVTNMRUV0WC1tWnVyUmFNcWRpVFN2aGRTUUFORWhRdC1XeEx0SzdaZl85ZGwzRTkxazgwRVo1SGRJdk1UbmMycG1Tem9ON2cxckRnM1JOWVNTZ3U1MWs0YldCREZ2YXAtb2x0T2NHUU4yQl96VGpLdEd1cXExQklFTTVTLWlGWUNmcFZmcjRONUJLQ0oyV2gwY2ZQRWlwei1DSERRNFIwTQ?oc=5",
-  "source": "marketscreener.com",
-  "time": "2026-12-17T11:09Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -3001,16 +3141,6 @@
   ]
  },
  {
-  "id": "4315f36113dd",
-  "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWt1N3VDTlJFcFpfaG5Wd0llLXVyVlcwWEZoR0h2dktzTmZ5NVlvZ1RrdlR2QzhQcGpGSlNTZUtFTTAtcDN0NFY0Qm9rUEpXaThHQW9pX0hpa21HcjVaN1VoQk5uQXZaZWJhdmE1LUJlLW12a0Z1bHFLQm42b08zSEhpcGdVWVNFUHNuRHpCNTlMMEZoa2F1ODNiMUxBZW9DRFo4Vm1Camo2emJVaGIyR2dhdE5nUlpJazZveVpB?oc=5",
-  "source": "the-decoder.com",
-  "time": "2026-12-17T10:49Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "9b0ed53de3ae",
   "title": "Why Neocloud Stocks CoreWeave and Nebius Are Rising in Premarket on December 17",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONldWYWJ3eEVfQnpFUWVuRFZJSVNrVFdMRjhnQXlzQTRZY2JGMWhYS3NkUFhGM3lxeVUwbFRTU2EybVpQY2tzZ1g4LXJyMU1sam4yLXF6LWV4dEVlRjZld1pfOGFGX3FicGhLaW9NR2hWRmhBRkVCdmh3MkFhc0lta0syaktHb21Xb3l3OHlMc2gzNE90eFZPWjVwN2ExMHlYNUdRSQ?oc=5",
@@ -3081,16 +3211,6 @@
   "time": "2026-12-17T10:41Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "6b91c66c278d",
-  "title": "NYT expands Google partnership to license journalism for AI products | Daily Sabah",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3VyWE84WkQ3MmZ4end5c3daMDhlaHFTN3F2MXh5OFJGRDZNMnNPc29CTTM3c0pBbTJfRWRhMDU4NlMzcjRzMUk1SmRuY19mamtzQTRKLU9FS2ZOcU50U3pQVUdXVm5UR1lmNFJYVG1XX1R0WHAxWW1ZNG9LT043Uy0wZVc5T2FyMXlHcG03bmpXek0zUzFaRG16Mktxblk0OEV3YTQxNmZoQjdLeFHSAbMBQVVfeXFMTkZLMk93OXFrMl9JVDNCN1NveHZEbkRFTV9vMDViWmRLaFVXOVdOQzBxQXJkWnpUZnlOWm9uZzAwejNOSVJPcERzME1pYUR0X3g3anJqdWdDUUJvUGRJREU3ejhCbTMtbUJpTHFMeGZiWXVNczdKMU40N3BMMXl2d1BJaXlZMmVGNV9qTjBkRWxVTTEtazNfcmoyZUU0V3FnVVFnVDI2b1pZUGV4VzRRWlNQXzQ?oc=5",
-  "source": "Daily Sabah",
-  "time": "2026-12-17T10:41Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -3562,17 +3682,6 @@
   ]
  },
  {
-  "id": "8ae80040454e",
-  "title": "OpenAI, Anthropic and Meta Disrupt Russian AI-Powered Military Recruitment Operation Targeting 20 Countries",
-  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa2Q3bjVKOW5UYlJYdTFEMlBTT0V3azdYMFRQM1NCYUh4UEVyc1N2c0l2VExMcjRsa2xudjcyMWlicTdLTDhtX3VhZ2FrV2tNdDVRSnpGNlJzMW5QMjlhc1hGeC1ONFJGM1l4Q2hpVGFra1dVTkNXWlhPX09DVUYtYTc2cFY3cUlXOTVWMndEQmZab1NuSGJPWHZ5TDUxTC1RSTkzbjMzS0k0cGZteHZmT1NUX2YwUHk5T0hvbGJhNjNVVkx3OExFRENvZ1FERHFTLW9TYzBUemJjeGtGRzJhWXBEcEQzWGhJSlBycDJrVEZkNlNORU9ENGZ1Rkh4WjNoc0E?oc=5",
-  "source": "Homeland Security Today",
-  "time": "2026-12-17T09:31Z",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
-  ]
- },
- {
   "id": "e37d4d4ad5e8",
   "title": "Samsung Bets Big on Foundry... Potential for AMD Partnership After Tesla [U.S.-South Korea Semiconductor Cooperation Deepens]",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ValNtb0xmQTluNW0xdDByZ21CTU90UVREVlQ2SHdlYzZ3Ri0zSGdpNkNfYkZfNG15Z3NpWkc5NF91T0FEWXljS1I3cmFoYWg4c2duR2c2b3U?oc=5",
@@ -3692,16 +3801,6 @@
   "time": "2026-12-17T09:14Z",
   "companies": [
    "SK hynix"
-  ]
- },
- {
-  "id": "5bf22612ced3",
-  "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-  "source": "Reuters",
-  "time": "2026-12-17T09:14Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -3897,8 +3996,8 @@
   "source": "Kursiv Media Узбекистан",
   "time": "2026-12-17T08:32Z",
   "companies": [
-   "Micron",
-   "Apple"
+   "Apple",
+   "Micron"
   ]
  },
  {
@@ -4700,16 +4799,6 @@
   "time": "2026-12-17T06:06Z",
   "companies": [
    "MediaTek"
-  ]
- },
- {
-  "id": "67a954512bd2",
-  "title": "Apple turns to Micron for American-made memory - GSMArena.com news",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcTlVcGljSnpubTV5Qk5kR25ObktPb0k0QmlCS1FGT3cydW5CNlBrcjF6MWFqNTJfTDVhWlNpMkNITnhMT0JhME9PMElNRndIeEhUa2JGZjBTZUtvSmhvZHNPbmdJeUNMWERRcGJSaDNJV2t6azk5TnEtczJiQ2Vsc01odE9xWVRfSzMzc1dB0gGKAUFVX3lxTE1WN0czZGVEdlNFcjkwRnlxQ19KVndIbFh5VmV1UUNkWHItdk9xRHBwOTYxWThURXZKLTJoOWpabVU3U2NyZmZnS29CY2dmRnk5WjFWUUZhVXBaNm5FM0IwQ0JNd0pLZFhxemEtWXFrTUFpdDNYQmtncnprVFhQNnRjanpVd195cFFaZw?oc=5",
-  "source": "GSMArena.com",
-  "time": "2026-12-17T06:04Z",
-  "companies": [
-   "Micron"
   ]
  },
  {
@@ -6165,6 +6254,16 @@
   ]
  },
  {
+  "id": "860b15a85c39",
+  "title": "Arm stock falls as Qualcomm wins jury verdict in licensing dispute",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlJSUHhhbVhzdHBMaVZCc0k3d215Rmk1U1lIOHR6R2JfUTNsaDVMaUJlOHAyTUxiZGprU3ZhSjY2NmlOZGtzNFZPMW5CcHdRSFd4TnM1Z0NCaWszOXlqbTFNeFQ0ZFVZX2l1UF9kLUFLb3BiZk1yVnpnbUs0TDdGY2UzeE9nMUl6WGthZXczWEFlaGhoa1NqaVFidFdrLTFKWGFaa052bXFsdk12U05Eb3QyMA?oc=5",
+  "source": "scanx.trade",
+  "time": "2026-12-16T23:28Z",
+  "companies": [
+   "Qualcomm"
+  ]
+ },
+ {
   "id": "922e46666090",
   "title": "Dell Technologies Inc: Buy by Traumtanz (Dec 16, 2026)",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON1pWdTJQdUVCTjktVTNPVFhvV1luLUtSVjJjNE5ZUzZBNC0wSEZZa0NpdjdLcjR4dTVGY2p5c1JMYWRESmdUczQ2Wm9lNEI4dldZQm9HVzNlUWtySlh4YW1WdEpnRHhiWUM1bm9OdThMc1VpNElEam93bm44QktrSWhJYnl6Zw?oc=5",
@@ -6680,16 +6779,6 @@
   ]
  },
  {
-  "id": "0e758712a736",
-  "title": "INTC INVESTOR ALERT: Intel Corporation Investors with",
-  "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMjlYeXhQZFBaaTkwUUNRcFdUZ1YxeW9vTnJYUFZrTjhkdmVRRkx1VUh1QTJDWXhpUTVmR21GQU83V0RVdl84Z0VKUnJKN2xMRnpxUWVnZWZMdVpJLW5rbHU2SzR2LWdqUnd3ZC1HbjFoN0x1WmhxZFNUMng3ei00ZDRnRVR4Mm1zNmQ2Y20yZnpTU1dEZHAtYVlodGN3OHptVUFwRklLaXZWaXREaUxucGQ4Y3F1Vm9WNk5jTjR0TTFmYTlaTjNQcUhOQ0p6OUoydnlHYmVscG10azN3OTFCQkZBaURPWnZpdEpTRDZjTWdscjI1ai1mczRRUGRabUk0NW5kTlRXbE4yQkJJdFBYWUd4MHpzbnNSMUEtMzNFd0xOTEgzeFpEZldqdmtrYVZHcDlIRG51VXowcXc5Ulp4bVMtOUg4OEIzMnliMHNsa3JwTUR4ZXc?oc=5",
-  "source": "GlobeNewswire",
-  "time": "2026-12-16T21:31Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "486f46773f8d",
   "title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3BQT0ZXekVwWXVTUjJ6QlVCNDJNamxoQ0MyUHJSSGhvSy1FSTNzU0RkeU1GSzNQNlltNnBMWUN6NFNtamxuU1N5TGE2cjZCcDVVVlRCQjUwVUdFbDBib19TMVZTVEtCakRTRlJPWjkyT2N0alUtUlFTMEV1TVN6aUpmVlhKb191QXNXNUZVeFJlUUZXMVlLcjI0a2ZyMnU5anBvRE45VnVCRm9RbjQ3d010R3B2eDQySnJz?oc=5",
@@ -6718,16 +6807,6 @@
   "time": "2026-12-16T21:30Z",
   "companies": [
    "Qualcomm"
-  ]
- },
- {
-  "id": "df063e913986",
-  "title": "Intel Options Spot-On: On December 16th, 439.9K Contracts Were Traded, With 7.84 Million Open Interest",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN09FUi1LYUNGelJ6LW1TdDVmb3hPOUd5aXJ6RUl4X3ZuTXNmZ3I3T0NReEJwYXRlZ21HYkhDb29CY19QdFJBU3VBSGI4TnZhN1dWTFEzVVUzbDhtQkN4RWpnQnpiemRIa3NuZjlxUHNsaHdXWkdNX3BUX3JkX1N0WmNiV1pTcmVKbzgtN3NvQmtPM2dpb0xxWVB3V3BlbGNW?oc=5",
-  "source": "Moomoo",
-  "time": "2026-12-16T21:30Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -7335,16 +7414,6 @@
   ]
  },
  {
-  "id": "56037ec601e2",
-  "title": "Qualcomm gains 5% amid technology-sector gains (QCOM)",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlRyQmhVSHEyMkxTZmdGTnpfMU8wQVlRRUk0SnF4c2JEZDVkV01JLUdzclpMeXphM0V1UWNYSGVseWlPNDRvVDJlSU82SEp1YjVLT3kxNFMteEFmVHZfM1JNazlvLVhtY2w1ekJDajNFUV85UTBEQi1OUWRvbU1jekdNcTctM0ZXcjQ0?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-16T18:42Z",
-  "companies": [
-   "Qualcomm"
-  ]
- },
- {
   "id": "b7672943744e",
   "title": "Huawei and Alibaba gain from Nvidia chip suspension",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1BwU3JRY2JkTjFVUUxRdlJ3YTZJcm8wZFgxV3hVT01fMHR3dXpFWHdIQklFQUhqTjJlSEtKSVVGYkFPNkRQOFRLRWRGODg1d1FiVzJ3bW9DakRNaW1TWDV2Q1VZOHJ5WElpdGhxdy1GMUMwdkFKVU5TMlYwT0hKNEZrdkdQMDNrRm1N?oc=5",
@@ -7931,16 +8000,6 @@
   "time": "2026-12-16T15:41Z",
   "companies": [
    "Lam Research"
-  ]
- },
- {
-  "id": "035e8a8ddf7d",
-  "title": "A new milestone for Huawei.",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZGdBaFYwVjNQemhpUlZxeV9YeXlqSTVNa0E3aEdEdG42ejA5UG9JYkREQmZ0bklLZHp4S0o1MWRoM01DLVZxQWZNdmhIUzBocm1xdDBoU1NBanZX?oc=5",
-  "source": "Vietnam.vn",
-  "time": "2026-12-16T15:40Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
@@ -9075,16 +9134,6 @@
   "time": "2026-12-16T06:01Z",
   "companies": [
    "ASM International"
-  ]
- },
- {
-  "id": "08318eaa4d25",
-  "title": "ASML Jan 2027 1635.000 call (ASML270108C01635000) Seasonal returns chart",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VEluM1ktS0NaVlhTNThtU0dhUWpWZ3dOVUxGYXVmX09nVmIyZ1BYUnRlOFlaV196UmNzNXk2V1NyOThQQzJ4RS1HZ3hqaml2MlQ0eXJWUTZ3YUs5Yzk5YjVnamk0TWVIOG1zOFFiRFdaV2Q0d3c?oc=5",
-  "source": "Yahoo Finance UK",
-  "time": "2026-12-16T05:57Z",
-  "companies": [
-   "ASML"
   ]
  },
  {
@@ -12479,16 +12528,6 @@
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JN0NQY1F1b0lCa1VIb3BGTFEzc0NCZWdmUWZoRXh0V2NsOHJ4Z2R4N2hWbEJhVDBTdWQ3RHg4OHNqV0pLMUxETWt0WmtMMHZpcmpVRjREZ1dEY3dJRUU0b085QktHUQ?oc=5",
   "source": "Yahoo! Finance Canada",
   "time": "2026-12-12T18:52Z",
-  "companies": [
-   "MediaTek"
-  ]
- },
- {
-  "id": "7effc1944c30",
-  "title": "Researcher reports MediaTek Wi-Fi authentication bypass on GL.iNet Flint 2",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcW82OTdJbnU4bGtNTDBzQmFZMEZrVkVKc1BlbXd3Q3Q4RE1IcF92cUQ1RDBzanV6Y2tSV1ppNDVIS29sVHZObEVYTi1BSjJfTUFBX3JjbU9nZi1ROWpIeVYzbWpnMHMxOUpOajJYZEc5MFRFcjJfQVZjOW5neFFVWG4zM1NtYk9Nb1pkNXYzOW4zeFpPTTBaa01rYkwxbVp2UHpfNGFxR3pGMHpNQ0RN?oc=5",
-  "source": "RuntimeWire",
-  "time": "2026-12-12T18:38Z",
   "companies": [
    "MediaTek"
   ]
