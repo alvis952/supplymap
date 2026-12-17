@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       to:
-        description: "Send the test to"
+        description: "Send the test to (or type stats for account counts)"
         required: true
         default: "supplymap.co@gmail.com"
 permissions:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: python alerts.py --test "${{ inputs.to }}"
+      - run: if [ "${{ inputs.to }}" = "stats" ]; then python stats.py; else python alerts.py --test "${{ inputs.to }}"; fi
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
