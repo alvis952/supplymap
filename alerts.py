@@ -209,9 +209,9 @@ def main(argv):
     people = members()
     print(f"members with alerts and a watchlist: {len(people)}")
     if test_to:
-        if not people:
-            print("no member has a watchlist yet; add a company to yours first"); return 1
-        email, watch = next(((e, w) for e, w in people if e == test_to.lower()), people[0])
+        # their own watchlist if they're a member with one, otherwise a sample (never someone else's)
+        watch = next((w for e, w in people if e == test_to.lower()),
+                     [("ai-chips", "NVIDIA"), ("ai-chips", "TSMC"), ("ai-chips", "Broadcom")])
         s, h, t = digest(watch, found, everything=True)
         print("test email to", test_to, ":", send(test_to, "[Test] " + s, h, t))
         return 0

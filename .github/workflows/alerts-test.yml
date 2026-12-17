@@ -1,0 +1,23 @@
+# Sends one sample watchlist email to the address you type. Actions > Send a test alert email > Run workflow.
+name: Send a test alert email
+on:
+  workflow_dispatch:
+    inputs:
+      to:
+        description: "Send the test to"
+        required: true
+        default: "supplymap.co@gmail.com"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python alerts.py --test "${{ inputs.to }}"
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
