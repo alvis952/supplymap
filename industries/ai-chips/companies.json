@@ -30,7 +30,7 @@
   {"name": "Cadence", "cik": 813672, "col": 0, "role": "Makes software for designing chips", "ticker": "CDNS", "aliases": ["Cadence Design", "Cadence"], "check": "CADENCE", "news_query": "\"Cadence Design Systems\"", "domain": "cadence.com"},
   {"name": "Synopsys", "cik": 883241, "col": 0, "role": "Makes software for designing chips", "ticker": "SNPS", "aliases": ["Synopsys"], "check": "SYNOPSYS", "domain": "synopsys.com"},
   {"name": "Shin-Etsu", "cik": null, "col": 0, "role": "Makes the silicon wafers chips start from", "ticker": "4063.T", "aliases": ["Shin-Etsu"], "domain": "shinetsu.co.jp"},
-  {"name": "SUMCO", "cik": null, "col": 0, "role": "Makes silicon wafers", "ticker": "3436.T", "aliases": ["SUMCO"], "domain": "sumcosi.com", "logo": false},
+  {"name": "SUMCO", "cik": null, "col": 0, "role": "Makes silicon wafers", "ticker": "3436.T", "aliases": ["SUMCO"], "domain": "sumcosi.com", "logo": true},
   {"name": "GlobalFoundries", "cik": 1709048, "col": 1, "role": "Builds chips for other companies", "ticker": "GFS", "aliases": ["GlobalFoundries"], "check": "GLOBALFOUNDRIES", "domain": "gf.com"},
   {"name": "SMIC", "cik": null, "col": 1, "role": "China's biggest contract chipmaker", "ticker": "0981.HK", "aliases": ["SMIC", "Semiconductor Manufacturing International"], "domain": "smics.com"},
   {"name": "CXMT", "cik": null, "col": 1, "role": "Chinese memory maker", "ticker": "688825.SS", "aliases": ["CXMT", "ChangXin"], "domain": "cxmt.com"},

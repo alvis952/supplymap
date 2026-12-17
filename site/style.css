@@ -237,3 +237,5 @@ footer .copy{font-size:13px;color:#6b7385;margin-top:10px}
 .pg[aria-current=page]{background:#6b55d6;border-color:#6b55d6;color:#fff}.pg:disabled{opacity:.4;cursor:default}
 .pgdots{align-self:center;padding:0 4px;color:#6b7385}
 #nbox,#cnews{scroll-margin-top:90px}
+.cchip.rival{border:2px solid #d64545}.cchip.rival:hover,.cchip.rival[aria-expanded=true]{border-color:#b72f2f;box-shadow:0 0 0 3px #d6454522}
+.crow.rivals h3{color:#b72f2f}

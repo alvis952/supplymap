@@ -287,10 +287,10 @@ const CONN_SIDE = {'Gets from': 'in', 'Sells to': 'out', 'Competes with': 'rival
 function connVisual(I, name, G) {
   if (!G.length) return '<section class="box"><h2>Connections</h2><p class="muted">No connections checked yet. They appear as filings name them.</p></section>';
   const by = Object.fromEntries(I.companies.map(c => [c.name, c])), g = Object.fromEntries(G);
-  const chip = (t, i, [o]) => { const c = by[o] || {name: o, col: 0}; return `<button class="cchip" data-g="${esc(t)}" data-i="${i}" aria-haspopup="dialog">${badge(c, 30)}<span>${esc(o)}</span></button>`; };
+  const chip = (t, i, [o]) => { const c = by[o] || {name: o, col: 0}; return `<button class="cchip${t === 'Competes with' ? ' rival' : ''}" data-g="${esc(t)}" data-i="${i}" aria-haspopup="dialog">${badge(c, 30)}<span>${esc(o)}</span></button>`; };
   const col = (t, label) => `<div class="ccol"><h3>${label} <small>${(g[t] || []).length}</small></h3><div class="cchips">${(g[t] || []).map((x, i) => chip(t, i, x)).join('') || '<p class="muted" style="margin:0;font-size:14px">None found yet</p>'}</div></div>`;
   const arrow = '<div class="carrow" aria-hidden="true"><svg viewBox="0 0 40 16" width="40" height="16"><path d="M2 8h32M28 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
-  const row = (t, label) => g[t] ? `<div class="crow"><h3>${label} <small>${g[t].length}</small></h3><div class="cchips">${g[t].map((x, i) => chip(t, i, x)).join('')}</div></div>` : '';
+  const row = (t, label) => g[t] ? `<div class="crow${t === 'Competes with' ? ' rivals' : ''}"><h3>${label} <small>${g[t].length}</small></h3><div class="cchips">${g[t].map((x, i) => chip(t, i, x)).join('')}</div></div>` : '';
   const c = by[name];
   return `<section class="box conn2"><h2>Connections</h2><p class="muted" style="margin:4px 0 16px;font-size:14px">Tap a company to see the link and its source.</p>
     <div class="cflow">${col('Gets from', 'Buys from')}${arrow}<div class="ccenter">${badge(c, 52)}<b>${esc(name)}</b><small>${esc(I.columns[c.col])}</small></div>${arrow}${col('Sells to', 'Sells to')}</div>
