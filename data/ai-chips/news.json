@@ -1,5 +1,16 @@
 [
  {
+  "id": "730b60fb5abc",
+  "title": "NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge?",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQazJOVzlCbkN2Q0JUTXZVMnRQZ0hnTkVPekdTTGQ0eXB5anZQcGh3MVhvdXpvV01YelZfSWt1NEk4UHBTNHpMVzdTTDIxLW12eXdLX1U5d19rcElsVkJSNXB1dnM0NENtVXdMVGRBczlqWER4eldYbFNZWFdGQWFQTnh5dVduYmVSYWcyZ2l4RVY1WkNFLVZ4b3lRUTZLcUxObGZlLUJkczVpN2FSLWV4ejYwNzYtX21QZnRZTW1hYUZWVHp6UDF1Zy1qM1JwRzlsMUxOU1J4R0dGMW1GQ2JHa0hiZmVOWU0?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2026-12-17T03:02Z",
+  "companies": [
+   "Broadcom",
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "7bc02f6361e7",
   "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5",
@@ -7,6 +18,16 @@
   "time": "2026-12-17T02:57Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "f568530f998c",
+  "title": "$200M IE Nvidia chip theft raises fears of wider trafficking operation",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OLVp6SW9yRERfNndmcGFDZnlCdVc3SlFZYjBlVWJiOE5lZHNuV1JybnFxMDIwMHJub3B2cWxLNTJRRVBCejVWR1BTQ0Y?oc=5",
+  "source": "ABC7 Los Angeles",
+  "time": "2026-12-17T02:57Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -36,6 +57,17 @@
   "source": "Benzinga",
   "time": "2026-12-17T02:50Z",
   "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "de9199252b46",
+  "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjU3T0N6bnJtbnFCNmhXdDJ0NHg5NlJmYnM3NWk1eUswNTVCQ2FCeThmWVotdk54aG5jNTZ3N2FUOEdPY0hoMGEza3llMUs0QmlQSm9KVXktV21wbjhkR1NvamZkVTVxeVIyV2VrMnh2VnkxdFRJamZDREVkV0pQSlF4SWQyV3Axdl9zYnJzNGxCVHY2czRuSmZ3?oc=5",
+  "source": "USA Today",
+  "time": "2026-12-17T02:50Z",
+  "companies": [
+   "OpenAI",
    "Google"
   ]
  },
@@ -192,6 +224,17 @@
   ]
  },
  {
+  "id": "a891ddd8e25e",
+  "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFRDc1g5U0l0NnZDTVJ3VEVRUFI1NDhCVmRucGxQZWE3bUktTFJRRmhnMF85enhvWTFnVVBrVURucTh4bGcxUEFhaEpXZDVJSFhhcGVpd0FuTmthUDhQV1N1dEl3ZFRKdklYSWxuc1dpYmVTX0hqQ3VCNllPY3JubW1INS1EdDlWOFZzVWZEWnZoYTBrT3MtQ2VuZEo5R08tWGRDUV9kTnJKTjQ?oc=5",
+  "source": "SiliconANGLE",
+  "time": "2026-12-17T02:23Z",
+  "companies": [
+   "Apple",
+   "Micron"
+  ]
+ },
+ {
   "id": "ab1a252a9458",
   "title": "Samsung is investing nearly $96 billion more in the US chip industry, building three new factories in Texas.",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkFEZmhBMHM2bWxWM2hrYVA5MlRPeWxEblJnNTdMQ2lIeWZZMGRYdGpqSGJtcFlQN0Q1d182MEJzZnc0a1RGU0dsbXNBZFZBQ3pCZ0hremRrNEZTTU1CRzd1U2NkN0hhUkpLMjlsSVNORk1iZy1NMTBibjVkVEQtUFBsRTEtOU9zeHRKLVFNT0xtYUhYdWFhN3NlM3FCajVURHF0Mw?oc=5",
@@ -208,9 +251,9 @@
   "source": "Yahoo Finance",
   "time": "2026-12-17T02:22Z",
   "companies": [
+   "Amazon",
    "Google",
-   "Microsoft",
-   "Amazon"
+   "Microsoft"
   ]
  },
  {
@@ -244,6 +287,17 @@
   "companies": [
    "Broadcom",
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "82a916a71ffc",
+  "title": "Micron, Apple ink $8.5 bn deal to make memory chips in America",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnlpZWRtWGZPbS1xT1hwbURWMXlIbnpHX0dkUTk5cUZtQUFTUWkwSklmSHFZdUhYbnlOVTlWZ2p4QVVtTHdKUHMzU0lhZXEtclJKTTJ3RWVKczNkaGp1UklLSHdybzYxdW5RdFhQa1NPTUxoY3ctVnJYcEo1bjY2cnMzVWp1bWdWbktCbzh3bnRzNEthM2dyZjdiZzVYRHpHdm9IZU5ja1R3c214V1JTLUc4SGp3QURFampuOFRYZjA4ZC1uN2x5WVRKRGcwMmN2SVM1Nk1R0gHbAUFVX3lxTE10R2x0RUZDWUJ1SFlDMWlhUzFuZldQVU9LMFR5b09OMEIzMWpqT3pjcFdldkhPRklmaWVkaDNBYW5KLWR1cmtDVWwybU5ib2Q0bUhZR1lwNEFaczRvS1gtUE5TUFZ1M0s3b3JZMWdVeHpsWEFnSVVrR1JzT1Z0VmE2bEhzLUl6WHNPdk9oWEhDV2FaWkg5WmJlMHU1c1RnV2FzT1p3YUZDc3phemhBcTBmRHNEMm9GLUxiRU9sUGY0MU9KOEJnbzl6V0tFRjhKUC1nUGxUZDNfekpXWQ?oc=5",
+  "source": "electronics.economictimes.indiatimes.com",
+  "time": "2026-12-17T02:13Z",
+  "companies": [
+   "Micron",
+   "Apple"
   ]
  },
  {
@@ -284,6 +338,16 @@
   "time": "2026-12-17T02:10Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "9d28d1e974ed",
+  "title": "US MATCH Act faces 90% passage odds as Netherlands seeks ASML repair exemption",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFZNOHpZVzVPdlpnTzJFSTFYM2hra3BfNmoyMUkwMkliX2Vvel9yX3dhNnJST3FvLWpHeFhUXzZIMlYyQXl4MWRhX1pRU2xpWk85WHN2YnY2M29aWThhSU84RmZlNmN0NTU4aFExeWJScThDc3dDbzZyaTQxZDh0M19ISnQ1czdvOUtaRUJQaWxHdFN3dExtaGxPRQ?oc=5",
+  "source": "digitimes",
+  "time": "2026-12-17T02:08Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -709,6 +773,16 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
   "source": "CNN",
   "time": "2026-12-17T01:07Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "a7192543c65c",
+  "title": "$200M in Nvidia chips recovered in Southern California cargo theft bust",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVp2TUZZazZwV2VzREFrOUQ3M0JnOEZWNkJZOXJuS0MtZ0IyRVVyNlNIYnlwb1JnNlhFY3VuMk1ncm4xdk8zaG5QNmJlWjR3OUhhUjFnYzEzb3QzRXNrOGRLTG5PT0RMUXNrVjlwcjgtOFVZMlZZWXNmT0NYRS00aEhYTEpWc1JBOEN3UmZYbzcyQXFXb2N2V0xQSjN3R3A0NDhvR1JZZGZhU3FpQng1QnBwQTZRVlZkZkHSAb8BQVVfeXFMUHJxT3BkUkZMeU53NjhEYjYzVDR5OWIza2VHQ3F3RjVfSEl5aFRINUxDWW1pTFB0dUh0UElKaC1KU2tsdVVNZTQ5UUhGTW1iaV9XTjlCWlN1X0JsOTdHRWtyUEZ3VEdPUzhfbTlZYW15ZktRenNrTnFOWFZyeGhVYUVYLUtRYmQycmltSUJuSXlPVGRiNXdZTTVTcjI2aHp4OTJFa1hWOHIzaHhpNDZLbWlfQnRsam1pekNOU0xsTDQ?oc=5",
+  "source": "FOX40",
+  "time": "2026-12-17T01:06Z",
   "companies": [
    "NVIDIA"
   ]
@@ -1835,6 +1909,16 @@
   ]
  },
  {
+  "id": "ab511893139a",
+  "title": "Adobe software dupe maker takes on Microsoft Office, releasing free versions of Word, Powerpoint, and Excel",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVlzQ2o2VFRhOUpEM25YNzRiTUF4VkNjOGNxWDJKVnYzeXZ6bVZGV3Y4LS1qWkk4TDdLQXlGQUpUOXVzRVlrY1pVOUhoQ1RyM05OejZkWmhKRzlsMmN6TzAwQ1YyY05xWDg2ZjJTM0dfM0VhRUU5Wm5iRzc4WnVQeE9qdm5IRGdhM1R0Zl9kNHFXdw?oc=5",
+  "source": "Mashable",
+  "time": "2026-12-16T23:24Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "1a737b613dd5",
   "title": "KB Securities Says Rising AI Security Spending to Spur Memory Demand, Benefit Samsung Electronics, SK Hynix",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5md2R2Y296LUYxREp2b2JNOTRuOFBtVmNmZWVlaDJsNGl6cGlUaG04VmFaczNtQW16SFZnZXhqRGlENmpUZ3ItUWRxWk5JZXJZazhPQg?oc=5",
@@ -2361,16 +2445,6 @@
   ]
  },
  {
-  "id": "8f28bb7587f9",
-  "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5",
-  "source": "MarketWatch",
-  "time": "2026-12-16T22:46Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "6eedf82905ff",
   "title": "Perps roundup: Anthropic eyes $17 billion chip deal as New York probes Nvidia",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNk92ejQzNWdrdkRkVTdnbDk5OHNtOG13LTBnUG1lMGVuT2JZMmFGZ3h2TlhPODhDczhuSU1lalJoUjhJYnBNX2ctd29zOTB3ajRyMTl2ekJVRlBwNE1XWmZnUEhFMWtnaGFIc0VPNk9OdWNZb09ZaE9oSjJVZHZ5ZmxxcFZlLXJiYXVLMWpDbXRHQmpxd0x0SzNpV1hmaGtGaDVF?oc=5",
@@ -2573,16 +2647,6 @@
   ]
  },
  {
-  "id": "cac8a6ff86f6",
-  "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5",
-  "source": "The Washington Post",
-  "time": "2026-12-16T22:37Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "ec3ec5368298",
   "title": "Half of Broadcom's revenue came from five customers last year",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnBpY19DdU1NVDNmdVF3aWRhZEhlMW54SjBYWUphMFVHczZXUHh4UTl6Q2FRRzVNRG94S2RNVy16Y0prUFlqREpydFVDT205TzRDZm9wR243T0VVcEdWaFp3dU9BdW51akRDMFQ1RVZaam0tUHl2em5ORXJrMTMxRkpHYzJnbXVFYnVhdXQ5MlB1NE02RWVuZ2k0enc4T1hoYlFvSEVhakhBX3JiM0ZoQ0w0OEtraWlRQndjcWhTMWU2UkU?oc=5",
@@ -2684,6 +2748,16 @@
   ]
  },
  {
+  "id": "8bf25822e514",
+  "title": "Oracle’s (ORCL) “AI Gamble” No Longer Needs a Home Run as Q2 Eases Funding Fears",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGtSbUtZU2FDY0FDSzExSmd6M2Zsdzg1Q0laT3BKbEk5X3NrbFloNzEzaFh0Z3VuVkhHUWZmMU1Qc3pPVXlDLTB2WTFyY3NjcmdoS28zM1ItRF9IbjktblZ5VmZjUGlWdi16clNKcEZYZGJUNGdRdF9OaU5qN2ZDdi13amE1VnZMU3czV2JlakJiMTQ?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-16T22:30Z",
+  "companies": [
+   "Oracle"
+  ]
+ },
+ {
   "id": "905b2f710e3e",
   "title": "Anthropic: When Growth Becomes A Matter Of Survival (NASDAQ:ANT)",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRkcFVUYU4xT2NGOEhZOF9TdXo0RnU1Vjhhc0JESmFrUFh2Q3ZXeEJLWW1UcExuSy1yM3MtUS1JTkZGRC01RXpJcl9ULTlfQ1VNMHRBZDZWWkdNNE9OamVqeUpVQk9NZVkwcWx1YW5JSG5Kc2hQT2RMcGx6bDE1YW5YbTl0aGpvUEE2YmNkeWI4T1ZWSkE?oc=5",
@@ -2691,16 +2765,6 @@
   "time": "2026-12-16T22:29Z",
   "companies": [
    "Anthropic"
-  ]
- },
- {
-  "id": "f73391721696",
-  "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUNCQU9JbHhxYmlnOVFFYkNxb1doUWlIWnJXV1BDa0RGeWNyRTRfUVhlWXlOZWtPbHJIRFUtak1OZG9sTG95bTc1c3lsR1V1bWhPOFF5TUpmZkloNFNrWHU0LVgwTHZla3cwWlBmY1N0T29zdzQ2VzFEa0NxQUpSZVJKRkFaS01YaGd4NWg0bUZuSGFIODk3Y1lUMjdpTWZf?oc=5",
-  "source": "WSJ",
-  "time": "2026-12-16T22:29Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -3143,6 +3207,16 @@
   ]
  },
  {
+  "id": "20eb4b64d1f1",
+  "title": "Broadcom : Annual Report for Fiscal Year Ending 11/1, 2026 (Form 10-K)",
+  "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNbEswVGFzaFVXdWFYVHNadTdWSXVZdldSbExFYXkxbXh4cVlXd0ZnNFZsVG5MbVd2SHYyekxZLWVLSzgxcGkwLWZMeWNxaEFZN0phYnh3Y25rSF80amdlTjh5TGRnTGpneXFwOVQ4al9NSXVtZTd1MFRxMVdRN1V2NGZvUGRndnVhdHJGZWNDa25NNmFzVnVkWXBjMGFZMzZ6TTVIMmp0Szd6ajB3cEV1VjhWXzJiOTdPTVBrXy1OVGwzekVqcy1QcU9aZVYtemF3TEFhdGxOOTVNWVNRVndjTk5kNUFUczRZZXBLWTZ6X3J2b3M0U1pkNXFLVmJld3MtSjZyWmNpUEkzY2YyZDlfbVJrUGRTcTRJdEpjeVMyUVdVTjFyYkpqVThjdw?oc=5",
+  "source": "www.marketscreener.com",
+  "time": "2026-12-16T21:58Z",
+  "companies": [
+   "Broadcom"
+  ]
+ },
+ {
   "id": "9d2c5941bdf3",
   "title": "Forget the keyboard: OpenAI wants you to talk to your computer",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekNiZDFzeXlzQld1RHpiOGozeVkyYVQ2Q095T2swLUdlRnl6WU13dTA3aUFuU3FtaWhqbENkOUFSYnlHcDhjcWRSRjFfWlI2MkR0RlpQWWxpRmFDQjR0a1dVblNvVE9TbGxDR19oNEU1TS1hVWVWYjZkOXVwX1dTck5oaWFEMFpkQldqTnpwOHU0bnZHc2x3REhCcnRheUt0M0pPdnhXSzR6ak1p?oc=5",
@@ -3404,17 +3478,6 @@
   ]
  },
  {
-  "id": "d4c723103787",
-  "title": "OpenAI Launches GPT-6.3 Astra To Keep Pace With Anthropic",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xwbHlxWXV4aWtucHpiWnZVeEVWSUlpb2tUQmIwNlc3dWlRaW5MWWloRDNYMG1yTFc0QU9hOUE4b09xdWNjblRUR3d6cHZXVFBqRWpuT21PTDFyT2hueDY5RmkzQjFqck8xdDlvdFFzWmQ4SURkWUxzLWM0MFBRQzBuY3dHQk16QUtYY1pVS2Q?oc=5",
-  "source": "tovima.com",
-  "time": "2026-12-16T21:33Z",
-  "companies": [
-   "OpenAI",
-   "Anthropic"
-  ]
- },
- {
   "id": "0e758712a736",
   "title": "INTC INVESTOR ALERT: Intel Corporation Investors with",
   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMjlYeXhQZFBaaTkwUUNRcFdUZ1YxeW9vTnJYUFZrTjhkdmVRRkx1VUh1QTJDWXhpUTVmR21GQU83V0RVdl84Z0VKUnJKN2xMRnpxUWVnZWZMdVpJLW5rbHU2SzR2LWdqUnd3ZC1HbjFoN0x1WmhxZFNUMng3ei00ZDRnRVR4Mm1zNmQ2Y20yZnpTU1dEZHAtYVlodGN3OHptVUFwRklLaXZWaXREaUxucGQ4Y3F1Vm9WNk5jTjR0TTFmYTlaTjNQcUhOQ0p6OUoydnlHYmVscG10azN3OTFCQkZBaURPWnZpdEpTRDZjTWdscjI1ai1mczRRUGRabUk0NW5kTlRXbE4yQkJJdFBYWUd4MHpzbnNSMUEtMzNFd0xOTEgzeFpEZldqdmtrYVZHcDlIRG51VXowcXc5Ulp4bVMtOUg4OEIzMnliMHNsa3JwTUR4ZXc?oc=5",
@@ -3495,16 +3558,6 @@
   ]
  },
  {
-  "id": "20519ece218f",
-  "title": "Etherscan Says Some Servers Were Breached Using Microsoft IIS Flaws",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnNUOTNjSkF2NTVqeVFwWlJqNmlrR0VpTnZaaGhtcTMyRGFDcGNZOTVyTENsN29IdUJPanJkUmhILXNvSUk5Q3ZnU3V6TlNFNmVtMW9FcWRRVENBc1VpOXBDblFSd05nVlp1VlFTc2k0LVVKR3JuRW96WTd6TGlGdDhteTMwUDAtenJJNDMzS3FKdw?oc=5",
-  "source": "Briefs Finance",
-  "time": "2026-12-16T21:27Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "20d8c00d868c",
   "title": "Is the Ultra-Thin Smartphone a Passing Fad? With No iPhone Air Successor in Sight, Huawei Steps In With the \"Mate 90 Air\"",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HUWV6b3hLdFFDQnRjcF9UMmZpbURRR0U5bV9Pa0ZjSlhPXzVGUjZRNjJRejhtSkRLVmRWak5kcmo2ZGp5cGQxVHJnbDNxY2JiamJrMEpubTM5OWpvalJNdFNBZy1vNnA5NFdUTUJGeTdOZU55SEE?oc=5",
@@ -3512,26 +3565,6 @@
   "time": "2026-12-16T21:25Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "1ce0bc62305a",
-  "title": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5",
-  "source": "Bloomberg",
-  "time": "2026-12-16T21:24Z",
-  "companies": [
-   "Broadcom"
-  ]
- },
- {
-  "id": "b5a2d8f220f3",
-  "title": "SpaceX Is Developing an AI Chip With Broadcom: Reuters",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHNObGx5emxoR3FhQTY0bWppQk5rYUtjR3JKT1pkX09VRkRWRnZrbE83M0FjdzFpR3E5V2NFbDhYWkxWTGpXV1JoS19HYVdyVFBJYzRkcndZdkJ1VUZWUU1tM25VdGJMNnN0aDFCTFhtUDRTVW9FZDd3NmEwa0JYWUV1S3oxeXNrNXE1UVlSVUY?oc=5",
-  "source": "The Defiant",
-  "time": "2026-12-16T21:24Z",
-  "companies": [
-   "Broadcom"
   ]
  },
  {
@@ -4798,16 +4831,6 @@
   ]
  },
  {
-  "id": "d17fe97d0443",
-  "title": "Apple Siri settlement: iPhone owners have until Dec 21 to claim up to $95",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUDFWbExZY1gwbWx3NzN6eDNCb0JSOUdmRVpWX2NwZWxHRE5CWE9Db1pBR2pHX0NLUU1nYVlKcjgtRTlrUzFVck1Ndi1iS0Z2ZXZ0TmFGUDk2UnhidmJrSW5yaXdjVGlUUzZlTm9EeXh6Y0xHNHZUOUgtb25US2ZuWW9oeElGU0Znb2dsMnI3NTZFUTFmWUFTR0MycVo0TmwzaXZzZnhsUQ?oc=5",
-  "source": "Geo News",
-  "time": "2026-12-16T17:50Z",
-  "companies": [
-   "Apple"
-  ]
- },
- {
   "id": "1a205a4e2d3b",
   "title": "Intel's AI Texture Tech Shrinks Game VRAM Needs By 73% On NVIDIA And AMD",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHdyUjlsdWJpY0owMTNmQ2poN2xJeURvVmQwX2kzY24zRzJjUGltWFlKNl9YNjR2Zko0Mm5ONFR4RzY4NVJTaTRiQWtQYjU5cktTeHRqZzJOdTRzaDR3bHZJdzh4N2JlbENrRFBJTTZWSEVhUGZjY3lEaXJhUmlTMXpDdDc5MGRpeHQ2blNtaGcyOTRvSnFnU08wbU5kYVM0?oc=5",
@@ -4817,17 +4840,6 @@
    "AMD",
    "Intel",
    "NVIDIA"
-  ]
- },
- {
-  "id": "a0086dc05252",
-  "title": "Apple, Micron $8.5B Deal to Make Modem Memory",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1AzQTJFYXoxeVNPbEFuMV9jZjltakRaNzBxYWVjcjY5WnVtRHBNZDV6RlRlZTVMS3I4YW0zUFBZam0zZDE5LVJGLXJBOTN6a2tkM0NPY1BEU2ZHUWVpbzNQamtiSkhOaUpzRExsaU5BRm1iVjU4bDdzWlZnSVVER1NtTVlTNU1Dakt0STRyRUl1QQ?oc=5",
-  "source": "Briefs Finance",
-  "time": "2026-12-16T17:41Z",
-  "companies": [
-   "Apple",
-   "Micron"
   ]
  },
  {
@@ -6681,16 +6693,6 @@
   "time": "2026-12-16T12:24Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "2d4c628fda9f",
-  "title": "ETFs in Focus as Oracle Jumps 10% Following Q2 Earnings Beat",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlNIMTdrTkRqSjB1ZjUybzFDQXBiSXJJbVZlbEhiczM1czdBdm5jQ0RDdFNiRUFEb2l4ZW1qUjdVMmdEaFFCVDFFb0pycHRSQ2NzMjRLcU5TQ0kwMEFqNDJiWjFfb28yYVRqYU1UVUxXNl9XSmt0UFlFTmZfcEotcXpTTHRDU0NSa2J5OWtqR3RwWVdDSzNaOHdYcDdmNmJwMzl4TUl3Z0xXdW9oa0x4Q3c5REVxdw?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-16T12:23Z",
-  "companies": [
-   "Oracle"
   ]
  },
  {
