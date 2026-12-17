@@ -1,5 +1,15 @@
 [
  {
+  "id": "aeb5ee0eda38",
+  "title": "Tesla Builds Its 30,000th Megapack in California",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12SmgzcDZhY0YyQWlzYnpuV0NWVlBPX0RJeDNFWFc1b3B4WmJrUnl2TVNKVTBPWVp2NDdQXzRXOHNNeXJ2cnBCRXhtVHMyNFk2WFZ2bXg1aUNZejRtSEVhX3FfMVEzZ1NGdkREZHpRZ1NzY3c2S2RNclNzVTlRZ28?oc=5",
+  "source": "Tesla North",
+  "time": "2026-12-17T23:19Z",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
   "id": "7a614b2d14ae",
   "title": "Braun criticizes Duke Energy’s request for customer rate increase",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNXdDc2U09aWjlmblU2eVA4WU1zYUdxWGRiUTJMSnVrTzY4eC1VNkE0eVVTWU1EZjlqTTEtdTlha3V6b05uNWtiRzlFcG9CZmk3VV91bnktVzhPZzFLaW1SdDk4RVI4Mk9iMUw3b1N1V3ZXNjRZeTBWMHM5ZEw3TVVydVl5SWhFT3Z3NUl0S056SENwWWs2bDRYSE95ZGUtc0tLdjNsaXBrdw?oc=5",
@@ -12,6 +22,16 @@
  {
   "id": "57953edc6e83",
   "title": "Georgia Power and PSC Pact Clarifies Revenue Allocations",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5",
+  "source": "The Daily Signal",
+  "time": "2026-12-17T23:03Z",
+  "companies": [
+   "Southern Company"
+  ]
+ },
+ {
+  "id": "f38eea71f99a",
+  "title": "Georgia Power and Public Service Commission Agreement Adds Clarity to Revenue Allocations",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5",
   "source": "The Daily Signal",
   "time": "2026-12-17T23:03Z",
@@ -37,6 +57,16 @@
   "time": "2026-12-17T22:48Z",
   "companies": [
    "Quanta Services"
+  ]
+ },
+ {
+  "id": "e60b0b1479e5",
+  "title": "Likely unpatched Microsoft flaw blamed for hack hobbling Omaha, Douglas County",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEwwOXNmWnB6aUpOM0Z4ajNCWmp6R0F1V0xDbl9iY3c5dWp0VXpNZ2IyZGpETW1BMnhscUdPbGp3bnB3OUdwTmtFUGdQRDdLdTFTRFk4UHVJTUtNQXctYlVTdmpyZURwdEZVSUZ1c3VUNTc3bVBfdVVwcHBpaGd6dEptOFRfbGFuUmVKenNublpqQWRVTHI0aUZoYVoyaE0?oc=5",
+  "source": "Omaha World-Herald",
+  "time": "2026-12-17T22:42Z",
+  "companies": [
+   "Microsoft"
   ]
  },
  {
@@ -117,6 +147,16 @@
   "time": "2026-12-17T22:11Z",
   "companies": [
    "NextEra"
+  ]
+ },
+ {
+  "id": "c82a3afa82ad",
+  "title": "Louisiana regulators OK $15B Meta power plan",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81RzR2WFJ0MzNqVXVhRUVhaS1aX29obHdIazNFZW04N1BnSFlYVHNwWkJDTVZFeDVVdmJGaS1iNTZEWjdQQmNMRUNsZ19VYXJKYUw5S0x0VmR0azZ2OHlaU1pRM045YlN0U1diRkdlRQ?oc=5",
+  "source": "State Affairs Pro",
+  "time": "2026-12-17T22:10Z",
+  "companies": [
+   "Meta"
   ]
  },
  {
@@ -1478,16 +1518,6 @@
   "time": "2026-12-17T17:07Z",
   "companies": [
    "Amazon"
-  ]
- },
- {
-  "id": "51fcee3c805d",
-  "title": "Now Microsoft is Rewriting Sysinternals in Rust",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkZQenFlcXNveTJOaUUzUHJkYWNPVm4wV09jUTV2WHY4VlM3Qy1ISDRMVGp2WkI3aUpUWThwRnpjdnRoTlA5NFdGaktPc25ocllkaEhwaVlVdFF3VGFLdFV2U0o1VFVadm93TWpsWVZ3V3I5OF92Q3VMa25YMmxFcGF1QWljRzg1dzNwdGRIYmhzSGVxSTBDenVvTE1vRDg?oc=5",
-  "source": "Thurrott.com",
-  "time": "2026-12-17T17:01Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -4678,16 +4708,6 @@
   "time": "2026-12-17T02:37Z",
   "companies": [
    "Enel"
-  ]
- },
- {
-  "id": "ec012dd85a0c",
-  "title": "Meta’s Data Center Construction Delayed by 40%: AI Infrastructure’s \"Most Credible\" Player Exposes Systemic Industry Risks",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGwyOHlZRkFjWTg5MU11LUxSWnhSVFV0ems0b3ZWR19xamlQMzlxeU4zWWxNX0lmSGhHRWh1cmsyVUNNd3Z4bjdQR0hlc09wTExBaW5GbkJodXMyTWVfWXpHZm92VUtmV0JUaDVDaXdDTjExSnpCQl94blNBOUZ5RjZQRVd0dDhNU3R1andJdlN2dDZ6YWhydExkTHdnT3NueldKa0JOOUN1UQ?oc=5",
-  "source": "富途牛牛",
-  "time": "2026-12-17T02:23Z",
-  "companies": [
-   "Meta"
   ]
  },
  {
@@ -11319,16 +11339,6 @@
   ]
  },
  {
-  "id": "97825b4110fa",
-  "title": "Tesla Energy Chief Mike Snyder Reportedly Exits As Elon Musk Pushes AI And Robotics Pivot",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObGk2Vk03M1BLX0lCWW8yRzVybEgteHR3bHFscnBabVA0N2NDOS1RRjB3WWlvYW9acjBmQVJqT1Q1dklTUUtHYk4yOG9TeGdpa2hFOG9uTHhlUXZOV2NzdHBrZDRmaG5CaG1BMjhSa3NZM3FTN3VtLWp4NWFTNlA4cXVJdC1JQVp1NUtETUJaTFVOSFUydXA0TDdSSHdScXpVbVEzb2tFX1hDWFFDaGZKTDlvdGxHdG9tQkFUbUFNa05VcFdJeE5pMllGRW5kYU9wcmhXbE9wNXAxNzJJOVNfZGQ2eDBsZ3pL?oc=5",
-  "source": "Stocktwits",
-  "time": "2026-12-14T22:47Z",
-  "companies": [
-   "Tesla"
-  ]
- },
- {
   "id": "263fefecf727",
   "title": "Siemens Energy Reports Robert Kensbock Share-Program Transaction",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1RZWEExbklqVWY3dHFRcG1haWdqUDd4Vjc5WW5sWkRDUXRjdnJIR00tQjRMcVVEWW5nQ085cEwyeEhneWk0bXg0UXB1NjVJbjBrRXRDYTVZdHpnZ0hsbFhTZldpcDNtZk0tdFNGZ2Y2Z1RvR08wX2FGb19lQXk3cmtIeHlfdzZ0WWtudmdLbGJ6cmlaak9ZMzB3VWJpemxvZGdyZE5MLUVCRXoyUjdzYVdJelR2UWJROFE?oc=5",
@@ -15773,16 +15783,6 @@
   "time": "2026-12-09T16:21Z",
   "companies": [
    "Quanta Services"
-  ]
- },
- {
-  "id": "4ef464d8b19a",
-  "title": "U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVp4MGlQRThJeG1XSzdoTWFscGVlMTNHZFJKWjN6SEF2YjF3akVENWt5dW5ETmlIVk1uNGJvSUwySklNQmE4bHFEZ2VPSXk0cnptRkFWaU53Yzg4Q1ZMOF9uSmtQQ0YyVHUwZ1JGNk1fbmlYUEdzVjBaNkVnS0R0enM4cGs4ZDNTMGY1bl80OVNrbzN0ZDBJLUdQdVBMdWNDODZYbjQ5N045RTBvMUw4eFhOUXo3Y2JMaUtHWWRiYzdVLW5sWDllVHVSWTRJU1U?oc=5",
-  "source": "US Soccer",
-  "time": "2026-12-09T16:09Z",
-  "companies": [
-   "Southern Company"
   ]
  },
  {
