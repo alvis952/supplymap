@@ -1,5 +1,15 @@
 [
  {
+  "id": "a081954c8713",
+  "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzhxeFVuS083RlZiRTZlWHZoS0ZwclFCRHNBd2pSa01RV2xuRmtMM1lYOVVfakdVRDZYV2VlU3VTd0Mwc1gzTUtBWHpQS1hKaUFtRjk4VjVRVmZPY1B2dmo5aFg1cURxc3pUTVNsYmpKa0piNHlyakUyZ01td2NhaDJOandSS2hrdnpDSnFwS2hsa2ZIOHhtOUVTYTR4MjFSOUV0NHpHaWdoLUZadW1EVXh5azhBMWxEaTJVOGxRaWQ?oc=5",
+  "source": "Electronics Weekly",
+  "time": "2026-12-17T06:17Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "96651d06c071",
   "title": "Nvidia Paid $414.79 a Share for Synopsys; Stock Now Up 8.8%",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHdMSk0yY2JpcGI5NjhZTXkyM212eDRkaU4teDI3RWVWeTBXdVBaaExlNUhvSU5HNFEzUVkwLW9NTkZZV1k0WnpJU1d5T2xmSURPUHNjcVRmOEdnLWtZUDI0QnhOTWczbWF5R1UyYllHdTBfbDlseEplZklKTVB2QTdYX2xqclVDdnJWZQ?oc=5",
@@ -39,6 +49,17 @@
   "time": "2026-12-17T06:01Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "666858854a83",
+  "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wNndObjRVemlmT3JnOU9GMUlqems2Y1Z3M2ZTYWd5RUFkbkZjSjBVVDU2akp4aDJNcWliLVZRUWR1V3ZqekhzcnR3U252RzB5WG1mWVZrdw?oc=5",
+  "source": "The Korea Herald",
+  "time": "2026-12-17T05:59Z",
+  "companies": [
+   "TSMC",
+   "Samsung"
   ]
  },
  {
@@ -193,8 +214,8 @@
   "source": "shattered.io",
   "time": "2026-12-17T05:21Z",
   "companies": [
-   "NVIDIA",
-   "Anthropic"
+   "Anthropic",
+   "NVIDIA"
   ]
  },
  {
@@ -270,6 +291,16 @@
   ]
  },
  {
+  "id": "29db80c52b9a",
+  "title": "Micron stock surges on expanded Apple deal ahead of earnings",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaDVNa3VBeHJRaEplVFBmN3J2ZkNmbzI5cWFfclJ6TlJDLWo3RGtrM240dkZTbk9JbmFNZVpPVTBkY1JuZXFtemFtOUU0bEJaQmJCNzlTaWJKREVROEJQa3JfNnhlLXNSamxnUUVRcUNqWmhQd1EzUGdBSGFCUDd6UnNYREhYZUtFUTNPYTdoZXBsQlhRN0l3c1pFQmUwRUxDa3gxb2FMMGZGN1Iwd1pyZW80WmRSczZaRjJyMmp1VDFlODZRYXB4ZFhhTzdIS185YTBGVER4VENxTnhON1l3R2Jn?oc=5",
+  "source": "The Economic Times",
+  "time": "2026-12-17T05:05Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "92d1e58cca7a",
   "title": "Micron Announces Major Memory Deal with Apple",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONloyZHR1RGw5MWFWS3hmLXhHbnFyQ0NVbHdfemkxeVVZbmZvZGhneDB6M0VKTmtYQVFiQ3NuUmZkU0ZJUFlGN2pvQUhycDZlYTlRcGtsMkZudzlPLVBHN0VtZll4bkttc241NDdiOVdTUXpZZWpXZ1RCTUJGbERHNEhCdDJOVnhZUnV0T3h4WkMxNWxBb0oyV3lBTGJBWHBqLWsyaHF3?oc=5",
@@ -287,6 +318,17 @@
   "time": "2026-12-17T05:03Z",
   "companies": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "7f0fa6b9ab7e",
+  "title": "Anthropic Seeks $17 Billion for Nvidia Chips in First Test of $500 Billion Financing Plan",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14QU5YRlVhTzlaVS1qaUdfYXVDS1p2VkJHalJPMkNqNW53VE9vSHYzbTg1OS0zRGJYSEFBT0J2bHRRaHE3VHFST3B3SUwwQzJGOFdNbkthOWFna2doNjhpQw?oc=5",
+  "source": "kaohoon international",
+  "time": "2026-12-17T05:02Z",
+  "companies": [
+   "NVIDIA",
+   "Anthropic"
   ]
  },
  {
@@ -3311,16 +3353,6 @@
   ]
  },
  {
-  "id": "cb0ea84ff0ed",
-  "title": "Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2Fla0hOWFdCV2N0dlRKeWNPd2dzZmhuTkdXa3NsLUlFZ25SX2xPd240Tnoyb3VnVTlSS0xRTmk1VkhEcG00YlNrc3c2QTNFRVNudmRjYUtnN2V4NGd5UFA0REEtQXEtbXZ1bTVlSXlNc0QzeHc3Smp1OWtJb25SeU5HbGRkMEt1SkFKQk8zbEM5Y1Q1amtyby02WC12c09ocmRYcGlR?oc=5",
-  "source": "The Information",
-  "time": "2026-12-16T23:15Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "581f2741676a",
   "title": "Intel Core Ultra 7 4850K and Ultra 5 4650KF \"Nova Lake-S\" CPUs Show Up in Geekbench 7",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnVldnE2RENBSkJGWHR1UHpqX2NaLWtsWm5lN1BTMm03MEdnc05ZY25OektBX1NGUTkzajFXWVcydUliZDBScEs3OXA1ZzdtM1NJN0M0akFWR0l6cm1fM0pJaGlONzUzRzZmVDlpMVhkR3NERFV5d01tczNNZ19yaEw4LTZ6TVVURTdNeGlUZ2oxd2hDTHNiV3MxNG83ZmhpR0NEWUhaSlN2bnNxU0ZaOGloODJieUltd2fSAb8BQVVfeXFMTlRaa3M5YTlTZDlqUU9heVhLYVc0MVFzTlFETnZaMW1faHQ1OHFBb0luSFdyOEdUZDcwT1BnbDlLWDhzYWpOSGlaenpxSm5CVmZVU183OHIySURsNHRHaFIwaFZrYjBNdVQ3Zks3MHRHWjhwbnc2R001dmhpRm5MNGVXYlNpck1rb1kyVXQ0Qm5lal8zNFhBRlVFM3IwVGxlSDJvSEVFVkJEVlhCdEZIQ2hTSWZVZGl3VTFuR0NKMWM?oc=5",
@@ -3358,16 +3390,6 @@
   "time": "2026-12-16T23:09Z",
   "companies": [
    "Oracle"
-  ]
- },
- {
-  "id": "1a9033921916",
-  "title": "Anthropic Withholds Full AI Report From UK Lawmakers",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUdTeVhuYk5NRFRWWEhVR1puQkZ0M0VzcjgyZ3VlaXZZSTFIXzBocExqT1lvR0ZVZkgxVlBGTUhwT0o2TkFfTmhNS3RCdS1Uc210Y1hpMnFxUUVQc2FxTDg4MHd2Q2hKb3VfdzNZdHRULWh2S0pCVVI4TzMyemhBZElVcXJWd3BfbElxN055bw?oc=5",
-  "source": "The Defiant",
-  "time": "2026-12-16T23:09Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -4148,6 +4170,16 @@
   "time": "2026-12-16T21:30Z",
   "companies": [
    "Qualcomm"
+  ]
+ },
+ {
+  "id": "df063e913986",
+  "title": "Intel Options Spot-On: On December 16th, 439.9K Contracts Were Traded, With 7.84 Million Open Interest",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN09FUi1LYUNGelJ6LW1TdDVmb3hPOUd5aXJ6RUl4X3ZuTXNmZ3I3T0NReEJwYXRlZ21HYkhDb29CY19QdFJBU3VBSGI4TnZhN1dWTFEzVVUzbDhtQkN4RWpnQnpiemRIa3NuZjlxUHNsaHdXWkdNX3BUX3JkX1N0WmNiV1pTcmVKbzgtN3NvQmtPM2dpb0xxWVB3V3BlbGNW?oc=5",
+  "source": "Moomoo",
+  "time": "2026-12-16T21:30Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -5534,16 +5566,6 @@
   "time": "2026-12-16T16:52Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "075cf24ebc08",
-  "title": "Türkiye Detains Two TV Actors Over Suspicious Death of Former Intel Official",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNzRkcjhHektHVHU3YmxhYmY5ZU1ZMENsUndWSXhMWEg3emtRMmxfWTRsY18zN09ZU0xiWWQ1Sk9kQWY3MXhUdmNhMXVTa1k4RTJlbF9FcXQ0d1c2TFgyVWRoX29MVkhpVDZORHZtUDkzN3FXR20xM0ViLWt3a2N2SWQ4QnVYX1F0QkxadXd6ZmVYaVRBWTdRM2pJWU9kY2JmbnFJbFJab2pQN1RZ?oc=5",
-  "source": "Caspian Post",
-  "time": "2026-12-16T16:51Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -7482,16 +7504,6 @@
   "time": "2026-12-16T08:33Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "8181f8d59fda",
-  "title": "TSMC to build $22 billion chip factory in Texas: governor",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUJrdzVnNWJzVFdRb0NCQXlLSW8wZkxSQkwyS1FCV0xaaG50YmctQUdyQXU1QUItbklReVdlcGI1Mk5vYTFJQmJYbjVzdndUdkMwQTlyWUpyY2ppNFNpZUk0Z3VUaWRaNkZTNEZKOUxhcmdZQXNpMTNHTjJ6aVNiR3ZZZksyTGFXOGM4alpzbjBKTzJYVVk2c05SeU83OV94VFgtX0ZfeU9BNFk?oc=5",
-  "source": "The Standard (HK)",
-  "time": "2026-12-16T08:33Z",
-  "companies": [
-   "TSMC"
   ]
  },
  {
