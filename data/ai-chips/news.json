@@ -1,5 +1,45 @@
 [
  {
+  "id": "c01f42d4988a",
+  "title": "$200 million Nvidia chip theft highlights Southern California cargo thieves' shift to AI tech",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHI0VlV0eV94REQ1RTB1cmRKYXRSd0IxVFQ4UnFEbjRnSmNfUTNuNWNUTUxpa0lkTnhKUkZjYXMtMHlfdUlBbjhYVmpGb19WeGEySGVYUHFyYk5rUDVZWVRwaU0zQmFwSnB3SVVnSzMwS09VczNMaHQtUHVtR2sxbnhLU0ZfNk5VeVRlYmtxTVNuenBVUXYxNVZGYnRtQlBxMDlzb3ZoMFFMN3MwVnR1TWZHNHV4ZGxQNFdocGxR?oc=5",
+  "source": "ABC7 Los Angeles",
+  "time": "2026-12-18T01:53Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "b3881d4f3a87",
+  "title": "SpaceX Developing AI Chip With Broadcom, Sources Say",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjl3dWthTGtNc0RDeUgtNnhiVHA2ZWlGVU9hM3ZtVGZYMEplODh4SHY4SHRZR2RYbHF1d3FBWlE4amxSYXZPS0gyVWZYR1lGb0dJS25nMXlfUXVhRnh5QkI5ajQ0dVNSQVpDZzdZZzZZbU1TaWcwRHFXalZFSGVjeVhFemJkZFVDb3dzM1dzclNxSzg4UmgzT1h0bUZROEdiSkZHN1RjQzVGQmsxQWlB?oc=5",
+  "source": "Hoodline",
+  "time": "2026-12-18T01:52Z",
+  "companies": [
+   "Broadcom"
+  ]
+ },
+ {
+  "id": "6e5349b4166f",
+  "title": "Powerful new OpenAI model raises questions about security",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
+  "source": "NBC News",
+  "time": "2026-12-18T01:52Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "c4f8ddc2c5d2",
+  "title": "Samsung to raise Texas chip investment to $133 billion, adding 3 new fabs",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1TFg3MmltQms4UG1ZcWJkNHlHZzBVUkJBajJGSFBlWnVqbExnSEhSbHhUYlBKal9OUjRsSFJVXzNiR2ZsX1hhOEh4TkZVNWV4TzlTc0Y1WExlT2FsalJ2bWMtU0ZwYkt5Q2xQd3NUYnNlSW8?oc=5",
+  "source": "한겨레",
+  "time": "2026-12-18T01:47Z",
+  "companies": [
+   "Samsung"
+  ]
+ },
+ {
   "id": "d8db9398f2ce",
   "title": "Micron Profit Soars 800% to Record $47.2 Billion as AI Memory Demand Fuels Growth",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SG1UUzhncF95NkhMenBmcHRneERuVmtGb2pCREVsa19LNHotWnc3T0VaQWtTdGpXd01vZUVBV0tfTnpQT3Nud0FzR2k1NWZLWm1CU2xnbklwSDJPQ2xWQg?oc=5",
@@ -17,6 +57,16 @@
   "time": "2026-12-18T01:38Z",
   "companies": [
    "Lam Research"
+  ]
+ },
+ {
+  "id": "21381272eb9c",
+  "title": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGQtLXkzVzlpU0Y3TzJGbFI2YmR4S0MzdGtJeGtpa0JQZmFRR0ZvbjJnYklXVUx4cV9Qd1BQT3F5VjJwY19BUHloNGpVckxyTG5VbE5BVHZUTE9ZWFdHSmRQMHVLQUxjQjFSQTFOVU5NR2J6NnBkTDRiZU42bEYtWGFxZzRpZ0tfN0ZHTmV5OVJrQ1VlcG5kblpPRV8?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-18T01:38Z",
+  "companies": [
+   "AMD"
   ]
  },
  {
@@ -96,8 +146,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-18T01:25Z",
   "companies": [
-   "NVIDIA",
-   "Foxconn"
+   "Foxconn",
+   "NVIDIA"
   ]
  },
  {
@@ -161,6 +211,16 @@
   ]
  },
  {
+  "id": "f1511c2f139c",
+  "title": "Micron Announces $25 Billion New York Memory Chip Facility and $200 Million Investment in Wolfspeed",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLVducHBXQ1RKRTBzb1RENTRXaFhocVdHelZQNThlWnRhRE1kVkZ4QVl5ZTRqcGphY1NIZUg0TVVZcnN0WjlzaTNYVlRVaU9OTThNTkkzZzMwQWVMenUxdGMxeW42eUY1WXNIRVJCRTBDXzJmRU9yVFJmcl9JQTg2WUdqdHhSX05vOE9rTFdfWHIwUEo5YnpGc0x5Vi1kaUhQLVR1LWNLb2EyODlWdzNXdjU1RUpqWGRZMl9nLTZxT21QSmwwclhhYTV4Wkl2UzlLTk1BLXE4ZXZvN3RYaDMzY01hSGowVnlFeTktdHVVSWJuSEZUU0JUWlRoNnpLTE1XclYwRXpSaTFPUHR6?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2026-12-18T01:05Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "670994a09420",
   "title": "Database security is now a continuous engineering problem, not just a patching exercise, says Broadcom",
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObFpPTnZHWFI4T21WQ2NQY2ZFbFEybDM5NFpkaWozd2RwcTdkZ0dxcHRBTjBxODBOODVJMzFKTlNsQThZd0NIeFk2VVAyekZKek5XeEFHRjMzSncwbnJIb1NiMmFGYXYxYnFteW9Dd0lpVzJtNGdRM1RYbWZSaHBNRWU2VVdRc0lUaTczRzhaMFdFRDRkZUh2aFV6Z0FoYUlmT29CbERiRjNFSVB4MzJOMEw5RG9KNzI1VkpWY092RG0wWERucWVlSk53cGhxNlVvQ3gtZ2JCcVZvcTZ6TmdIcg?oc=5",
@@ -187,6 +247,16 @@
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUS02bGFDWkxSbnhXdl9mZjd4QjE3VFhSa3pHTTdadWllVnFkdkM3NVpqbS0wS25vSl8wVkNlWEF6aFJQNmFZbmFxeE9vaE43dUJPdEJoQkdTNGR5ZkhmU19LWWx0MnA3c3VuVGhTYUhuZXZ1MHNvNHJSRWdPU3lLcExZaWE3NUJhN3RfQndWQnlVOXlObnc?oc=5",
   "source": "Nasdaq",
   "time": "2026-12-18T01:01Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
+  "id": "855ac088f83d",
+  "title": "Thousands of Jobs Coming to Marcy With Micron's $25B Investment",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd2U4VmpoWjh1bWRJcWhlV1VMM2dkaDg5RkRrZVZSVzdEQkd4YlhHWXNtaGROWXFXU1V3VTVFQkxpWGZzOGwyRTh2d2VGM3NmYWxpaUt2M3pzTVJmLWg4Q1FMaHJDeU51Y0RnUWE1YkVGTlBwQm1TME1UTHYyOUdjdWc3QUt4RUFrbVY1VHNJQlktcWx0OXJrQjFYWjlMUmF1N2dlZk41RDREWld1d3NWdU1vRFRrRkY1b1BiOWFZRG1QZFZmZDJRWjd4UTd2VkV4YTBv?oc=5",
+  "source": "WKTV",
+  "time": "2026-12-18T00:54Z",
   "companies": [
    "Micron"
   ]
@@ -235,6 +305,16 @@
   ]
  },
  {
+  "id": "9ce6a91d5047",
+  "title": "Nvidia's Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGd6STJsU1dHZUpwbFZ1alZEa1NHYUVycG9YV3pqWFh5MFpDYnQyaHJuZ1dvMG9JNW9BbG1LcVN1S0hteHhXV3ZfeURmcWllTU90UW9KNHFvWUl3X2RWZEN1aUtDZlJqNTFVTDJmM09ReFlaZ1dnRlhXVVFXeTBGMDRmdWpubnJCSnJYWjA5RXhlV1lOcS1NNDZNNkFNNThmLTVVM2N4ajVRSFFTa1RScG9YTEtRWi1BRjRvLTItZENvZlF2dUUyRjdR?oc=5",
+  "source": "Gizmodo",
+  "time": "2026-12-18T00:48Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "1b09340d0c0c",
   "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
@@ -256,6 +336,18 @@
   ]
  },
  {
+  "id": "0e3d43d6d283",
+  "title": "KOSPI Struggles Despite Nvidia's 12% Surge as Samsung, SK hynix Slip",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDZmYzU4eDBRSlVMNzVYRGRWZGtqNzA5OWRLWUx6WTlzbGxzTkFySGxfdXJXaGZKRHdJSUJkMmFwWWhrQU5KNjdyNHBLeldhZFhvbmhjQ3VPUUZCZnFBTlJUTzRfMU5FTkhEZmdnblIzRXljZXFCVTJmNDdWTDNhM2dRN3pkNVliaVV1Mm50c3BhYkZsUnNXbFNxUWxPTGo5V2c?oc=5",
+  "source": "Seoul Economic Daily",
+  "time": "2026-12-18T00:38Z",
+  "companies": [
+   "Samsung",
+   "SK hynix",
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "9c5ef509f340",
   "title": "Micron's record quarter rides on memory prices as consumer demand softens",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjdQV3doc1JjY2RHU1ZROTVVSzJXdFZXVW5rTEI4eEVHb3pJZF9uMXRPeWFtWkQ2UFVRNTl2MkllSnRrWmFaWG9hR3ZFZ1A3TG9VRHpMS1RKMWVPUDFuWUlZendpSmlnXzg4RzNwZ0dLU05RQTh0alRtbS1fUUlZOTQtTjZlYks1ZDNBWA?oc=5",
@@ -273,6 +365,17 @@
   "time": "2026-12-18T00:34Z",
   "companies": [
    "Micron"
+  ]
+ },
+ {
+  "id": "f37d5fac363a",
+  "title": "[Photo] Samsung Electronics and SK hynix Also Open Lower",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOVdXMG04T3VRN2tyS2xudjhxb1lsYWRXWm9sYnZ1V1JSZmd3X1VRX3dHT2FNUDE3bjJMRnNzYUdZTXZ4QkI3Mm1nTDA4QkNnZnlPdDlCUGZUcHViRUNFY3pmWm8?oc=5",
+  "source": "아시아경제",
+  "time": "2026-12-18T00:34Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
   ]
  },
  {
@@ -314,6 +417,16 @@
   "time": "2026-12-18T00:27Z",
   "companies": [
    "Micron"
+  ]
+ },
+ {
+  "id": "358a726a71ba",
+  "title": "Google unveils cybersecurity AI as digital threats escalate",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEc3ZWN3Zlo5YkRpWU84dHg3TzNPR1pnQTVHdy13eEZTRi1kV2Z4ajJDOG5fRkxyTUpxNGZHeTBCWXZtUTZSb1hKV3ViR1FuUVFZWGxPb1Q3aHJtdVZSRERadmU1SGJaZzF1SW9VQW5XWDZpcEtBSVE5ZmI4ZGctLXNJOEZPSEwxTWpCaDV6bkEzZw?oc=5",
+  "source": "Yahoo Finance Australia",
+  "time": "2026-12-18T00:27Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -370,6 +483,16 @@
   ]
  },
  {
+  "id": "3fed98d10b9c",
+  "title": "Qualcomm (QCOM) Jumps 6.9%, GF Score 87/100",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2Z1Q2hPOVZFWjE5bzNkdlh4MWdRR1F5MG44T3p6WU9jMDlpWjRTR2l6bExIVmZKZFNUVXlNWWxCU0V2a0ZpbHBKOUdNcXlxYlB5Rk83YWZ2a0E1RFkta2F2WGpjdUZMV1hQaFVHbkxScjdJNHI3bFEzOTRjbmdiQl9B?oc=5",
+  "source": "GuruFocus",
+  "time": "2026-12-18T00:17Z",
+  "companies": [
+   "Qualcomm"
+  ]
+ },
+ {
   "id": "766d7e4d73a1",
   "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGxEd241Y1FqdXp4NXVZMGpsbWZtQ3EySVRHRkt2VDNTTEt6ZmdOR2tid0cyakhmNTRUSEFMOE9iTkRCVjRfbE5ScjBldG5iZXVYRm9GQ0RsX3ZNX1FqQkNhbzdRcGJqdi1VVW9KNXdsTXBSWk5YNlhFdUt0cHUxckVmS1ZnamFlN1VMRHRqdjRlWDA0YmFCdDNBdzBXeUtDV2VqR0tudkN6Q19YWkhGQi1hVmJtMlNkYURVazVFdnJ6UQ?oc=5",
@@ -407,6 +530,16 @@
   "time": "2026-12-18T00:09Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "ba9559e78b8b",
+  "title": "Google Knew Schools And Parents Wouldn't Like Gemini Being Forced On Kids, Report Says",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3NtTjlXV1ZLd25TWm4zSVVYeko4VXdfRnN3WlZvRC05cXN4MEVYZzhXdllHelBER2ZEMGhRQ3A5RXRLMFdSVjl2QnJ4U2Q5MndFYUZmQjQzbVVtMktVeGlLcHlZQ2lkYlVQYWFOREQ2U2pPczNEZUFJR2RsSWNvb0J3ZXpCa1pwOGFHWWJJSGR0aENQQTFGeWI4SnFVMVhWaS10aVY5Vk5PWW5lZzZWY0pmQkZSSmhpOVE?oc=5",
+  "source": "Engadget",
+  "time": "2026-12-18T00:09Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -703,6 +836,16 @@
   ]
  },
  {
+  "id": "eddcf3eb23c9",
+  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5",
+  "source": "BBC",
+  "time": "2026-12-17T23:22Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "6712436771ba",
   "title": "Micron’s AI Memory Demand Looks Solid, But China Is A Drag",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdk9ublIyQXRlcDJVSklqTFMtSTFtR1lRMDlGMnZlX1lHdFNsc2RFU1NseWNvcW1qWFA5Q3ZJU3NkbkVnWlNyRUZhcVpJeHBWMUZfeXZsanIxLTdWaFRPZElOd2pzcE1TcnY3RlF5NGtzM2tXM1poNTJDSWNWMGdoUi1n?oc=5",
@@ -750,6 +893,16 @@
   "time": "2026-12-17T23:18Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "3d0a519f2e78",
+  "title": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDIxdGxhZVBUWlh2WDhmVVJpVndFRG04RjdqenJfbzdIckwwOWpRd0JOWW8xbTkxN2lqVlBVejZUTVVhcFhpRk9sZk5SQkMyMmFMTnRNSS1XUV8teDQ0SFJKOHc0Sld3cXdBX2VVUTZpZkdkNnZsNmx2VS1maFRzeXBROXVhZE03QjF1c0w5WFlOWUgz?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-17T23:17Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -1229,6 +1382,26 @@
   "id": "7014f55f1ed8",
   "title": "Did Micron beat earnings? Yes: record $63.6 billion quarter, but shares slipped after hours",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGZhNnN1aGZrRExvWER5ZHVIbHRwNjhvUFlHbXpld1hNOFJvUm5YZzE3SkdEQ1lYWVN3RDMwdkdGX2NTcFN2UVozekdpa24zM1E0QWZPUVNHNXFQQkNLUTJGbU5kRVFNUU9OYW11aDRheDNBeVRPZ1JOWE5UcXh1Sm5jMHd1a1dlVXgzcW91a0t6V3ZGX1lIWGY3XzBlakFvTTdETWhHV3Z2ajMxLWVjQktCcw?oc=5",
+  "source": "Nacionale",
+  "time": "2026-12-17T22:41Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
+  "id": "eaa45d43e6c6",
+  "title": "What happens next for Micron stock after earnings? Dividend dates, the $36 billion buyback and the next report",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1JyQmJmVkZjQTNVWGdyYV9qOWsxVTltTlRodi1kX1E2NnEwZEhfa09vemdBZzhiZmJfb0hONzhXZ3lyZnF0Q0RROUVkTVp1bFBaTWRTbG14dzR2NDRaQzBGRXJEODkwT0dCaVVZZmRDd0JsVDFPUGxKei1HT001dUswVTBvdEZSYktUTGFtazdhNWlGcGV4U0JXNnJLdkluV1JsR1I0c1RLTWZFTm5RTlJR?oc=5",
+  "source": "Nacionale",
+  "time": "2026-12-17T22:41Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
+  "id": "6f9df7f77342",
+  "title": "What could move the stock market next? Micron tonight, quad witching Friday, then a short Christmas week",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2F6bzFJNVUwbURLODFENk9NQ2U3SkV3TUl4cWhfQXZ6VnJZclhBM3NXWlVVYjVoS0d2Z3ZTTzN2Q1JJOTFSaV80MFlfbTJLTFVMR09zeVdPSFlvV3gzb01RcHBqX0tNYWxSZDBEZTdSRnp1Mjk4TklVVThqd05nYkJNSlg5LW9NWktoWjQ4eHJWY3VINDhhOTVFSDlUZU5sM3JoWHIxd1BHREkwWkRad3hlSQ?oc=5",
   "source": "Nacionale",
   "time": "2026-12-17T22:41Z",
   "companies": [
@@ -1790,26 +1963,6 @@
   ]
  },
  {
-  "id": "65e81cf17559",
-  "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
-  "source": "The New York Times",
-  "time": "2026-12-17T21:59Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "282255f1c27e",
-  "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkxTVUZDSWY1UzhSMDk4VDBCSnZTdncxLTlXdWZ0anU3NXB2R2JsV2JEZ2lEbG5ZQTE1YjRDdUtQMTlqbUhOYlZtUkxHcXM4Q0NRdF9FdEMtT1oxMkdMVC1QM2NOM250NHJNcmdwZTJzRVdScXZLeW9FVUJWQlMzVGNudnJpZXJqT1pSQnJIc2NhMVNo?oc=5",
-  "source": "The New York Times",
-  "time": "2026-12-17T21:59Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "e075160cfc82",
   "title": "Form 4 Advanced Micro Devices : Forrest Eugene Norrod (EVP,Networking & Systems Strat) For: 15 December",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUElvanZsMFBUcktlTUh2WjIyNERpMmFVbnhZQmdscF9uQ1I5TEJpV0Q0amlSWkxYU3loZDFvcFNIMmlZejhsdW0ta3hHS2I3ZzIwcDVQaGpKRTM5cFlCMG12R3ZweS1neFNKdkZzSXhDN2VzV0ZSVGljeERtU2s5MXlILVlndEFVdzhuSUNlcGZMdmhmRlZwLWFzbEhrWS1lQzk0MTNRQ2JKYXZyUkRraldLVE9Ha213d19rd1RjOFFfejZUUWRHcWctSHFIdWRVUWpPSU1LTzFGNkVZbnFoTkdmSXIyUU1ZQ2JIak50Yw?oc=5",
@@ -1820,16 +1973,6 @@
   ]
  },
  {
-  "id": "b849f620d610",
-  "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjZZZGpnSVBGODdmZFBpN1kxOEJBQ3owbTRwQXA0SnFjTEhIeGxyNnB6X1FjUXZwT2lKdVZOY1ZTa09qYUQ0cW43T3FEdzczWTA3YjF6SGtBLWpmdmJWdU1jM21oMEFuYjIzYUI5alpHS3BXSkhKX29HQ1RuSkFKalgwZ3pfdDFVa1pyUXV3U0FFTmk3bnQwTA?oc=5",
-  "source": "TheStreet",
-  "time": "2026-12-17T21:57Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "7b86f0b11ee4",
   "title": "Micron warns of demand pressures even as it forecasts revenue above estimates",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
@@ -1837,26 +1980,6 @@
   "time": "2026-12-17T21:56Z",
   "companies": [
    "Micron"
-  ]
- },
- {
-  "id": "ff0dae4f9cf1",
-  "title": "The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcG5jWUNITktrbVBYdGUteWNKdE1GcHQyb3Z3Z2N3X21PZjZNYjZTMWZmeXZpUkdRcnZuTTk0ZW1GZHBUb3RQLVRRR3d3Y0txcFgwelBrRUFGVHZudnlMQXFiR1ctYV9YaGhkOVVHaE4yYlI5VDdicVNXSk13eTRMLWg5Zi1scnhSaktxSE1CQWdQUmQxUGFUMWdqWTlnbXBHZjlib1BxRnZMZmMzRVpLVWM1LVNDUGs1bU8yRW12WmE?oc=5",
-  "source": "WSJ",
-  "time": "2026-12-17T21:55Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
-  "id": "6d863c84adbc",
-  "title": "Key takeaways from Howard Lutnick's Senate grilling over Nvidia chip scandal",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1hzUUloQXVRbFVJQWdLMmdVUHktQmxIVzVOUHBVaU96M29vQ2U4NDhSbC1mREJqWU1QNkJaUkFOWDVFcDhBVDNKdXFyZk9ZR0xQbVAtQ3V2QXFOTW0yYjE5WnhtNHVHU3FkVGRFYXFPR292QnFmOThLbGR3aGxReW0wNHp5MU8xeDJjYVVtalF0N3VlZDlCbGZkTDlqb1pxMWNCb1pfeW_SAa4BQVVfeXFMTTNwaTVLRGJmQzZVUVB2X3pOOXlBeFFRTGtpY3AyQ3ZPd1R3S1JpQWxsRkU2ekp0ZFFQWVVhR3BHZUdEbzNVT3NsX2F6Y0dmTUl0VEVGOHI4dzB6TGI5amhJSjdyMVAxUFNHaW1EMDRHWVFCMFptUVpCbkg2Mm00SHdveUlOUnBvT3kxWGpRSm54WW8tOUFkM0JUai1VbUxZZlQ0dVA3YnVVYngxaTVn?oc=5",
-  "source": "ABC News - Breaking News, Latest News and Videos",
-  "time": "2026-12-17T21:54Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2110,16 +2233,6 @@
   ]
  },
  {
-  "id": "ae042249ab3b",
-  "title": "Micron Beats Earnings Estimates as Revenue Quadruples",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XYTZ1MGZlREdRQlhxekdnbnpzMTBFN0F5ZkhZSFVEQmlYbU0tTVQtajZwN1k5WUNnU3NvaW5KMFRyekh2eHozRkNrTF94MkJwQWpzb1AwWjVrc0JWdlBtamZRai1jeWQ3aUNr?oc=5",
-  "source": "cwibc.co.id",
-  "time": "2026-12-17T21:31Z",
-  "companies": [
-   "Micron"
-  ]
- },
- {
   "id": "749df32b9b55",
   "title": "Applied Materials Inc. stock underperforms Thursday when compared to competitors despite daily gains",
   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdzZsS3FKTXVYQjgwbVBOMGROYWduVEYyM0VCbTUtdGl5RW5rS2JXc1Fka2o5UUxWci05WjY0dG9iX0ktOTVBMC1VNm9RYkFWVG1pVjFUV3FjR2JwTVU1X1lsTWphZ2VncnpuaGlCOXZCMGt2TUVZQUhaLTU1Zm9uUUtMU2VDWUFfdTVjV1RqOWJmUTU0cHJXY0ZwcGFiTEM5UVhVNFZnYnJTQlh5Q3lTRDZoaWRDWE5iemstUjNxdjEwMVNsejA1ZVlpX0pxU3dMejVRbWUwMmRTYU1yandjS2JPTXpRQnc4SG9kd1hhbFc?oc=5",
@@ -2127,16 +2240,6 @@
   "time": "2026-12-17T21:30Z",
   "companies": [
    "Applied Materials"
-  ]
- },
- {
-  "id": "8212d6a77583",
-  "title": "Micron fiscal Q1 2027 earnings: record revenue tops guidance",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yQXN3RmFwZS1fYnZkSUFmaHMyNjFfZ1R6bWloSnptTW10X0dlemZPTnMtUlBYZmF4YUJKcW01UjdSd1pzQzVXMlRUZzAwUEVMUHhIRURaZjFieXZaZDBrXy1EV3M4QlBkVnltR0hhTVNRVG9KMk9Eaw?oc=5",
-  "source": "Quartz",
-  "time": "2026-12-17T21:29Z",
-  "companies": [
-   "Micron"
   ]
  },
  {
@@ -2484,6 +2587,17 @@
   "time": "2026-12-17T21:06Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "5e982e68fc3d",
+  "title": "Apple and Micron’s $8.5B Deal for US-Made Modem Memory",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnpPTTYzeHB1M05vMFFncl9MeHJXMC1jem9MdFZ0SVZPbk5nSDJQaEw5eENzM1ExRk5lLWJORjg5dXZpMWg5Q181dmR5d1RyZFBDT1p3X3d3VEFhNFJGa3Y2OEQ0ZjFlMFhqSTlKakdVb281YU9OT044Qk5ZLWlmSHN2d1lZN2NMNDVXbGp5Mkg?oc=5",
+  "source": "Channel Insider",
+  "time": "2026-12-17T21:06Z",
+  "companies": [
+   "Micron",
+   "Apple"
   ]
  },
  {
@@ -3660,16 +3774,6 @@
   ]
  },
  {
-  "id": "f1039c43c0b5",
-  "title": "Major Labels File to Overturn Landmark OpenAI Legal Win in India",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWc2MmkyQXJKYnFGZG90OXVLT2ptYzRNMElhYWpmYjh6VXM3NEtVbTZpX3hCeXQ1YmVkOUtkSGZOLUM1ejhPMVhNNXBacVJKbG0yaFRQTzRpeEdUU29BOUw2SzlBZjlxTkxHcDUzRGpIWlN3cjIxSURtMFYzU282SXpJY0ZVZi1xb05ySWl4V2FtMjJj?oc=5",
-  "source": "Digital Music News",
-  "time": "2026-12-17T19:02Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "f18414eeefb1",
   "title": "Musk Denies Reuters Report That SpaceX Is Building AI Chip With Broadcom",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmJ3WHZoa210aHVwMXgtUTBKRXVoOFc1aGJmbDFfS1B5RXA0cnNpZUczYnRxcXVsemt4MExELXpNU0dULUgyblIyX093X2w4RlY2aXQ0b0M1amdpY2dnY3BuNkFtYlNMN0owTlBDRUlQbGtnZHlmR1dOb25sa3VPWF9IUVI1ZWtzekdaLXpDTG12NXJaVEQ2VDhTYVVQNXRWUjYwcDQyTnpKdlkyZlE?oc=5",
@@ -3790,18 +3894,6 @@
   "time": "2026-12-17T18:47Z",
   "companies": [
    "Samsung"
-  ]
- },
- {
-  "id": "c0775ed121da",
-  "title": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkZubWNnZzhyaHlHUkxaM1dzZnVqNzdyNUQtOVB5ZTJwOTVMSDYzazdxMVFYRXE3aGs1amQxZ0x1S3YyYmRQYURTWVhtXzBodjU0eW42OVo1VUtyRlVuRlJwQlg1OThXOWY1WFdQby1WMFQ2WE03dW92QTdQbjI5Y1d5d1BzTmhlU0dRM0NWMA?oc=5",
-  "source": "The Hill",
-  "time": "2026-12-17T18:46Z",
-  "companies": [
-   "Anthropic",
-   "Google",
-   "OpenAI"
   ]
  },
  {
@@ -5601,16 +5693,6 @@
   ]
  },
  {
-  "id": "bb5f630c012c",
-  "title": "Elon Musk responds to Reuters report linking SpaceX and Broadcom on AI chips",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0hsREJXbTdGaEY1RjhkOElkeGxFcnlPbXVRUzlOU0xabnZmNU9wRWFXQVZBMGcwaUlGZ1F2V0IwN3FRZXd3dWp4UWhuc0FCLVk3YTlyejF1LU84Tk83NjRDNXZfZXJaSy1JeHhGMWtPR1RJX0NfcFlsemU2N0VFTTBVSGdVMUhGd2JsQ0VLZ05wMEZmTzRwTUlYYU04REhvX0RMZ0RmcTRXd1NMYl9KeHpzQWxfZmdKRUHSAbYBQVVfeXFMUFRiQ0R3eXpDRnluZVNNWEtvbXpoNndTY3dOSlMtYlA3NUFyUVJhR0hvZFNiNi1UOXRBbE00Tkdwc2JTemd0M1EwcF9nSUtxS0tsbi01ZzB0Ti1jb0VPb0FENXZqUEpwYmFYWUY2M0R5a0wtZmVNbENRZ1otWHIzRV8xOVpjRHBYalM2Z0pnUlBVd0FPN3BONlR4R2p2NmxpSDhTT2NMbnhUX2NtV3R5THRGUWEzVHc?oc=5",
-  "source": "The News International",
-  "time": "2026-12-17T15:28Z",
-  "companies": [
-   "Broadcom"
-  ]
- },
- {
   "id": "6cba9421be2b",
   "title": "AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded”",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHdnbWRqbkcyZHFfSXlDeDAzWmVHZ0RMb240YmdXSW5fbGRnZnVsLVhiNVdyX1NYRkpQbjhrdTBOZ3oxSmhySWU0UjBlaTRuWklmbWkybm40STI2cUx3djNmb0xERWduSm55RTBmM3hOU1lUVmxNcDJCaVF2N3dtdDNRLWVmVGxSeXhrbXJsR0NadWE4enpuWmxR?oc=5",
@@ -6681,16 +6763,6 @@
   ]
  },
  {
-  "id": "42c63020530a",
-  "title": "PSA: it’s your last chance to submit a claim in Apple’s $250 million iPhone AI lawsuit",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnh1QkpOX0FjR05tS19LZDR2Zi1KQi14eGtqU0YtMlZ2SG9nbW5KR0xjQ0V2My1pemotM0N4em56ZlhwNjZWcXlDV1JOaER3Y0d0bnZta2VmTE1QRmVQZlg5UWZfRUVackk0ZmdhU3V5eVBYWUY0UWNMRWRaQ1V3WndSaHAzMWQ5ODhNeFVHQ01Kbm1ldzFLSTRjNVdjUlljX25VU0RKZHZtTVpjbFNBUFNUZ1J5QTkzYTBGdldnNXFwaTA?oc=5",
-  "source": "TechRadar",
-  "time": "2026-12-17T13:17Z",
-  "companies": [
-   "Apple"
-  ]
- },
- {
   "id": "4530d3c38182",
   "title": "Hold CoreWeave Near $47: Why Monday’s 9.6M-Share Index Dump Matters Less Than Its $709M Loss",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTJRY0lQZ1F0M2liVHQ3Z0ZxV2RMNjl3VlJINlRaaXJlVUk5NEhZejhocFBBcDdRdS1LMGdvYVdMNTEzcU9keUdPdDhtQWtLVHB4VC1LZjlzVkRJNnFDbUdENVdxQmQ3dlUwdVlvZm9zb1MzVU9zWjRxRDZyNWwtS2VMdmNraTA3a084SkpCcmV4b1JxOTNzVi1nQkRoMERGV2dNMTdLRE5hMFh5ajFiZWtvZzVTT2QxVUhxeG81LW96eEhiVy1aUUFHeHU?oc=5",
@@ -7018,16 +7090,6 @@
   ]
  },
  {
-  "id": "1267b4e7111c",
-  "title": "Samsung’s $133 Billion Texas Bet Has a Memory Twist",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdkRLSHVoNnNSd3Znd1JlTHZZSVY3aFlUWlFVUU9Pc1M5YlBYdEJCYmJ3NnRZVHZXbGM2NFVvaHZIVEd0SGpQV1djbWxIYmhjZ0FlaUtiZ0VzZGtVZWdIdTRZTE80N0g0NElyZzdBV3hsSE1yRUJCcURJa3g1R1JLbm9ZLUJJR0FlT3dZTVZ4dXZOcU0?oc=5",
-  "source": "aimmediahouse.com",
-  "time": "2026-12-17T12:30Z",
-  "companies": [
-   "Samsung"
-  ]
- },
- {
   "id": "ae4079f7133d",
   "title": "CoreWeave, Inc. (I1V0.F) analyst ratings, estimates and forecasts",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13UVJGajF1bmJYdHBYTHZqOEJkMUNXbUJMT2M2cW9EVF8wZmdNc1g4aW5RLVFnSk5sMFlMYTNoR1gyaHdXaEttaWRUNUhVX0F1aU05Z3BkYm0wT0ZWendaXw?oc=5",
@@ -7216,16 +7278,6 @@
   ]
  },
  {
-  "id": "59b260a31a08",
-  "title": "SK Hynix CEO Defies Memory Peak Fears: Fixed Prices Hold Firm",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjWEtsWGNxSlc5bVg2WmNGNDlHZWZVOF9IYy1YOUNDSUJLQXdlQWdoSTRkb05LTVprVDFHYUl1Q1dWbzRrMnlpMDlZeERSMFVDTGNhT2Fod0RKbC1kYk5Ic0RZRFc4M29JOTh0dURUNVpKc2d1?oc=5",
-  "source": "Businesskorea",
-  "time": "2026-12-17T11:55Z",
-  "companies": [
-   "SK hynix"
-  ]
- },
- {
   "id": "04687fbbc4d2",
   "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
@@ -7297,16 +7349,6 @@
   "companies": [
    "Huawei",
    "Samsung"
-  ]
- },
- {
-  "id": "3be4bc554848",
-  "title": "SKHY: SK hynix says no decision yet on a Japan chip plant",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjX1ZabmhLU3lBdnYtUDlVYXhFbVp1YXZSS3hraFdZVUxQUWI1ZmJIZ2V1Z1F1Sl8weGdoQTllRmVsNDU3X3VTQzk5c2ZWS19vVnZLYTlQQ1BkU09ydkhLNUd0YnZUMkNhM0wwSk8yVkRpWE9sWXI1c0piMk5hUQ?oc=5",
-  "source": "Quantisnow",
-  "time": "2026-12-17T11:24Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -8503,16 +8545,6 @@
   ]
  },
  {
-  "id": "b290c142f478",
-  "title": "Advanced Micro Devices Shares Gain in Overnight Trading - Advanced Micro Devices (NASDAQ:AMD), Bank of Am",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHo0WkRKbmZPVmt5R1FCdEJIYWwtc0tVRUZtQUhVMnlvQWpLN3lHdU85SnJRSW5HakY0ZGtnTVdZUUZsQl9YZ2Rsb203bnVYdFl3YkdtZXFkSjdWMHFIWFBvU1BPeUNqQmt3MHpacmxpY2E4c1lIVGpPYVd2RlRWRHZCNlJ0dHJKRmFMWU5TSDBxR3hwT29vY0pCVnU3V3RBN091cmFEQlhzLTBnRzZjMVV3?oc=5",
-  "source": "Benzinga",
-  "time": "2026-12-17T03:18Z",
-  "companies": [
-   "AMD"
-  ]
- },
- {
   "id": "46d307ebf40f",
   "title": "Qualcomm Pushes Business Transformation Under Pressure, with Data Center and Automotive Opening Up Growth Space",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUVJUS1ZfLXhGOUZTMzJlSDRjUDNlbWNfakRrV0Z0S2IzUHJFZURpZkRuanNpckd5X2NreHNsZk9HT0JHcWJXWEM2VHNyTFhPWW1LOV84Vnc3SzdDU0VESEp3VldzcUFhTWtIWnpSelJqMjZlMWZPYnJnZ0ZXUktMWW84WUc3R2JYVXlfN3A5R0tVX0YteWNWVmZ2N2llVjRGRnEzQ1FJejV5aUxJOGN2YUhfNTRoWWFiMi00ZFBjRC1rUGppbFBNa0tvVk1zMVpuUE9EMGJjZHc4cXM?oc=5",
@@ -9169,16 +9201,6 @@
   "id": "6ac6be8d7f05",
   "title": "Form 4 QUALCOMM INC/DE For: Dec 15 Filed by: Palkhiwala Akash J.",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEl4bzJxbGxzQTZlTEZUZFRZTEVlbFY0c0ROb1ZzSmJuT29YYmdVRDVoYTBIVDdLN0YwOXJoQXdpeU1STjlEbERuejJVbjRUVGtMMXRNZjItOXU4NGJyVHVQQW41Z1JiUXNSaGJDYzRuTjdzUk9iZ2RldTRwXzFqOUlXc2EwTXdodDlXSk5EdWx5WDRYNTY3RDdoeGQ2eDBpWTVNaVhJZkNFOVZETWU5QnpVdG9SMEx2dTdiMUNEeW4?oc=5",
-  "source": "StreetInsider",
-  "time": "2026-12-16T22:43Z",
-  "companies": [
-   "Qualcomm"
-  ]
- },
- {
-  "id": "4ef8bdcc863a",
-  "title": "Form 4 QUALCOMM INC/DE For: Dec 15 Filed by: AMON CRISTIANO R",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDQ0NXRuV1hoSE8xbFRTY1VvY2xPNzliMHo3YV90Ynp4aHlYM243amtMNDRzb2lmQXp1NjNQaGY1NzZNc1pxclJDUmRkX3IzZDVldFZKM1FWLTFkTjd0V1BWdGp6MDMyNUEtb3VpWjFlTXhyR1g2TlhROWhqXy1NTmEwX2JYTVlrcGM1M01SeGJNWEJsRVVRUC00NXZPOHYtMnVBY0VaYlhlZ1R4bkJTRnVOX0h6SWNZcUl1Sg?oc=5",
   "source": "StreetInsider",
   "time": "2026-12-16T22:43Z",
   "companies": [
