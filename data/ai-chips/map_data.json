@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "industry": "ai-chips",
   "title": "AI chips",
   "columns": [
@@ -1575,6 +1575,36 @@
   ],
   "news": [
     [
+      "2026-12-17T23:54Z",
+      "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery",
+      [
+        "Anthropic"
+      ],
+      "Beinsure",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm1Nb0lHWkpjYXhVTkFUWVRVLW91SExzVF9JZ3NGUnJSMGZPSjZkeGxJbExZaURJSkZ5bUlVajZZeTZxQ0x6UzUwWEFvdjVDQjRMQVJiYXN6SHdfZ1lnOVFPWVdNVUFjc0VMam5CbXkweW9JOHBpV003MkFIa05VbTRleExqU1huRUNoSlRFa19wWGEwNnI2V0ZVOA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T23:49Z",
+      "South Korea's Samsung expands U.S. chip investment to $133 billion",
+      [
+        "Samsung"
+      ],
+      "upi",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXVId2E0MmFwVk9MOVdqVDR6ejVfQmdLd01WejFIa3M0bGpXMGI0bi1mMVV0YklmTVNwVVFVSjk0blZlRF9YWEpvX1N5Ukx0OW1BRTlFUGdiY0ZoVmlTa3pCS1RHVnBSbjhwOGdrWmVUeFgyWXFVa05yano4S090OUFIcDJzd1pXM2ZjV2ZnRmZiNTdrTE1XVFdhQU5WZ2cwRG1fOUtfd0kyeWI3M1Nj0gG0AUFVX3lxTE40aFhndlVKLVlaR3NMNkFEZ1Nvd3RBaTN3aWdmRjZWVFdacUtnU2JUbndTS2VkR3pWNkstWGI3MzJtNmFKV25vb0ktU21vNWpvb0xLUlJaMkUtYkc5anVSX2VxVDFfUkZMd2drRnVuZVBOMXJST3R0bU5iNVRXakZ1T00wdkh6ZkhQc3BjRU1yRnNDSklrdldiRXFxT2VzdGt5OEFScXExU1hUUmVENnZPQmVPQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T23:41Z",
+      "US Commerce Secretary Howard Lutnick denies wrongdoing over Nvidia chip exports to China",
+      [
+        "NVIDIA"
+      ],
+      "DW.com",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMC1mcGdsNTVKX3kza0pDTDRIdGd1b0c5TklsWVdya0lIWEdRUlB5eXVhaFh4cVdzNjhCWUJjalJGdGwxWk1OWUVKNHhOVmtVdjVzdWZBWGJxNVRCM1Y1ZnNrM2FRb2xUdy1vZEJIMmRSQ0QxQldtSzc4ZHNwNnFqc0pjV09FYzJpSW1zai11Y1AwRXgxREpOa1E0SmhJN1ppR3gzVdIBpAFBVV95cUxNTERBVkhaNzdNY3QyVTNiUkt6RjBiVlFLLUpNbzl1MXZWTnZYWTRXeENCa1FMNWRqUktyaGd1ZU92cjRJVzRkOXQzWG40SE5qalAyakhJNlF0V212cWV0aVc3aWV5dVRVb1BCV1hwYmxsX2FaTTE4ei1Sd3lMbmdYT2tudWRCb2FXZXp6QmVOVjhSamY2Y2xjN19OZjF6OXhGZVhreg?oc=5",
+      ""
+    ],
+    [
       "2026-12-17T23:34Z",
       "Micron Posts Record 70 Trillion Won Quarterly Operating Profit on AI Demand",
       [
@@ -1675,6 +1705,16 @@
       ""
     ],
     [
+      "2026-12-17T23:16Z",
+      "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+      [
+        "Arm"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEJZc2pXc0pITWtJcTV4cUhSTWxnd09NQkRGZ0Zmbm44czg4TUo5UlRCSHRtZkxFZkF6VEVaSmVhUnlXZFkxSEN5ZGxWY3VoQzJZdTdwbWdLZUJRX3pDdS1EVDdMZDlMMEFlSGtVYmNlaHlWM3hQeGc1elJWaDNQWjdRMnF4ZExBNFF2aW53clJ6MmpYMFE?oc=5",
+      ""
+    ],
+    [
       "2026-12-17T23:11Z",
       "OpenAI's IP Theft 'Death Knell' For Local News, Suit Alleges",
       [
@@ -1692,6 +1732,16 @@
       ],
       "The Mighty 790 KFGO",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjJCLUljVTROWGtQb2s2bUhmMGVhUTlpOWgyVkhCMW1YNVhjX0tFdWpkMXBodWp4QzZnc25wMkljSm9lcWk4MzZxb1lXYWlWM2NsUzZjM2xTSC1Sa2F2aEZsTFVFbVUwSlFnQ0loSDZaWnczd0NRWWxUQk45QVVJeThXX3hFR1dHcWpqTEJIX0J4WTFUZFE0ajdGdlBUR1Vab0VxNjY5QzNwSmRPN1ppbm5iMA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T23:11Z",
+      "How Anthropic Just Kickstarted Another AI Rally",
+      [
+        "Anthropic"
+      ],
+      "Moomoo",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXhwVDJUY1Qtc2xXcjFIMWNsc2EweGlQZ21fTy1XakJQX1dlVUh0YmJLU042d2NPcEh4YlV4X2pxQ19QS1RKS3pyM2N6TkpUa05iTVhJQTR2emFpWE1Dck1EMFVxTElneFZtcGNqT3NwX1Vqck9LalVrV2J3a1lfVlZ6eV9uai1LcmJ4N3VseDRiSVhHNVE?oc=5",
       ""
     ],
     [
@@ -1875,6 +1925,17 @@
       ""
     ],
     [
+      "2026-12-17T22:50Z",
+      "Compare Samsung Galaxy S26+ vs. Apple iPhone 17 Pro",
+      [
+        "Samsung",
+        "Apple"
+      ],
+      "GSMArena.com",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE41bkUxYkZ6em5EbUVGYThjN1F0UkNES29mOEtCTDZJd0lENFRhQnU2czQyZDBZeGhhYmQzUTE5MzRISVpjUHdnQ0R5dTlKb0hxWVRUOE9HVjBiQVpwZndST2lLVmpndEo1aldWRWxfRnJzZnhfVlE?oc=5",
+      ""
+    ],
+    [
       "2026-12-17T22:48Z",
       "Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling",
       [
@@ -1943,6 +2004,16 @@
       ],
       "CBS News",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkE4cENLd2xNUHcwV3BTdVlfTExZdDRqYmxhSUVad2ZrdFRWT01lZGl6Tm5IS3JDZ0RfNXZzU2R3XzFxcGxMaHBtUkxrQmNhOHdxRm5kYnVMamE3QjVlWmV5bWhpZWFGSk1lb1BEb296WjNmelhJWVU0Q0x0amJOSVNTbEhVYWlGN3BKUl9NZzJsS1dTdWk1Yg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T22:42Z",
+      "Likely unpatched Microsoft flaw blamed for hack hobbling Omaha, Douglas County",
+      [
+        "Microsoft"
+      ],
+      "Omaha World-Herald",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEwwOXNmWnB6aUpOM0Z4ajNCWmp6R0F1V0xDbl9iY3c5dWp0VXpNZ2IyZGpETW1BMnhscUdPbGp3bnB3OUdwTmtFUGdQRDdLdTFTRFk4UHVJTUtNQXctYlVTdmpyZURwdEZVSUZ1c3VUNTc3bVBfdVVwcHBpaGd6dEptOFRfbGFuUmVKenNublpqQWRVTHI0aUZoYVoyaE0?oc=5",
       ""
     ],
     [
@@ -2591,6 +2662,16 @@
       ""
     ],
     [
+      "2026-12-17T21:51Z",
+      "Google will let schools switch off AI in Search after US settlement",
+      [
+        "Google"
+      ],
+      "DNE Africa",
+      "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GLTFwQ3VmcjdYS05TU1A2THpPNENiS0RySUJGbHo4R2hzbWdWaVpvRFFHRVdLclhlMWlsUEFLcHFQdjRhTzFVZENTY3YxdTJ2aVVCaG1HWFp1YWd3eGIwdW8yOHphM0d3OUw0?oc=5",
+      ""
+    ],
+    [
       "2026-12-17T21:50Z",
       "Anthropic's AI Agents Generate Hundreds of Biology Theories",
       [
@@ -2778,6 +2859,16 @@
       ],
       "Bloomberg.com",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkYweC11TGxKR0xTeUUtMUxaSXdHa0gzSHN0RWc0V1V5R0NSYzRuUkdZc1FFUmpjZUliVmMwblJuWEpFUXZwQU9tZEMxdnBuUnI0UzJpa0lZWmhKLWFrZG9ZMk0zS1NqVTg1NmZydkU0YXFzQlY2QW5pSkpzN2JZOEdUdkFMSGkxeXh0dmtJemVSQVZzRW1WcG01aVR5UzUyNDlLaVc3OVY?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T21:34Z",
+      "Google to let NYC schools opt out of AI search features under $1B settlement",
+      [
+        "Google"
+      ],
+      "Gothamist",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW5YX0FtZ2lYVnhNaFJsSW5HdUw2cEZ6T3pIQlhiSXRsWlpyajUtZFlxbFp5elR5QzZOcndmMklEX0dvb2Ywd0N6cWJaX3EyTGREeXp0RXlmMmJvZG1XdWVWOFlEWTFqajZLY0tja081akFpcE9sSWl3U1UxYVpDZk5NSW00dzdLVDZqVmxhVmp5bVJqejAyOWhzRXlqSmZPVUJaQjNOVTBnVHpySXc?oc=5",
       ""
     ],
     [
@@ -3502,13 +3593,13 @@
       ""
     ],
     [
-      "2026-12-17T20:49Z",
-      "What We Learned From Howard Lutnick's Senate Testimony On NVIDIA",
+      "2026-12-17T20:50Z",
+      "Senators Ask Nvidia’s Board and Others to Testify",
       [
         "NVIDIA"
       ],
-      "Engadget",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxOUUtfMjQ0WlJ0dE0tVDdLQnFFUWxabEtsajNMWjJPVHlnUjYtUXRyTlZwdjNXYVJnUG5mYXVGWnk3bWJRaUpTeFctNjJ2NWtzbWlfM1RnZDZZNW1oNlp4THlzQjdTQXJDLWZTVjJNR2lpbnk0emhjYnNOSENWeTd3bkFVMWkzbDlKVzZKajdLSTNJVWcwY2tNSFREUFVHQQ?oc=5",
+      "The New York Times",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWdsdUY5M2RWN0xaUHY0d2xlcjJQcUFUUkNoRmhPT2VLYlFva0ViYTBvX2JKQjg4ck5HUnpHeDM1SF85R3p0eWFwX0hLOE1qUzBQRDBQSU9rWWVWSm52U0k4NWFVM3EwNUV2UnBBREhYS1dCVmN3dGJVY3R6UUYyN1c3WEk?oc=5",
       ""
     ],
     [
@@ -3589,16 +3680,6 @@
       ],
       "TechRepublic",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3FCYnNmMVUwZTVCR0lYbDl1QWVBdkxDZjgzQi1lZm9rVXgyQTdNRmh1RWE1SnlJeDZ6c2FzbEgyM1ZDdTB4ODBkWVVTXy15QXJhN0Q2YWZPM3dmbWtoUXZTVG1INmV4b3Z5REVKUVhwZzhQNWhRVXlLdUFKSEdlaGhMbjFQdGRxT05DcmE5dkdnWFhwekE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-17T20:41Z",
-      "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-      [
-        "NVIDIA"
-      ],
-      "Reuters",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
       ""
     ],
     [
@@ -4962,16 +5043,6 @@
       ""
     ],
     [
-      "2026-12-17T18:23Z",
-      "Anthropic Launches Claude Quick Write and Live Translation in Beta",
-      [
-        "Anthropic"
-      ],
-      "Unite.AI",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGVlNG91d1pqNkNVbHgwQkxSLXlGVEE4OHJaWDEzZDRQSEk5V3JHZlJPYlRKWFFIYXV6NVdHWDR5V0dySllYd0xuYXZvVExrcWtnQkxQUTZEby1mM2h6NHVCOHhwNmZoLUV3bE1vTFdyUURwTHVTdlFXZTN3bnE1amFtMTkyS0k5TkRPOWZCMndIQQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-17T18:22Z",
       "Tech Moves: Redfin CTO to depart; Microsoft climate fund head leaves; Helion leadership changes",
       [
@@ -5001,16 +5072,6 @@
       ],
       "WebWire",
       "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWDVQMERhWXFoRi10RW4wV3JTLURYN3lvZmFFRm1WVmxnSkZCcU5NLXVVUEZMNDJYaDR3VDgyanBNWGtGbWFLYm9pdWRWamVaZ1p5bmszNTk3UWdfeXhCTw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-17T18:20Z",
-      "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
-      [
-        "Anthropic"
-      ],
-      "Reuters",
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
       ""
     ],
     [
@@ -5206,26 +5267,6 @@
       ""
     ],
     [
-      "2026-12-17T18:03Z",
-      "Inside Google’s Decision to Roll Out A.I. for Kids",
-      [
-        "Google"
-      ],
-      "The New York Times",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG1KdDdLVE1wMVJrOHhZaEdJZXBSLS13Vmh6UlN1Y2lVOENSS2Faa01pb3ZrNnVRLS1WNmxTYTZHZm9zTkVPVkNCRkVLRlo4V1Jhb3Q2bXV2SjBFTWZyRWJWNGVZV3I3eG5WdHN5MUlrU0dXUmNscEZaWFZKMGNybg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-17T18:02Z",
-      "Google Launches EmbeddingGemma AI for Private Medical Search",
-      [
-        "Google"
-      ],
-      "The Tech Buzz",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkV2UjFOWnlJMldtOG81cVZNREppaGZfcWpOb2N6LUprbUhoMXB4aXBpTVIwTWk4b1RHV2dveTJTT0hfTjhEeGNCeFVLM3JHZ1k0SUk4LWNwSmZaSHVIeDhwT3lySmZxNmN4MjNTSDhwZnVqZ29BaVFWT0xROXZsS0tuS0xpWHM0Z1NwcmRETHlLZTFScGRYeg?oc=5",
-      ""
-    ],
-    [
       "2026-12-17T18:02Z",
       "Apple customers in India can now repair their own iPhones, iPads and Macs",
       [
@@ -5394,6 +5435,16 @@
       ],
       "FourWeekMBA",
       "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2xMcmRwYzFCS2V2SjgzdnhxN3JLSXM1VDZLVi1pSFQ2b1l4MnpHT2FjeTFTdTVzMk4ydWdtdkJlZUN4c2xXVjh0Qm5GeUx1cl9XZHlnWFZCd04wdzhKa25rRGxLY2pPdGFZbXZDaF84b1phcjNUUDVHQlVGbUFiTVQtVm1hY1c3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T17:48Z",
+      "Dell Technologies (NYSE:DELL) Warns AI Demand Will Outrun Its Supply Next Year",
+      [
+        "Dell"
+      ],
+      "Kalkine Media",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkt5QnZhYnJReTI3WEhrRlllbGVYMFBaSkVhLUlvVGwwNVpNUGh4RkVlcWdTbDU0eXJnWFBQTjVDbGtvOWFvUVJ4d2dmcG9SRUNXVUJNTXJ4M0t2WWlPaGljdkhfNzZVT1ZwV0pVci1vZnQtcERDejRuSjRpMFVxTXRYcTJmb0p1NVlaTVZKTllkZ2pMVkdkLXctLVNaa2g1S3FzTzRxYm1peHZnUlV0Mk9Mb0VPSlJTeTJGa05n?oc=5",
       ""
     ],
     [
@@ -5883,17 +5934,6 @@
       ],
       "AppleInsider",
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU3VUX1NfVnAtSXZWejRrc0lhYTdVYVZSTFdfWjhjTDhHMFpJT2FjQXBaV2tiQVBuNnNNRWNnT0xNZG9HRDVtaGI4YlpvSDFDTXNUTlpmZGFWRU8zbnIyNTdLMFhRV1RIakJVeERGSWJvaE1ZUngxQ054QUwtSmhRUWNtUnE4MVFiaHRvTmZLQWJCSTZESTkyMVFMNU9ST28wZHlGU18wZ3VSU0E?oc=5",
-      ""
-    ],
-    [
-      "2026-12-17T17:00Z",
-      "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      [
-        "Microsoft",
-        "NVIDIA"
-      ],
-      "Microsoft Azure",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDNad29qbWx5UmEyeFYtdmxKazNMbHowR2ozZ2xNZmROZnVUZ2psbmNvLTdVbEMxSlpESUpLZXpqVENuTGZGTkVscW14cGRtR0o1M3AzWGFDVUpZZXo4UTZyVE9XMW1TTU1CNnJ4N0RPYjhidHJjRFZjamRFWm1JTVczRnhPUVFJYXE4ZEt2dnpSZFRGRFlEYUozUHdaWmNqRVo2aWQ3Unkyak53?oc=5",
       ""
     ],
     [
@@ -8144,6 +8184,16 @@
       ""
     ],
     [
+      "2026-12-17T12:23Z",
+      "Miri-backed STIC to invest in Vertiv’s S.Korean partner in debut deal for $743 mn fund",
+      [
+        "Vertiv"
+      ],
+      "KED Global",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBET0t4cXRiOXk0enVoQWVzNG9sOWtHdFNQNzJ2N18xeWJDZFJLSk1FaDZZYjFydEFPOURjYzFsaVVnaDZjRUYzbm5XVTFMdmwwdWp3UUl5YUpHQ0c2cnRmMThUMENnVjEwV2h6eG5haWdPS0k?oc=5",
+      ""
+    ],
+    [
       "2026-12-17T12:22Z",
       "Google, Amazon Push SK Hynix on HBM Mix; 4-Layer Ask: Report",
       [
@@ -8322,17 +8372,6 @@
       ""
     ],
     [
-      "2026-12-17T11:54Z",
-      "Apple and Micron agree $8.5bn deal for US-made memory chips",
-      [
-        "Apple",
-        "Micron"
-      ],
-      "Verdict",
-      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWE5HVXcyYjlUdmJVS2FnbmVwOHNYYnFvMHZNZVFzNkx0ckFBTk5xYlB6WkhoZ3ZSdW84V0ZwVzdhSFlpRFpQYUotQmtyQ0dCVmtTUTd0M1dDTkJhSVQ5YTVjU3dTcjQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-17T11:50Z",
       "Samsung Expands Texas Chip Investment to $133 Billion",
       [
@@ -8475,6 +8514,16 @@
       ],
       "Howl.Link",
       "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Va3JBWl9mT0NkN1VQM1ZtZGV1aHFiWE9HQjlVeXlROTM4UTNPb29WWTU2WF9IWVpWcUVj?oc=5",
+      ""
+    ],
+    [
+      "2026-12-17T10:43Z",
+      "Super Micro Computer Inc.: Buy by AlexanderDanielSchneider (May 29, 2026)",
+      [
+        "Super Micro"
+      ],
+      "www.sharewise.com",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjJBRTJTZ05PQkxzZVlUcHZFQklXR3FJdllXVnJxWmczVW95U3VtT3l2NWwzWklMRG80WFIzRkk3ekJCV2FmWGhJOS1iazJPdmZnSllwTGc1UFFLRDJPa1RQQm5TX2tmVTI5YnhCUWowMFRIWFQwY08wS0REME00eUlqNnFfTDVmbmpRQ1VxM2FHemlYRlZRanQxSER0a2R5OVo1bA?oc=5",
       ""
     ],
     [
@@ -8736,16 +8785,6 @@
       ],
       "Yahoo Finance UK",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMW1yV2lpOXBlS3g3bDlvX2lhMm13dmtVSWJaSmZ6UkM1VmZOQTlGNlQyYm5Ya3F3eEd1OVR2TjlkY0hfQllIVlp6X1NFdHdzempVUWNLX19UYk94YUd3Tm12M1NyeFFCdVZId3ZHTFAzNUNjNHc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-17T09:35Z",
-      "Samsung's Galaxy S27 Ultra to Run Overclocked Snapdragon 8 Elite Extreme Gen 6 at 5.1 GHz",
-      [
-        "Samsung"
-      ],
-      "BigGo Finance",
-      "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vT2VhUnlHcEZmSkR6bm1Gd25fOWdjdFotazVuQUNfdGJfTXhKd05FSHN1Z014WHNMZEtxckoxWHREdWNFeXFYQzFKWHBrNXpFQ2o1c0lZRl8tLXFOWl8wUE5LeWNKcWo1UTh6bGRFWEw0NGlMT0E?oc=5",
       ""
     ],
     [
@@ -12097,16 +12136,6 @@
       ""
     ],
     [
-      "2026-12-16T00:08Z",
-      "Dell PowerStoreOS 5.1 Ships With Post-quantum Protection",
-      [
-        "Dell"
-      ],
-      "Quantum Zeitgeist",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXNkTHBtOWV3cE42bk92UEpJb29RcndMN1pHZldRYW5qZm81TnB1NTNBejdHRDgtWGlaSGtlXzd5UHl6YjJYWDlVV3o1RXdQcFVFY3E1aF9TMjc1Wktucno0ckpOQVg4ZGRJVkp3RUtLZTdqX2JHZlN6WVkzbVhVQw?oc=5",
-      ""
-    ],
-    [
       "2026-12-15T23:51Z",
       "CXMT to Buy Back Up to 5 Billion Yuan Shares",
       [
@@ -13195,17 +13224,6 @@
       ],
       "TIKR.com",
       "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkxSeG1WZlBCZlJUcjI1N1RRNHd0RmFSWEdkMDhNVGV6T2VIdzdHVGNMaU43NUdkenppS0FKUkpXUHdwUXc0OTlFeWhPbjBzU29sMHdzWDlJWlp6V1ptQ0k2SEg5OUNzZTRwSlVnV1BHXzMtNkR0RzFqai0zYVdfUWdmN3JDcWw4aGJheXpqVlJvYTJ2MVlPWnFEUE12UzYxcmVN?oc=5",
-      ""
-    ],
-    [
-      "2026-12-15T08:00Z",
-      "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
-      [
-        "NVIDIA",
-        "Super Micro"
-      ],
-      "TIKR.com",
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMTF6aVE1MUMxV04xWnMySG9INFlEb0xUUDVFZzV6c25DbFJzenRDc1JSQlZLandGbzY4bk5PMDVubVBzSnkyOXpxWnYzdEgtZFo1NGcteDJRcjBKY1pnbVl5QXF0MjVmVi1TM1dXTmZlX0M4VGV3UWxJd2NaSFVqc3RxVXpJVUd3cVRVOVZRQ20xMWtwMDJnTGpLZDk1ZUpJNlFvSTJLQXBJWlJVa1lyUklYWkZ0UzdtbHFFRUJhR1NIMEROdVE?oc=5",
       ""
     ],
     [
@@ -14865,16 +14883,6 @@
       ],
       "TradingView",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWgwUXctaDRhYnNabno3UktENFhsLVRucmY2ZEtMa0tZOUF4SUNrZmdIZ2hkV2tvZEtJZ1N0Y1NoM3A5b0s5MTQ3SThidkpyLXRSSlp5enVVOFlMdnlxakVIckltZjJqREg3VW1NTjNVMUFQOEpySF9oMUNZV29EV0xCc3Jpa1QzcHhjeVRadjJFZXRZdHM2UjlEcUFBSkxIUGQ2R1lOQ0hfYWFDS3p0VmxVc01ZeGpiQ01CS202X0JJLUs4U050bE1VTENfZjhGZzBDaERPdTgzVUF0akE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-11T12:36Z",
-      "Vertiv expands UAE power manufacturing capacity to support growing AI and digital infrastructure demand",
-      [
-        "Vertiv"
-      ],
-      "Data Centre Solutions",
-      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaWR3RWZYTFBaeTBDRzFISGlyLWptQXBhTkdFam1laTVDc0h6QnlEY3BhVTFSUGw0NDBsR2Zlb1RjVG1SdzRjRVZKS2NScWRwaUNBWTlYemlZZnM4OTNEdFhGMzNwcm9mZTBvS2drZHNoQ0ZVeHl2NzFGOE1kWVZObW0yZXZacGN1RXBFY0pHZDZMY09oX29sbC1LUGpzUDBqZEJxMXdTTEh1VmpEcFZHZkV3aWR5ZE44NE5uSEdGTkFtaW1rWXNGMlRtcjVsQWNMZWo1STBsV0ZOVms?oc=5",
       ""
     ],
     [
