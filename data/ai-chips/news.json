@@ -1,5 +1,46 @@
 [
  {
+  "id": "347bcd61a9fe",
+  "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTJJb3JQY3ZETUZvekZwWDRWbm9kUElhQ1NKNVdnLWYzTmw0cXRYQ2plbFBMbXdQZnhnZEJzbnpNcVRNTENWWG1MWFYwSldRRU1INmtnaHdtTGMtZUhsc28tdVh1cUJkUlRnSTg5YVl0dDZUUGRoaEhoU0ZOcVJiUkdJbEV2M1oyVHVna21ianpmSVNmd1hCaURhRkdtY1c3T3NJUG5HNWRYZ1R6S3VZVVpadWFBQXJI?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-19T19:46Z",
+  "companies": [
+   "OpenAI",
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "cd09cb3bde60",
+  "title": "Growing unease over AI safety: Google researcher Nanda quits",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEJNU09DdEIzU0xVN29JVjRlTXdQR19zYXdNVXhtRTlULUdEM1NJZ2lRd2lxZm1zQlBlNWVzeE9OR3c2SWl0b2tyc2NReDVpWWs0c0V5Qjd0OVRKZ0dqb1RqUER2VjNEU1NYazZ5YkVXNUxsM202UU1OaUJHTThmWGN3TFl2Z0VDR0FQdnJNb2NkOXJSVUdfVUQtX1NqOFpXNEHSAaYBQVVfeXFMT0YzM0ZGY2RObWMzd0x5TzJyMnUzVGpBSFJmcG8yanE3aExEYlZ5VnhVZE1BcWltdkZ0R0Z6NFZMRUM2a04tc19tX09YeU9VM3NlTjBsZ0ZjNFgwS2RKc0ItenQtZGFNdzhad3EtMmZXSHd5SFNEamVLblJTRFJIMnNGeVlzNDlaMzlaZTJHOEM4MkRYOWM2R3BrZS1YUThUUjA3aUpFZw?oc=5",
+  "source": "The Tribune",
+  "time": "2026-12-19T19:39Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "ced0d3d67c87",
+  "title": "Microsoft's Windows 11 Defaults Leave Six Security Gaps Open: A Checklist",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rUHAwcHd4Y2YwUlJCLVVOcElTZGZnQzN3YW1sazhBMkhya25GVDlqbWxjZXlqdTNwN2pta01CaW52aVhiRlQyb0EtenZweTBrWFRJTW5RNHJPMFRNUDVtVDhnZVBLRFpxOUdrY0U3bzVfVW9fNmc?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-19T19:35Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "f0785e1d4c6b",
+  "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
+  "source": "The Information",
+  "time": "2026-12-19T19:34Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "f1e0657d9be5",
   "title": "Why an Intel N150 mini PC beats a cheap Synology for Jellyfin",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUM4d3BBS0xtb3pJZTh5UzNLNVFNYW1qU3B1SldCSngyaUZqQ2tjakloZVBaVjZzU3pUQlJob1hGcmp6TWJFQ2otX2k0YU1rcUl2WUhELTc3emZib0VObWlEQXp5T1VpYjFRWERrRnlyLVR3clRROWxKcHVqb2dtX1Q5ZERuLUVZS2pKR3BRRnBNUQ?oc=5",
@@ -26,8 +67,8 @@
   "source": "TIKR.com",
   "time": "2026-12-19T19:29Z",
   "companies": [
-   "SK hynix",
-   "Micron"
+   "Micron",
+   "SK hynix"
   ]
  },
  {
@@ -2665,16 +2706,6 @@
   ]
  },
  {
-  "id": "599d65fd15c1",
-  "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
-  "source": "The Times of Israel",
-  "time": "2026-12-19T09:25Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "2a905c011802",
   "title": "ASUS Intel Arc Pro B70-Top 1",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMm1RRkJZaDlOazlUZHdockxna2h0cEhwLThGZm5ESDhmTWJoV2NlRnFxejBBS25JWFNDNlJTQWwwOWFyNlExZFhjWkdLeHMxWm1WNlBNTkdKQlFOcWtXWXp2VkpELVhlMTRrY0RtS25mVk9GTVhmeVhyOEZHbVFfa3hSb0ZIRTVoc1h0ajRCZWQwY1BZTjhpUUdmM3YzaUZfa1BPUFRZRjZmMTh1RnBRdG05OGs?oc=5",
@@ -2732,16 +2763,6 @@
   "time": "2026-12-19T09:00Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "d0b18589a0bf",
-  "title": "OpenAI rolls out GPT-Live-1.2 with improved voice and video capabilities",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ2dlc1BnZUlfak1feXVxTkV3U2dQb3ZTWGhwWC1zM0EwVG1YTVd5S1VpdnI3YjczQjg3MExBazlEOFNTb0lhMktkb2k4bXZmaVVTVWd3RzB3SkhDWlRSSE5zV0ZuMm9zR0dGdjhVX0o5eUxiQjR4V2VmTjdZMUhmM09EVk1QTEswLVpjNi1GdlRVY1NXckRYeWh3UW9DWHRKUXJnMndsbG00OEVmc3djb1B4MERBXzJyY2VyVENDWU1iYUZOM0ZxbXdyYkVpamV6cjBLTlV0ZUNXRkxDY3VuWG5xZGhqUdIB7AFBVV95cUxNVWpDbmRBcDYxUG50RDRqRmhPVkF1VXRkUUY5YUl6Z3NFNm5wQUItOXF0bFB2d0hwYjJmZ3RqaDFCOGotR0NnZEVKYnhteHB1N2oxUHpiaVp0ZXJhcUlqN18wVWJQblB2Q1VlQnFRX04xTkp0aFZZMzhTM3oteEF6bUZDd3M1dDlaSXJRdFcwckhaRkp4SDQzelV5QXRqZEQtQlMxVTdmdTZDMFVZQnR6NnNDWWN5SmxhRk5hUGh1UnZYVU5aclAteWhkUmt0Rk9MdjA5TnJfS0ttN0VERW9GWTAtNktUcS1WM2FidA?oc=5",
-  "source": "The Indian Express",
-  "time": "2026-12-19T08:57Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -2977,16 +2998,6 @@
   ]
  },
  {
-  "id": "3aa1acf543fe",
-  "title": "Microsoft accelerates its post-quantum cryptography transition by two years",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdDE2RHVPTEZ3YnE3S2tuTEJSbkl2dnZmMVRsWTI3WlQ2SkVMeS1FRWNWSU1tcl9feVRmWGRYNTJXd3pMQ3dRY2ctVWdNNTZVOWpPQWt5UmhwelB4RWhIYU9XeFZwQ212OUtrM3YyaHNsbjV0X2RxaWJFbHNBVF9zczRLWkJhUldPVlVwZDJwMWdIWnRWMG1QblNtZHRReDZVc2xZQkpLSQ?oc=5",
-  "source": "Neowin",
-  "time": "2026-12-19T07:28Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "fa20e4f557e3",
   "title": "Blue Star wins Rs 128 crore order from Wistron for factory expansion",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2ZtWGNybTk3eXVqQXJ2WHZjcy1PdlBnUGQyT2tDUkl3Y0hTdFB4WncwMkttdkdqSzhzbUhBMmN4OUgyWXZPTHRXYW52cDRjdFFrTG54VGtjd0FQc0tRbGo0RUNuTkVOYWNRVlNNbkhuZm9fYkx0WGVkT0JoU0FiVGtENzlvYUdMTGc5Vndoc0FaZnpNVk5uMlZNVnpPamgwZXZSU1ZNUURvemhxdU1RaUpyTjE5Nms?oc=5",
@@ -3056,16 +3067,6 @@
   "companies": [
    "Foxconn",
    "NVIDIA"
-  ]
- },
- {
-  "id": "05a578073ff4",
-  "title": "Microsoft advances post-quantum encryption plans after NSA warning on AI threats",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSF84aWQyNVNXY29Tb3hoenlySUt5Y1lFc0V3S29jUGpxYVJuVC1vek14S3dRUGpUZ21CcVloYkF4UTUxeWJTYUJ3eWRaS29uODZ4RXBST1V5OUpIVVBXOVdtTXU1TUJ2SUszcENtTl9jVG1RdDJWVjljT3JDaU95NGxEa1d6bElIcENwRW9zS1c1SGJTYlhkUnJtNjkxdFhSbzh5YjBYakY0NlNNRkNKRWdtN0Z2bmNadjA3RzFtd2RVdGlCY1800gHMAUFVX3lxTE9udW1ERTZ0eU5ENVpEemhaZDFCcFY4UDI0cWFIT3d2ZFlqNHdxMzFJZXRJbWdkZGVkNENJYzFSOXBDMVQ5MjN5MWlCTWNhMkUwVGgwRXZpWHR2MWdSZjQ3YkZxM2lvRWdwUEIzLURucTNLV2ZMYkhoaDVQd3VtRy1kdkZZVEo4N0d2YlBmRnFra0twN01nS1I5c3R3LTNHQjR1Mi11V3NjejVuYi1tSU4xaXY5cHZZdzFNU0J4VjYwT3EwSEh4ZkJva3V5RQ?oc=5",
-  "source": "Storyboard18",
-  "time": "2026-12-19T07:01Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
