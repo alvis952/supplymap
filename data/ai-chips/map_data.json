@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "industry": "ai-chips",
   "title": "AI chips",
   "columns": [
@@ -1575,6 +1575,16 @@
   ],
   "news": [
     [
+      "2026-12-19T23:49Z",
+      "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ",
+      [
+        "Anthropic"
+      ],
+      "SFist",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHQ3VXROQ1AyMnoxWGFzbmZIeDFEY3N5Z0NRQUJoV0c1T2IwbE9mdkZ3M1Yyc3pIWE9hTXlyM1hNN2JjQ3RLd1VFN0otLUdualNSQVVSa3AwaGtkdm9IQS1SQW0wQkJGaF82SFZvSmhhZFRyV3NNS2pBaEtQay1LV0JLMEhzUGw3U0l1RGpLUW0yR2RaX2dkVWM1YW1UenktVFJMM1BaQkhteEtaVzVxejZfQlo?oc=5",
+      ""
+    ],
+    [
       "2026-12-19T23:35Z",
       "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
       [
@@ -1588,8 +1598,8 @@
       "2026-12-19T23:33Z",
       "“Samsung Electronics and SK hynix Are Cheap, but...”—Macquarie’s Warning on AI Investment Next Year",
       [
-        "Samsung",
-        "SK hynix"
+        "SK hynix",
+        "Samsung"
       ],
       "매일경제",
       "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMUlEtYkpSUmtycDB1aGIzNVREemc1eFlCZWFBT2MxVEpvS3Vpckd1SU9BZ19WWEMtUHNybnR0UVl1OXY5SGg0RVFUWkhxQjg?oc=5",
@@ -1655,6 +1665,16 @@
       ],
       "NeoTeo",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mSlYxUEVleWZLNXQwRU5HNl9fYV9EdkRuSXdsWlAyWlA2OFdXLVJYMHJXdzJiRUtzQmlPUWFwdW1Db1RlTWVXYWpfTWR2Tk96b3Q0b3V5SXhwcm5qdExsYjFyOTVTTGxoZWRMNWdBTHA0dHNVbG1qRFcxZnhwQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-19T22:36Z",
+      "Google unveils Nano Banana 3, its latest AI image generation model",
+      [
+        "Google"
+      ],
+      "Mashable",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Um41RUN0UjR0eW9jNzM5Sncyelp0N1pNTDVMZmI4VXI2ck5ycHUyTHVvWHpjaTlCU1N6RUh3bWl4cGt1Q3dxamRhZU9OOXNhM20tZHJtSmZxU3l0RlpzeWk4S185X1dsWTJNM3M4YUQzNUhSX0xiQ0ppSDk?oc=5",
       ""
     ],
     [
@@ -1766,6 +1786,16 @@
       ],
       "Thought Catalog",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWJ3UGdqSzQ4cVJWcERKMUxCT25GTE9odUdWVXNRVzBlTjZjWWhtTzFCbHJpMnVZWElpZTFlb21ZQnFiRWtnWERqYjFtd2ItRnhER3FKQ1ZSeVVGUzRkTnJhRW90d3RIeEt1VHpMWGcyeUNZaW1oS1A5clJsX2hrUWpzYmdvUUd2UUR1NXJrbGEwdDNGWk1UcHNRZGpIcEdiTG5kbzBCbXdnS083SXdySVhvZUxDYkoyZy1Fa01sdXBZSnB1OHhXYmZSd1hROW42N0lJTU93T05SclAxNVJLWU5B?oc=5",
+      ""
+    ],
+    [
+      "2026-12-19T21:53Z",
+      "Google launches Gemini Helium for high-volume AI workloads",
+      [
+        "Google"
+      ],
+      "mediasat.info",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkIyT1pOQlA2SnJEVWowS0xORWNCVDJOQ21DeTB1dF9YMUxCUUo3eGFqNTdNV0V2TF95NnFiX25uUnVfTlZyZXF3M3FoYVc4d1lpUkREVGQ5NXJDREFySnRUWGlzZDZRbG0yN0Nma0FEXzdVTFNuODdnTkFmN0xnSDM3Z0FjVldHcFI5V3JkLWpuaXM4Sm9kNkt6Yw?oc=5",
       ""
     ],
     [
@@ -3618,16 +3648,6 @@
       ""
     ],
     [
-      "2026-12-19T14:11Z",
-      "Anthropic Will Block Claude From LLM Training Research, but Not Its Own Models",
-      [
-        "Anthropic"
-      ],
-      "Medium",
-      "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZG4wRDNkV2JZVG9xSkpNVHBNb3p5NHdFZ2NtdFFPemEtUUJWSTdaMEFQZlJ5UDcwNmQxSGJETDd1aFVrOG5aTmVCV1RsdUFNSHdiWmt6cWZmWHNIREZvOWFGdThELXVTcVA3dmtSVENTdFhISlNEQ25Rb1ZGdThsV1hMd0J2Tnhvb0d2bS1mRWpxWVg3MDRoU3ZNc25qN212OFlZYXFpZ2MzdnNPMWVtem1TZEtzRmh2SGxUNnlwMUs0eVpv?oc=5",
-      ""
-    ],
-    [
       "2026-12-19T14:07Z",
       "OpenAI Adds Simultaneous Video to GPT-Live-1.2",
       [
@@ -4177,26 +4197,6 @@
       ""
     ],
     [
-      "2026-12-19T12:14Z",
-      "'AI is going too fast': Second Google employee resigns over safety concerns",
-      [
-        "Google"
-      ],
-      "Firstpost",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk55MlJaWEVzX2g3Q05vNmxGYkx2Rk9XTnNWckRVLXpucWxSVmhNM1VFSS10eG9XdllaemFlOU90WWtFSG9DdXBqOWczd2dGcUthZ0ZvMmQtdzN2ZUx2OFJvelJUOVM2TXp1dnJybDBaeFR5dzlqakVtWDhlanBJOTdCQTNHMGhUMG9EbEJkeGczRzU0bUFtWE1oSVNNTHd2cVczSHJSbVdwc1liRjJsaGJhejJ3bC1E0gG-AUFVX3lxTE01dDhBNVBmR0pxMFA1Z2lHQ3BycDlfcFJ1RnVXMVhoSmJld1VZY2IyOVJ6OHdXaWJ6bjJOcjZLQlh6NG1jUFlrWGtraUFJWk1CaElWNjc2VjdVckFCYjdCUHBGZmxfZlpYck41WGFTZElrRERPVHEybmY2UEdmVEVvVml5STloRFpFTm1lMnItWm1Palg1M3NodUJpV2N6M2l4bmNoVGxWVHBkVk92cXEtWTVnVDdiV0ZpNXVKZUE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-19T12:12Z",
-      "Neel Nanda quits Google DeepMind, warns AI is moving too fast",
-      [
-        "Google"
-      ],
-      "AI Weekly",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc01BRlNBYnBmRldfUUlMUnBOY0pQN1hVTC1td3BsU1ZzdkRTS2IzYi0zZ1Q4dXRyaGVCenNJLTh4NFRXUVZXOTdPWk9VUXVHYjJHOEdpelpqZlQyZTd3Q21yYWFxT3hlcF9FZ3dvWU11LTA3RlhCM2x1cDJTcDNibmdpM3IyTjRJd3lfUUhyNEg?oc=5",
-      ""
-    ],
-    [
       "2026-12-19T12:06Z",
       "Microsoft Pulls Its Post-Quantum Security Deadline Forward to 2027",
       [
@@ -4521,6 +4521,16 @@
       ""
     ],
     [
+      "2026-12-19T10:06Z",
+      "The full Office Suite with no monthly fee — Microsoft Office 2024 Pro Plus is $39.97",
+      [
+        "Microsoft"
+      ],
+      "Mashable",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtRVBxSXM1a3htaHJrWERkNHdYeGxhTVJVNW5QaTdYbFQ3dWlaLXNPS09SRXk0WFd6XzVVVGtvM3VvNHEyek0yRkF1Nmg0bVpSSzd0QXZCczhuWG9Vbm5sMUJjcTNmLXRCb3JXbW1vWE13QXRRM3RBaFJFamk?oc=5",
+      ""
+    ],
+    [
       "2026-12-19T10:05Z",
       "Got Apple Watch? ChatGPT Has Arrived: Now You Can Leave Your iPhone Behind",
       [
@@ -4539,16 +4549,6 @@
       ],
       "Barron's",
       "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DVTNuMmpaMUJQV3pkQ3dRZzl1OElCYUZ5ckxWTUNhcDk2VVhfWV81bDFrOFk1SUYwWGVsY1BLUU1aRmpQX2EtazdDSVZpcFNzOEVCT1lURHZvVm16a2xad2djRTI?oc=5",
-      ""
-    ],
-    [
-      "2026-12-19T10:04Z",
-      "Put Microsoft Office Home 2024 on your computer for a one-time $114.97",
-      [
-        "Microsoft"
-      ],
-      "Mashable",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEUtdE03YzkzcUlod2tSWTVrYjRtaHZpeTlPcWptSDc2bVhvTmo4ZWJQU0VBNWh3dlhMLS04czlaQ21TOWM2ZmY2enZiZjVES0Q4RzY5bmotaEFBUmtQTEpDUmFiTW9FNU95Zjd2VXE5UVlzTUlVcDY5MElkajhDSHV2X25SRVFqMmdNZnU0X0xQNXdDb1E?oc=5",
       ""
     ],
     [
@@ -6512,6 +6512,16 @@
       ""
     ],
     [
+      "2026-12-18T21:05Z",
+      "NYT: CoreWeave debt woes threaten to ripple through the AI industry and Wall Street",
+      [
+        "CoreWeave"
+      ],
+      "Oninvest",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHVQTUF2S0t0bFZSRDJQUmwzX1JfQ252SFphdk9TQm5udzlPOXhZU19GSzNZTGtLbHE3UGRzRnZBSFBkMTYtQ1k5TVQzRjFKTUpuTFRtUjdCS3dsRU1MQVk1TndvX3NSeFQ2Unp5ajE0VWlTVnNEaGpXb1FOQ1Y2MmxYZEpNcVBYX0hGWmU0bTI4cjhfSW5EbFNuZEhkYURVUFdsRFZhYmZZdXhNOGdwaDdQblQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-18T21:02Z",
       "Graphique interactif des capital-actions ASML261231P01700000| Capital-actions ASML Dec 2026 1700.000 put",
       [
@@ -8308,16 +8318,6 @@
       ],
       "The Globe and Mail",
       "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMTMydHoxcmd2WWJMRGo5cmIwQm9QdThiY21BSDBqVjRhLVhrdUVuN29CNWEybnpFVTNZb2RZc3RQNHRtbkRBM3RPd1RVa1hBOVhNVzFpNWtCMnNfRlVXSG1QdUF5bHZXbUJXU0M3ZHFldlVmaWZpeENQN2ZqdllDcWRSdXdUQWlhb1JZenZ4SUg2cnd5NHk2SFZ6TmRvcTZYRnNVVThEeHoxb0NDd1BmUk9xZUtVSjBVQTlabW11bEVDbW85LVppNWxhSF9NM1NWYnpJVWlTSFRYT3h5SGdjR09ETHEzT2hOOEYwTXNsMGVGRGJNZTdZVUVYNHFkRHJaMGVTSzRCLXhWdms?oc=5",
-      ""
-    ],
-    [
-      "2026-12-18T14:19Z",
-      "Inference outpacing training and GPUs in weeks, not months: CoreWeave's Chen Goldberg on powering Cognition and Scripps Research",
-      [
-        "CoreWeave"
-      ],
-      "Dealroom",
-      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdTVmc1NPejl4STR2UjcxVDh2S2p2OGJ0b2h4Z2RraExYckFjVE5rTDBKekpBUEF2ekQ5RmJGTm04ZEV1QlNaanZNek10bXNsYThQUnVQUGlsWDBPSTUwOS00NlgteHNDXzNsSU9GeXFBZTVqS3pfSUsxZy1sai11cEJHSEkyZDE4R284bXpTSFNSbWdmYnFnem5MQUJWMGVoSi1PUGNhWk1lbjJjQ0ZXaGt0UFRkc1NuQ2JVMzRyTkJtaEJjSXc1UkVQRWIxcldBN2RORmswR3I2RGFndlg3SWl0S0tISVZweTZnSngxQ0JRZw?oc=5",
       ""
     ],
     [
