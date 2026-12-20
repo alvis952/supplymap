@@ -1,5 +1,35 @@
 [
  {
+  "id": "e64b9c56d133",
+  "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOck03bmlRMVVjZUIwendacGtEWDlVaFNLd3Z4cEZ5cno3YzY4dTd4b1RNRzYxSE5tT3JkWjRSWC02TkxyN19wUEloY2ptVDZaa0NUNU5yVFl6cGFEMGJGcG8ycFI2UlR3R0RhbmpEZWdtaGVIWVpRYW5ia0hVVXZEeHpoaDMzQQ?oc=5",
+  "source": "Help Net Security",
+  "time": "2026-12-20T23:12Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "de9806dc68fe",
+  "title": "Google AI Studio adds free publishing, Firestore viewer, analytics",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGFteVBRR2JhdGJOUWl6SzFTY1psYUlaTFphSGpwLVd2ajJVd25RQU1td1NpVjRQSW9yRklBXzljVF96WkVVTjl1SXRHdHFqUmMzYm9FdG42NlFPUjVzSXdOWFQxbmkwQWRaZkZ0VGVBcFFOcHVORmY2NjFmQzQwQm1IRFRrVnVmd0MxMTZXazBKZDg?oc=5",
+  "source": "A 90s Kid",
+  "time": "2026-12-20T23:12Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "c4746e1e2050",
+  "title": "Senate passes chip export control bill in wake of Nvidia controversy",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5",
+  "source": "The Washington Post",
+  "time": "2026-12-20T23:07Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "ea8e2b087b5f",
   "title": "Indian American researcher Neel Nanda leaves Google DeepMind over AI safety",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnVzNDJjMUZpUTlUckFLekhFS3RqaDNaX0k1alZLUDZ4Uk1oWjBKOWtEbTVOek1mdWNXcUJSMzJMUkZNYUxjdEdaTm9EUFFJaUNfWUREZlJYcVc2NXBqZmVlVjVVejZWSXZLWldRX0pvVF9UbWZzT3N4VFluWUJCU1Q0SnRMZTd3TXNFb08tTjVXYXNta2RoZkluYlo?oc=5",
@@ -30,6 +60,17 @@
   ]
  },
  {
+  "id": "732ac45d502e",
+  "title": "Nvidia AI Account and Musk Join Backlash Against Anthropic's LLM-Pretraining Research Block",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXAyaFZuNXRsSDVzLWtnd3l0eTI0ZEFxNExISlVOMkRIRVU5eDlXdlBxZ1g1ZEFVWXk2OS1EZC03eDJsSXhYUFB1OFZzTEVxZ3FDbDlNZHZRNmlicjFHZF9BaUJkVkYwa2g4X0JyWldUMU5CNjRiZnU4Y3V3T2pQaXVodU1nUVRLMk9TRVNCVEExMlI5R1p0UVBWWkpoNVhyRTZYTg?oc=5",
+  "source": "AI Weekly",
+  "time": "2026-12-20T22:58Z",
+  "companies": [
+   "Anthropic",
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "86710a4994f6",
   "title": "Microsoft CEO warns AI puts nation-state cyberattack capabilities in individual hands",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSUhvY1Zwbm9LdUUyWUdiQUEweFNFU0xrbzRnU2pQR2VFQ1l6eWRUWU8tZW95dlYzanh6U3Z1OGVGeHhvSFhhNFV6MDJjS3RBajU4SERoSHE?oc=5",
@@ -47,6 +88,16 @@
   "time": "2026-12-20T22:56Z",
   "companies": [
    "Qualcomm"
+  ]
+ },
+ {
+  "id": "e974704250d1",
+  "title": "OpenAI's \"GPT-6.3 Astra\" Transforms 3D Game Development: A Complete Game in 20 Hours Without Writing Code",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93RVBwZFdOeHdFeVJtS25aR2ZtMVhERndCQXdNS2VzUG9jczIyV1pWZk41dHdENVFNa195ZDJkUExkdkhwbkdEZVZlWkY2a1dkb2JHU3BEUnd4VnhLSkNQMVpHWnQxSk9Pb25uWUhNTEhXTFFRS0E?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-20T22:55Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -106,8 +157,8 @@
   "source": "THE ELEC, Korea Electronics Industry Media",
   "time": "2026-12-20T22:50Z",
   "companies": [
-   "Samsung",
-   "NVIDIA"
+   "NVIDIA",
+   "Samsung"
   ]
  },
  {
@@ -117,8 +168,8 @@
   "source": "THE ELEC, Korea Electronics Industry Media",
   "time": "2026-12-20T22:50Z",
   "companies": [
-   "Samsung",
-   "NVIDIA"
+   "NVIDIA",
+   "Samsung"
   ]
  },
  {
@@ -1331,16 +1382,6 @@
   ]
  },
  {
-  "id": "8d9eeaf45141",
-  "title": "Senate Passes Chip Export Bills Amid Nvidia China Scandal",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkJoSnpKVGgyQWZWLURRV2xCVXd6RzhwS2hUQnd6WmRRRmdVSzc1VGs5czRjYXJXNUttS2FqdTFqUDV0dWNhWEpfZzhoSjl5RE5jRkptcy1TclFucG5ybi1zUUQyMDJaVVEwVW1TeGhFZ3AxblhTVExwOGRtbTdaakRweE5fQUxOS0JEaHY4WXRSSkFX?oc=5",
-  "source": "The Tech Buzz",
-  "time": "2026-12-20T18:31Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "a60fa1d8f860",
   "title": "OpenAI made a major change to ChatGPT’s limits, and I’m changing how I use it",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90N1lpNVhMYnFpcEwtaGowaVVXREY3VTZibS1Jdm8tSkR6OGh2MkZTRmpQUk9wMlE4bEhhYUdxcXN6dC10Y3c5TThUWENhdlVnSXZOTzhrLUs5b3d0VGMzV3hDeEh0NkRFc0hqUGV5UWZvU19pbjdnbVNHdnBURFk?oc=5",
@@ -1358,16 +1399,6 @@
   "time": "2026-12-20T18:25Z",
   "companies": [
    "Anthropic"
-  ]
- },
- {
-  "id": "24b47455bc87",
-  "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5",
-  "source": "Bloomberg",
-  "time": "2026-12-20T18:24Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2352,6 +2383,16 @@
   ]
  },
  {
+  "id": "9fd1e8bf7fb2",
+  "title": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zLXlva3JHLWJoU1JqV0QxQnBBM2hOUVZYS3BCWGVJUnpKTVZ2U3RmTEMyckRIUVZ6SWxsQVJZYmRtTzF0TjN6bHljT2lWTjNBbnp1YUtsS1lZMlc4VHd5WjRiY3ZjRzlCSE11MlFrV3F6eG5JVHc?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-20T15:14Z",
+  "companies": [
+   "TSMC"
+  ]
+ },
+ {
   "id": "dd6bcf6381bb",
   "title": "Anthropic built Rattle for a world ‘when LLMs write most code’",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXNqMm1tc3RBZ1NJREd4c3QtRFZYd3ZpNFluTGhFY3dMdFhXV3lPNVVQczczX3JVYTRKNzkwcDNPQlBITUs1bDZ1aGQ5dVUwVGNQeFJCMHlLMWc3SGo2aVdLaXc0eUdhZDcySE1iN2NDNmlYaEpLWERROVliMTRhUnRBbzFCYURnMEhjdWt3?oc=5",
@@ -2608,16 +2649,6 @@
   ]
  },
  {
-  "id": "16594f072522",
-  "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN1V6b1B1Vk50X0pvSGRST1RrcXM4cmYxWU5ENmxJYmwxck1KZ3RIQVVNV1dmWlRyOXdJWUJvMW5YaV96bEpCZHdiNmkwb3FleHdvNV8xRS00bWt4cHZyWV8xZnZKWXprS1ZORzdUWkJwNUhheGtFd0VEc1JnQjRSa0tRNXlpV1I1NGM2eEwyWHVreS1BVmtNcWdVUVNzX3FIazJjZDBxakRKVFNSbUg1RmVhRGkxV3JvR3pzX0k1N0xlZFgy?oc=5",
-  "source": "Scientific American",
-  "time": "2026-12-20T14:30Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "3b50e00cd7f6",
   "title": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXNFZU5SYjVtV2dpOTVMZndRWWItcmlhVWVrM2ZnOWhoc2Fndk5JZmJQMDRmZmM2T3MxTmtrMHNNS29GN0JmVFNwZ3ZVWm93T3FEN01yMmJZMXFXZWNyRkZtWkR3aXNfSkdFV2RQZVpndVdrUlFNRXU0a3VpX0Z5TXl2enc4VjV4NVdETE1wd2VSNG9UU0pPdG9OM1B3dEk5WVE?oc=5",
@@ -2668,16 +2699,6 @@
   ]
  },
  {
-  "id": "07d732db14ca",
-  "title": "Anthropic Cofounder Declares Singularity Already Underway as Company Tightens AI Safeguards",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ucGdRV1A3V1hxMWRkM0FUNG5yTGY2bHAwbDZBWFZ3NVIzeWxuaC1ucElsM2EwX3BOLUc5ckQwY2UwSHZEVVpEdnNmal9xeEltSTdaSVZJUFIzYmR2WS1mTEJFQWNZVFE5VkNuSmJ3cG1YblFFQ1E?oc=5",
-  "source": "BigGo Finance",
-  "time": "2026-12-20T14:25Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "32576b8ee17d",
   "title": "Microsoft AI Chief Suleyman Calls for Higher Taxes on the Rich to Offset AI Job Losses",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSnNGU25yYzVRcUdtSmdKTjNzQkxWcEhfazNfaTZCSm1SYUtESTMtekVTenV0OFowX1BiYzJEWEloeXAtUk9NRmdPcDhlSTNyWG9nRkR4QURMVlphVjdEdkJjeEc2dGdTRlNTdGpoTmFEeEVGM3c?oc=5",
@@ -2725,17 +2746,6 @@
   "time": "2026-12-20T14:13Z",
   "companies": [
    "Oracle"
-  ]
- },
- {
-  "id": "33479fb5bb20",
-  "title": "Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmJsMGhoR3FnOGxrSk43N2U1R2pSUTRqenhFWFlRLXRoT1RxOWt5cnB1UDhjdW5zNFdaUnBRNzNMM0hhWFdFc0gtOWJGa05VMHUteWtyOTFFYUVJcVFHNXJKdlExRjhGYktHZHg5UnA0NTBRemY3czNkRXF5Zjg2bHFoMWtERzI1UF9BTXk4TzFFQUs4QThhdkJIbFBZSTJfVmNodUdDQXJZM0tmUUQzME5sZU1lMzY1d2JTVF84VHZHdE10bVNrWVVVZzkzc21qU09rYXd1d3p1dWNYYTBzblBB?oc=5",
-  "source": "Forbes",
-  "time": "2026-12-20T14:06Z",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
   ]
  },
  {
@@ -3014,18 +3024,6 @@
   ]
  },
  {
-  "id": "c7933a6d21fa",
-  "title": "Over 20 AI Safety Staff Depart in Six Months, Raising Governance Concerns at Google, OpenAI, Anthropic",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HU25rOE52djNtcktrSVZWWnFHRVIxVlNhSnRpVTJvYnpITl9BbWxkWVlZWThxSjRwZHdDYWVEc2pqZlRqMHFlRGRFS3kzaHNWLWJRRFUzeklBRmpKbVFEZ1gzLVlRTEV2VzB0UHZDbkkwa1ZQVEE?oc=5",
-  "source": "BigGo Finance",
-  "time": "2026-12-20T12:25Z",
-  "companies": [
-   "Anthropic",
-   "Google",
-   "OpenAI"
-  ]
- },
- {
   "id": "ca14ad67c1b4",
   "title": "ASUS Intel Arc Pro B70-Rear Angled 2",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSjlkdWdvTk5pWEwwZFgxQjRXSmQ5Z1Y2ekRVTEZsbi1faEhtczA5YzAtaUhaX29LenkxRDMtRXU5RjRlZG9JTUpRSnU1S1NJTnV1RWlWalY5OXpzT3NLenZpUXdUSGFEdHRSSFd6enQ3ZDg4QUVTUzlCckN1XzMzcG5iX3ZncmowQjYzb2hrRmNkeUtjVk5wOHU2bnJsLW5uenVQZWN3cklVNXFVdlBmS0phVjNIVkczM1ZjVEpoNA?oc=5",
@@ -3278,6 +3276,16 @@
   "time": "2026-12-20T10:20Z",
   "companies": [
    "Arm"
+  ]
+ },
+ {
+  "id": "b85c33476048",
+  "title": "SK hynix Inc. (SKHY) Options Chain - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTVFeUFQS2gtT2RLZThCSDRKT01pQnpCWFVmUDd5TWxXVVU0WF9nLWFBMUpjTlRnLU94V280bTJhTldheHRWT09ZazBuSWRjSWRuaW5UZThqalh0ZTZQR1FDd3djZlZmUURueGJ0ZnFBRzJyMmFHamNpd2YxNm9Od041aUxsYUh1OEdfMEpWQ0JFZw?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-20T10:18Z",
+  "companies": [
+   "SK hynix"
   ]
  },
  {
@@ -5239,6 +5247,17 @@
   "time": "2026-12-19T14:26Z",
   "companies": [
    "Amazon"
+  ]
+ },
+ {
+  "id": "150275f0bc44",
+  "title": "Oracle Has the Most Riding on OpenAI’s IPO. OpenAI Is “About Half of the Backlog”",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHp1RWd6X0hpVzllYWtvM2FPTXZMRGNPV0VFYWtfaEpwamNmTE51ZUlzUWdIbllaZXJLMzlRbUtmWFMxN2tiTFdNb05waFpTOWRaT1ZLRUZKRUJKTzExNXQzaGJfWC0xTVFxXzh0Zm4zRkNtMWN1VnZlOTJ1Ynl0V0xadUdGRkVyTktySXNSUnpJSnlzNWJDMU5WZ2lLWHVaZ1VKN0FR?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-19T14:26Z",
+  "companies": [
+   "OpenAI",
+   "Oracle"
   ]
  },
  {
@@ -8369,16 +8388,6 @@
   ]
  },
  {
-  "id": "949dfc9ea4c1",
-  "title": "U.S. Oracle Customers Target Measurable AI Business Gains",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWdBM1dFZllxbjBIZTNDUW5kdkZCUmpUdkh1Sm8tdUpOM1hGcmItZ1UtRTlmWWkyTjZYUDN4b01mXzhoMzBlcDNMRUhhR1B4UXRtaGctMmxGY3dLZnUtM0ExYkdsSVV4X0xCU1htdjA0LURJWGdVMWI1cFRXZ0VnTGoyTk16Z1JjTE1rWmE5dm9JdmpVaF9IME5EZmlwTXBteEt5M2ZQYUFBeHhDbVU1WE5yWUE?oc=5",
-  "source": "Business Wire",
-  "time": "2026-12-18T14:00Z",
-  "companies": [
-   "Oracle"
-  ]
- },
- {
   "id": "0a7783c6d822",
   "title": "DVCon Europe Grows 16% Year on Year and Launches Qualcomm Challenge",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWU9yWkg1WWFUWHNuMUs3ZC1Oc0pQeVZfWmtvLWtMS053LXpRZWZYVEFDRldlaXVyUlVxU3pNNEQxSjA2ajlBdmNfaUk5VWNKM1JVcFdvcXpCc2hoRHJ4TjkyNjJ0QldneXBmekNEOU53NlREaTFIY0hMU0l0R1NrMkpERWZGd3dBZjVsWjVfbUpwdUNYU0dteHhxbDNTSmtvcWgzQ0ZYSXRiYWs?oc=5",
@@ -10776,16 +10785,6 @@
   "companies": [
    "HPE",
    "NVIDIA"
-  ]
- },
- {
-  "id": "4751652f0bab",
-  "title": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) Price History and Historical Data",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVRFYlFLM01ybUhUYm1SMmdJSzdONHNTMmtkY1NkZFBsYjgyMURPRUlkRFZtUjVnUFFzY012Qk5YZDVLNDRiMlc0Z0tTQXJnbzg4UVY5d01wSV9QNld2SGhhaFVzb0UwUFdrX1BHb0dQOW9jZ3N2Y0J6dnpZRjJhUTUzaE5KWGVsTnV5VWw3bDd1czVRQmpDY242bmpGT1N6Z2RkMzVzNHJQTWs?oc=5",
-  "source": "CoinMarketCap",
-  "time": "2026-12-17T15:55Z",
-  "companies": [
-   "TSMC"
   ]
  },
  {
