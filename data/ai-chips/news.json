@@ -1,5 +1,25 @@
 [
  {
+  "id": "b05619d6fb9a",
+  "title": "The Rise of AI Hackers: How swarms of malicious agents exploited a Microsoft flaw",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTURaX21uXzdTV0xFWlFYcHFjRERhLThobjJiUHdtdS1aZk1CUUpORkdTUHU2aWRJbGltSUtFcDNZM2lMMVMxYV8yLUpiRXFvN3dXdUFMR2hMS0Q5NEU0MFFQbnJGbnRURkhBbHNzUXlpQlo5Rng5clZfODBtZUJjQS03R2ZPRlBtUHB5bVRWcXl5dGFKNnczbkN6NG12Tlp5YTlRQm1RT3p1SVZ6YTRNUXdHU3ZMWU01?oc=5",
+  "source": "Open Magazine",
+  "time": "2026-12-20T06:38Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "a40f62d6d0cb",
+  "title": "Micron's $25 Billion New York HBM Plant Opens New Front for Korean Chip Equipment Makers",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBveEFaeDZIRVFsQjl6N1FGN1JuOW53bjdCeEk2QlJKeE10Z2VrdjJEZWh0bkJESTdtWklEYWk5Mmw4ZldqTnFkS1RnY05pMlFMWWxTbmQ0MXRIbzV5bDE1djdKUDhRSzRQYUtPNWtZRlAxV0NPZ1E?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-20T06:35Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "cea56e7389d8",
   "title": "Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHhlS01sS0YzUHljN1NvNzIybWJSeF9hbmtrcHhnTE9wUUQ2M0VQTXhLak1QVVduVlo0TDFWUzJBNTRmWVl6ME9yWDVLZmpIQlZtRElIQXJUYW9EejhYNWtRdjluTk92WnpicUJ0VEpoUlFHalZnTm9aU21hT09xUC1UOTd4ejk4aWx0WEFDbFZOb0FlLVZSRWRB?oc=5",
@@ -26,8 +46,8 @@
   "source": "Benzinga",
   "time": "2026-12-20T06:24Z",
   "companies": [
-   "NVIDIA",
-   "Anthropic"
+   "Anthropic",
+   "NVIDIA"
   ]
  },
  {
@@ -2322,6 +2342,16 @@
   ]
  },
  {
+  "id": "088769c0ac49",
+  "title": "ChatGPT on Intel Macs: Support Ends January 15, 2027",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RN0tTQmdMXzAxUV9kNkdqT3dpaGtrLWJUb2huOWtOYnE3VUFGenFVYnpObElVMFlHZzY3NkFpel9FcFNpYnNkaXpIZ2ZHQUo4NHhMVExaRW94SWZGRVo5bm93?oc=5",
+  "source": "Digital Boom",
+  "time": "2026-12-19T18:38Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
   "id": "aeed7ef6ed49",
   "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
@@ -3468,16 +3498,6 @@
   "time": "2026-12-19T12:22Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "a780abd0d395",
-  "title": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTloyNl9JQVIwbV9wWTRkSzZ1Y2FoTG0yOWt1SEFCS3J4QU5Xa1E5Q0h5cFVIZ1p0UmJQLWFZYW4tWmxrQzFvYlFJWHBhOEpPQkdKbklqMklwTmhBYTdIQWVKT21idFlfaFZwSFpsNVg2WDV6N3daWW1VS3RxZWMyYkM2QjlTOWUzRVUyX0tQMkctUllTSXZPTkppaEkwZmlBYndfUHZ5MDh2NEFrdFZMMDVtOVl5di0wODlSTGVCVlpsQXpjUGgwNlZZUWlHSHBPRXfSAdgBQVVfeXFMTTJaNWtJZklFam84eGluS0F2T3lfMlFFaHA4TU1ZOGJEbTJXZnIwblhzR1F1Z0hwR0ZzczFTRlEwNHkwd1RGMm1uY0NJVXpFanlVRUtSRDJsWkVYRXdBVW8ydEtmR3NadTBWTjdLSmR2Sy1TSHlrVXVKTDJUcWhuN2ZWbi1NLVlYVVhmZDczVUYzV1NrSHdqMFRBN2NtdW14eTRuNGR2NldBbnZDVzVuLTYwZzNqbGloYUZUOVNJRHhwZkFKVUl2YzlQaTJuZmp3R2UxUFUtanA0?oc=5",
-  "source": "The Hindu",
-  "time": "2026-12-19T12:22Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -5580,16 +5600,6 @@
   "time": "2026-12-18T21:02Z",
   "companies": [
    "ASML"
-  ]
- },
- {
-  "id": "6a9ef45ccd28",
-  "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEE0d1dqMk45YmlPUW50X1Nvc2pGbVF5YUg0dDFzOE1oTTVVejBJUF9ldjZRdW02UkxLUF9yRjZaUEg3MXRFQnFyTzFEUFZTMkdSaE9SOWFSMURKYnIzemZzQ3BGTnRMLU56cnUtQzEwOE9kTHNobzVHOVFYcnFQSWktTndLTXFPZVhBMzRR?oc=5",
-  "source": "ServeTheHome",
-  "time": "2026-12-18T21:00Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
