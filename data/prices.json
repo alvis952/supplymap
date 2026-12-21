@@ -1,19 +1,19 @@
 {
-"checked": 1797863527,
+"checked": 1797864757,
 "fx": {
-"AUD": 0.64863462,
-"CHF": 1.15420129,
-"CNY": 0.14939421,
-"DKK": 0.1432398,
-"EUR": 1.07100782,
-"GBP": 1.27877238,
-"GBp": 0.0127877238,
-"HKD": 0.12770414,
+"AUD": 0.64892927,
+"CHF": 1.15553501,
+"CNY": 0.14937412,
+"DKK": 0.14331986,
+"EUR": 1.07158165,
+"GBP": 1.27942682,
+"GBp": 0.0127942682,
+"HKD": 0.12769924,
 "INR": 0.0108272,
-"JPY": 0.00618337,
-"KRW": 0.00074956,
+"JPY": 0.00618674,
+"KRW": 0.00074952,
 "SAR": 0.2666169,
-"TWD": 0.03026543,
+"TWD": 0.03026268,
 "USD": 1.0
 },
 "quotes": {
@@ -72,10 +72,10 @@
 "time": 1797840482
 },
 "1SXP.DE": {
-"change_pct": 1.88,
+"change_pct": 1.41,
 "currency": "EUR",
-"price": 21.7,
-"time": 1797862484
+"price": 21.6,
+"time": 1797863456
 },
 "207940.KS": {
 "change_pct": -0.87,
@@ -180,676 +180,676 @@
 "time": 1797834600
 },
 "AAPL": {
-"change_pct": 0.22,
+"change_pct": 0.69,
 "currency": "USD",
-"price": 338.51,
-"time": 1797863521
+"price": 340.105,
+"time": 1797864752
 },
 "ABBN.SW": {
-"change_pct": 0.58,
+"change_pct": 0.26,
 "currency": "CHF",
-"price": 69.6,
-"time": 1797862602
+"price": 69.38,
+"time": 1797863850
 },
 "ABBV": {
-"change_pct": 0.06,
+"change_pct": -0.29,
 "currency": "USD",
-"price": 285.35,
-"time": 1797863514
+"price": 284.34,
+"time": 1797864750
 },
 "AEP": {
-"change_pct": -0.68,
+"change_pct": -0.25,
 "currency": "USD",
-"price": 123.155,
-"time": 1797863519
+"price": 123.685,
+"time": 1797864748
 },
 "ALB": {
-"change_pct": 1.32,
+"change_pct": 2.87,
 "currency": "USD",
-"price": 82.35,
-"time": 1797863522
+"price": 83.61,
+"time": 1797864746
 },
 "AMAT": {
-"change_pct": -1.3,
+"change_pct": -3.64,
 "currency": "USD",
-"price": 324.0,
-"time": 1797863520
+"price": 316.32,
+"time": 1797864750
 },
 "AMD": {
-"change_pct": 0.09,
+"change_pct": -2.15,
 "currency": "USD",
-"price": 513.318,
-"time": 1797863522
+"price": 501.825,
+"time": 1797864751
 },
 "AMGN": {
-"change_pct": -0.32,
+"change_pct": -0.48,
 "currency": "USD",
-"price": 474.015,
-"time": 1797863512
+"price": 473.245,
+"time": 1797864751
 },
 "AMKR": {
-"change_pct": 0.06,
+"change_pct": -2.26,
 "currency": "USD",
-"price": 33.17,
-"time": 1797863522
+"price": 32.4,
+"time": 1797864740
 },
 "AMZN": {
-"change_pct": 1.58,
+"change_pct": 1.64,
 "currency": "USD",
-"price": 268.57,
-"time": 1797863522
+"price": 268.71,
+"time": 1797864750
 },
 "ANT": {
-"change_pct": -5.34,
+"change_pct": -8.47,
 "currency": "USD",
-"price": 146.79,
-"time": 1797863522
+"price": 141.935,
+"time": 1797864751
 },
 "APTV": {
-"change_pct": 1.77,
+"change_pct": 2.43,
 "currency": "USD",
-"price": 36.89,
-"time": 1797863493
+"price": 37.13,
+"time": 1797864751
 },
 "ARM": {
-"change_pct": 1.92,
+"change_pct": -0.96,
 "currency": "USD",
-"price": 198.995,
-"time": 1797863522
+"price": 193.37,
+"time": 1797864752
 },
 "ASM.AS": {
-"change_pct": 1.11,
+"change_pct": 0.55,
 "currency": "EUR",
-"price": 658.4,
-"time": 1797862600
+"price": 654.8,
+"time": 1797863850
 },
 "ASML": {
-"change_pct": -0.88,
+"change_pct": -2.47,
 "currency": "USD",
-"price": 1421.865,
-"time": 1797863522
+"price": 1399.0,
+"time": 1797864750
 },
 "ASX": {
-"change_pct": -0.04,
+"change_pct": -1.55,
 "currency": "USD",
-"price": 33.435,
-"time": 1797863522
+"price": 32.94,
+"time": 1797864743
 },
 "AVGO": {
-"change_pct": 2.8,
+"change_pct": 1.49,
 "currency": "USD",
-"price": 401.254,
-"time": 1797863521
+"price": 396.14,
+"time": 1797864750
 },
 "AZN": {
-"change_pct": -0.27,
+"change_pct": 0.15,
 "currency": "USD",
-"price": 172.87,
-"time": 1797863524
+"price": 173.56,
+"time": 1797864749
 },
 "BDX": {
-"change_pct": 0.17,
+"change_pct": 0.49,
 "currency": "USD",
-"price": 208.305,
-"time": 1797863521
+"price": 208.955,
+"time": 1797864703
 },
 "BE": {
-"change_pct": 1.67,
+"change_pct": -1.69,
 "currency": "USD",
-"price": 216.5,
-"time": 1797863522
+"price": 209.27,
+"time": 1797864752
 },
 "BEP": {
-"change_pct": 0.11,
+"change_pct": 0.22,
 "currency": "USD",
-"price": 36.42,
-"time": 1797863471
+"price": 36.45,
+"time": 1797864734
 },
 "BKR": {
-"change_pct": 0.25,
+"change_pct": 1.45,
 "currency": "USD",
-"price": 47.32,
-"time": 1797863508
+"price": 47.885,
+"time": 1797864738
 },
 "BMY": {
-"change_pct": -0.46,
-"currency": "USD",
-"price": 54.74,
-"time": 1797863516
-},
-"BP": {
-"change_pct": 1.07,
-"currency": "USD",
-"price": 42.3,
-"time": 1797863524
-},
-"BWA": {
-"change_pct": 0.56,
-"currency": "USD",
-"price": 49.495,
-"time": 1797863502
-},
-"CAH": {
-"change_pct": 0.46,
-"currency": "USD",
-"price": 269.505,
-"time": 1797863509
-},
-"CAT": {
-"change_pct": 0.36,
-"currency": "USD",
-"price": 574.097,
-"time": 1797863522
-},
-"CCJ": {
-"change_pct": 1.65,
-"currency": "USD",
-"price": 68.91,
-"time": 1797863513
-},
-"CDNS": {
-"change_pct": 0.08,
-"currency": "USD",
-"price": 324.6,
-"time": 1797863501
-},
-"CEG": {
-"change_pct": 2.27,
-"currency": "USD",
-"price": 279.895,
-"time": 1797863522
-},
-"CHPT": {
-"change_pct": 5.53,
-"currency": "USD",
-"price": 12.472,
-"time": 1797863523
-},
-"CI": {
-"change_pct": 0.14,
-"currency": "USD",
-"price": 255.12,
-"time": 1797863522
-},
-"CMBT": {
-"change_pct": 1.26,
-"currency": "USD",
-"price": 19.746,
-"time": 1797863491
-},
-"CMI": {
-"change_pct": 0.28,
-"currency": "USD",
-"price": 434.475,
-"time": 1797863510
-},
-"COP": {
 "change_pct": 0.18,
 "currency": "USD",
-"price": 130.06,
-"time": 1797863513
+"price": 55.08,
+"time": 1797864750
+},
+"BP": {
+"change_pct": 1.91,
+"currency": "USD",
+"price": 42.66,
+"time": 1797864754
+},
+"BWA": {
+"change_pct": 1.1,
+"currency": "USD",
+"price": 49.76,
+"time": 1797864736
+},
+"CAH": {
+"change_pct": 0.71,
+"currency": "USD",
+"price": 270.11,
+"time": 1797864719
+},
+"CAT": {
+"change_pct": 1.27,
+"currency": "USD",
+"price": 578.359,
+"time": 1797864749
+},
+"CCJ": {
+"change_pct": 1.06,
+"currency": "USD",
+"price": 68.52,
+"time": 1797864729
+},
+"CDNS": {
+"change_pct": -0.08,
+"currency": "USD",
+"price": 324.085,
+"time": 1797864734
+},
+"CEG": {
+"change_pct": 3.16,
+"currency": "USD",
+"price": 282.33,
+"time": 1797864740
+},
+"CHPT": {
+"change_pct": 5.72,
+"currency": "USD",
+"price": 12.539,
+"time": 1797864740
+},
+"CI": {
+"change_pct": 0.69,
+"currency": "USD",
+"price": 256.49,
+"time": 1797864754
+},
+"CMBT": {
+"change_pct": 2.25,
+"currency": "USD",
+"price": 19.95,
+"time": 1797864754
+},
+"CMI": {
+"change_pct": 1.35,
+"currency": "USD",
+"price": 439.095,
+"time": 1797864743
+},
+"COP": {
+"change_pct": 1.34,
+"currency": "USD",
+"price": 131.555,
+"time": 1797864755
 },
 "COR": {
-"change_pct": 0.38,
+"change_pct": 0.42,
 "currency": "USD",
-"price": 353.23,
-"time": 1797863505
+"price": 353.425,
+"time": 1797864720
 },
 "CRWV": {
-"change_pct": 3.94,
+"change_pct": -1.45,
 "currency": "USD",
-"price": 57.695,
-"time": 1797863521
+"price": 54.705,
+"time": 1797864751
 },
 "CVS": {
-"change_pct": -0.86,
+"change_pct": -0.8,
 "currency": "USD",
-"price": 78.37,
-"time": 1797863521
+"price": 78.38,
+"time": 1797864750
 },
 "CVX": {
-"change_pct": 0.17,
+"change_pct": 0.93,
 "currency": "USD",
-"price": 201.045,
-"time": 1797863467
+"price": 202.43,
+"time": 1797864754
 },
 "D": {
-"change_pct": -0.32,
+"change_pct": -0.29,
 "currency": "USD",
-"price": 65.17,
-"time": 1797863518
+"price": 65.19,
+"time": 1797864694
 },
 "DELL": {
-"change_pct": 1.61,
+"change_pct": 0.01,
 "currency": "USD",
-"price": 360.19,
-"time": 1797863522
+"price": 354.27,
+"time": 1797864749
 },
 "DHR": {
-"change_pct": 0.98,
+"change_pct": 1.22,
 "currency": "USD",
-"price": 235.45,
-"time": 1797863520
+"price": 236.01,
+"time": 1797864751
 },
 "DHT": {
-"change_pct": 0.13,
+"change_pct": 0.63,
 "currency": "USD",
-"price": 22.365,
-"time": 1797863503
+"price": 22.48,
+"time": 1797864733
 },
 "DLR": {
-"change_pct": -0.01,
+"change_pct": 0.22,
 "currency": "USD",
-"price": 172.79,
-"time": 1797863434
+"price": 173.235,
+"time": 1797864741
 },
 "DUK": {
-"change_pct": -0.4,
+"change_pct": -0.61,
 "currency": "USD",
-"price": 125.0,
-"time": 1797863520
+"price": 124.71,
+"time": 1797864752
 },
 "ELV": {
-"change_pct": 0.35,
+"change_pct": 0.7,
 "currency": "USD",
-"price": 372.095,
-"time": 1797863508
+"price": 373.375,
+"time": 1797864749
 },
 "ENEL.MI": {
-"change_pct": 0.6,
+"change_pct": 0.61,
 "currency": "EUR",
-"price": 9.902,
-"time": 1797862617
+"price": 9.903,
+"time": 1797863850
 },
 "ENPH": {
-"change_pct": -0.1,
+"change_pct": -1.32,
 "currency": "USD",
-"price": 21.928,
-"time": 1797863522
+"price": 21.66,
+"time": 1797864745
 },
 "ENR.DE": {
-"change_pct": 2.33,
+"change_pct": 1.75,
 "currency": "EUR",
-"price": 134.1,
-"time": 1797862623
+"price": 133.34,
+"time": 1797863850
 },
 "EPD": {
 "change_pct": 0.43,
 "currency": "USD",
-"price": 37.159,
-"time": 1797863525
+"price": 37.15,
+"time": 1797864734
 },
 "EQIX": {
-"change_pct": 0.51,
+"change_pct": 0.44,
 "currency": "USD",
-"price": 1059.73,
-"time": 1797863524
+"price": 1058.92,
+"time": 1797864742
 },
 "EQNR": {
-"change_pct": 0.32,
+"change_pct": 1.1,
 "currency": "USD",
-"price": 37.82,
-"time": 1797863524
+"price": 38.135,
+"time": 1797864748
 },
 "ET": {
-"change_pct": 0.29,
-"currency": "USD",
-"price": 19.035,
-"time": 1797863523
-},
-"ETN": {
-"change_pct": 0.57,
-"currency": "USD",
-"price": 337.25,
-"time": 1797863514
-},
-"ETR": {
-"change_pct": -0.07,
-"currency": "USD",
-"price": 103.09,
-"time": 1797863481
-},
-"EVGO": {
-"change_pct": 2.54,
-"currency": "USD",
-"price": 1.261,
-"time": 1797863487
-},
-"EXC": {
-"change_pct": -0.52,
-"currency": "USD",
-"price": 43.205,
-"time": 1797863522
-},
-"F": {
-"change_pct": 1.43,
-"currency": "USD",
-"price": 12.03,
-"time": 1797863522
-},
-"FLNC": {
-"change_pct": 2.37,
-"currency": "USD",
-"price": 6.71,
-"time": 1797863522
-},
-"FLNG": {
-"change_pct": 0.57,
-"currency": "USD",
-"price": 21.0,
-"time": 1797863511
-},
-"FRO": {
-"change_pct": 0.88,
-"currency": "USD",
-"price": 48.08,
-"time": 1797863525
-},
-"FSLR": {
-"change_pct": 0.73,
-"currency": "USD",
-"price": 150.6,
-"time": 1797863520
-},
-"GEV": {
-"change_pct": 0.89,
-"currency": "USD",
-"price": 825.535,
-"time": 1797863519
-},
-"GFS": {
-"change_pct": -0.96,
-"currency": "USD",
-"price": 39.735,
-"time": 1797863517
-},
-"GILD": {
-"change_pct": -0.95,
-"currency": "USD",
-"price": 155.075,
-"time": 1797863519
-},
-"GLEN.L": {
-"change_pct": 0.03,
-"currency": "GBp",
-"price": 472.35,
-"time": 1797862604
-},
-"GLNG": {
-"change_pct": 0.35,
-"currency": "USD",
-"price": 44.245,
-"time": 1797863410
-},
-"GM": {
-"change_pct": 2.55,
-"currency": "USD",
-"price": 87.27,
-"time": 1797863511
-},
-"GOOGL": {
-"change_pct": 4.51,
-"currency": "USD",
-"price": 295.225,
-"time": 1797863521
-},
-"GSK": {
-"change_pct": -0.98,
-"currency": "USD",
-"price": 47.4,
-"time": 1797863523
-},
-"GXI.DE": {
-"change_pct": -0.85,
-"currency": "EUR",
-"price": 37.4,
-"time": 1797862586
-},
-"HAL": {
-"change_pct": 0.71,
-"currency": "USD",
-"price": 29.63,
-"time": 1797863523
-},
-"HPE": {
-"change_pct": 0.71,
-"currency": "USD",
-"price": 48.665,
-"time": 1797863508
-},
-"HUBB": {
-"change_pct": 0.84,
-"currency": "USD",
-"price": 439.035,
-"time": 1797863432
-},
-"IBE.MC": {
-"change_pct": -0.09,
-"currency": "EUR",
-"price": 23.46,
-"time": 1797862623
-},
-"IFX.DE": {
-"change_pct": 1.7,
-"currency": "EUR",
-"price": 50.85,
-"time": 1797862602
-},
-"INSW": {
-"change_pct": 0.49,
-"currency": "USD",
-"price": 103.57,
-"time": 1797863524
-},
-"INTC": {
-"change_pct": -1.0,
-"currency": "USD",
-"price": 58.21,
-"time": 1797863522
-},
-"JNJ": {
-"change_pct": -0.58,
-"currency": "USD",
-"price": 252.6,
-"time": 1797863521
-},
-"KLAC": {
-"change_pct": -1.7,
-"currency": "USD",
-"price": 150.22,
-"time": 1797863518
-},
-"KMI": {
-"change_pct": 0.06,
-"currency": "USD",
-"price": 32.54,
-"time": 1797863524
-},
-"LCID": {
-"change_pct": 3.57,
-"currency": "USD",
-"price": 3.231,
-"time": 1797863520
-},
-"LI": {
-"change_pct": 3.6,
-"currency": "USD",
-"price": 12.1,
-"time": 1797863504
-},
-"LLY": {
 "change_pct": 0.16,
 "currency": "USD",
-"price": 1318.0,
-"time": 1797863507
+"price": 19.08,
+"time": 1797864749
 },
-"LNG": {
-"change_pct": 1.31,
+"ETN": {
+"change_pct": 0.87,
 "currency": "USD",
-"price": 310.84,
-"time": 1797863521
+"price": 338.27,
+"time": 1797864752
 },
-"LONN.SW": {
-"change_pct": 0.54,
-"currency": "CHF",
-"price": 708.8,
-"time": 1797862610
-},
-"LRCX": {
-"change_pct": -2.12,
+"ETR": {
+"change_pct": 0.06,
 "currency": "USD",
-"price": 193.0,
-"time": 1797863522
+"price": 103.22,
+"time": 1797864742
 },
-"MCK": {
+"EVGO": {
+"change_pct": 2.85,
+"currency": "USD",
+"price": 1.265,
+"time": 1797864689
+},
+"EXC": {
+"change_pct": -0.72,
+"currency": "USD",
+"price": 43.115,
+"time": 1797864751
+},
+"F": {
+"change_pct": 2.0,
+"currency": "USD",
+"price": 12.097,
+"time": 1797864753
+},
+"FLNC": {
 "change_pct": 0.92,
 "currency": "USD",
-"price": 1069.085,
-"time": 1797863524
+"price": 6.615,
+"time": 1797864737
+},
+"FLNG": {
+"change_pct": 1.17,
+"currency": "USD",
+"price": 21.135,
+"time": 1797864641
+},
+"FRO": {
+"change_pct": 1.59,
+"currency": "USD",
+"price": 48.43,
+"time": 1797864753
+},
+"FSLR": {
+"change_pct": 0.95,
+"currency": "USD",
+"price": 150.93,
+"time": 1797864750
+},
+"GEV": {
+"change_pct": 1.38,
+"currency": "USD",
+"price": 828.98,
+"time": 1797864749
+},
+"GFS": {
+"change_pct": -1.3,
+"currency": "USD",
+"price": 39.6,
+"time": 1797864734
+},
+"GILD": {
+"change_pct": -1.23,
+"currency": "USD",
+"price": 154.635,
+"time": 1797864752
+},
+"GLEN.L": {
+"change_pct": 0.38,
+"currency": "GBp",
+"price": 474.0,
+"time": 1797863851
+},
+"GLNG": {
+"change_pct": 1.12,
+"currency": "USD",
+"price": 44.585,
+"time": 1797864659
+},
+"GM": {
+"change_pct": 2.25,
+"currency": "USD",
+"price": 87.015,
+"time": 1797864752
+},
+"GOOGL": {
+"change_pct": 3.77,
+"currency": "USD",
+"price": 293.13,
+"time": 1797864752
+},
+"GSK": {
+"change_pct": -1.02,
+"currency": "USD",
+"price": 47.38,
+"time": 1797864743
+},
+"GXI.DE": {
+"change_pct": -1.43,
+"currency": "EUR",
+"price": 37.18,
+"time": 1797863854
+},
+"HAL": {
+"change_pct": 1.91,
+"currency": "USD",
+"price": 29.96,
+"time": 1797864755
+},
+"HPE": {
+"change_pct": 0.37,
+"currency": "USD",
+"price": 48.5,
+"time": 1797864747
+},
+"HUBB": {
+"change_pct": 0.99,
+"currency": "USD",
+"price": 439.73,
+"time": 1797864624
+},
+"IBE.MC": {
+"change_pct": -0.13,
+"currency": "EUR",
+"price": 23.45,
+"time": 1797863840
+},
+"IFX.DE": {
+"change_pct": 1.08,
+"currency": "EUR",
+"price": 50.54,
+"time": 1797863850
+},
+"INSW": {
+"change_pct": 0.67,
+"currency": "USD",
+"price": 103.735,
+"time": 1797864589
+},
+"INTC": {
+"change_pct": -3.25,
+"currency": "USD",
+"price": 56.89,
+"time": 1797864751
+},
+"JNJ": {
+"change_pct": -0.65,
+"currency": "USD",
+"price": 252.43,
+"time": 1797864752
+},
+"KLAC": {
+"change_pct": -3.96,
+"currency": "USD",
+"price": 146.765,
+"time": 1797864748
+},
+"KMI": {
+"change_pct": 0.6,
+"currency": "USD",
+"price": 32.715,
+"time": 1797864755
+},
+"LCID": {
+"change_pct": 2.08,
+"currency": "USD",
+"price": 3.185,
+"time": 1797864754
+},
+"LI": {
+"change_pct": 3.04,
+"currency": "USD",
+"price": 12.035,
+"time": 1797864747
+},
+"LLY": {
+"change_pct": -1.28,
+"currency": "USD",
+"price": 1299.0,
+"time": 1797864754
+},
+"LNG": {
+"change_pct": 2.03,
+"currency": "USD",
+"price": 313.02,
+"time": 1797864754
+},
+"LONN.SW": {
+"change_pct": 0.48,
+"currency": "CHF",
+"price": 708.4,
+"time": 1797863833
+},
+"LRCX": {
+"change_pct": -3.64,
+"currency": "USD",
+"price": 190.005,
+"time": 1797864750
+},
+"MCK": {
+"change_pct": 0.63,
+"currency": "USD",
+"price": 1066.065,
+"time": 1797864750
 },
 "META": {
-"change_pct": 2.83,
+"change_pct": 2.33,
 "currency": "USD",
-"price": 732.59,
-"time": 1797863521
+"price": 729.11,
+"time": 1797864751
 },
 "MP": {
-"change_pct": 4.26,
+"change_pct": 4.02,
 "currency": "USD",
-"price": 36.605,
-"time": 1797863520
+"price": 36.52,
+"time": 1797864753
 },
 "MPC": {
-"change_pct": -0.48,
+"change_pct": -0.09,
 "currency": "USD",
-"price": 358.0,
-"time": 1797863513
+"price": 359.435,
+"time": 1797864753
 },
 "MRK": {
-"change_pct": -0.48,
+"change_pct": -0.62,
 "currency": "USD",
-"price": 135.48,
-"time": 1797863523
+"price": 135.29,
+"time": 1797864749
 },
 "MRNA": {
-"change_pct": 2.47,
+"change_pct": -1.81,
 "currency": "USD",
-"price": 246.7,
-"time": 1797863524
+"price": 236.405,
+"time": 1797864754
 },
 "MRVL": {
-"change_pct": -0.07,
+"change_pct": -1.89,
 "currency": "USD",
-"price": 175.08,
-"time": 1797863520
+"price": 171.885,
+"time": 1797864750
 },
 "MSFT": {
-"change_pct": 2.5,
+"change_pct": 2.01,
 "currency": "USD",
-"price": 463.46,
-"time": 1797863522
+"price": 461.242,
+"time": 1797864750
 },
 "MU": {
-"change_pct": -0.87,
+"change_pct": -1.05,
 "currency": "USD",
-"price": 799.355,
-"time": 1797863522
+"price": 797.907,
+"time": 1797864751
 },
 "NAT": {
-"change_pct": 1.33,
+"change_pct": 1.62,
 "currency": "USD",
-"price": 6.886,
-"time": 1797863526
+"price": 6.905,
+"time": 1797864754
 },
 "NEE": {
-"change_pct": -0.29,
+"change_pct": -0.23,
 "currency": "USD",
-"price": 82.018,
-"time": 1797863521
+"price": 82.07,
+"time": 1797864751
 },
 "NIO": {
-"change_pct": 5.64,
+"change_pct": 3.58,
 "currency": "USD",
-"price": 2.81,
-"time": 1797863522
+"price": 2.755,
+"time": 1797864753
 },
 "NRG": {
-"change_pct": 1.21,
+"change_pct": 1.87,
 "currency": "USD",
-"price": 108.42,
-"time": 1797863496
+"price": 109.13,
+"time": 1797864744
 },
 "NVDA": {
-"change_pct": 2.66,
+"change_pct": 0.11,
 "currency": "USD",
-"price": 144.98,
-"time": 1797863521
+"price": 141.38,
+"time": 1797864751
 },
 "NVO": {
-"change_pct": 0.53,
+"change_pct": -0.4,
 "currency": "USD",
-"price": 38.715,
-"time": 1797863524
+"price": 38.355,
+"time": 1797864752
 },
 "NVS": {
-"change_pct": -0.83,
+"change_pct": -1.28,
 "currency": "USD",
-"price": 147.6,
-"time": 1797863521
+"price": 146.93,
+"time": 1797864748
 },
 "NVT": {
-"change_pct": 0.64,
+"change_pct": 1.79,
 "currency": "USD",
-"price": 121.44,
-"time": 1797863505
+"price": 122.835,
+"time": 1797864706
 },
 "NXPI": {
-"change_pct": -0.48,
+"change_pct": -1.59,
 "currency": "USD",
-"price": 272.28,
-"time": 1797863522
+"price": 269.25,
+"time": 1797864734
 },
 "OKLO": {
-"change_pct": 8.36,
+"change_pct": 5.48,
 "currency": "USD",
-"price": 23.7,
-"time": 1797863523
+"price": 23.07,
+"time": 1797864750
 },
 "ON": {
-"change_pct": -0.73,
+"change_pct": -1.55,
 "currency": "USD",
-"price": 71.275,
-"time": 1797863519
+"price": 70.69,
+"time": 1797864746
 },
 "ORCL": {
-"change_pct": 2.96,
+"change_pct": 1.82,
 "currency": "USD",
-"price": 124.115,
-"time": 1797863523
+"price": 122.745,
+"time": 1797864753
 },
 "ORSTED.CO": {
-"change_pct": -0.1,
+"change_pct": 0.03,
 "currency": "DKK",
-"price": 154.0,
-"time": 1797863415
+"price": 154.2,
+"time": 1797864733
 },
 "OXY": {
-"change_pct": 0.19,
+"change_pct": 0.96,
 "currency": "USD",
-"price": 50.225,
-"time": 1797863524
+"price": 50.61,
+"time": 1797864755
 },
 "PBR": {
-"change_pct": -0.03,
+"change_pct": 0.5,
 "currency": "USD",
-"price": 16.12,
-"time": 1797863524
+"price": 16.205,
+"time": 1797864754
 },
 "PFE": {
-"change_pct": -0.66,
+"change_pct": -1.41,
 "currency": "USD",
-"price": 25.64,
-"time": 1797863523
+"price": 25.445,
+"time": 1797864754
 },
 "PLS.AX": {
 "change_pct": 2.61,
@@ -858,46 +858,46 @@
 "time": 1797829825
 },
 "POWL": {
-"change_pct": 1.14,
+"change_pct": 0.83,
 "currency": "USD",
-"price": 168.775,
-"time": 1797863404
+"price": 168.26,
+"time": 1797864741
 },
 "PRY.MI": {
-"change_pct": 1.15,
+"change_pct": 1.0,
 "currency": "EUR",
-"price": 105.65,
-"time": 1797862545
+"price": 105.5,
+"time": 1797863850
 },
 "PSX": {
-"change_pct": -0.23,
+"change_pct": 0.04,
 "currency": "USD",
-"price": 246.0,
-"time": 1797863523
+"price": 246.66,
+"time": 1797864744
 },
 "PWR": {
-"change_pct": 0.07,
+"change_pct": 0.39,
 "currency": "USD",
-"price": 658.535,
-"time": 1797863521
+"price": 660.65,
+"time": 1797864695
 },
 "QCOM": {
-"change_pct": -1.74,
+"change_pct": -2.41,
 "currency": "USD",
-"price": 165.915,
-"time": 1797863520
+"price": 164.775,
+"time": 1797864749
 },
 "QS": {
-"change_pct": 7.07,
+"change_pct": 3.54,
 "currency": "USD",
-"price": 3.03,
-"time": 1797863522
+"price": 2.93,
+"time": 1797864746
 },
 "REGN": {
-"change_pct": 0.01,
+"change_pct": 0.19,
 "currency": "USD",
-"price": 1029.965,
-"time": 1797863510
+"price": 1031.851,
+"time": 1797864737
 },
 "RELIANCE.NS": {
 "change_pct": -0.84,
@@ -906,251 +906,251 @@
 "time": 1797847742
 },
 "RIG": {
-"change_pct": 0.82,
+"change_pct": 1.33,
 "currency": "USD",
-"price": 4.92,
-"time": 1797863522
+"price": 4.945,
+"time": 1797864754
 },
 "RIO": {
-"change_pct": 0.01,
+"change_pct": 0.7,
 "currency": "USD",
-"price": 76.7,
-"time": 1797863522
+"price": 77.23,
+"time": 1797864746
 },
 "RIVN": {
-"change_pct": 3.22,
+"change_pct": 3.74,
 "currency": "USD",
-"price": 12.975,
-"time": 1797863524
+"price": 13.04,
+"time": 1797864750
 },
 "RO.SW": {
-"change_pct": 0.54,
+"change_pct": 0.24,
 "currency": "CHF",
-"price": 413.0,
-"time": 1797862604
+"price": 411.8,
+"time": 1797863843
 },
 "SHEL": {
-"change_pct": 0.96,
+"change_pct": 1.73,
 "currency": "USD",
-"price": 94.49,
-"time": 1797863526
+"price": 95.21,
+"time": 1797864751
 },
 "SKHY": {
-"change_pct": -1.08,
+"change_pct": -2.15,
 "currency": "USD",
-"price": 130.83,
-"time": 1797863521
+"price": 129.42,
+"time": 1797864751
 },
 "SLB": {
-"change_pct": 0.4,
+"change_pct": 1.36,
 "currency": "USD",
-"price": 45.01,
-"time": 1797863514
+"price": 45.44,
+"time": 1797864754
 },
 "SMCI": {
-"change_pct": 2.07,
+"change_pct": 0.15,
 "currency": "USD",
-"price": 26.6,
-"time": 1797863522
+"price": 26.099,
+"time": 1797864752
 },
 "SMR": {
-"change_pct": 11.67,
+"change_pct": 3.72,
 "currency": "USD",
-"price": 3.45,
-"time": 1797863523
+"price": 3.205,
+"time": 1797864751
 },
 "SNPS": {
-"change_pct": -0.31,
+"change_pct": 0.26,
 "currency": "USD",
-"price": 479.405,
-"time": 1797863520
+"price": 482.11,
+"time": 1797864748
 },
 "SNY": {
-"change_pct": 0.45,
+"change_pct": 0.5,
 "currency": "USD",
-"price": 51.79,
-"time": 1797863518
+"price": 51.82,
+"time": 1797864749
 },
 "SO": {
-"change_pct": -0.35,
+"change_pct": -0.3,
 "currency": "USD",
-"price": 91.48,
-"time": 1797863523
+"price": 91.52,
+"time": 1797864745
 },
 "SQM": {
-"change_pct": 0.44,
+"change_pct": 1.19,
 "currency": "USD",
-"price": 48.4,
-"time": 1797863503
+"price": 48.765,
+"time": 1797864697
 },
 "STLA": {
-"change_pct": 3.3,
+"change_pct": 4.52,
 "currency": "USD",
-"price": 2.975,
-"time": 1797863522
+"price": 3.01,
+"time": 1797864754
 },
 "STM": {
-"change_pct": 0.8,
+"change_pct": -0.11,
 "currency": "USD",
-"price": 47.44,
-"time": 1797863523
+"price": 47.015,
+"time": 1797864752
 },
 "STNG": {
-"change_pct": 4.21,
+"change_pct": 1.08,
 "currency": "USD",
-"price": 79.36,
-"time": 1797627603
+"price": 80.22,
+"time": 1797864632
 },
 "STVN": {
-"change_pct": 1.76,
+"change_pct": 0.44,
 "currency": "USD",
-"price": 14.99,
-"time": 1797863489
+"price": 14.825,
+"time": 1797864631
 },
 "SU.PA": {
-"change_pct": 1.32,
+"change_pct": 0.97,
 "currency": "EUR",
-"price": 233.85,
-"time": 1797862597
+"price": 233.05,
+"time": 1797863845
 },
 "TEVA": {
-"change_pct": -0.42,
+"change_pct": 0.2,
 "currency": "USD",
-"price": 39.669,
-"time": 1797863524
+"price": 39.915,
+"time": 1797864751
 },
 "TLN": {
-"change_pct": 0.75,
+"change_pct": 0.99,
 "currency": "USD",
-"price": 412.23,
-"time": 1797863517
+"price": 413.2,
+"time": 1797864732
 },
 "TM": {
-"change_pct": 3.53,
+"change_pct": 3.76,
 "currency": "USD",
-"price": 213.595,
-"time": 1797863492
+"price": 214.06,
+"time": 1797864739
 },
 "TMO": {
-"change_pct": 0.71,
+"change_pct": 0.79,
 "currency": "USD",
-"price": 717.505,
-"time": 1797863516
+"price": 718.12,
+"time": 1797864754
 },
 "TNK": {
-"change_pct": 3.75,
+"change_pct": 0.63,
 "currency": "USD",
-"price": 90.32,
-"time": 1797627603
+"price": 90.89,
+"time": 1797864616
 },
 "TRMD": {
-"change_pct": 0.3,
+"change_pct": 0.35,
 "currency": "USD",
-"price": 37.14,
-"time": 1797863501
+"price": 37.16,
+"time": 1797864751
 },
 "TSLA": {
-"change_pct": 2.2,
+"change_pct": 0.65,
 "currency": "USD",
-"price": 402.0,
-"time": 1797863523
+"price": 395.88,
+"time": 1797864751
 },
 "TSM": {
-"change_pct": 2.08,
+"change_pct": 0.31,
 "currency": "USD",
-"price": 362.9,
-"time": 1797863522
+"price": 356.605,
+"time": 1797864750
 },
 "TTE": {
-"change_pct": 1.54,
+"change_pct": 2.16,
 "currency": "USD",
-"price": 82.85,
-"time": 1797863523
+"price": 83.35,
+"time": 1797864747
 },
 "UMI.BR": {
-"change_pct": 2.14,
+"change_pct": 2.2,
 "currency": "EUR",
-"price": 17.65,
-"time": 1797862585
+"price": 17.66,
+"time": 1797863792
 },
 "UNH": {
-"change_pct": -0.25,
+"change_pct": -1.16,
 "currency": "USD",
-"price": 346.38,
-"time": 1797863522
+"price": 343.2,
+"time": 1797864752
 },
 "VG": {
-"change_pct": 0.18,
+"change_pct": 0.27,
 "currency": "USD",
-"price": 11.24,
-"time": 1797863522
+"price": 11.25,
+"time": 1797864749
 },
 "VLO": {
-"change_pct": -0.73,
+"change_pct": -0.25,
 "currency": "USD",
-"price": 354.851,
-"time": 1797863521
+"price": 356.46,
+"time": 1797864729
 },
 "VOW3.DE": {
-"change_pct": 2.12,
+"change_pct": 1.99,
 "currency": "EUR",
-"price": 66.56,
-"time": 1797862562
+"price": 66.48,
+"time": 1797863834
 },
 "VRT": {
-"change_pct": 1.31,
+"change_pct": 2.03,
 "currency": "USD",
-"price": 194.355,
-"time": 1797863521
+"price": 195.7,
+"time": 1797864750
 },
 "VRTX": {
-"change_pct": -0.54,
+"change_pct": -0.35,
 "currency": "USD",
-"price": 522.14,
-"time": 1797863500
+"price": 523.12,
+"time": 1797864748
 },
 "VST": {
-"change_pct": 4.88,
+"change_pct": 5.47,
 "currency": "USD",
-"price": 146.63,
-"time": 1797863523
+"price": 147.51,
+"time": 1797864750
 },
 "VWS.CO": {
-"change_pct": -0.54,
+"change_pct": -0.18,
 "currency": "DKK",
-"price": 164.4,
-"time": 1797863520
+"price": 165.0,
+"time": 1797864746
 },
 "WMB": {
-"change_pct": 0.54,
+"change_pct": 1.1,
 "currency": "USD",
-"price": 72.5,
-"time": 1797863521
+"price": 72.905,
+"time": 1797864750
 },
 "WOLF": {
-"change_pct": -3.0,
+"change_pct": -3.02,
 "currency": "USD",
-"price": 29.42,
-"time": 1797863522
+"price": 29.481,
+"time": 1797864731
 },
 "WST": {
-"change_pct": 0.56,
+"change_pct": 1.01,
 "currency": "USD",
-"price": 378.83,
-"time": 1797863506
+"price": 380.655,
+"time": 1797864698
 },
 "XOM": {
-"change_pct": -0.03,
+"change_pct": 0.38,
 "currency": "USD",
-"price": 154.17,
-"time": 1797863458
+"price": 154.9,
+"time": 1797864755
 },
 "XPEV": {
-"change_pct": 8.93,
+"change_pct": 7.54,
 "currency": "USD",
-"price": 10.19,
-"time": 1797863517
+"price": 10.055,
+"time": 1797864753
 }
 },
-"updated": "2026-12-21 14:32 UTC"
+"updated": "2026-12-21 14:52 UTC"
 }
