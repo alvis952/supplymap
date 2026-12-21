@@ -1,5 +1,47 @@
 [
  {
+  "id": "5dc46b1c14ab",
+  "title": "Amazon signed a 20-year deal to buy power from ...",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDZUSXNWdzJnQjdSeERxZTVhOHdsQjVvcVFKNm1RVjhpYmdqME8tZlNvTV9xWUI3QmVZYVpSQ1h2RnVYWndaZ2Z1aVVpMFdrWjBwcEZ4amNvOWktSEFET0luN1N0OGtoUTNaeEt3a1c4WXNBSDZQZnNab3piaEN0cF9vMkRtbnN5NWc?oc=5",
+  "source": "Pluang",
+  "time": "2026-12-21T18:49Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
+  "id": "24985d0870ee",
+  "title": "Italy investigates Google and Microsoft over AI and Xbox gaming practices",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUpYWFQyWENTN1RYdl9RYVB1ajU3bWFxZHVxRlZMVUhhaGo0MXZNNkpyQzF6YVhvSmFpb1UyOGlGaUFIc2VLMGpHYVJUWFJrSVh5WGVaYTVJU1RISUc2VlNTYzZYLXhZMjA3bURldFh0VllaSVFUUFVwbFpraW5ZdEw5MklDNVlad2lQTzR2WGFxdHZ0NWZZUHB3?oc=5",
+  "source": "Latest news from Azerbaijan",
+  "time": "2026-12-21T18:45Z",
+  "companies": [
+   "Microsoft",
+   "Google"
+  ]
+ },
+ {
+  "id": "c0008d8f2c55",
+  "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ0ZXNjlLSlppNzBwamdPTzhFZHZlb3F5cUoxVHhaY2UxRHVWbkNqZlNkVU1nZFFGTExJbVJHRzBmUHUyUHFvdTFpeTdsSW1jdk5jWGF4aUxVY3J0OHFFYWdOQUdSZFdVR0FkbUpGaFhTaXNWQ3lmVUVpMVdoWTZCVWh5MzN0LXRxYjRtYVR1QTRLUFRZYXRlaHEwOVRsbmMzWldESkpaWnY1SDl0UTlMZnB1eVktQXItSVFUWmgxbVZGdllWcUlKRGxpdE4zUHptdnFYdWw3SjFvNU13QXJybzFKN1QwV210NEsw?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-21T18:43Z",
+  "companies": [
+   "Amazon",
+   "Vistra"
+  ]
+ },
+ {
+  "id": "176aee1400bd",
+  "title": "Microsoft CEO Satya Nadella warns cost of defending against AI hackers could impose 'permanent tax on the world'",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVdrbFFQZlkwRktjOVp2ejlwMUFNMGlncm5DOWRUam9fQ3dLa3lCWUdYS3pSOW5zMkpEU2RxZEJ0OUlQSDU0dHUtYU9GRGdfZFU2eW9DVDdFY1dZWG85bHFlXzBsNk1VdEhVcURhYUxTQzJ1c2dRUDJFRkgtcEdVcTFNVjFEd1d2YV9kQm1qWm5yWjNiLWVUVnhxTUh3MjZ6OEZQYlYzZG5uYTQ1TmN4VG9TRnZJRl9GeFp5bEM1M1JRREEzbUo5dkZBdXNoNDVFS3VOaUtwaEVpaktpZ2pOU1dBeXY?oc=5",
+  "source": "New York Post",
+  "time": "2026-12-21T18:38Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "8388cf9be9f6",
   "title": "Bloom Energy Stock Cools Off After Last Week's AI Power Rally: What's Going On?",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHBhbTdzQ2c3YkpGckFqUHRyUm50Yy15c3pZY3BkVE42TEZ0Sjg3UDc1YllnbXZzVDZIc3B1akxYOWZJSTdDOTdIXzFFMGIzZUJfZENoc21WZTY2NzZjbzVpR0JDaFZ6cU9ZN0hyMk1SNm1YM2UtUGpnNDhib2tjWlQ0SVZqT2Zfb0tIMWdRVnVISkRyaTQtWlFuMHE3Y3hWRGI3T2NXZlZibkp2ak8yMXRJNXlKNHdoVGtzSmhTNWkwamwxNVdxM0tYSFQxdjJ1bFE?oc=5",
@@ -1263,16 +1305,6 @@
   ]
  },
  {
-  "id": "a151735f0e23",
-  "title": "Microsoft stock climbs as Nadella warns AI raises cyber risks",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNmtrdVRDamFsbXNxUjJndWJTelNoby1GRzFfQkg0VFd6SUZBa2ZNTldsQWNmRXVKMzhWR1VKS0dUU2JIZVNselJiNXhaYk5vMzRkTjgtM2UwODVYMUY5aFdyREg1cFlrSnl1Ul9KbWl6SmxYUmJiVU1oT0VuU29xNzZKYzJpTl96RzdGRVEtOXdJMTNBVlVTZjVXRHdHQ2d2V3dYNUN4X2dVN1JPVzZyMGNKNEg2QQ?oc=5",
-  "source": "StreetInsider",
-  "time": "2026-12-21T14:58Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "d6a35e7ecf66",
   "title": "Vistra Stock Powers Higher on Amazon Partnership",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHp0dFQ4NTlQeG5iMTdOMk95Z0RieHdvVklJUV9OaWhjX0llZUFvVk10VFZDR2lmbVExRTVTcWU1LVN4Q3FFbHZRZmhaRGFEa0FDazFwZWxpc3RTMDREWkpwYlNoWVU4RDBxVHUyTmNoWGpxR2JIVGMtSFU2aG5rZXpfV29CRktNYWxQdE1MeG9Lc1dRS09pYUxDQTJOV2dpYkRGVElBNVN5Rms?oc=5",
@@ -1302,16 +1334,6 @@
   "companies": [
    "Amazon",
    "Vistra"
-  ]
- },
- {
-  "id": "e91741d06f17",
-  "title": "Cybersecurity Stocks Stand to Benefit From Microsoft CEO’s AI Warning",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbU9JZU1OSWZ4M3VWMmZUNEczVTlucXlYQ0lvOFlGWUJKQUh1M2xpRlpJNVRKaUthTjhxbXltVWtBa1djRnhXWGhvcHpxT29SZkdSS09vc0dtZ2lkMFR2WS1yeFFVUTdldjJObDBaNHlPbHdlR3pKYkFaYzQ2cDBFTVIwbVUwNXRzWlE4?oc=5",
-  "source": "Barron's",
-  "time": "2026-12-21T14:56Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -1374,8 +1396,8 @@
   "source": "Moomoo",
   "time": "2026-12-21T14:49Z",
   "companies": [
-   "Microsoft",
-   "Google"
+   "Google",
+   "Microsoft"
   ]
  },
  {
@@ -1766,16 +1788,6 @@
   "companies": [
    "Amazon",
    "X-energy"
-  ]
- },
- {
-  "id": "9fac0f224fc9",
-  "title": "Blackstone Digital Infrastructure Trust Closes $5 Billion Joint Venture With Amazon for 13 Data Centers",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVFIeFBFYkJEaXJvSENFSnFNZkJFZkVyYjJmUkhTOXdQQXFsM0VVQkFOdDB4dGd4N1dsclNRVXlpMnpTTkpPZWNhTVV0UjhGeWtvdVd4OGNMQ1J0TWRxMWJfWGM4Yk1CQ2xLM19CY1lyNHBDNV9LOHluc0JIU25qVFh4WFFYS1k1bzBaakRYR1E4R1poRl9LU0gyTzNjOUhweGFWNWxWVVJBQnRTRzQwSWRiLThJamtaRW56TWZpaUs?oc=5",
-  "source": "MLQ.ai",
-  "time": "2026-12-21T13:23Z",
-  "companies": [
-   "Amazon"
   ]
  },
  {
@@ -6477,16 +6489,6 @@
   "time": "2026-12-18T17:03Z",
   "companies": [
    "Iberdrola"
-  ]
- },
- {
-  "id": "54aab0cbe7f4",
-  "title": "Google Brings Gemma 4 to Apple’s Neural Engine: What Can Macs Run Offline?",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzhhY09nazlWVGJGX3RTRXFUUXFfampSaDVWYUFyX0t3cUlwLXUtM29jc0hpTWE5VWV1MlpuZVNlLTh1SUxPd3p6bnBtWmlxWV81UEE3ZzFpdHFDQWh5SkgzMlR6YXJrWVdMYTdzTFZZUHlUdjU0bVdZQlBrNDFFMUgyeEhpZlY5c2c?oc=5",
-  "source": "TechRepublic",
-  "time": "2026-12-18T17:01Z",
-  "companies": [
-   "Google"
   ]
  },
  {
