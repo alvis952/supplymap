@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "industry": "ai-chips",
   "title": "AI chips",
   "columns": [
@@ -1575,6 +1575,26 @@
   ],
   "news": [
     [
+      "2026-12-20T23:46Z",
+      "Micron: You Can’t Fool All the People All the Time",
+      [
+        "Micron"
+      ],
+      "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHE3bFVVX3NmaXpVN3ZSUFV1OU9FdjFmdW4zT0oyMVA0bGg2UEtxbGM5bnVfQV9FeUdZejItWGJ5MEhXYVRLUk1fVllqcTN6VmtWc2x0dXJhNThTd01CTVR2OEg4ei10SjNHcW1TYmFQbU8yVDUyYjUwM2FIdVZyRTRLSQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-20T23:45Z",
+      "Report: China AI Giants Seek Cuts; SK Hynix China Sales ₩56T",
+      [
+        "SK hynix"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNmh2NzRIc2gwNFdCZkNPZm01MFFzWXQyVjhmdWx3aHJyend4V0UzM1gwcGM1RkxDSElMcTN5YkZRajFQS1hfRFRvZDN4bEZxdEVFR0x2dDlCeU93TnZFQndvOEtsSDNRb0p0V1QwaG9tbkN6N1VXMl93ckZ0SlczeDl5Vmc5WTZrTWhnTw?oc=5",
+      ""
+    ],
+    [
       "2026-12-20T23:44Z",
       "OpenAI halts experimental AI model after agents develop their own goals",
       [
@@ -1612,6 +1632,16 @@
       ],
       "富途牛牛",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3VrVlRnckZvbkZaTnhsQTRYUlNVaVE0YVYwUmVnQzdMYkdBeVBTQ2VUVm44UExBeGdqeElqSmZ3eTBXcFJWVjZSRUNXbFg5ZnZ1TjNUSlRvMzJicDlSR0pYVFFlbTFKS0JIZkQ4anlacFV4SXR2elhpMUtWUGZ4M2YzbGRZYzdjRVFScGNhWGRXS0dOUDdpeXRLa2NycXUwcGN4VVYwLXpCRnIxOWcwY3Noaw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-20T23:33Z",
+      "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+      [
+        "NVIDIA"
+      ],
+      "digitimes",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
       ""
     ],
     [
@@ -2074,6 +2104,16 @@
       ""
     ],
     [
+      "2026-12-20T22:05Z",
+      "Last call for Microsoft Visio Professional 2024 at $34.97 for Cyber Week — down from $580",
+      [
+        "Microsoft"
+      ],
+      "Mashable",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWUVjN0hCLXlkNzkzTGYxY2Z4VjJScVY0YlJBNXV2MlJWNkxkM0J5aHdJcWw1cU1ZYm1uamlDVzI4WW0xT1FYczJKa1lBRjI2UzdiN1hvdG40emM0em90QXdFUWpzekhOVDRWUU1DZkdiMms?oc=5",
+      ""
+    ],
+    [
       "2026-12-20T22:00Z",
       "$16.97 puts Office 2019 on the family PC, no Microsoft account required",
       [
@@ -2276,6 +2316,16 @@
       ""
     ],
     [
+      "2026-12-20T21:10Z",
+      "Samsung pays $14.5 billion for US data centre cooling specialist",
+      [
+        "Samsung"
+      ],
+      "AFP.com",
+      "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xZHhzWTFqUDJraWpDeHRNbVpkWlhndE1kaTQ0UUpVRzB0TlhPbGJ4ZDVsSHJRemV0ZXNtSWVGNzF1cTM3ZVZ0bW82SQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-20T21:07Z",
       "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
       [
@@ -2344,6 +2394,16 @@
       ],
       "How-To Geek",
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamhoZG9QUHp1WVdtTC1rdm1kSE4xcWJfVDZYVW9kRnZ4VWdhMEdPamUyekZFa1ZZOFZYeWFWZmlTTGdhNkFLNlBRRkFPdlVkRkFUZTBBVE9sOHRXLWxrUkVaYmVPYXJMbF94eWRqcjA0a1J2SGpXM2JrZ3NrR0tCbm9naEU3ZHdETWZZM3V2dGlodmVoekM5elhTeGg3WFF4ekFsSVdrVUtFbTRFN1l1WkM4cDVqX1MxTTlz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-20T20:59Z",
+      "Huawei Ascend: Targeting 2 million AI chips in 2027, with a memory brake",
+      [
+        "Huawei"
+      ],
+      "SecNews.gr",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE1Fd3JibTVmLWZVbThQZVdWcFJnN0dwOHdxbzFISVMtaVVJSm10NnEzTWxvTll5WkRfXzlPZ0Q0UGtoQy0xZHc3VXZ3eUtINUV6WnZfZWVmR29IRy0wbXA2ckhPeDJLRUdRcktuSGEtVVdCUQ?oc=5",
       ""
     ],
     [
@@ -2981,16 +3041,6 @@
       ""
     ],
     [
-      "2026-12-20T18:53Z",
-      "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
-      [
-        "NVIDIA"
-      ],
-      "AFP.com",
-      "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Tk9ZWXljOWtRX01KbF9JMGs4Z0lfclUyczdEdmtObm9iZWF3elNLSWJlNHFfUmdxcjBuQkgxUERGYTN4NXU2dXAwSQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-20T18:52Z",
       "Compare Apple iPhone 12 vs. Xiaomi 18 Pro Max",
       [
@@ -3379,11 +3429,21 @@
       "2026-12-20T17:28Z",
       "OpenAI's $13 Billion Quarterly Loss Sets Up a 2027 Reprice-or-Restructure Test as Anthropic Pulls Ahead",
       [
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "BigGo Finance",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlTUx3MEczam03R08zb28wV3dVX1Z4S3RmRU1URmE1aF92TWJVcEVOWVpuM2hZdU5yanhhY3ZNamtHZ0pNSUdsSUNuOFhWbTI0NFJVOTJDczNWV1U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-20T17:28Z",
+      "‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude ...",
+      [
+        "Anthropic"
+      ],
+      "Firstpost",
+      "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2VVOWQ2Ynd1V3h4aHN1NDFQRnQ4Y3Bld2V3b05MM3gxRmNKbWJKUEhpbnRld1BlUzFhVmw3dXdyYjZjTnJmRzV1X0RKX2NodFlISTBJVWZGQkdNZ1pkYXdqeERWQVJuU29kbmNRUHUtSlZRamZRVm4xNlYwQ1E1cndXaExMQUNVQXpZcHJ1c0lEOWFmSkY0Z2ZXQktieEE5dTFsU1ZBbVdBWWFJU3VyUXM1M0E3S2Y0bG5zVDdmYlRKRXNjUWd2VHF6V1BPdm4yaVJjZUtnVjFHdWF3TXY4TFE1aU1oR2Z4Y3A00gHwAUFVX3lxTE42dmlEdUdfRzZHWkxWTS1hQ2k2aDdpemdnQ0RPUTk5dXdfcEVZVjduZlk1QlY5NkxsYXpXa2FLWVhEaUI1YnpxSG9ucXlaRkRJVHFqd1NHY3daYkJpUDRCNlBmczliNmZSclZzQjBxMjJtODNQWTBlSkwzMDl5Q1pDbXNkWmd5VkFiaGF2SEhBUFlNbDJqVlBtdEhDSXFESHMySXJZVU5zaUFicUNsamtvWG54VDdXVDgxWUZiRkNpUDI2SG93UHBQT0tYMjFzOElSdk5BNGZMS1NPX3p4ajJOOEI4Z3pabmprb3N0Q1BGcA?oc=5",
       ""
     ],
     [
@@ -4459,16 +4519,6 @@
       ""
     ],
     [
-      "2026-12-20T14:00Z",
-      "“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it",
-      [
-        "Microsoft"
-      ],
-      "Windows Latest",
-      "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjhfX1hITFpoQWxKS1BIUFAyREFtcTQ1MWxwVS1EQTg2VkhlX3pOdnFVWTFTXzkyQXlLRGVoLWlDM1JtUGR3RnJpV1VlTjg2U1RwOU1qZk8xUXVFMXFySC1od3Y5MFNQajVYMVBCb2tTbGtCQ2Z4VFgzTnYzak44OXNyUE5rTTcwcXE2VElPUDR0Z1JtZ0lfdTRPZmNONDdWdXJvWmNqS2daZnhBZTBfcE1sY0MyNU9tN2tLVXpTQU1XeFhJSWI3MWI2clFid0d2NHRaN2xkM1pWUGJaVlBvd0dEQ00zbEFwUWRkcllUNGp3Zkt1OU1URVBXSEpvb0lNTDhrcA?oc=5",
-      ""
-    ],
-    [
       "2026-12-20T13:58Z",
       "Google Finance Brings Real-Time Market Insights to iOS",
       [
@@ -5501,6 +5551,16 @@
       ],
       "Mashable",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JV09qRnJsUTEtX203dmd3VGV0emFDRXFmSWE4SGdsVTRlLTRSWWNQQWtUcXIxbVIzc1kwa3VTaU1ERG1rNHpHV0E0ZFBZdGNhYXFFbEFyNW1Rd2xRcjk4WXpEOGJDeTJ2TUFyRHM2eHRlODg2Y0hDOThEOU5Vbkk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-20T04:52Z",
+      "White House says it will meet two-year deadline for Huawei ban for contractors",
+      [
+        "Huawei"
+      ],
+      "Yeni Safak English",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEdJMWE0Q0FXMHU3d0Rhd2s2TzlMT3FOSjNSTjNkTGIta3dPeTV3ZE4yU3R6M0lXTDc2dHVoRUpCN3RsLVNqWWNSLXhjalZGRzhlNlhrU09qVEtNN3E3d3pKSlNxUV9uWG9ITXZNMnU2NWdtMFk4XzloUk1xLThnZEdDXzRwQ3ZhSURHbmxUU3RISmtWM2NvbnVNSllVa1VqcTB6NFdNS253djduRWpiaW9wVmdGdHRK?oc=5",
       ""
     ],
     [
@@ -6879,16 +6939,6 @@
       ""
     ],
     [
-      "2026-12-19T15:01Z",
-      "📊 PRO: Micron’s Memory Supercycle",
-      [
-        "Micron"
-      ],
-      "How They Make Money | App Economy Insights",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVHhhTW5xU2lvVFU3OFpkR1NIbmhxSXViTkpyQThWQ0RkclpPcHFoaEc5YXRSWDVDTFR6Zkpia3V4ZEpZeDBXV3gxcUZXQXpHWlFpZWtuRVNMQXhyQjNwQjV5MFFPS1dTWWR5enZqLVB5akdV?oc=5",
-      ""
-    ],
-    [
       "2026-12-19T14:57Z",
       "AMD Stock Forecast: $1T Milestone Meets Helios Ramp as $617.80 Breakout Nears",
       [
@@ -7125,16 +7175,6 @@
       ""
     ],
     [
-      "2026-12-19T12:56Z",
-      "SK hynix Inc. (000660): New Buy Recommendation for This Technology Giant",
-      [
-        "SK hynix"
-      ],
-      "The Globe and Mail",
-      "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTjFldUVmUnRtQVNwZUdjRURxTVJPUDdDREUtNGZ6VTItcWU2UllZQkhDbnRNMXE1NGd0RGhTN1dLRkVuWFRNUnNQSEkwcTVhYjg2MU1PS0dEVFY2M1d6VkNZMzhuR3hscG8xRG95SGRPeVhjT0YtWFJkY1AtSl93TlhoNHpKZkRjU0RCRVlJRXdCM0xZZHVuMElWQUdEZ2ZuY3RId0JvUk5IV3VVdWN6Q0tPR25PaEltcUExcEt3bnY2RkVuZkg5dXp0bzAxSWRBMDlUSGJEUUF1TTM1Vi1nT056eEhDSnpVb2Nv?oc=5",
-      ""
-    ],
-    [
       "2026-12-19T12:52Z",
       "Time to Sell Samsung and SK Hynix? Why Brokerages Are Fixated on 2028",
       [
@@ -7153,17 +7193,6 @@
       ],
       "TIKR.com",
       "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTHpkb2pYNkhKUGlheEJINC05V0oxVWRvdzEwQlZrci1NbHRIZUU1MGtrcUJOUzhmZDBsc2hYOG9MZEhxTEZfd3p4R3A3UVNNRDlvcjlVa3hwSmNDQXM5eTJ3VG9lQ3ZhN1JVcnZ1V0RlTVF4TG92TVlOUlp4Sy1iZFBwRGdvX1BIWldOQnRFTlFXLXROTWJ1TGMtc3ltWU4wWnRwOTc4dlZnYzNJT2RhOUQ5NkR2ajVTaHgwMW1pRi1aWjFKRlhIcldxdmk2REpWVWxLc2hQOVQ5d0FtVnEzZjZjTWZtYlBNaVhpc2tPUkZJQ1pzLTVEdVNFTGhtekE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-19T12:48Z",
-      "‘Samsung at 180,000 Won May Not Return for 30 Years’: Analyst Delivers Bleak Outlook for Samsung Electronics, SK Hynix",
-      [
-        "SK hynix",
-        "Samsung"
-      ],
-      "bloomingbit",
-      "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWallaeHJWQWhLdVV4RmQzQThNaVlLc2NuWnNGV2t4NU8xYXBWOHVPOWJHMFM3QXk4ZHJvUFRTUXhKbHVOZFI2bGV2dDdPbFlRV0ZZcQ?oc=5",
       ""
     ],
     [
@@ -7748,16 +7777,6 @@
       ""
     ],
     [
-      "2026-12-19T05:39Z",
-      "Huawei relying on customers for HBM chips to survive tight supply chain",
-      [
-        "Huawei"
-      ],
-      "Huawei Central",
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rWmR6UWVnempTbVdZZUY2ZnNSS1p2V3p5OUlWR0d6VjlqUkNVUjdnS2dMT0R6Tzlzb0FaRDJmR0tEN2NxU0tYMllnNkhYMVBjWmcteGl1SHlqdktDMDh5UXlDNHR1T2JnR3NWekc5alRqcFM4WVlKcFBvVlHSAYIBQVVfeXFMT2tCTFMybnluSGNuQ2VpazU0c2lNaEh6SUdiUTFTVF9hcWxoOFgySWphLXU3UDc2ZWZZSGZxVzh2eWJwazhNM09scEFlNXhDYWQ5NjM4MjlkMWdJU212eVZjSWd3SGZnWVdxYzRBckFqOElXankyYzRBZUx4T2NVSHEwZw?oc=5",
-      ""
-    ],
-    [
       "2026-12-19T05:33Z",
       "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai",
       [
@@ -7776,16 +7795,6 @@
       ],
       "TradingView",
       "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTkNGWlNzRWtiUmFBd2ZDcXpWS0J5Y0VzNlVneS1hZlphejU0aWFFZXNOWU5BUE9TdzdJZDNld21BWUduclpBNVRUOUJmZ1czQzB2MDA0R1FBaHBwWmR2MDhHZ1FwUmNyZldpb043a1ZGWDJPbmEyWGNPMks1Y2NwZFpXTDRZTThkR09WY3M1VC1xQW5hM05tbkl5RlFIMFVFOWNPcm13dFNvQzFZRU9Qa1lFWS1tOGJyWlAyWEIyeFNYb3BXc1pHOUoxcVBkbTF6LWIxUXJaYnZlMWNEYkVGcXFqbEdjbjROVHZrbVZR?oc=5",
-      ""
-    ],
-    [
-      "2026-12-19T05:27Z",
-      "Huawei targets 2M+ AI chips in 2027 as memory shortage threatens goal",
-      [
-        "Huawei"
-      ],
-      "Dealroom",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM09lU0VhSGFUOTlrMElSdDdpRGtkRnJEVXMybmlIZW5IT3l3Vk5jbG9rTzFfaEFXbk55aXZQcFJkNW9yQzJSZFc2bm0xZzlLVktOVGxzSEdpUjZCMDR6Mk5vemE4N3hZclNlYWE2WTdfXzQ0NnV4UDhjcjRvZjFDcEhPUS1pVG9JWV85TldvdmduWEUtODhLRDdfeVJBWHlZbE1vbA?oc=5",
       ""
     ],
     [
