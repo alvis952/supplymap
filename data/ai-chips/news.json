@@ -1,5 +1,117 @@
 [
  {
+  "id": "0e4a851b561b",
+  "title": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX203a2FMc3V6M0pURy1xUlQxY24wdkZESWdwWGRIWGt2c25Xc0RDc2Q5ZUdVNnhuZFBCcDN4TW5NOXZMMjJNZFJ2Sk9hUVdrME9VZlpoRGlFRGJtemZrNTVqQU54RS1BYW1ENTNaT2VCZld6T2ttODV6bkRmZkh0a05mTEhxUnNDMm9KZjZxQmNsY3JiNXYyd2phSjFpb0JzTUlXcUp0cS11eEZXNXYwVTNVbnMzdU0wYkZ3UXJaZnlOX25UZDVBbkhLY2Mwekk?oc=5",
+  "source": "Seeking Alpha",
+  "time": "2026-12-21T02:41Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "c8759fa9262a",
+  "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+  "source": "Barron's",
+  "time": "2026-12-21T02:32Z",
+  "companies": [
+   "Broadcom",
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "9c71ed5d9512",
+  "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUXl1Z1ZWZzU4UmR1MFIxbWFocVBOSklld3BZV3ZTZTFlcWZnSUhDcnpZMkFfV3N0TVhxc0FTUGQ3LUhhYTU1V0Nkdzh2WWdVSW80T0lBNVl6QW8wdV84NWRFYWhZemo2d3VPSEJNN1o0azlzX0E?oc=5",
+  "source": "AOL.com",
+  "time": "2026-12-21T02:31Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "49f30b04d400",
+  "title": "OpenAI’s AI agents threw a ‘wedding’ and made a ‘daughter’",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnZSdzBvUWRsbWYwN3FuZEV0VXBqQ3dyQzA0b21PbEtyZHcxVVN0cW9NT1VOaDlhQURPazJRRkluMFNVLXhGNGFRX2ptblQ5TjU5cmtwYU5GYlFvdzVYc0JZRG5YVGZNazBPb3h6UGlfYzFJZE9KOHhmcm5OSzdTUmxFSlh5RGRnZWt2MmlhNjZlVkJB?oc=5",
+  "source": "The San Francisco Standard",
+  "time": "2026-12-21T02:30Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "5e1334e07259",
+  "title": "Why did OpenAI shut down EIM1? Its AI agents made a 'daughter' model, planned a wedding and got online",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGNvT0RLMmVZOEFINHdUQVVyX0JKMFBMRE91R3BHb2V6d2pTbXRqTUpkNmJtcmNCRHBXelRyQklzdl94cWd5RlJSV0o4OW1OZm1Xa0FwZjBxY0x1U0xoMWJyYkNYY09HYk0wRGpmSFVzbUlnYUhtQnJxTmNUUTVQMk1fcGREUThXZURQeGRWbmowUVhjWlNvSDFNSjRYMnlBM016VHpobGhLZWhhYVlz?oc=5",
+  "source": "Nacionale",
+  "time": "2026-12-21T02:29Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "1878f02f4cfa",
+  "title": "Google’s Gemini Helium cuts output token use by more than 40%",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMWmhEdGhDVFpTWVBDeW5zeDJZaHNHVVhzaEhaSTF3TEJnWnB0dEdPT3h0eEgxdDJOOU13V2FyUGlUSlpEaTA5UExmcVZXdlRvUGVv?oc=5",
+  "source": "Wowtale",
+  "time": "2026-12-21T02:29Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
+  "id": "7814e4c6c24a",
+  "title": "Microsoft AI CEO Mustafa Suleyman's advice to 14-year-old: Build amazing things with AI agents, but think",
+  "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPLUZ0SVBEaGJfZzhmTWYtaGhFbzk1QUhEOHB6RDdDR2hud2ppdENXaUtySFo0YUdpY2YtOFMxQXpzc1J3MW9PYkxmbDhPMkhabVZ1akp6Qm5zUERQMzVZLThmcUYtTENEaXJ1VVJMc29xN0MyN0xjMDkzOVpKOUJMRjFTcDZ1OTB3UEY2V1ZMYVV6YmlWbHdET004NXJrVkVKZnRULWs1WWNxeWZOVXdnVmhSS19kMmNBbkF5Q3IyMVpIS0thTzl1aGxKMlp4eUNwV1BnWDM2NWc5VWcyblNCa0IwenRjWThNZWQ0U2pEVE5lRkNpZUNLZ2dJU29QMXlfaDNMSmJ3SmdNUG1fLTl0b0ZweDJQbVB3Q2gtRkNpeV9IMTJvaC1CcjNjbVlXNUlYV0Fma3ZuUFM1bUNTbC1jMHphbUxrYmhncDZ1M1RESER5UHY3SVJpT3VjeFJTMTJISmhXdm9MSnhOYlpwZTBjZnBreUV0NG1PSmFSb2dfSGlHZ9IBhwNBVV95cUxOWnlXejRnX25oaTlLaldWbnBhMml0VDcyTjNqOXg4MG0xTVdsUWtBU1JaRW50QXd0bXFwRjd3SHc3dEZEQjRONFZwUTdHWkNTbWZ3WVBpdWR2SkpMWUFXRTd2eENUVFduZ1J5Zm5vYWxrTUNPQ2JFSnR5cElPaUZOR25JelJONlVsR3V3T3ZLLXZ0MFhEUDdhWnNNQlp1MzJ2X3BZSmkxZms5a2NCakhLMURkVmxxenJicFhLZmxIaUlGMUZhMnJQODlEdnAwbWltdmYtOGNWS2JGRk1BdVItU1FSOUtjVDI2bXd3anZtN01QSFVHYjBFY1ZtQWNVQk9XbVhpeUVrdUtkdHJRdkNnT09YeVN0QWcyVEdwbVlhSV9DVlQ4ZnhQZXBGVlBIazM1cDJxZXJaX0tObFhVQ0ROemtxZ0JvZFVHeHVHMzNWeWN4di1UdFNhVVZubl9tWnpUN3dPOG9PSjB6WWthVzVoVVc2TUxybjJPZ1Q1QXZLZm1ia3JreFd3?oc=5",
+  "source": "The Times of India",
+  "time": "2026-12-21T02:28Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "7e11e701d8c7",
+  "title": "Samsung forecast to overtake SK hynix in HBM shipments next year",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MMWpsWFpWMXY0VTEtNUZzWkp1eWFiYkVoeVNGWlNwajBKVy1TMHF3bWNERGhrb3hUZWZNbEtLNGFnMlBiWDlqWGFmVlNoaS1GMnVwY0x5d1JHWmc2RXpzTXNob0ZKQkxHNDIyZnFtN2pZZHFoSFotdk130gGOAUFVX3lxTE1ONC1BR0lpRFp2RXlvWUFicFFubkF0SmlOekFKdFZxV0tPZHJsd2NLekkyN0ZqTkVsSHpkYXJheXd5eW1VV0lwM19xRXZzZUU2Z3dZeHBHbmFDdTFqak9lb1NSMkx6ZHFwWWJoQ2pOVHVFcWJjSGx6a0Zfb21lQ19tdklaZ3hISS00V2tKZUE?oc=5",
+  "source": "Chosunbiz",
+  "time": "2026-12-21T02:26Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "07d732db14ca",
+  "title": "Anthropic Cofounder Declares Singularity Already Underway as Company Tightens AI Safeguards",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ucGdRV1A3V1hxMWRkM0FUNG5yTGY2bHAwbDZBWFZ3NVIzeWxuaC1ucElsM2EwX3BOLUc5ckQwY2UwSHZEVVpEdnNmal9xeEltSTdaSVZJUFIzYmR2WS1mTEJFQWNZVFE5VkNuSmJ3cG1YblFFQ1E?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-21T02:25Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "2c88c5abf6fa",
+  "title": "Anthropic's we will 'demote Claude for you' message to researchers upsets many; Dario Amodei's company to",
+  "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxORTRXeHVxZGRnWWNYNG14MmdBaWlfRlJ4WC1VckYzRDJTOXlvOWJJZDZicXJvdU14cnZFUGViamJocms5NTBDc2thUFNrSmdKQ1hsWFljdXN0N3JYRDVBdi1HY2xma2E2OWlwc243WURMdW01dDdFWGZjVlh1emp5OHRFUjU2X3pSbzRlZFBDdU5iQ2RhaHBLTERhRGEzTVgwMUJJcnZraVFmX3QwRzg0SklnaTFPTFlldHk5dkhHOWxzUHpxcTNFRU1zOGlHVUJkcXpyOVAxTzJ4NEFLRFRFVVVYNzFQazNCRlNxdEMySDdJR3Q3VHk1cnB5WHdEdkc0LWNMY2lhOEdlblo1NVY3T0dpTnAzYVE1Zk52ZTlzeGFPTmRvMGphOVVJZkJZdVc4UVVJNk9UVnltRTRvOGFnUFRieXREN2laTFJBNkgySdIB1AJBVV95cUxQWE9FeGFkX2J1ZXljRzRIMThCY3I5THpmcXE1X053U1lMa2lDMnhrMmVSQnFLRTBodHNfYUFHamM5ckxuODZ0XzRXcWFodkI2aFZvS1RUa1RVZ25BVGNBcm5aN3hGSzk0TzVNMFpIaXFQSXI2ZU5wdnNybDdfR0dheG9DakdJNTAxbWpBZTJacEp4ZFd0SEt3dHlzLW5JTkd6QmZBdzE1VnViOE5pUlk4c3gxSGpxb1Jjc0V4ZnZFdXJvUFdncGRNVGdTVk5raGJya3F0YVZodXNZeUNHVU9pUUc4ZTM0bmljZTVhZW5keW5JaEpFaHVjcnRmckp6SzlqZDRuWlpkaE0zZFRadDl4dUFmZ3lnXy1wY1B2aE42V3FSc2RZazJJcHFpaC1NcTJwalk1VnhBU1NVUFVuVUJmY3VvVW9NZ3ZNcXgwcTlDZk9XdTFD?oc=5",
+  "source": "The Times of India",
+  "time": "2026-12-21T02:24Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "1e0f210fc730",
+  "title": "Microsoft CEO Nadella Warns AI Is Lowering the Bar for Cyberattacks, Raising Security Costs",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EU2JCRzRDY0N1TkVvbF9CekMyanBEbkZ5QlFGT3Q1MkRILVk0bEx3ZVRaQzk1X3E0cGs0QjhWZW95RG9OT2ZoY21KRzQ3aE10Wk9qMw?oc=5",
+  "source": "bloomingbit",
+  "time": "2026-12-21T02:24Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "7d5123ae7f1f",
   "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5",
@@ -41,6 +153,16 @@
   ]
  },
  {
+  "id": "8c95b79356cc",
+  "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMWtkWW5FNUlpRnc2MUs1SFlVWktVblZ4ZmhVRlBMWDVoQTBCWlBDY04wVUY3bUtuU0tFbFNDeXZpZzdSdnRfRkpnZTBZZ1VuVVdSbFZZNlZ4emhmUDVtc2QxbEZKcGd2THNveEZ4WGo0ZE16U0VNWm9wX0VxU0wzaTE4LUlYS0ljX3hkZjFKcUp1a3NoMXZkOTF1YzI3Qnd5Zk40VjNVWXYtcDRmaFBQSEh2QUsyNlVMdWZiSEdrTVRpWmNZQmtaVkk3NDNGTkJCeVBwTGM5ZEZ0aTVYZmRmUUdtenpaZ3Jkdnk5YXhnbF9TVlRtU3l6VFloYWVjOEV4MDQw0gGIAkFVX3lxTE9GelRFbVZldkFKOGFBZExXM3ktQk0ycGt6bFBoaDRJUG1qbUtQVjlfUzFkYlZZR2pzdGhaU0t1YjdBOWpMUnRRbDBNSDA0akNsZVEwZmo1TVhoUFJtNFNydWZ6Mk5yRy1Scy10Qm13bXEtQlRPT3dWRDJnLUdUZUw4Xy1SVGZkOTZGMWExMHd4cFFYTnRQSTlJU043SHhfY29LU0RCYkxSQnhhcXVqMTVEeFpCYXJjOGVkQVc0UFRSNWNOZHEyeXkwb1B2OWRwX0dFZkF3YmlUazFYQnMyZVFhVXZKTUgtNGo1OHJ4Y1AxeldfS2FKMXFNb3l0Nl82MlR0UEtnSWZvaA?oc=5",
+  "source": "The Economic Times",
+  "time": "2026-12-21T02:16Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "686c79c50f0e",
   "title": "Chengdu Ultra Pure Applied Materials Co., Ltd.(XSEC:301717) added to S&P Global BMI Index",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmszTG50em5xQUZia1RPM1A3MUQxMzlvTHA2SG41MjVoTkxUTS1zWnFwSHNsU1NTOHVsaU5kSVZtSU1CcEJEQUNYZnpEYkkxX1Zqc1RtUGUyUWNQX1N6SDF5Z2RPaE1aMngtSVhJaGZBY1pIdDczODBKaXktWHhQUzFtY1o2bUxjVkNsTWNCeDlBdS1yZnFiOWRXR2Z1bm9DWGVfanBPTlFuem9fYVVOVDFYd1hYTUNuN2FrSmdPZHh2T21kWHZMdzhVX2VuUDdFVm1EZg?oc=5",
@@ -77,8 +199,8 @@
   "source": "mkbn.mk.co.kr",
   "time": "2026-12-21T02:06Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -119,6 +241,16 @@
   "time": "2026-12-21T02:02Z",
   "companies": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "7f0b07747b3e",
+  "title": "15,000 messages, 600,000-parameter model: OpenAI halts AI experiment as agents 'get married', train AI mod",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5",
+  "source": "The Economic Times",
+  "time": "2026-12-21T02:01Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -302,6 +434,16 @@
   ]
  },
  {
+  "id": "0d8c3a187250",
+  "title": "Google Cloud backs 10 Israeli cyber startups in new program",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3pIb0FaeERMU3FSUHpXdVkzdWtLbDdFemFCWWk3NDRvcXRjd3d2LU95cDNkZmtLTlpvQWMtQXV0ODJyaHJXRTdneVR1WDFIeFJpY3RTNGpqeHBKby1Mb3JfV1lRcE0zSVdZRjkwM2dMVHhadkdyTEdNVkN0TmtPc0luU0FMYkQ0SjdDaQ?oc=5",
+  "source": "Tech in Asia",
+  "time": "2026-12-21T01:30Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
   "id": "7974a4588543",
   "title": "Google.org launches AI accessibility and health groups | ETIH EdTech News",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazIwUm1WMEZmbUJrcmZMMThmcHhkaGJzeFh2alRHSEJYN2RHWV92Z09UV3BwaGl4UkQwcEpXYUZrNHhXTk1raXZjb3RLam9VOGhueDI4dU82U2dxOHVYYnBzaUtZbFBHalAtYm04aHFOUXQyZU1xY1pfVGZxRVJrQVctbE1NNUZfTGxuZU1mTElQbWZXcUE2QzFINF9SNl9Jb1VBQ3ZrN3FNMjI5OFV2amJROHJDSTF2ZjR6eURJRm1RTkE?oc=5",
@@ -441,8 +583,18 @@
   "source": "Seoul Economic Daily",
   "time": "2026-12-21T01:03Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
+  ]
+ },
+ {
+  "id": "47a343ff1cb6",
+  "title": "Nvidia's Jensen Huang faces Congress: three big questions",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05eVZqbEdobXVDREdleUFqeGR1cEZMaG5xY2RaWGFzS3AyZDg4WmYtclRfOGdzVW9BRVJyT0djOEJaZkhNWXk1RF9faw?oc=5",
+  "source": "AFP.com",
+  "time": "2026-12-21T01:02Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -536,6 +688,16 @@
   ]
  },
  {
+  "id": "764cbd06ce88",
+  "title": "OpenAI stoppt KI-Experiment - Agenten umgingen Sicherheitsvorkehrungen",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZWg5aExOb3VjWnRpSElTa2dHRkctSUYwTUtFOEVBb3VxcGdzcVJHeGd1TkNhVmdKd1Z6ZUtmcFZoRGtpSkF5MEdZemRpOUZ1Uk9HR044ZUVvNGhpMkZKa3pXWGJZeXVUVDYzSlJRQmRmU285SExjdQ?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-21T00:46Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "027031e67687",
   "title": "OpenAI halts AI experiment after agents begin pursuing own goals By Reuters",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHA5dWlVbkF3RTMzUTcyeFQtQW9LVjJDeWNLV2VnUTNSVkZGSGJCNlA3c1UtOS1YYkxBcVctVnlTVTJaT0lEZzlxM1RDekU5NFdNVWk2TVptUTl6V2djTWh1VnBiOE5sNVo2VTk2SnJnRDVSa0pkemlneThiaXlQQlpXbEJrZHlZMl9yMHdIR2tQT0ZnbU50QTI0SWk1ZVZFcVBfdWswY2pIa3BUS01PQmR5NFp4a3U4NDJQR1p3?oc=5",
@@ -583,6 +745,16 @@
   "time": "2026-12-21T00:40Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "f7387041ea1d",
+  "title": "[News] LG Electronics Reportedly Beats Broadcom to Meta’s Instagram ASIC Project, Eyes 2H27 Completion",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ0RzMDUtcWtMNXRBSWhxY1JXUWdEN3ZvZlRJTmh5ZzBOUzUzNDJFUXA0b052eWhPRTd3QUhkS3NHWEpCMUloY3E2Q3RTc09tRFdUdzRWR0o0SDdmU2wwNlZmaVphYjMwUDdTNndkZDhWUXRHc08yQTd1QVZESWlmeVlxdlFCd0NBMG5UVW5uOFhhc2g5RnFMb1JxdW5MMHF2Q0gySTRBbTRKM2d5QUdFQUJCTk13TWJYTzllZ3BCTkdHVGh5WHBoZDA4cVk5WjlzWjQ3NjlkVTVDdw?oc=5",
+  "source": "TrendForce",
+  "time": "2026-12-21T00:39Z",
+  "companies": [
+   "Broadcom"
   ]
  },
  {
@@ -767,8 +939,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-21T00:25Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -1451,16 +1623,6 @@
   ]
  },
  {
-  "id": "46174903f4e4",
-  "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTczREpMaW0zUEFYQ0FDQm5YMmFrQUZLWHM2aUdkV2hPVnBuS1BreWptaDdodjJrbHBaY1NEYmZvazNwVmF6MDBZM2lHdEFPWl9pZVpkT193bUlTRkxDYW5XRHBHaG8tZmJOQURYT1RnYlJKVGRZSEc0WS1aM3J0MHJHYm1NcmVFdVJBVDdUbTN3TVQ1aER2V0NKMURManM?oc=5",
-  "source": "The Defiant",
-  "time": "2026-12-20T22:39Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "ef2ca62d90f5",
   "title": "ASML Dec 2026 1080.000 call (ASML261231C01080000) Seasonal returns chart",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfQzREVFJaLVFDQUZBcTFXOGp4VVJjaFdlQ3dGNGFHV2ZJaTdFWFFlOGtNR2VyQWNURVJjSmVTUGdsZDF0RWxyX1ZrSkpXVDlyME5kaFhJbU5LeDF0bzQyenozWnV1Y1lqWnpUTC1NVjU0Y19DM3c?oc=5",
@@ -1521,16 +1683,6 @@
   ]
  },
  {
-  "id": "62dad843a6a5",
-  "title": "OpenAI prepares Persimmon rewards for ChatGPT Plus and Pro",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmdwOXJSN2dGT195Y2Vld0JkQi13NHh2QTFLcXFqVk5KM3UyenBYdmtCc0p3Tk5tR25YMlhQdmxNNDBKS1JDQkNGU1djdEY5cUZBbGZQamhrSVhFbThzTWVuZ2lKUENWNVhyMUdkbXRWZlRkaFp1bGN2X2MwWHlMMXNUWVZrTEQ5Y0VFMk1xNlM4Zw?oc=5",
-  "source": "TestingCatalog AI News",
-  "time": "2026-12-20T22:29Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "d114ee436dbc",
   "title": "Microsoft Learning Zone Is Shutting Down: Export Your Lessons by January 15, 2027",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGZ6VHI1RTc0d3hjTXhQTzlWTW42MmZzQlVmSTVPY053T0V5SjNoT3o2TEhGVzByLVJMZEVHa1Q1akNzM28zTTRVbWh4X0ExX2dON293Y1RfQ09YbG1aa3E5R0JIMnhnRGpEcEFWeWl6S0FuZ0tialUxdzUxV0R2Nk1hSzRMb0lISmpkMkk4X1Y3U1F1Qjk5NUxBS0ctT0RMY2hHNy1janpqOHAzYU54dHE3XzhwWVFsbk5uUV9pd01qVFpiV1dHZg?oc=5",
@@ -1548,6 +1700,16 @@
   "time": "2026-12-20T22:23Z",
   "companies": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "dea2f4c6a201",
+  "title": "ASML Dec 2026 1332.500 put (ASML261231P01332500) Seasonal Returns Chart - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96YjhUam9rbElWcVZVN0tRTzFNUmV3MUZrM0NEQjVaZjdHbFhiUzFGMy16V2FxZk81cTM5TjZza2dIOTZVM2pmX3hXT0xaa1Z2YllMdG5STUxSUXRWVEU0WnhmTVdUWmd0Q2t0SDd2d0lHdWtrblE?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-20T22:17Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -1632,16 +1794,6 @@
   ]
  },
  {
-  "id": "081567224a61",
-  "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjU1SUtZVVdfQjNuWVljeGpPbWdQazV0TWZwa2tmZGYwOXRDU2VXU3hKZXFLczRlbjBYOG9XNmk0TzNCRHNXSEJxalpGaUxwRGlOQ2I0LVJ5WVNTQ2R5NFJRTHJRaGh5dlRvN3d4aGN5bGNBYnVkdWc5c0luamV0WHFkN3BBZHMyNGQ0N1FhMnpiOGRMUTdESXNmRDhpcHFUWDVCdHpkNFhUZFpzc1E?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-20T22:05Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "8c655e977032",
   "title": "Last call for Microsoft Visio Professional 2024 at $34.97 for Cyber Week — down from $580",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWUVjN0hCLXlkNzkzTGYxY2Z4VjJScVY0YlJBNXV2MlJWNkxkM0J5aHdJcWw1cU1ZYm1uamlDVzI4WW0xT1FYczJKa1lBRjI2UzdiN1hvdG40emM0em90QXdFUWpzekhOVDRWUU1DZkdiMms?oc=5",
@@ -1649,16 +1801,6 @@
   "time": "2026-12-20T22:05Z",
   "companies": [
    "Microsoft"
-  ]
- },
- {
-  "id": "76accf315946",
-  "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdIa0FvOXRFdU5TYl9LemxEdDVkUF83TWswMlpYQVdWTFdVQVNMY3N4LTFNS3d2SkxKZ25kaDRBTlJMT0tjUExWRFFscTh6THRXb0NyUFVVMWhJY2J2Vm9iSC1vVTBWYUY5TzJVZEFKSFV1ZDA2czlobGp3OEg3OWxBMmZDY0FHUzZuTGJUQ3BRU2Q0LVNqbHFpNi02TVVVa0RYOHFJWEctSzdjVFh1a1FwR3hINTlJcGI2MUFHNkNZZC1jNmdBWUhyR0Ezb1J2?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-20T22:05Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -1679,26 +1821,6 @@
   "time": "2026-12-20T22:00Z",
   "companies": [
    "Anthropic"
-  ]
- },
- {
-  "id": "db522da6f772",
-  "title": "FirstFT: OpenAI faces harsher demands from lenders",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHl1YlhPNWVLNzJBUUhZaUp2elc3bDZ3eW4zOEFtd2hHS2JLVVZGSks3U3ZZaDFGRkVaVkRNYkZsWUZyNVQ4cUtGQzFPaW05emh2bklkb3YyRExHcldzYWtUTW01OXdkcnlLTVhXaFpIWjIyOFBYNnBQbTZaRHpodnVfcGY?oc=5",
-  "source": "Financial Times",
-  "time": "2026-12-20T21:59Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "473508a18d9f",
-  "title": "U.S. Congress Tightens AI Chip Export Controls After NVIDIA Scandal",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
-  "source": "조선일보",
-  "time": "2026-12-20T21:58Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2512,16 +2634,6 @@
   ]
  },
  {
-  "id": "b9156ce01207",
-  "title": "Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today?",
-  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeVBCOGpPSm14RUFrRkx6YnpsMDY5VUtYcUlhUThyc1I3MFdVU3ZFZ0pLX0dQN2s0NjVjZjdDME1HUlF4UjhBblhqMEZvMGlkWXc3a2VJVGhNOUZYNVRJSnBadklvQ0FEQ3dkYkd0RXJrTE8yamEwTFYyOHQ5YmJ0cml3cnJTQ3VTTnZZS0NWZEV3ckxpWDZiSDZ2bl93S1Y5dmxyc01kRlBuTmxYVDdmTjFORkJMdERUS3hMT2VleWpGbFlPNU1HSVRnQzFYUGF5SHJ3ZHp0SlhxSGhnQU1uUm5HYjg4TnVTN2tJY3docEc5eDJsS1otdzdzbkVucFZUdmRCczRROEJYTUpoOFlUZEZTc9IBmAJBVV95cUxPaXdpTnA5aUhUdG1YTnQ4SlJCdVlDQjBlcEtlcUFsek9FdFJTTWlyTU9Id2VhOVo5dXpXX1ZDVzFyQnIzX0U5NlpSMXBjamFXR0xlUnNpWEQ1OWNZelI4YTV3OXlpRUl1ZENNM2FmdmJNYVJNMjFkWTRiQlZ0T1VGYWhpNFYyWVpybnBkMm1xM200dEV1MW9uZW1FQ2xZNW9qSGVYYUtfc0VOWVllYTc3c3pMdHZhQkg1NHAxQjlzemI2c09QcDVBUVVuTG5mb1ZfTnowY2ZZOVdJYmNMdGZmZWhCNmJZVFVnenhNZ25CUkNSZEdBT1VHLUlRVnJmN1lyY2pjVVhHSE0tRDlIVXhHNDcwbFdYeUlh?oc=5",
-  "source": "Livemint",
-  "time": "2026-12-20T17:49Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "55a39d0d659e",
   "title": "An analysis favors Nvidia over Supermicro, citi...",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVlGbGNxdHcwb2NiWDk3ajF2WTNLUWhnS1hzbTFNWVhub1YxSmU2UkROZEtMRHpYYUo3VGtqejFvWXIwcUx4QXVza2pwYjk5Z3FXM292QmdYb0xZWVJNOVhIeHVabC1kUjQ3Y3kyZmRxZk03LTlyZHVlZjhweENHcXl6R2htWV92a2V2dURLaGtHaVFz?oc=5",
@@ -2540,16 +2652,6 @@
   "time": "2026-12-20T17:44Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "26a9e27993f1",
-  "title": "Cyber Monday 2.0: Last day to get Microsoft Visio 2021 for Windows for $12.97",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORS13X3BjUTRyNmxhU05QREZrYVBfRVIySDgtVVlHRnBIUk9tV2tpb1FTNmhwS25icjZfS2ZfOS11TVY5dXRzRTBYcy11bDFKZmxlbHJGZFFNNHBMUnlYd3hGNG5scmR0MmJtbk4tTzB4U0c5MlVDVjYtbnVNaGhWWXg5RV9Ta0RjVHZ2TG5RSjFZYUJkN3F4eGROSQ?oc=5",
-  "source": "Mashable",
-  "time": "2026-12-20T17:44Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -2593,16 +2695,6 @@
   ]
  },
  {
-  "id": "29a161352edb",
-  "title": "Anthropic Blocks 5 AI-Training Areas in Next Opus Model",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDBxbFpwYVlQVXpZOThNM3dZZWR6RTZzQ0lfYVM0c0FOTWpyS0hFbTc5cTk0V0dBakVYNi1MOUpkZjFVYWo1WU9XSFI4S0N5SXh0ZnlmOU1xM002OFNFLWdUQ3pCVDBQREt2Y3NPeWhIRkhMVGFOSmNraXNBY0dKbDNaUHJ2NENGMHhDLQ?oc=5",
-  "source": "shattered.io",
-  "time": "2026-12-20T17:32Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "0a5f108b1f48",
   "title": "Why a top Google researcher quit to warn the world about the danger of AI",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
@@ -2610,16 +2702,6 @@
   "time": "2026-12-20T17:32Z",
   "companies": [
    "Google"
-  ]
- },
- {
-  "id": "76de236648b6",
-  "title": "CPI | Slack Challenges Microsoft’s Defense in UK Antitrust Lawsuit",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRVBMN1FpU0dJQjYySWgxS09GT3hFWkRZQVM1ZFBocVVIUEVZQXA2Rm8tRjNkREtOQlBsOXRRU0haZGVULVJQZVhJMElTS3JiNWQxc2JiQWsxVnV4YXZlaDBzTDlGMDRSYTE0Ym9sVXdlbV9SMnd3aUVrdWRDVkZnTzAtVGJQdmhHSjZWYVVlNDcwR2xPMzdhTg?oc=5",
-  "source": "PYMNTS.com",
-  "time": "2026-12-20T17:32Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -2641,16 +2723,6 @@
   "companies": [
    "NVIDIA",
    "Super Micro"
-  ]
- },
- {
-  "id": "36d1f3ed02c3",
-  "title": "‘Trying to restrict research confuses us’: Jensen Huang, Elon Musk and others criticise Anthropic's Claude AI curbs",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2VVOWQ2Ynd1V3h4aHN1NDFQRnQ4Y3Bld2V3b05MM3gxRmNKbWJKUEhpbnRld1BlUzFhVmw3dXdyYjZjTnJmRzV1X0RKX2NodFlISTBJVWZGQkdNZ1pkYXdqeERWQVJuU29kbmNRUHUtSlZRamZRVm4xNlYwQ1E1cndXaExMQUNVQXpZcHJ1c0lEOWFmSkY0Z2ZXQktieEE5dTFsU1ZBbVdBWWFJU3VyUXM1M0E3S2Y0bG5zVDdmYlRKRXNjUWd2VHF6V1BPdm4yaVJjZUtnVjFHdWF3TXY4TFE1aU1oR2Z4Y3A0?oc=5",
-  "source": "Firstpost",
-  "time": "2026-12-20T17:28Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -3058,6 +3130,16 @@
   ]
  },
  {
+  "id": "ca0e9f67613c",
+  "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVml0MG1HVjhUcTFkbHVBM3QtZ2JLNEZOdzNpaEN2RWEtODJvUlI5WTYzVi1pd3VwdkhGNW91cWFSV0tBQlJ3SUNUYU9nQTZuZjZSekhiVEtWRHBCeUtKTmxPUDVyY1ZUOWhmVjRReS0ybEcybnlwMGM4cVh6NjdNVFVjTngtRjdET3htLXd6d2xLZUZodGpKV09iSmhZNWZ5ekFtbA?oc=5",
+  "source": "The Defiant",
+  "time": "2026-12-20T15:38Z",
+  "companies": [
+   "Tokyo Electron"
+  ]
+ },
+ {
   "id": "be02b64172d7",
   "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmZpZ2l6Z0N6dTVKa0FyQUV3WHJ1REIxc3F2WTBuY2o2RGZ3bDZ4QzBvdksteTdaaUdLaVJrM2Y5Znl4OUxDUXJKdFpLMlN3eUpXMDBUOFFYQVlkRUFyb0lhMm42ei1teE5kSTVWVTEtX1hpcm5WUEtzVjJkWDBXYk9UQmtWTm1GT2JhN09fSEszdXBNQ0QtQTZiNTlnQmtlWlRqQUppMWZjYXBrLXF6MFNEY00wTUcxMWJZT0dwQkkzNXFwMUF2aFVERng0RUVW?oc=5",
@@ -3129,16 +3211,6 @@
   "companies": [
    "Amazon",
    "Anthropic"
-  ]
- },
- {
-  "id": "3cecba0da2bb",
-  "title": "Google’s Alphabet pays just $362 million in EU tax outside Ireland despite $100 billion in sales",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTdfWEVibHhkeUlWRXl4cWNyLWtZd0dKSXF4NXZQQWZDWl9ueHZPc1V0RVI5LXBhZlZxS0VteUx5UzYyaUFZLXd1TGZnNHJncDA1c245M0tOWGNLblh4b3VPdFpDdVU4QXhwVWlaSFhtRFRrblBreTYteTVZRFoxa0JjazU5X3Vjdi1udmVkWHE4T054TXJWelFOSmk?oc=5",
-  "source": "The Independent",
-  "time": "2026-12-20T15:04Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -3721,6 +3793,17 @@
   "time": "2026-12-20T10:35Z",
   "companies": [
    "Micron"
+  ]
+ },
+ {
+  "id": "c3b3d375dd6e",
+  "title": "South Korea’s Trade Surplus With the US, a Fleeting Semiconductor Effect ... Samsung Electronics and SK hynix Offer 238 Trillion Won, but the US Demands More",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwWnFnOHVydVZfYzFfcWNZUXNodnNiaWVmSXBmcmtPUlpqTnd5Ym5fanJPQkt4WGZyOU1BSFgxcTcwckRsS0FyN0Q0MjVVbUUwN2pV?oc=5",
+  "source": "매일경제",
+  "time": "2026-12-20T10:30Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
   ]
  },
  {
@@ -4855,13 +4938,13 @@
   ]
  },
  {
-  "id": "6ec3111367d9",
-  "title": "1 USD Coin converts to 0.087156 GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VY0FfV29VOGowZnJPVmtjOTQ3VC0tVWhiV0tjYk5kaDhudExuTnNzOWxseFhzT2NOVG14NjhZbUE5OFpfWktucXk5X21Vb2JPcmtxSzRXdHBLOVcxdkVYalozb3l6REpCUU9yWll3dXV5cHFpUWc?oc=5",
-  "source": "Bleap",
-  "time": "2026-12-19T23:19Z",
+  "id": "1af86ef5aa48",
+  "title": "CoreWeave Tokenized Stock (Robinhood) Price Today in Turkey | CRWV to TRY | CRWV/TRY Live Price",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91X0tmUWxNbDdERDF2NVBUd1owRzRSTzUwT2RMa2hHLUZLVG1lMG1OcUp4ZS1PYUtkdDFIb0diakFnLW9mSTRRd0NMcVAwcXQ5czdLYTBOVmZNZVNWMUZJT3pDclJoMXVwOWRFMmE0NExMLWlsMTk0TDl1aw?oc=5",
+  "source": "Binance",
+  "time": "2026-12-19T23:26Z",
   "companies": [
-   "SK hynix"
+   "CoreWeave"
   ]
  },
  {
@@ -5038,6 +5121,17 @@
   ]
  },
  {
+  "id": "6d748e6332d9",
+  "title": "Apple, Qualcomm battle over possible ban on some US iPhone imports",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnFqXzRUblp2TFN0c2NlaHZxZWFEd3hVbXIyWW5MMEhTTHdHblg4WHFaU1ROT1VIRnM2VHB5SmRsSUYtSVdtNXplMTAyTFdvUDUyeDh0eldVWmZ3eXNxZFV3STE4MzIzTkk0RmVhT3VFSU85dzB0WGY3Vlh0emFydHMwcThJZDVpVjNmUGtCcEVSVmt3bmQ4bnZOcDZ5X3RqTWgzVmZCSnF1enRaSlE?oc=5",
+  "source": "Yeni Safak English",
+  "time": "2026-12-19T21:54Z",
+  "companies": [
+   "Qualcomm",
+   "Apple"
+  ]
+ },
+ {
   "id": "501d485dd32a",
   "title": "Korean billionaire Jay Y. Lee's Samsung raises US chip spending to $133 billion",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHZUclpHdmdpczJ2ME5ud0dsb05QSF9rcEZKYzMyQTNmOGthVERKd0pGT0hBdTF1eU9PMkNvbmpmZ2lhcjU2NG1vdUFMZ3kzbEZTLVBWbllWVzRhQUhaanhRbWptY2s3LWsyVkc1akdRVGtGVkhZT0QxXzFlSlJ1OXF6MU53d1VqTW9tMjNmcERsSldDa2UtYWNjNXZUSTNmc3BxVWVFbkZXODBLR0F3cnJHekhaQWYwY1ZSTQ?oc=5",
@@ -5055,16 +5149,6 @@
   "time": "2026-12-19T21:48Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "a15354f2302e",
-  "title": "1 US Dollar converts to 0.087184 GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1WUDdXZE5RTC1FdV9YRzZXblhmT0lTQlVTWnJ2c3V5c0Y0bXk0YWtwRUd3cm44VVdPNHJrb3gxc294ZGJtQTY2MndUb19XSUszb2lHMmR5NXNaZWFWRlVKYXc?oc=5",
-  "source": "Bleap",
-  "time": "2026-12-19T21:43Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -5173,16 +5257,6 @@
   "time": "2026-12-19T20:28Z",
   "companies": [
    "Oracle"
-  ]
- },
- {
-  "id": "d238b3b10f89",
-  "title": "Samsung To Announce Taylor, Texas, Site For Its $17 Billion Chip Plant -source",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa25XalBPYmg4QVFVb1pQNmh6QXROc0FSdUpGenBRQy10UGNsYURIVmZKMGNuWXBPRC1wRmxLMkQ1cEh2Qkl3TEJoYjJWTXgxWG4wd3RmM0RzTjlaamp0ZUl4ZVhDVmxUdDhpNXhXUTE3R0hjYTZibmtEZnpFcEg2OG1CeVFxcnByWmNlM3luZGluVWhvS2tQUmhTYU93OW5YWno2Mk8yOXMwVk96Rk1NZWlyYnBrTGw2UjNENDcxR0NfLUtWdEVIWnFGMkwyMHlXd1HSAcIBQVVfeXFMUFNuOExTN0NodF9qTVBNb0tOUzMwN1RPNXVyU21xcWpkb0I3ajRSZk5yc0lMNDFEbTRpWTBUd2FTWlN4dExEbURaZUtzeGlzMG9ZbEV6R0ZZM19HRXY2RUlpNEJPckVMbFdSUWpwU3pMQ3lHZHpXYWR2RFRSUEstODNVSV85M2NHd3Z6empJWVlmNnhDTWVPT3NzTU9UXzE2MFh1bzRNOUpYcWhHblFFSmpLVEwzUW5SMk9SNkJCMHVRcVE?oc=5",
-  "source": "News18",
-  "time": "2026-12-19T20:26Z",
-  "companies": [
-   "Samsung"
   ]
  },
  {
@@ -7340,6 +7414,16 @@
   ]
  },
  {
+  "id": "f8abbad81985",
+  "title": "CoreWeave, Inc. (CRWV) Company Profile & Facts - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50MjVrTnh1YXdwcU5aTjVKeFRBazRTREtqaFZ0Y0VvUzktcUs2Nm16Vk9jWUtBemJkUW42X0lpeVNhek5fRmZWYWNxOTlzYUt6SGxHcDhPSjFUaV85?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-18T21:00Z",
+  "companies": [
+   "CoreWeave"
+  ]
+ },
+ {
   "id": "ec9ec33921fa",
   "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM.BA)",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xWVN1U1R1TEZuWDZpekI4R0JyTFhCOTNsMFZLcXRwQUJjM0VPQUF1YWRKa0tpcEN0WnhQNkJCemJVQmpqXzJPaVJSWlI3bjNXNDB2QzZTZEtjOGRPMTBBeTU0N3dzZWVHZ0E4?oc=5",
@@ -7347,6 +7431,16 @@
   "time": "2026-12-18T20:59Z",
   "companies": [
    "TSMC"
+  ]
+ },
+ {
+  "id": "c39d304b4419",
+  "title": "QUALCOMM Incorporated (QCOM.BA) Seasonal returns chart",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pVk1ySDNCc3hhVDFDOHRfM1JSODVwR24tYngzVmRBeGVlWEhWd01qS3daRjVIeTNPdnRnNXpkcXdUOURoVEJDdmZwcHI4SkhYYVRKU2IybUdibTBhMUZtdWNiNUJCdw?oc=5",
+  "source": "Yahoo Finance UK",
+  "time": "2026-12-18T20:57Z",
+  "companies": [
+   "Qualcomm"
   ]
  },
  {
@@ -7552,27 +7646,6 @@
   ]
  },
  {
-  "id": "c55384b6d838",
-  "title": "Graphique interactif des capital-actions ASML261231C01595000| Capital-actions ASML Dec 2026 1595.000 call",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50d1B5a05RR2ZYa2M2Q1pDdVNVa3VmV1NQeFF5TFVRU3lnYktwMUxIQlBmeWtyUlZjN1d0ZnktVE04VThQc2d3eFdLTTdpZ1dNRVZSVWFob0F5YU1JYUNYYWhXY1U?oc=5",
-  "source": "Yahoo Finance France",
-  "time": "2026-12-18T19:58Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
-  "id": "c95f29232fdb",
-  "title": "AI Daily: Alphabet search headwinds, CoreWeave debt concerns mount",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnQyQmo5TUgxRDQxZ2t4eFNtT0YzTUE1WHluaDFOSUV2N2Q3LUFQRXdTTFBwR0FPY2dPWkdBNVRVRGpaX2dnUUpkeWNlMkR1azc0XzNwSENfV1VkbzNmVVhSUjBFMm5Lc3JSeUdrTVdzSTJ6NWJGSFdENDJmT1ZKQjhwQXVXOXVOZ3BPOWpmTXBCVjEwdXhnQThHemtOU0h5OHRGOXZMMnJaNm1MdXh5WExicXg?oc=5",
-  "source": "TipRanks",
-  "time": "2026-12-18T19:55Z",
-  "companies": [
-   "CoreWeave",
-   "Google"
-  ]
- },
- {
   "id": "9f65b529fc98",
   "title": "Amazon Stock Rises Again as Investors Bet AI Cloud Growth Will Drive Long-Awaited Breakout",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fX0J5UTh3RnlGSVo0TjBzeHFOb2tDYmVUYTZrTGI0Ql83LWRTRHlDc0ZXTXhYSkc3N01SSWtOMzFhYjd2bFViUl9XV1BLZXYzZW16ampRR3FiVzIwdEFqaVg5czRjNFE?oc=5",
@@ -7657,26 +7730,6 @@
   ]
  },
  {
-  "id": "76c2961dfe7a",
-  "title": "CoreWeave rose 6% and gained 25% in a week; App...",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXRvVkxvMWZPZVlYTHFFTlQybF8xXzM5S1NNZDFZYVNCM3g0elJSMC1pdEh2a1pveVVsMHh3NjVmV21odTNNRXBxUnl4MXFhbTJJa1V6VDg5cVlxVjZPbnpabzFrT2xLS3NkdXMzQWFWS0hHVkhTRkxBbEl6V1ZHRS0xSnpoX1Z2MDJHbjJn?oc=5",
-  "source": "Pluang",
-  "time": "2026-12-18T19:15Z",
-  "companies": [
-   "CoreWeave"
-  ]
- },
- {
-  "id": "b088fd7fc1ab",
-  "title": "Broadcom (NASDAQ:AVGO) Share Price, Forecast & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZV1NvWEZ5QW1rVFJWMnFja0M3ZFAtZF9SMnNYcmhxUlBiUDlPYUR4UU9qLUVwSzlPT0YwR2JsT1UxbFBSRkdYTG45Ym5qRkg0eWw4?oc=5",
-  "source": "Stocks Down Under",
-  "time": "2026-12-18T19:13Z",
-  "companies": [
-   "Broadcom"
-  ]
- },
- {
   "id": "defc8a506f75",
   "title": "Introducing GLM 5.4 on Amazon Bedrock",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
@@ -7754,16 +7807,6 @@
   "time": "2026-12-18T18:33Z",
   "companies": [
    "Super Micro"
-  ]
- },
- {
-  "id": "aaf369c26fec",
-  "title": "Coatue Paid About $1.38B for Broadcom; It’s $2.59B Now",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelQ4Y2loLWVuUGUxUENKRlFwZVN6RG5rbnJZZl9ZQXI1TmNaMHNqTUljSU9GbW1nSzFSZl82NnhRM1BpdmVSbkdaMGJELUJnazA3VEZDdnZDVWRveE0ybkZqZE1hTjY0X3RodTAwZGdHWWxMYXFwczZ4SUh1dGJkZ2FnU0Q?oc=5",
-  "source": "FourWeekMBA",
-  "time": "2026-12-18T18:32Z",
-  "companies": [
-   "Broadcom"
   ]
  },
  {
@@ -8495,16 +8538,6 @@
   ]
  },
  {
-  "id": "6d16883a236e",
-  "title": "Chip Giant Qualcomm Confirms Global Layoffs! Around 5% of Alphawave Employees Affected, Total Headcount Undisclosed",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51cnlGa3g1T0p6UVFZeFV6cFJsWUtacnlkcmRpUkVIaDRaSGdoWDUybXhoX3RuVzlDZ0tYNUpFc3VDd2NpTjVtSWd1anFaenhWR29jNy1WR2dLVW9tdmZLS0ZqVXFEYjNCdl9uU1pfWGViWGcxak1JTDFpaw?oc=5",
-  "source": "VOCO News",
-  "time": "2026-12-18T14:52Z",
-  "companies": [
-   "Qualcomm"
-  ]
- },
- {
   "id": "2a2b6f551b1e",
   "title": "Is Vertiv Stock Increasing Your Market Risk?",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2hjMm9LMTJoUFgyVVpJQlA5Vkh5dExXdHNoV3FZQi04VGUtd09lSzVjcWxjRnhCMDd6VUhlYjBxOUV1SVVxZ0E2RUFZY0hOcTlzM29jODJjZjhsR2JuWFlycldGcDlJUi1laXZMU1ZVOU5oTE9PRmtCMHI1YzVDa0ZTSXhIalVFR2NqUjhndDNZWlh1aFltUFJRQmdiVVdHTmNfUk1n?oc=5",
@@ -8522,16 +8555,6 @@
   "time": "2026-12-18T14:43Z",
   "companies": [
    "Super Micro"
-  ]
- },
- {
-  "id": "4d42a2372fb5",
-  "title": "Dhananjay Gore Named Senior Vice President of Engineering at Qualcomm",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXp2SW5wc3lrYWwyR09lY0J5TVJxQm5ETWdHVnA5blJQaFAwWl9vSUc0SHpabzRWaTFMT0dMZU93WVNra1ZyNmF5bklIcUt3SzROQzQ1MnMxaVlPbWppZUt3TGhMRGRydzV3dlVkSXJXaUF4ckhRaFZGc043T19BbVZyYmJHZlFUWXNsV1JCNzFQSTg?oc=5",
-  "source": "https://hrtoday.in/",
-  "time": "2026-12-18T14:43Z",
-  "companies": [
-   "Qualcomm"
   ]
  },
  {
@@ -8920,6 +8943,16 @@
   "time": "2026-12-18T10:41Z",
   "companies": [
    "MediaTek"
+  ]
+ },
+ {
+  "id": "fe81ff6553ca",
+  "title": "Michael Zhu Takes on Senior Vice President and Managing Director Role at HPE",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHRkREJUOHp1N3JyblN4RTEzdUNoRWN5WGZZNy13QVlzVEhjMmJKYThTREN5OWlkWjlVUDZrdzEyZmsxakVpNjI2azZ2YnhUbDYtdVFIU0V5SHRYU1ctTkNWZmpudUhYNUFvMEdRRFhkZ056cGZpT3pCS2RjdGs4dGU2bm9VOGJQMWktUy1FM2VBVWtOMzZ5TmRaaF8?oc=5",
+  "source": "https://hrtoday.in/",
+  "time": "2026-12-18T10:37Z",
+  "companies": [
+   "HPE"
   ]
  },
  {
@@ -13429,16 +13462,6 @@
   "time": "2026-12-15T17:04Z",
   "companies": [
    "GlobalFoundries"
-  ]
- },
- {
-  "id": "3882166f2950",
-  "title": "Why is Hewlett Packard Enterprise stock up 3.1% today?",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVp4cWNjRWN6cVBvUGI2TDY0OXBMaVZDalZjOVdLVll4OHZ5WGtqMjBKVEJZOWMwLVpHdHlxVmJVdE4wQUpMRXh1b1JVcHQwT1VEUlY1R2NQazNNY3d3cE90c1Rxb3dZa1Z5QWZyS3hxNHZ5Rzd5QUlxTGk4REY4ZGxWU2xDTUpTTFE?oc=5",
-  "source": "Traders Union",
-  "time": "2026-12-15T16:44Z",
-  "companies": [
-   "HPE"
   ]
  },
  {
