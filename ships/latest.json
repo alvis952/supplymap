@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22 17:58 UTC",
+ "updated": "2026-12-22 18:08 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 102,
+   "tankers": 103,
    "likely_loaded": 7,
-   "moving": 47
+   "moving": 48
   }
  ],
  "heading_to_russian_oil_ports": 30,
@@ -18,6 +18,19 @@
   "Primorsk": 5
  },
  "no_declared_destination": 18,
- "tracked_ships": [],
+ "tracked_ships": [
+  {
+   "mmsi": 538005398,
+   "imo": 9686871,
+   "name": "STI PIMLICO",
+   "company": "Scorpio Tankers",
+   "destination": "FIPRV",
+   "russian_port": null,
+   "draught": 6.7,
+   "lat": 58.734762,
+   "lon": 21.29675,
+   "speed": 12.6
+  }
+ ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
 }
