@@ -1,11 +1,44 @@
 [
  {
+  "id": "59d84974203a",
+  "title": "Samsung, SK Hynix shares fall as US House passes China AI chip controls",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZDh3VHNmOGRSZ25UNUQtSkZNT2RrRzV6QTBSQmc1ekV5UkVURFA5eUJEVjBBNzVheWxNbFlJdGV2Vkd0azd2WFEtVlNhcGNnaThYLUU0SXBtOVR5WFduTl95em5makJGT2lCMGlqdWtqbWR5NE1J?oc=5",
+  "source": "KED Global",
+  "time": "2026-12-22T02:30Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "dacb73d2845d",
+  "title": "DeepSeek-powered Huawei chips still struggle to catch Nvidia's",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XbW1GQTl3ek9GRlh2VkdqeHNaT2s2NFlfVkVjQWRZaGM0SjhHUEhabTVzODhSNHI1UE1aeWpIVnZGOWExd0plSmtUeWN4dGg2bVBmZ1BkZU1hR28?oc=5",
+  "source": "Aju Press",
+  "time": "2026-12-22T02:23Z",
+  "companies": [
+   "NVIDIA",
+   "Huawei"
+  ]
+ },
+ {
   "id": "835b1f7abcb0",
   "title": "Morgan Stanley: Positive signals emerge from joint Jalapeño chip development; Broadcom’s diversified exposure is a major catalyst for its stock price.",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOUxNUnc1YjdJTmlXcERXQUVocTFMbkltOEdMelNmalR6eVBmeGI2Tjg2TTVCN3RXU1pQRDR1UWJ0akppckVhay1nTmlQUURZa1hUZ1FFdXdoVUx4bGdSVHltLWJtXzlwVDZ6RVEwZ3lubENEeFdqaXJ0VWZaN0pLVkIxaHAtU3BtaFFxY05ubTBsOWI2UTdoUVR2M3hKbENfOTAzdm1BbmNQVFU?oc=5",
   "source": "Moomoo",
   "time": "2026-12-22T02:18Z",
   "companies": [
+   "Broadcom"
+  ]
+ },
+ {
+  "id": "12cec09ed416",
+  "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmtRN1RKYUg3ZEhEQTJxcTVCV1pHcXNucV9kQnZaRVJYUjdmNlFHZXNjRmtwMVZwRmdSUGsyamlHRzFQempiZ3Vmak1KdEFDTmdMcThvUXNBQmpZdkdiTEZCVVlOLUF4TGxIMms4dEpabVlKNnp5TURxSUZ2WU1GM2xLMFdYd1dRd01zMXo2aHNBYktBM3pF?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-22T02:15Z",
+  "companies": [
+   "NVIDIA",
    "Broadcom"
   ]
  },
@@ -399,6 +432,16 @@
   ]
  },
  {
+  "id": "fb1621ce00d4",
+  "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0VhTVZWNjgxMkQyLWkwQzhZZXc3TGRnY1gtUUt2WXd5Y3p4WmdOb2ZnWTY5MF9pMURONFItajQ0cm1VVTU1elFrSkRMVHFfdzlMYkhHd2w1c3FVbE1OYnYtZ3Z6VkJOWTdNRnBma3hOUG85dm4zYzFwRkZMWTJ6NEE4WnUyTEtkb1JtSGwtV2V2RWNITWFsMVpCZDgxa1JIOW9wN0lGRUZJMnpl?oc=5",
+  "source": "AP News",
+  "time": "2026-12-22T00:44Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "91e939510d11",
   "title": "OpenAI agents create virtual group wedding, Harvard expert says \"nothing we are shocked by now\"",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWVPQVE0ZjQ0NXBjU2t1Y21hUmZWa2hhZnprYVVkQXlsQWZ4RmdCRElPSDZtd2RBTUo5cmFEZld0WTRod1ZxQWFydkZ4MTJzUnJtV1lncG4yV3RZbXlSM1NNb0d2ZERGYmFrTWJIYUZIMmlKMGJoV2lXb24tNkl5dDlLSEpIYzJwVXlpcjFzdkFpbEE?oc=5",
@@ -597,8 +640,8 @@
   "source": "Moomoo",
   "time": "2026-12-22T00:24Z",
   "companies": [
-   "OpenAI",
-   "Amazon"
+   "Amazon",
+   "OpenAI"
   ]
  },
  {
@@ -1617,16 +1660,6 @@
   ]
  },
  {
-  "id": "f504be90c3b1",
-  "title": "Jensen Huang apologizes to Nvidia staff, vows to earn back their trust",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3FxSV9qX2kxVVlzRkdCZEFvNld0WGJwYWVKeVBtU2NWVnlXUV9QbUZTdzNRaFotU2VRWDFXVkpBSWJwM0FmOFkzU3A0bEwxYUVuN3Z2dTFoSVZYd0dlZmRqdzNrMl9UbVVxbnA4a2dVTVRSbWVQOFlrbnU3cGFDeElTWXhPOWdxVkRoUXZrWE95U2dfaHMyWEo2UDdzd0tCTzZlcVJ3?oc=5",
-  "source": "San Francisco Chronicle",
-  "time": "2026-12-21T22:20Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "a4b95b5fb029",
   "title": "Synopsys Shares Fall 1.7% Amid Anthropic 3D Tool Launch",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTJ3MTNuTXg3OGM2eV85bUJtYTdBWXdubnpZTzNlTzRGOWdfNlpYNXluaWJGYnVnN1ZxdmZtNm5GY091VW83aFFheGl6THpKUldIb3lWTWMyNHdaTnJsX3FxdUQzVks2WGZZOEhMblNDRE15ci04YlRyeXM3cXk2WFIwd0pKaVVyQzRRSkt0RlR3UElrYVE?oc=5",
@@ -1715,16 +1748,6 @@
   "time": "2026-12-21T22:14Z",
   "companies": [
    "Microsoft"
-  ]
- },
- {
-  "id": "ef11f6b8b341",
-  "title": "Congress passes AI chips export control bill in wake of Nvidia scandal",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTG9nZjhQTmpybFE1U0lzbUpHZGlseENEbzBlRnpwV0J1WjJmNmVwaWI4bVBoU0RmbkxFdEQ3SkVtR18wRlNiQjMzd1dGMF9lb2gxam5yVGZXM2xBQ25iV081WHhTSUg5NllpcEdjUkRMb1BVVDlVR3pGOEhtMGVCYndVd3c0Ylh5OWZOVG1zbkkzcnFEUm9NM1IyNW92UHh6a1N4WDZ6aXlFbHBETTg4SVNTSjFwOURYaEFFZ09zTnNjNnQ5ZXloa2IyRF9LOUtCdFFZMVhTam9jQQ?oc=5",
-  "source": "The Detroit News",
-  "time": "2026-12-21T22:13Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2295,16 +2318,6 @@
   "time": "2026-12-21T21:25Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "106aa584fd28",
-  "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXdfcW9EcHZ5dmZHZlRqUW5VVzBicUpuVmcwX3VQZ3RpQXI5czVXZVBPckpwNWQ1VUFEeUlqV2JJWi1JMTJ4eFE2eWNRWkhqQ0Z0RGx3V1hFMmUyQTVqUzBlSEp5QUZmdFpHWWExQ0xQVmRCcFgxSG1lMmc1NUlBMVV2bTgxN0E1elBTb25HRHRJMGZGcU5DY0FLN0dEZFlsSlE?oc=5",
-  "source": "SiliconANGLE",
-  "time": "2026-12-21T21:25Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -3019,6 +3032,16 @@
   "time": "2026-12-21T20:00Z",
   "companies": [
    "Oracle"
+  ]
+ },
+ {
+  "id": "0abcef2ec727",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+  "source": "Amazon Web Services",
+  "time": "2026-12-21T19:58Z",
+  "companies": [
+   "Amazon"
   ]
  },
  {
@@ -3998,6 +4021,16 @@
   "id": "153767e535f4",
   "title": "Opinion: “More Serious Price Declines” Could Hit Memory in Second Half of 2028, per Bloomberg Intelligence. Micron’s Contracts Blunt It",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSVE1TV96VFVwYmNNcmlaeG8tdUFXYmRfTEJMQ0FfTDlsUThBUy1icUYtUVVld2VwUTkyWFdWSDNvQTlsbzFSU3NKcDJmbUhudEpZUm1vdm91YXQ4SE5MNXBYbFpaWDZjV28yN1JVWjVrQ2dpbEQxT3o5OHVVSUw2TEctTm5HVVN0QVA0U3FhUTVZR1ZuTkF2S2FkNkMxU19DZENJTW1tZWs2OEdnVmV1Wl9DSDh4MkRYNUNsS2pnNWVjbUtTLTJjVzhqb1VXalVxNlFyQ1ROMkh6Tm1kWGtabUNURHNIM3M4Q01N?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-21T17:48Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
+  "id": "21e81a00abc9",
+  "title": "Micron Can “Hold Everybody Else Up” for Years, per Andrew Ross Sorkin. His Gouging Complaint Is Also a Bull Case",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMld4T0hEc0ZMbnN3aXJMRDhmTEFUUTJMSU9jc1ZxNnBoQ0pBeUwxZm9iQ2hwWndHZXdTR3c5OXdKYWN1bDRZTVVmbTBWbzE4bWVaVDFic05iYnUzbnZrZDkxY292aFpyYkRKd1dZczRZZnhXMDFoa05yeUdaclE3Q3RPRmxRdU9fSHNUWUFfZEhyWjkxRTRObjk1N1RDSGh0VFVGbjRldVdFY1daMWtMUG9TSWpUVjdCMzY1OFZDMzVyTkhicDQ0RFhnazQyOG8?oc=5",
   "source": "TIKR.com",
   "time": "2026-12-21T17:48Z",
   "companies": [
@@ -5491,6 +5524,17 @@
   ]
  },
  {
+  "id": "a7789574cc1b",
+  "title": "CoreWeave Is the Real Loser in OpenAI’s Lender Squeeze. $22.4 Billion Says Why",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaTBJSUtjaTNPcVM1SnNldFVPN2o4bVhic3J3U0RGSUhFRHozTXA3SGJJaXF6alhncXU5QkRDU01GYk56SzluZzhyWkR3NkJKZHVvaFJUb0pVMnU5bDM0MVliMVZXemtaX2lzbmQ5NWd4WFcwM1ljemtNNFhtTGpqbmF5OXYwSHk3WXVYbl9TTWU4TWJPOFJxT0lSRVhPUXE4cjk3QzFSWVZZdWYzRzl4d04tQnA?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-21T14:37Z",
+  "companies": [
+   "OpenAI",
+   "CoreWeave"
+  ]
+ },
+ {
   "id": "c43fa49c3ce6",
   "title": "Wistron's WiQian Launches WiMaaS Sovereign AI Computing Platform in Taiwan, Integrating NCHC H200 to Target Government, Financial and Healthcare Sectors",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpQURnUk1mbWphNzVpYmJwdlZpMzM3cEhuVVgtMHhWSUptV2l0RnN3c2cxcWRPOTBYRkVQOTdDV2p4QVpPSDByYklQZWNmUjRlcjUtdXAxQndsMExwZVE1UERNUnJwckpxN3lwUUlKZkdkdWc0SEE?oc=5",
@@ -6318,10 +6362,10 @@
   "source": "TIKR.com",
   "time": "2026-12-21T12:26Z",
   "companies": [
-   "Micron",
-   "NVIDIA",
    "Broadcom",
-   "Microsoft"
+   "Micron",
+   "Microsoft",
+   "NVIDIA"
   ]
  },
  {
@@ -6719,27 +6763,6 @@
   ]
  },
  {
-  "id": "61e0d5427282",
-  "title": "OpenAI Faces Tighter Financing Conditions; Reports Say Broadcom (AVGO.US) Pledges Guarantees for Tens of Billions in Custom Chip Deployment",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDlpN0dSWl9OdWtVU2haR29RVTFoM2NQVVVscjVoaHhRSmFJbmdqWnhHUjhtY0w3M1V5X244QnpkX2M2OFROdkY1VjRwQ1JMd0RVbldsRkNHU2tsNm9HbEtnVUszOXRCWmRTSFpzaU5pZVZzVEVXVXROWVFwR2VqV3VNUGFLaXpzSVpGZG5oQlFkWWlJcll3QXBzYW5SdGQ2bkxVa2tKTUNONUhQWjRqb1Y1LV9HMnhUcFpnWmRR?oc=5",
-  "source": "Moomoo",
-  "time": "2026-12-21T11:02Z",
-  "companies": [
-   "Broadcom",
-   "OpenAI"
-  ]
- },
- {
-  "id": "2d8cd03065e6",
-  "title": "Micron Technology Stock Rises in Premarket Amid Record Earnings and Death Cross Signal",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFpGUHI1Wlc1V0lvMzd3eU1weUlFdjcxMm1pSDNMQ1ZjZ2JIX2hLaVVzM0V3ZS1SSTc1alVsekcyVWdWeWVZcnZZdFQ1U1BjczQ4SnY2RHVzVE9WMDQxRHlJQjA1X2pRVzhEck4xYTZYd2h0V0ltOWhPWHo5c3dMcHA5Z0xod2VFNTZoWS02YzFsQnlHR29TODhReEFyOHM2WkxkVXRCa1pTVzRyUXh3UERsWW54YWlBTldEVQ?oc=5",
-  "source": "KuCoin",
-  "time": "2026-12-21T11:02Z",
-  "companies": [
-   "Micron"
-  ]
- },
- {
   "id": "95d6d8686a96",
   "title": "South Korea, Home to Samsung Electronics and SK hynix, Ranks No. 2 in Economic Performance... No One Could Have Guessed the Country in First Place",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93QkROSk8wYWU5UnoxeDR4dk5rb0EteHNWR2stcjluR256NUZ1Mkl0R2hFNmYzNHUyejIzUzFQX0dob0xkZU8yUHQtaVlqZEE?oc=5",
@@ -6759,16 +6782,6 @@
   "companies": [
    "Huawei",
    "NVIDIA"
-  ]
- },
- {
-  "id": "d5cc2ffe1b03",
-  "title": "Weekly Recap: CoreWeave revenue rose 168% and announced about $9.5 billion in financing",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGdmRFRKbVFIMi1jcHA0aE9oUy1mYmJYV0k4OG1XUGF0UUQ5VS1PZ3A4a2Z0QWdvQ2puSm1FeVoyWDdrTmlmRTRjQTFoaUdOZWFmNnR6SWE4cHl6QUdSTzU2VG1xNnpjUS1taS1hRWFsYXlLVExmVjJOZWVVNFZKVzNwUlVXVGhZcUxLMDJrREcyTFdpX21jY2ZiUkNrNzVUTFBPc0pxaGs4TjlwV1BJdHZzSUhzcmdQb2RKYUpKekk0RGp3WDZadjlHdV9iLTQ1eGRGMEV1ekw0Q0lsamZZ?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-21T11:00Z",
-  "companies": [
-   "CoreWeave"
   ]
  },
  {
@@ -7305,17 +7318,6 @@
   ]
  },
  {
-  "id": "00ff6f2c1f0f",
-  "title": "Samsung and SK hynix chip investment expected to top 120 trillion won",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2ampmSklpWWtWSFlpYU9hTHNDRlhoYUdLZ3VUODB3Y1piZFlsR2RRZUJWeGFjei00cC1vc3JucFN3TmU0YjU1cmw2SGtRaVVWZzhaTFNMY2hsN0tNV2wwbHp6YW9tMGUxZ3k3SE96OFF1bVhCUmJ6OW5B0gGOAUFVX3lxTE9UQ0RBLWlYR1lvVmtlMHktM1gtNmZYODFvdnRiRmpHTFVQM180OEEtaHFNczRJYzEwTmxkMm11ZlNWa3dKWDVSaXBxOVQzRWF3OEtNUXpISmVEUDA5MXFFM2NCZXZSQ2J5dUN4bG5KUXVHXzJKRGNqX2JfVUZQbnFwZjBkSTRENE01NGRkOEE?oc=5",
-  "source": "Chosunbiz",
-  "time": "2026-12-21T08:24Z",
-  "companies": [
-   "SK hynix",
-   "Samsung"
-  ]
- },
- {
   "id": "d3dc10a5c3df",
   "title": "First Time in 52 Years: Hon Hai to Make CES 2027 Debut, Showcasing AI and EV Integration Strength Across Two Exhibition Areas",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqenZVYi0za25mVFAyUFJOZWFaalF0a3BuVzRoQl9aaWRxZHd3eGNhZDR1cGlEdWVULVFHdkdPdnkyZ3dPX2paNzhnNVM3YnJSVHlOcUppWXhNcjVnRC1ad2J6S2JRbXJBYzZXYTVzcExHSm5MeHc?oc=5",
@@ -7477,16 +7479,6 @@
   "companies": [
    "Amazon",
    "Microsoft"
-  ]
- },
- {
-  "id": "67314bddefe2",
-  "title": "Amazon AMZN",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NRnRlc0xnX3lkb0RDM0dMZDh5SDVSWFhuOFotR0VNX3U2RHhQU3RXS2FtVEtYd3duR29hOU9JNEgteGZuenFuQndyYzZ4WHNockdn?oc=5",
-  "source": "The Tech Buzz",
-  "time": "2026-12-21T07:17Z",
-  "companies": [
-   "Amazon"
   ]
  },
  {
@@ -7742,16 +7734,6 @@
   "companies": [
    "CXMT",
    "Micron"
-  ]
- },
- {
-  "id": "62fd210a9505",
-  "title": "Forget Mate, Huawei could launch a Pura 100 Air next year",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQktsc2NoOFNtQS1IODBtdlJoQ2V5NWpEX3FCRDdNdUxxcWtsaG1UUXdJaldDRzFsd2c0b3Rxa1FpeFZXZ2pqMUpvNHg5ajNMTnllY0tfV1VqYTVfbU43V19WRndnVGJrY0FhVHo2RldwX2lpcTBzaXYxVnRSYzQ0b29OVjBSQmVGdWtLVXJBaErSAZYBQVVfeXFMT0pJMm81R2hwVE9wLWU0YVpDNHRuSGVqSnRYUWZneVh3YkpEVkR6UXFFMnV4RWZlVzZudmdhWlBWajNuRnUyOGNWRUYtX2NXZHZ4SGFYRDdJMWtrc3N1U2RWbmFhdDFjUlZvUURtYm9FV3NkcmpHdFJCcGkwZXVNbmlLYzNNbzFJNU1VTTZzTnNHNW45cTFn?oc=5",
-  "source": "Huawei Central",
-  "time": "2026-12-21T03:00Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
