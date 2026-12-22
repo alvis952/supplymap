@@ -1,5 +1,25 @@
 [
  {
+  "id": "fd9d2c9e96d9",
+  "title": "Microsoft Beats Wash. Family's K-12 Data Mining Class Action",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEFTTENHTXM2MTk5bDFDNUFPUDU5SWw4Z2JoRUh2TlFMd2FFaTlvQnBOYUVCZzNvMnVrTm94MGd3djBaNER4Ni1wVVFST0ZyMEViMXN1RWN5REZGWXJoZXp4c1Jvalk2YmlWUl9tNUpYdHhpVHNZcEVsY2NlZGUzaFZiX2pTdVE5ZHF6Q0s4QS1NbW9LeERscW5uZFRmM0dL0gFWQVVfeXFMTW1XRURsa3RxbEFabTBQTVJybjktTFJUaDdWTVowLXUzVmFxNzhXeVJWN3hZZ3ZTODd0MThvRkpVMEVkUjVSaEV6RVVSTUl2U1dDUDFpVVE?oc=5",
+  "source": "Law360",
+  "time": "2026-12-22T03:55Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "38fd13168a58",
+  "title": "CU’s OpenAI partnership sparks debate on campus",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vdk5TR0JURXB5YW9MRkpJMGswUDhLOGVtdTJTWVVubjNVcnNsLVgtVUQxeUFYOW51akZsTE1yMDFKYkpSQ2RhODZIUFMtaFdVVFdfa1lQWjZubFF6Wjd5TVNLQW91SDdQTERxdGQ2U09hdw?oc=5",
+  "source": "KGNU Community Radio",
+  "time": "2026-12-22T03:53Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "3fd6afddc645",
   "title": "Balajee Sowrirajan Takes the Helm as President of Intel India",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDFaWUNuVUR3RUdlbEptOS1CaV9yWHRKTFpLWDJjVHNsWHF1V3JPZ3J2Ql9UT2I0YWpBN3BDcGc4OG9JU1l5V3laUWQydVl4TGhYV1FUMFdfUzhMVHg3NlBPcWhlUmpVN1c5RUQwWUR0cGJYbXVPT0RVU1lpRjVpWWZ6V25mdERkMjlybEEwWjFzZ2Z5Q2dxeUNJU3FzdlJqZ2tNYjJKajE1V2kxWnZsTF80ZXItRm5F?oc=5",
@@ -16,8 +36,39 @@
   "source": "Forbes",
   "time": "2026-12-22T03:50Z",
   "companies": [
-   "NVIDIA",
-   "Huawei"
+   "Huawei",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "64bf9db29cc4",
+  "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5",
+  "source": "CNBC",
+  "time": "2026-12-22T03:50Z",
+  "companies": [
+   "Microsoft",
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "69dced76da4b",
+  "title": "OpenAI experiment raises rogue artificial intelligence concerns",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9weGFXTndBLUE4NGgzMmpqdEpaQjZBUmw1RjdoRmd5d1VlVFB3NVRDYWxFS2ZaMkRhNTBYOXJOU202ZkliTno0SHY4R2Z5aGpJM01jWEg1cGR6SDRJd296dnJPemTSAWpBVV95cUxNcmFLZFlNbmhBTThCakJ2LXRTcWh6RE94Q1dVZ0JKeFB2aWFNLW9HY185a2EteENFYl9nWm9LdG1ybDU2cWlzRHRlOEk4TXZTM0JSc05ybEgxQTZDNzlqOEZjSXlLYmk3T1Fn?oc=5",
+  "source": "FOX 2 Detroit",
+  "time": "2026-12-22T03:50Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "7a6c6584e8c8",
+  "title": "'Frustrated' Google Search Judge Allows Generative AI Access",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXdJUHZJd0dvLTJ3YW84REZEVUVOZWxFYTUwX2dZbXJYZnBnU0N4WV9yQ0EtUnRZd05KaGNSVVlGT2NGdkJCR2lZM1dkZ2dmOUJwSGZ1WlE4T1BBTHN4QlJzOVFZVFpiY1dqcDJfeEw1c2xfNVNkaTdObHoybS1Hd05US3NNUGx2TDYzbHhzbDlteEI4NDNiYjh4Q3RETlB50gFWQVVfeXFMTkpsdGQtSEN3VWRWZjJWWnJldXRjMWw4cEItcnJkdVhxMndOQ1EtakRKRlFISTdSdHlZWWVvUl9NOEI4QWd0d3Z0M1BJSU1GYm4ydG1xREE?oc=5",
+  "source": "Law360",
+  "time": "2026-12-22T03:50Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -113,6 +164,26 @@
   ]
  },
  {
+  "id": "2dcd86644a15",
+  "title": "How To Transfer Your Microsoft Office License To A New Computer",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjFKa25HOW9USGpUWnRVTkpZYTFPWHRYTEdiZ29mVjhsaXdiQ2VSTXpLeUJhdzRKY3VDOV9CYTFPNVRzTlZScXd5aUpYQ2NMY2hkaVJxamhxUTM0dWdRc203SHNGVkdRM3JJREJ2NWJXTmQ0WnJvUV9BMnBiZF9TRVVPclVHSTRs?oc=5",
+  "source": "Dataconomy",
+  "time": "2026-12-22T03:17Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "dce70facd6df",
+  "title": "How To Use Microsoft Copilot For Smarter Work And Better Prompts",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZalItaGdjR1RIaTNXRkk5Y2xMWEpGem95RHpTTjhPaFl5OFVhTmtVNXViVE1Wd3JGajBpbzBCcTFDR0ZhMnM1cjdhek1tdkh0enNpQklCblBXRENrcGRJSDd1UWZWVl9wZlRtQTZqRTM2QQ?oc=5",
+  "source": "Dataconomy",
+  "time": "2026-12-22T03:17Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "e037ae3d363f",
   "title": "Anthropic joins Nasdaq-100 after record $12.8B passive demand estimate",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEZYVUVpWU43MHprZFRiRjBYUHAxYXFLQThzem5jekhGaUpzcmdrVXltRkRLSmhQN0NkUGpjWVJDbzh4MUlpYTZOTUlPWGxUX1ZybW9BQktsUW5sZ25uOS1SaVhWcHFsSi04WFRKVXpTNUxrVk1iNzJCUkhaUVk1b3lHeHc0dlk2RDlfZHpudHFsSmQ2VlFRV0tSMnFjeUxuZXRQMGhB?oc=5",
@@ -192,6 +263,16 @@
   "companies": [
    "SK hynix",
    "Samsung"
+  ]
+ },
+ {
+  "id": "77178a7f85a6",
+  "title": "Why Did 'Big Short' Michael Burry Exit Nvidia Call Options in Less Than a Week?",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHhyM3pKTWZGQzFLRlpFSHFPVDdPRnkzU0V0bUdPZ204UUdSamxkR3Z3N2otaVRlSlRwVUp4di1MTmd1MGVBWGdBakZYWVNrZzVNWmZzSm9GSEtXbWF2T1F2YjVXWXNROVQxMGRfV2VWaWxKdDV2WUZHbUt0VnNzSm9kdWpLNWZ0ZF9tUDh0anVmZnYzbk1LS1BYMjRkUEFnMVVmRGlpQ2xaNE8wR3A3WFZ6Z2x2TmIyeWlzVzRPOHQtX2dxTlBiMndtcGZ5WnVuTjlN?oc=5",
+  "source": "NewsBreak: Local News & Alerts",
+  "time": "2026-12-22T02:57Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -1853,16 +1934,6 @@
   ]
  },
  {
-  "id": "793bc976e341",
-  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-  "source": "BBC",
-  "time": "2026-12-21T22:52Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "be885bf6a898",
   "title": "Huawei launches all-in-one residential energy system",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDFtN0JGSG5OYThvWkF0RUJSd2FQQ0h5aG5aTXNndGtJZHR0S09idFpNdHBVQnpvczh3UDNnaWhsWlg5MjFrdTB4YWFYRWhzT0RTMk1uT2lPQm1FVFVYcXRnZmMzR0xRNmpGRzhYdGNfbXBLdUh0bjNKY2RLTmlZbHJQeFhES3lMZWk2RWVHWUxjbTVneWlIZEpsVTlBdUxELUVTVQ?oc=5",
@@ -2632,26 +2703,6 @@
   ]
  },
  {
-  "id": "7d5123ae7f1f",
-  "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding",
-  "url": "https://news.google.com/rss/articles/CBMi6whBVV95cUxQM1E5enpYUXBhbEFyVjJjQ1Q5QjFpa3cwRmlIVzhKWGowVF9KbWRPSERsZXZHTzZMb0FhN0xFcVpCRDlReno2TkVOYkNtVVBwNDhqTGt5RkxFb2VKSXpKQWFaek1wMlVkTkdYcnd4RmFTSUxmZWFSUU14WWo1eUZMakloVTVRSDF5VzVpeVFPRGh6QVNCaWRVOS1GaFNmSGNzblY5VUoyempRMTI0Y3JlNUkwZXJLUXdQemZ2YjFSZGRFYTZUQTgxeVFuWHRZclJxSmtNeTNfRFYzVU1ibm9STUowMXdyYVdQTWFqdzlnTGlxbFJ1dlhBMy01X1Qwa3dJQm9hWi1VV0dsRkpoX0s4bmVoTm5KYXpJSlNpQ2hsdmVnSTdFWnpNTjhseFJvOENvbGwzTzlnMHZNUWlhc2NlT2lrOXYyNGtUUWtOUDhfbEo2SWV1YUtINHdqN2RwcDlRTDJWUzRka2J4cHVfTU1GdjNqZkNTWmpuYko5MFppLU1QN2xoRmk0U3YtWWRfVml3bG5YZG92aGRERlYtbmhkZlBMbVVPZXRRbmVSdk9aT2h4NW9UTWhLN1o3Nkh0WU9NYWRWYlJxNFBlV2dqc0taU0VHemp3Z1RHVHM1WWtEWUpXNF9tV0dfZDlpQUNHZGd5LXlmdE1xdFYwT2ozYXhjMmM0NjJUM1E2Um9qZmZTUDRMc1VXZ3pzWkI5bFA5YXR6LXRMUmxiZ0NBVG9wYXRHaVhvN3drSGZnSjhaYUxhSFZ4MjJkZkYxNllwMFI2eHRXZGkwdHlHamFfQ0trQU9TbDkzV2NGenZYekpxMlpSWWxfSmxWUUVCLVo3OS11WTQwM3BqelBRbkpYMWE4aUM1Tk0yUjNZZzJFM3paLWNFNXNHTUg1N0VvX0NEckFldkNxeFZIbkxlVDcySndVTWstNlRwbF9LRnhMN21GZW9ZdWZYUEJwX0JhdnVUYk9EdmxIQUczRDhuX1VxOFZmcFBKdkVISW00Wk5oWDFtTG41dzhUcm1IdVlZek5YY3lZeVJUVTZNQkhIN0ZxcEFaYk54bTRsZHJ0YjFiRXlCelFnMWotNjZ4MDBWVk5UQTd1c1drQ2lRZXVmRWtXQkVDSmdTZjY3TDdNMTJodl9NYmlHTXRSWEduVkYwejRzTmZtZl9nX1hVZGhVUE5xR3Q1Tng0OVFSQ3ZLWGl2a2hnUS1WQjhER3V3SlRmMzZPWmdka3dWWDlzYkdtMmJYT2c1NlJSY1ZvUmlwYXlYNS1qUlZRNGc0ZlRhSE8wWDdlT0ItdVkydkplQlZtd1Q2UFktbTBtX1FvVDBJaDlrYTg2eXZGWDB6d3lsSlBsdWd0OW84U0czYjNtZTBjLW8zV3RDcXJNSUI2Nmd0YTdjUHVqVWFBdVZydUpzT3RBYkoxMzloZjhZM3oxVXZGSjdMSVVjVWRCbzJvN05ROVlDM2Y3S1BIc3BWX1c2YUFHdmVBQ2VEc2xVSzZjUHRXeGwzMkk?oc=5",
-  "source": "ABC7 Los Angeles",
-  "time": "2026-12-21T21:40Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "790a6bb73820",
-  "title": "OpenAI Will Give Select Customers Early Access to Unreleased Models",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVdJUl9wQ0dJVkFyRG1lbHgtV3ZXNnl4UmhqVkRtSW4yTUMyYW14bVV3N0dDWnVEN1l2clBNRHFOQ0U2R1QxeXZ2cUxyM04yVXJHSmVQckhPQXdYN045eDhyaEZlYV91WEJYcmktVU82NUtTRndTM3NhRkpiM2Zpa3R6bmxaeXRBd1lHS3BaMk1fOFZXRWI0d0pyUlZINnNlOG5Jd0xaVHAyeFlvaV81OUppcEFkUGtOTjRvZjdpbw?oc=5",
-  "source": "Bloomberg.com",
-  "time": "2026-12-21T21:40Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "476670340ff1",
   "title": "Google says AI isn't great at these questions. It answers them anyway",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalpZZ1NBWkJNdDBOVWoyelVyenMtMTFydHhpd1lmRnVpeTNtQV8yS2hUeUF4NFBWd2dyV1pmbHVBNUNvdl9oSXJfUmhWeDdiSzM3b2xkVHJTWS1vZnowVXNxNElaM05wTkZsTV9WN1FUSWxzRVA2d2FjcFd5Ulh6d0tQN1libnJlb1J4RXZ3?oc=5",
@@ -2659,16 +2710,6 @@
   "time": "2026-12-21T21:39Z",
   "companies": [
    "Google"
-  ]
- },
- {
-  "id": "e08386adf65f",
-  "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
-  "source": "Mashable",
-  "time": "2026-12-21T21:39Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -2826,6 +2867,16 @@
   ]
  },
  {
+  "id": "0fd348168e05",
+  "title": "Meta, Google pivot to privacy-focused smartglasses after backlash",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdENQYzVvaE5DTXVDcUFRTDVudGhrTF9zOS05R3N2aUNaZHpXN1hYRUFKMDgyRG8zTTJoV2tRQTBmN1BOMXdwYlBLS3d6Uy1MV1ZmS2JkbXpUQ0s3Qm4wZmdIN21uY2NFVlp5UHdaajNuVHdVbTIxcUpVWDRiWjM2Q0RGbTdmc1owd1lnUW01NlFlZF83bWc?oc=5",
+  "source": "AI Weekly",
+  "time": "2026-12-21T21:12Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
   "id": "639b7f027f51",
   "title": "3 Intel ETFs That Hold It Very Differently",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSy1rZjRaMjZCSWNOblhqQ3pXZUdYbEYtUlkxZTg1ODJqenp5aW1GQzhkbkRuX0ZSMWQtV0FZQ2hvM215TWhjMVBMci1sRE9aai1pelFHelJ1TnJnWHRhS29pZDl2UlowRV9udlctb2ZqUVpqR3NwNGdSZXRvc0R5bDNGQkp6U2xEbGJBUjljeFc?oc=5",
@@ -2888,16 +2939,6 @@
   ]
  },
  {
-  "id": "1de2d51bc2ef",
-  "title": "How to Turn Off Google AI (Search, Gemini, Gmail & Save Media): 2026 Privacy Guide",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kTWR5LWt0cmZMREtaTzJ1YjNmeFJJY1pQV0hTc0hrTURhak1tamx3eENiVGNlMkRYU29HTDhxY2JtQVRUWFBmN2l5S1diUEo2ZWdPWVlwVmQ2NVEwejBoUg?oc=5",
-  "source": "theoptimist.news",
-  "time": "2026-12-21T21:00Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "d381d981bf9e",
   "title": "Compare iPhones: All 7 Models Apple Sells, Side by Side",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwMldFRUxNU0t6ZlBNaWxwM2dzVG13SmNERHNyZ3ljczJBdTdmcFpITDVFRDE1WEFXb29sR0hjeFNvZi11eV9XVmh0V0toQnU1YU4tZTF5em5XXzJL?oc=5",
@@ -2915,16 +2956,6 @@
   "time": "2026-12-21T20:59Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "01f0f7141457",
-  "title": "Google deletes Cloud blog post on AI search and falling clicks, blames editorial lapse",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDlaTjk4LVVkUDVhbDZ6Y0VxOER0aHl4VlNDVC1ONkhZVUlXNkpnVDVzbVJkUEtLOXRyQVhrb0w4d0p5SzFSRWRqb195cFpKWGZDbEZxbEtPcjR0WEx6WnRtcklLQUVkZVlPZVVyR2Q2OWU3Z25PaFF5ZXNfV0d5NlZVN2xtYmd1anBzMEdCZ1I1aU1BeDVoZnJlSjV5c094YVVUMFkyZzVyNjBvZktrek01OA?oc=5",
-  "source": "Startup Fortune",
-  "time": "2026-12-21T20:58Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -3388,16 +3419,6 @@
   ]
  },
  {
-  "id": "44e7eb41b7f5",
-  "title": "Microsoft adds calculator actions to Windows Search, but why?",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXlTM3M0MEZRbFRZMVNnT0NubGttLTNObHJMVzlhNC1rMXU2OFN2ZTB1bEdwd0FYSU8wN0tLOU10QjBHMFBraUNOUGRMYWFYS2tDdmh0ZTctbmZieFBaRmlEMzgxVkxBTmtxZG1yQXhrTGY5VTBWNVp5Sl9FUU9SZTYyc3MtakZlZnZGaGZvRGM0S0Z5MjkyT05LbmpvUQ?oc=5",
-  "source": "Adafruit",
-  "time": "2026-12-21T19:56Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "e6de7f764e11",
   "title": "Apple patches serious network flaw with slew of iPhone, Mac software updates",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVR3a3JBc0N0aXh2SG8wcXZGZjdKMnRRT00wNDVlZlIzeWZVbUVERzE5MGdrMXpMZW5ocHhRX2hoMEdxeGFIaUdwMmlfY3dLSzB5dmdIMWRDVnp6aXJ5RHZjazJoSnFHdEZ5N0tSck5VTDFEUkJUNzB1ZVFBMzVjTmhFNXJETHdzeFFkczNsWExrbldYMUNYeEdxeXk5NUxLbkpJYndaSU8yZVJ5bU5yTEgzdlZoR3B3TzhOQzdR?oc=5",
@@ -3600,16 +3621,6 @@
   ]
  },
  {
-  "id": "6c41b7df8d51",
-  "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer",
-  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPUzdLWVYzMnkzRmhYemJzVzcyY1I1TzZlMHAzVG54bVFscW5hQTBaeEdweDItSGlrNnJrTmpkSDN2OS0wdUxxNkg1eEtQb1JFWVZlVGE4TkU0UGtPYzdTdGE1Q3NCSGhYWlRNOXd0R2x5MVZHemJHMlpyeE1BUFBSQ1JzN1FTZU5IOGlEaTBSUXpvQ2N5bmI0OHhLVGNpVGxIaDRtZE5wbVRybmVxMjFSbGpHbl95d1ctb2pyRm52RUdBSHRYOUp1OVBmTGY4T2tnU2hWdkpLV1l3YXAwSnNOMlcwMVdkRWRfc3NDc29uMnVscTNBS0duc3JEVnNVS0JMSnNQUEk4OGpxQW52M0hYcVhSVlRadWExSFZJYWlyVE1jYnlxLVQyRnQtTkw1NGNI?oc=5",
-  "source": "GuruFocus",
-  "time": "2026-12-21T19:33Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "63c29b4509c9",
   "title": "iPhone 15, 16 users eligible for Apple's $250M settlement",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0dnd3llNUs2QUJrNlVxUXZQQjRWVDQzQ3gyNkFKMHRoRno3TWdZWkQ5aG55aklaZEU0b0Fja3hURGFkS1lFek55bEFsUkxDSlQ3dTZ0N3g3TV9yWW11alBvN25kbGo5R2Zab3IzTGM3ZzFlWmtxR0trd2hUZldmaXZDeHBGN3FNOW1oR29ycWY3aDJWTmVNdg?oc=5",
@@ -3617,16 +3628,6 @@
   "time": "2026-12-21T19:31Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "fa7fb535fd53",
-  "title": "Microsoft fixes high CPU usage and another memory leak in Windows Terminal",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2dzQk9qVTMwdm1HbWU5OHIta0cwaUlGNUdtQTVoNGVLa1BzSVNzalB3UnlRUEN2cWZzenNJN0VpY3ByU1p5eUxVQ2Z5QnVwTC1uVV9BczNWWXV3RURjb0Z6NFJkMlNlU1M0MDNwWjZTRU4wSXE3VjZKOVE0dlQ1SnprTkZ1QkRvcllmaDJFNlhrSmMyNGtBY0Z0QW1JWXRiaGpPSzFn?oc=5",
-  "source": "Neowin",
-  "time": "2026-12-21T19:30Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -3738,16 +3739,6 @@
   "time": "2026-12-21T19:09Z",
   "companies": [
    "Applied Materials"
-  ]
- },
- {
-  "id": "1d3f47c086da",
-  "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defenses",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1NxY1hieW5wZ1FtVW5CUEJENXgzR2M1cnlSN3pTNk9RbC1HNkRpbGhPLWtxczhRc2hRbXNHNWVVUGYyNFNNSDFwSTJkRWxzZTJyM1lUUDdqWWd0WFU4LWtFS3JkVzdjajY2TlNJVENoSzY1c0tDcndKcUFpMnp5OGtuNGJOa2o3a29VUmdIb082b3o1?oc=5",
-  "source": "Virginia Business",
-  "time": "2026-12-21T19:09Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
