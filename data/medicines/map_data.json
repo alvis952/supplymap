@@ -787,6 +787,16 @@
   ],
   "news": [
     [
+      "2026-12-23T09:21Z",
+      "US FDA approves Gilead's blood cancer cell therapy from nearly $8 Bn deal",
+      [
+        "Gilead"
+      ],
+      "pharma.economictimes.indiatimes.com",
+      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd0RSSlBReTJNVk5kRjZ2TTJYemVXZGhsQmtqSE1penA4Z1NCZHdMNDZ6OFlzOFE0Sy1URWg4WW82clVzUlRRMFdJa1VsV082Q0g1c1VJWXBJb25iZUJpUXozd0h6d2FEXzRGQmZsdEloZkl4NGFDX0d3T1luUUEzRDc4algySDBXWGs5Sk14MkpUZFNYRGRnMEpWYnVlTHZWMWZ4RDNFcGczLXFOckRROTVwTENVLXFCWHVLT2NiRldhMTZmLV9CbTZReE5TQ0Q0NFJhbmN0SWhPVzM4dXJvV0wyN2lqMmxSWTl6MEhVSdIB9AFBVV95cUxPUEJ6a0hyQXhHakZzaEEwdDlyR0hqSUhJczg5eGJJeEkxQ2VuTzViR292SS03eW5HVWVmQnYtZ1RhRDhNY0swZEZNUElWOXJQVG80NkxGV0ZVOWFTZG42NWVKdmJmaGFWeVZWdFMyaGJSbzRHalozQ1RDWF9jWnVyaGtESGVUZERQTVdISmdpa2N0UTk5SGRwbjlQYnBOSERHSnUtN0NQZk53ZEc3Wjl1ZDM3N0FTMzlBQ3FBd1l6cTd5bTA4bjZoYXNIVmRoQmJQZU1RU2V2T04tZXNrbFJVU1RLdDd3TkRSSkJtVF9UQnhHcTU1?oc=5",
+      ""
+    ],
+    [
       "2026-12-23T09:19Z",
       "Italian Watchdog Uncovers Anti-competitive Deal Between Novartis, Biogen, Others Over Eye Drugs",
       [
@@ -883,8 +893,8 @@
       "2026-12-23T07:52Z",
       "Antitrust: intesa anticoncorrenziale su farmaci tra Samsung, Biogen, Genentech e Novartis",
       [
-        "Roche",
-        "Novartis"
+        "Novartis",
+        "Roche"
       ],
       "TradingView",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QVWpwY0pIN21kZTgybmFNUk92YXpwM3BxSG9IUVh6ZWFEQ3laX2dMN3pFZVpKRHdHdFpOZWxQdGZYUzBrMmQ5NVhld3VVSkNoTVNsUF9qS0dqcnUtVzhyT3NLTExRR0tONHZDQ1ZFaUc2S0hkYm1xNg?oc=5",
@@ -3500,16 +3510,6 @@
       ""
     ],
     [
-      "2026-12-22T15:18Z",
-      "Gilead shares up 4.9% premarket after the company secures US approval for new blood cancer drug",
-      [
-        "Gilead"
-      ],
-      "Moomoo",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpTUtta2FaSHRqb1NWYWRsYVlRelpRNHkwNmd3ZXptaUgybXVzei1qb2RNam1Db2ZXTC1Vckdhb0MydU9xS0ZWUXZPdk5oY21JTkt3SjVJVlVfWDRjZk1PRlB4blJhaFpPVGQ5ZVptdUV5SWlBWW16TTJDdDBmTlE?oc=5",
-      ""
-    ],
-    [
       "2026-12-22T15:15Z",
       "AstraZeneca acquiring company with drug that treats condition tied to severe obesity",
       [
@@ -5355,6 +5355,16 @@
       ""
     ],
     [
+      "2026-12-22T08:17Z",
+      "Merck discontinues nemtabrutinib trials after safety review",
+      [
+        "Merck"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxONDlwOUQxcXItNGNmNFhRQjF0WEc2eTg2TUYzbHBJQlRDQ0hsVDNlQ19LbHktekxUZGZlTXl1ZU1CZ1B1TzJ1ZHhjbVJET3FodXZqckRTLXpRQ0hQQ0pmbWt3V09wUW9rd2VEVlI1UHoteWxUaWdXV2VzNHNqdzk0c2dtTU1TcmtuYW1ablhSYTJZTVRtTkU4MVFxX3h2VFYxaEpBMHhvNWVUbWJhQXhF?oc=5",
+      ""
+    ],
+    [
       "2026-12-22T08:16Z",
       "GSK Plc Wins EU Approval For Bexsero Meningitis B Vaccine Booster In Over-10s",
       [
@@ -6243,17 +6253,6 @@
       ],
       "Top Class Actions",
       "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3BhX3R2bGNqUXNfSUVQV0pLdHZzTUM1ZDVhdktHaWZjTnJLc3ByVVJHbUFwMjhwaEVTaEFUaE9KNlBoeEJ2ZUlDVUw3RVBZRDNwSEwxMnpxaDF4cXlybjVrYzVNdGxVT0VfNmt0bElyVW15UXBJeTcxMndCR1I5SDlqZzBqWDMzY3hXbXdLZng4SzhrMFk1MVdXOWY3MzVjSXgyZW9rMFV4Wm9GU3l0N0tvUkYxVnp5UlNfTVRNUThzSzlTalBVTWY1XzN1YWdsTDlyc3YtT0F4SFM3ZXU2ODd1Ykcyb2tYc2lz?oc=5",
-      ""
-    ],
-    [
-      "2026-12-21T19:25Z",
-      "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
-      [
-        "Merck",
-        "Moderna"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEJmZnRzVkZERU5ELXJLOTU1VDBYdENaQW1uMS0xQUdWcDNkZnpGM0dscHIwMHhQRndkWlZSaktXWm9CLXFvZ1A5TWdZR0EwczFpR05RcWJhakgxNDM1dFZlZC00d25JZjc4SU5ZZzJ4Q0lrMkEyLTgxV0FYTmlvTTdadi1HY3VBOV9RcjZQekNiVVI5?oc=5",
       ""
     ],
     [
@@ -7509,6 +7508,16 @@
       ""
     ],
     [
+      "2026-12-21T11:16Z",
+      "Roche wins EU approval for Gazyvaro in SLE",
+      [
+        "Roche"
+      ],
+      "The Pharma Letter",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmtfZVc1TTVDaW5CSjR2aEtkYzdYSFRJbXRqU1pOdUFnN3hKMmpkYkt5LUgyby1paU92TUw2U0FTTGp2S3VCRkZFUXVtY0sxSjRGYkYzNXlHbTZ0dzVoeGM2cEV4dVVFeVRpOFlSaTZpM1ZZdW0taEVvZXZ2cUVKZ2pmaWR4TnhwQkhFSTgtSVQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-21T11:15Z",
       "Roche Brownie Darcy gets Hero Award for donating 18 inches of hair",
       [
@@ -7516,16 +7525,6 @@
       ],
       "CornishStuff",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTE9JVnQ4ZXBHUkwtT25uQy1KRmZOdjRudHdSQ3pYNGEzV0IyNHlfWm5Ic2FHZnFKNWZJZE9Jb2VKS3VQOXVZUWU5NDkwZ0pPZ0lJc2pNa25RVVdObFdDemVxa3BTaERoZUlKbzQzOXNYcm5CLTZrMUV6Njh0c19FODJ2UE85bUtnV3JjaXEwNUdMWnRkX0pCSkRDcXI1dG8?oc=5",
-      ""
-    ],
-    [
-      "2026-12-21T11:12Z",
-      "Roche Carnival names the winners of its Christmas lights competition",
-      [
-        "Roche"
-      ],
-      "CornishStuff",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDdHd3UzMm12OFVCOHdmTWI2NUg3NTY3dmNoQThSak1jYkZKVmdBVTVhRnBLdE9WYlNFWG1iSW1WQzh1a283SU5nTUF4TWJwU2FpVFd5a0ZmMXZmTlZaamt1dE43b2hFdnZ2cTdaM3NvVFpwVVpKMFJ3VFJXdHBWeUdUNklScjQ4X2ZXYTZsVGNDeWEzblBoU2s0WEhfVWRrdUE?oc=5",
       ""
     ],
     [
