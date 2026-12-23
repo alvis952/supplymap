@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23 01:19 UTC",
+ "updated": "2026-12-23 01:29 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 104,
-   "likely_loaded": 5,
-   "moving": 47
+   "tankers": 105,
+   "likely_loaded": 6,
+   "moving": 49
   }
  ],
  "heading_to_russian_oil_ports": 31,
@@ -17,7 +17,7 @@
   "St Petersburg": 5,
   "Primorsk": 7
  },
- "no_declared_destination": 15,
+ "no_declared_destination": 16,
  "tracked_ships": [
   {
    "mmsi": 538005398,
@@ -27,9 +27,9 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 6.7,
-   "lat": 59.598192,
-   "lon": 23.632743,
-   "speed": 12.2
+   "lat": 59.610595,
+   "lon": 23.706433,
+   "speed": 12.3
   }
  ],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
