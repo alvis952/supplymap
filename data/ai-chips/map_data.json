@@ -1575,6 +1575,16 @@
   ],
   "news": [
     [
+      "2026-12-23T02:35Z",
+      "New York Times licenses its journalism to Google’s AI as it sues a SpaceX company over Grok",
+      [
+        "Google"
+      ],
+      "Bushwick Daily",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUtVZjdEOElZMnRoMnZSeVh6ajNlMDdEVEdOMzFwbkh3WE4tWUFJaklac3JCNm43bFRJdVlGTm9TR0wwLUdQNllfVzdRSXhoRWlWXzJXNDBHaFF6c1N2M1JneTlubzRMenpCeHRxVWdWVHQwUzRicGpfTUEwV3ZsZTdtOU90ZjRVWjBPZnZVUTFVVHEzNjZYOERGR1BNeDRfMmtIZXlyOGFsSmtYMEVScGpOanFDOC1iZGRKZjdxbw?oc=5",
+      ""
+    ],
+    [
       "2026-12-23T02:33Z",
       "OpenAI GPT-6.2 Cyber Launches for Daybreak Red",
       [
@@ -1654,6 +1664,16 @@
       ],
       "Benzinga",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkEtZmxrVVVySkZYZk1VUUJQeEhRRjJFLW80bUFIeFlPSll0cFFpd3dtT1hrSTFHYW5uY29KNVh5RUN3QlEyTm5CaHdBc1Q4UDJ1LVFaeDBfaEkyTV93bVp1SkNxVmpNX3piQWpFaHlpVlY0OWpsLTZ0NlQzSDEzVk5RMDhKLW9sYXc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-23T02:09Z",
+      "NVIDIA Dynamo Unauthenticated Deserialization RCE and 12 Companion Flaws (CVE-2026-67467): Upgrade Now",
+      [
+        "NVIDIA"
+      ],
+      "Rescana",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW1jZS1NaWc4Z3ZpajdCYUZsRExwdUZPc2wzV0lRbnRLeHJoeEV5b29VN3RPbVRWZ1ZHNm5rWEdaY3lyRFVuSjFHQ2xfRXVCcmM4bnAyT0x0aVg2Y3lrY0lTZVhTX3dNYUtkVVJaSWljWUZfaHc3a05OWG5iRTYwQXdRSXlvRzZFMWJkc3dNd1FlOFp4YkN0UVZsVG9aYTNEcnRVbk9VR1Q?oc=5",
       ""
     ],
     [
@@ -1893,6 +1913,16 @@
       ""
     ],
     [
+      "2026-12-23T01:32Z",
+      "Microsoft Planner Plans Undo and Redo for Unified Plans in January 2027",
+      [
+        "Microsoft"
+      ],
+      "Windows Forum",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0QwaW9UUXZxTjNYemxFckFrbURvSTc4dWczSExyck56Z0ZuM2dfUDdFM09IbkdEZlpOVUVBVXpmZUV1M2N3bk10Q2RudUlWdHpIc3VkNW1hSzViMFBUMm15RHNSb3ZEcHJrdFRvTU96ZEl2U3B0VUF0UThISk1NaDVoWkMydDZCOE9DdGw0bDV5eXprbUFTeURvVnMtNUZmVHJSbzVOc1lvdUJNYXc?oc=5",
+      ""
+    ],
+    [
       "2026-12-23T01:30Z",
       "Micron Sold Out of AI Memory. Why Are Its Margins Lower?",
       [
@@ -1926,8 +1956,8 @@
       "2026-12-23T01:24Z",
       "Kospi rises 1.8% as Samsung and SK Hynix rebound; Nikkei and Taiex slip",
       [
-        "Samsung",
-        "SK hynix"
+        "SK hynix",
+        "Samsung"
       ],
       "MLQ.ai",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeUFGTXduTDRGU0hlakxBVVZlcl9jcUtOWDV3QzEzbVpaNGVhdnNfY2h1dDNXOEt2UEUzN1BqR0Y2VTY5M1hzT2VaWXVmU0d0UDRuRG1tT3BQLThwaEJWS3EwNG9wSHBWd1ZSSGl6MkhSTWRxWllaVmZuN0x6emZtMzl3WS1YUWR3MjBkUE5ZTWpZYVE?oc=5",
@@ -6443,16 +6473,6 @@
       ""
     ],
     [
-      "2026-12-22T17:54Z",
-      "Kansas declares state of disaster after cyberattack, days after Microsoft president's chilling 60-day warn",
-      [
-        "Microsoft"
-      ],
-      "The Economic Times",
-      "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRlpZQWFod0JpeHlUOVo5aWw4R2ZQZGgyTk9waXhwTkN2S1ltTjhXY3BUNWZNSGdpVDFRcUpIM3k1QW43Y01mejVIbm5QREVPRG4wazB6OGlwWUNVbmFkNFBQUmd2TVM1d3cxajNMS3Uwc3owU3c4Ylo3amRPc1FUeFMxUWoyRFdMVk02bjBVSElsU3ItQTg2TWtiaTRLS2xud0lLSG9zWjVSUXV5akN1dWxDaUhXcGFrYkU4ZXl4XzR1a2g2RkUxXzlBem50QWJaUThsbm1sc18tcWVSa2ZNWU5PV2pLOVg4Rm1wM3poS3JBbjhrdHRFZW9Yd3hPc1g2UzUyLXhfdlo1VHJfSEltNXNENFR1dGQ4VmZNNjhzWUJ6NElf0gGqAkFVX3lxTE02cGxRaHI2amFNXzZzVWhacDNHcXUtaXJBdlc3MTBRWXBGcEVaakJETElyMF9WUHNqR2tvSktRWFZ6cXE1UzZYLVZNYk56TFUwLVFQTkt1czY0QWt1blctRnprTUhhOTRJM2hrdUNjQnFSdnFKN1kzVDBVcy1GTzBjVFMzS2c0NnJ3OFpoNENwRy1Ta1Q3SzVYdFdacjJ0VzBBcUo0MDZfd1BheW92eUlQWmROelVGM1BHRXl1RmlaeG05WG9qVmI0SUJZbFNnN1htc1Z1aUNWeUlNdUNEX2ZfMjUyek9PMXB6SFdSNXhjSGRLUmpKalluU3p4eGgxQ2JLM1JrcHoxRWtvLV9nM3BvcmFxdTJVaFRrQV82QXRzQWVQWm1CX1V1QWc?oc=5",
-      ""
-    ],
-    [
       "2026-12-22T17:53Z",
       "Form 144 Dell Technologies Inc. For: 22 December By Investing.com",
       [
@@ -6480,16 +6500,6 @@
       ],
       "Substack",
       "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QcmpwRnk0cjRNZWsyOHMxM0g5eGNPb3ExWkpseUF4UDVqYlR3ZHJqZnVQYnhpME5CWjg3UTJDWUw2ZVAwVnRpMnM0T3loV1FMOEkzSGpRRTlSZktsNzhGRkZn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-22T17:48Z",
-      "GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles",
-      [
-        "Google"
-      ],
-      "Stocktwits",
-      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXJSa0tndXZCMjMxejVFZFhxTHVaOElySmlDUjRkWWcwRjJOc2Q0MVlPSzNYdkREQ05TZldVZ196bGtyQXI2akR0N3FKUWxCY1dTYWJpbTBsOVc2MEttRW5obGVXRXVwNG9TVVBrU1ZQSU1oTnA3WHRFR05FZXRHVUhyelRib1UtckNfMmNPSkNEbWV4SmFYLVBha3VTc1RUNjJ2bkYyOTVncXZwdkI1ZU11UV8zNWd4Y0hpT0NfUTBNdWx4UjJuZGpDTF9HZ1UwMFA3M00yS2tuWUw3YmpmNWc5MGY?oc=5",
       ""
     ],
     [
