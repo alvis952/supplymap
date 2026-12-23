@@ -36,8 +36,8 @@
   "source": "재경일보",
   "time": "2026-12-23T04:20Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -238,6 +238,16 @@
   "companies": [
    "Google",
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "1289ad77b983",
+  "title": "Huawei Unveils Qore AI, Nigeria’s First AI Assistant Cloud for Financial Services",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTM1eXBFak1jdlV2dWtaQlIxZ3l5TVdQb2JFZnlTZzV1NERIVkxYb0dGalo2cFVyS1I5VmVoSUdwMlhvcWVPS2IyRkdIODZUeFhsTHdMdmlOWHFlem80cHlZbDFFa2Z0V0ZhVDltZWh3V1d2N0I5b041c0JWTFhSZERYNko4d1BXdEpkd0haQjN2NFB5MDJJbWZQUEJJbkVlZC1QSXhCUEFWUlZhN1BqazZLOFJ4VFRQY01n?oc=5",
+  "source": "THISDAYLIVE",
+  "time": "2026-12-23T03:31Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -470,6 +480,17 @@
   "time": "2026-12-23T02:55Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "5e26d9a5abdd",
+  "title": "Chey Institute Urges Opening Joint Basic Research for Samsung, SK hynix",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmpxZHgtbzhMOHFsRF9OSEs5X3NpOEV2UFItUzhzY2IyMjZsTndqVFF0VlV4cUdiRkJ5NG9UVllIUklpU0FybHlwWkZNTHQ2aURZZUpRUTVfYlc4Zmg0d3JWZUQxYUpFMWt5SHlaYUlYVkdiZVRQd19vSXpGemE1RzRvVjVmc3E5RHV5eWRXaDZXNHZEMi1ENG9aSDE?oc=5",
+  "source": "Seoul Economic Daily",
+  "time": "2026-12-23T02:46Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
   ]
  },
  {
@@ -3707,6 +3728,16 @@
   ]
  },
  {
+  "id": "346affae9df5",
+  "title": "OpenAI Discloses Nearly Six-Week Pause on One Model’s Agent Fleets",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlNQSFM1NWcwZ1NuMW81b1VhdWJCWFhudGIwRWVhRV82OGE5UXdxbUZhYzktMHVYN3lNVlM1YjZQX1RBWHpwbWpQbmRvenRyTFQzMlI3UGdsVW5TVmliTDgzWkFsY0Q2OXMtckVBenFqWGhweUZBMUZGeERCdFYyeGp4eWI0Y0JfWnhCVzF3RXJuMlpydzZYVWJIZXREdktjRnc?oc=5",
+  "source": "The Defiant",
+  "time": "2026-12-22T20:40Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "68d56f801b76",
   "title": "Google Admits AI Search Means Far Fewer Clicks to Websites, Then Deletes the Post",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWNLVm1QV1RmU1dMWWhhSXI2MnBaQk5xQlRuQTNOMXpEUUVmZ0wzQ3BPVmxsanYyZGZxVVVKM1hFeTFBUHVTV0NQYUcweFlrbnVkSmIyd2kzOUlLbGlDdkJ0RDItUUVlMURtcUdjOWMxMTRoWG9pNjRSVW1GcGRHUEpIYWNlTjhqNFhQUGhkTHJSYmlDZldYZXNoZw?oc=5",
@@ -3744,6 +3775,16 @@
   "time": "2026-12-22T20:35Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "90ebe7d30329",
+  "title": "OpenAI Requires Safety Cases for All Research Inference",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXZpQVJaYXJ0VFdlYWdScktNb2ZWaVVrQVVmU1VUWjZvTTlVWDkxMjlnTExWbVVSZEQ0WUJzV21VQ0ZkM3kwc0lCOUFMMDR2cGdfZW9kTjRDVXlaN0Jhc2llRzhocXJaa2NJdzhDUUpwbHF2b3lzbGJ0ZGg5aXhvSi1KQVBydDBNU1lTYnJRdDFyeTQ?oc=5",
+  "source": "The Defiant",
+  "time": "2026-12-22T20:35Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -4289,26 +4330,6 @@
   ]
  },
  {
-  "id": "67612f606f72",
-  "title": "Mathematicians challenge OpenAI to show their receipts",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzlMRnQ4NHRzTEJfOFJsMTZ4QjdsenhzWThvalNMeWQ2Wm5UVC1JRWtJUE5lamJxS0xnQlhpMW5od3hGQWYxSXh4TG9lR1NrOU5KVzVSMm9xRFBGQ0ZXUE91Y0NiVWNBc0lXSGlsR2RxeEZzRGx4QThSRnlWUC1SYWo0VUo3Y0MxMU1yT0RfTy1vSTJiNGQwMDJ2VEhNcUNIMEp2am5sVm5nV2NWRzFlRVFFVFZjOHItUUdSNjVEZVJQUWM?oc=5",
-  "source": "The Verge",
-  "time": "2026-12-22T19:43Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "d467e0c69ca3",
-  "title": "Mathematicians challenge OpenAI to show its receipts",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzlMRnQ4NHRzTEJfOFJsMTZ4QjdsenhzWThvalNMeWQ2Wm5UVC1JRWtJUE5lamJxS0xnQlhpMW5od3hGQWYxSXh4TG9lR1NrOU5KVzVSMm9xRFBGQ0ZXUE91Y0NiVWNBc0lXSGlsR2RxeEZzRGx4QThSRnlWUC1SYWo0VUo3Y0MxMU1yT0RfTy1vSTJiNGQwMDJ2VEhNcUNIMEp2am5sVm5nV2NWRzFlRVFFVFZjOHItUUdSNjVEZVJQUWM?oc=5",
-  "source": "The Verge",
-  "time": "2026-12-22T19:43Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "144b8fed4b29",
   "title": "Micron posted record fiscal Q1 2027 revenue and expects another record quarter, while memory-cycle risks remain.",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGU4Zl9qckk1aHY1bFZMSG85V2U4RXZ0c2liZkxmQk9KYWY2b19RS3JOVEUtcVVPa09IbEdaLXRiREhoYWpXU3VnQ3dHWmdzOE9tMjNFbjd5STBlcU1nNUZRamk4UUVua0JLdUc3YkFXYXN5dlFlTkJIZi0zOXFjYzVvYm5rRDlXWmltaFJhR1ZER3ktOE1WZHR0bm9iNVFQZTNRU2tGbw?oc=5",
@@ -4681,6 +4702,16 @@
   "time": "2026-12-22T19:05Z",
   "companies": [
    "Cadence"
+  ]
+ },
+ {
+  "id": "77b207ad73ac",
+  "title": "Gas Pipeline for Proposed Oracle Data Center Delayed to 2027",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXpnVFk4Z0tyY2NKSlNfNWxxSEJqdExwWjlYSWdDZmVBaEd0RzQ1ZEtzRVd1ZXlsc3EwWUo4VERLZTVmMGJSbGNENmVwZTloM2dQdWI3MEVHSi1kWEFSVnFMZExtd3ZGb3FnNGZVcDk3ZTlWZmg0UGw5Tmp1RGl3NmN3YWZOYWV1bUJTWmZGbk9JNUEtOXc?oc=5",
+  "source": "EnergyNow.com",
+  "time": "2026-12-22T19:05Z",
+  "companies": [
+   "Oracle"
   ]
  },
  {
@@ -7113,6 +7144,16 @@
   ]
  },
  {
+  "id": "8e01b7a27f9d",
+  "title": "Washington Just Put ASML Back in the Middle of the Chip War",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWpienh0blNMUUVhNk8zajZMVGVHaDR3d3pCSE5iR2dLLV9QSUx5TU5DR3J3TS0xdWdmekltdm9sRjFYMmxtZkx2QkdMZjNLckVhNklDQVl5TUd1cjhJcnQ4Uk9mU1B0dUtqcWl3clJrOHRPdk9lY2VKcVBHZjl3dFBwaGtoZWJVNFZOZEJPOXRVcUJT?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-22T14:17Z",
+  "companies": [
+   "ASML"
+  ]
+ },
+ {
   "id": "73607a6da60b",
   "title": "Amazon opens its product catalog to AI assistant Instinct",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnpzTnF2cFNtNUdYalBCZm1SaUFSa2tLRlZhbFVFTWpWb2F1UGwxeDhwUmVIYlU0NDVhYV95RkVBT1ZBZGdiMFR4RGE3aW1aOFBWY3dPc0VXTmdtcHpCN3ZBMzRWZkMxdW92WGc0aDFYYlJiakdDMFpldmlva0VRZzJtWVVhanhuaUE?oc=5",
@@ -7324,16 +7365,6 @@
   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQLVVyb3puWE5LYVFaMWwzSXFBZ1RzaFRGVFlWOVhQRjJnV0JRaG9iVlplLWVjOXFrVl8yc0dqeFVVekRhanRxcWV1MWFNcjFqSGp1TklXQXRFbkd4eWtFOUFqbWV3Q0xaX3hYTHJmcGZ1ZS1CdWlkYUNXMzhLeTZLaFpGbGRlMEl6aGVsY1Izby1fdzdFTmRBcXNNSTRZaUplV1lkLTBYbTZnNWVHbTN1MFRpQnFrREFhZ1dDVGMxME0zaERBc0ttNkk2T3hXcV9sLTlLbGJ6RGhLdUJlemxEN0ZOa1VsRTJRdGFNUzI3Y09LQXpLNzhaQVVTZDRSSnhlVlF6VFdkS1FSOFVIY3pneDhoZVRnNWZkMkVDWGpTTkJGYkM2MlZv?oc=5",
   "source": "TradingView",
   "time": "2026-12-22T13:55Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
-  "id": "acc8cfb2ce44",
-  "title": "US Congress tightens chip export controls, potentially hitting ASML manufacturer — Tagesschau",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWhWNmZKY3RMLXdxYU9jSTFrTmxDenNxZFhxNmFVZUswRHU1Zm1DeWRLM0JReXVNUHVfbHRvX3phM3gxNk9FSHllck9DZUVzX1N6eWZuWjVEb3kwRE9NMlAwUV9mSFZ1Uzh0N0FWcDZjczR6SUo1WmFYSnNOUU5ST3ZmdnFrQldMSU9uMlJZOEROOU9WZVZ2UGNVTEdmczhCT0FOX3NjNS16Y1dGLWFkSWN0YWJnSWF3dlNhWEZXLXpTNU1i?oc=5",
-  "source": "UA.NEWS",
-  "time": "2026-12-22T13:54Z",
   "companies": [
    "ASML"
   ]
@@ -7791,16 +7822,6 @@
   "time": "2026-12-22T12:57Z",
   "companies": [
    "Applied Materials"
-  ]
- },
- {
-  "id": "456e21d6309c",
-  "title": "SK Hynix Partners With South Korean Government To Pre-Purchase Carbon Removal Credits",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGdBdDVhUGlDT1BmczlnUHVfWFpDbkxlajdWWU42VjdZM1pQckJ1X21YN3ZCcHhtSTRkblJiRFVBemFCVGRYaTJsc0FRcXJpUnZsSGJoNTI3V25rR2hJdlNhWndvVG5jbEdoTlVJQWk3QURUMHhOU21vMF9wQnBWYVY3OGEwMmF3N0JkaF9NaFM0OWRyMG9QMGJndTJOOGt1NW5hNFFLX3hESmdkX1ZlQw?oc=5",
-  "source": "Carbon Herald",
-  "time": "2026-12-22T12:56Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -8538,17 +8559,6 @@
   ]
  },
  {
-  "id": "2667253b52a9",
-  "title": "Cognizant brings OpenAI models into Oracle finance workflows",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQy1xeGFXcmNuQUtFRXBiVENwenRobVVOaUhwS3dtWkZGbmpTbnl1dFRDNDBsck5aR3lUcE13WVNKWEtpdUllekhJaHg1b1lPbHFJT01SWVNEVWh0bDUzQzFIcmNBcUFLM3BEd2dZUU5pNHc0U21FT1RyZmNGWTZoYWlhTzhEbVRDZWpMYkljSHF0QmdPTzliX1pDSFZ2blZmWUJLSVd0UEhGOW9YdTA3NW9HYlNLTmdQSGN5QVc4RE5RYUJC?oc=5",
-  "source": "Express Computer",
-  "time": "2026-12-22T09:51Z",
-  "companies": [
-   "OpenAI",
-   "Oracle"
-  ]
- },
- {
   "id": "8697cf46340c",
   "title": "Form 4 Super Micro Computer Inc: Matthew Thauberger (Chief Revenue Officer) For: 17 December",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0dHUkg1Z1Q5NnNIVEdiTHJKQUFabXBSdWVfbzBaUFBNTmVZV1hlQnZjdDVCbXpQZ2IzckFRVzNHczBONm5EY2ZVRGJzZmNiUUU3OHl4bXMxUno2X1JjUU85SlVlZWx6Smc4ck0tcHNtMU43bHVnYzlwSHZRU2ZfOWNlVThDb3RUXzdzdVdqM2djM0xKTUVLRkpEZ1duUEJCT2xtTzEzOG1qeFc1ZzEyRUpXb3BINVpONlN1V3dWaXJYUWZvTGQ3MmRVWXRpOUtuR2ZGVFUwLVRLMVk0TE91WVpROA?oc=5",
@@ -8966,16 +8976,6 @@
   ]
  },
  {
-  "id": "e405305eb9ad",
-  "title": "Wuxi's First Huawei Ascend 950DT Computing Cluster Goes Live in Liangxi Science and Technology City",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHZ2THB5b0tpSHlTcXdFVW5xSTFEWnFwZ2hSOFF6WDZSbmw0bXVJMVVGVFppWlUzWlNrT1BpZFQ4X1JNclBhQXVaaFNPT08yOU4xekdZeFpXT28zWFJFUUd1WVZZQjFqSlZKS3lBcm91WXNTc2UwTF94VVl2eENmTW1HeTlQbGN5cWZLMHoybWxIeXlpX2U5YzcxRGRCZXRUYndJ?oc=5",
-  "source": "Pandaily",
-  "time": "2026-12-22T07:11Z",
-  "companies": [
-   "Huawei"
-  ]
- },
- {
   "id": "83aac05b6bcb",
   "title": "Applied Materials earnings options implied move",
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlPX08wVXF2d0JTSERLeVNVdy1QeURfWG82bHVReVlRS3Azc0p0UWM0TTRockJBbFI2S09TUEU4Tk5Sa0plRllsNk9jaUE3QkVHXzNOY0VzQmxLajkwZHc3d2IxUUgzT3p0N2N1WUU1OTl6T1oySFF6WGxjajhXcU9yYUViZw?oc=5",
@@ -9223,6 +9223,16 @@
   ]
  },
  {
+  "id": "0a7c523b0996",
+  "title": "Opinion: Devices “Are Going to Need More Memory,” per Melius’s Ben Reitzes. Micron’s Consumer Slump Looks Temporary",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMTRRVWN2WEVtYkpielJEd0xaUHV5bjZCWk54WVM2R05mZ3B4WF9BVmZuakthTjVNRWNoNlZaMk9iZ1g2VHNkQTNLOXFRenVoNURjYzdQX2NaM0VqeTFIOVFST3VJSU1pRXBjbHh0WE1SZkZwTmpPMG50c2o1aWJxU09FdEt4X3dGUUhyS1dTTHQzdEZVLWRRSEh3a1JCOWtkODhHM2xLNkVLeVlBRzBjbG1iSkRDQjdnY1RGN2ZzQnBpRGN4cjdjUWRRd2pKMU0?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-22T01:41Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "2cc1c4cedba8",
   "title": "Cathie Wood Adds Archer After Air Taxi Stock’s Brutal Year, Trims Nvidia, Amazon, Palantir and Meta",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWG43Qk16OEw2WjN0QklobmtBYzdmMVRwWFhwUE4xd20zbkpwZkdqX2pubGQxS3VVb1dCNUU1ZGItSDNuUkxrVnBCLURBQ2lUZ3JpQUZOUWw4QUJVWUxScFlUR1NCN2lhSTZVa204LWFFckdHalJmTzIxNU1idldrcXVvUngzaVV3dFVTRmZzRVg4OTFJUk5zRFBqUnJQMWdXNkFDajh6aUZ5OWJYNmZRVkxkRzNZdkd5REs1LTFjNzgzd3RLOFJv?oc=5",
@@ -9367,16 +9377,6 @@
   "time": "2026-12-22T00:00Z",
   "companies": [
    "Amazon"
-  ]
- },
- {
-  "id": "98954f544528",
-  "title": "No “Supply Agreements With Customers in China,” Says Micron’s CEO. China’s Order Cuts Can’t Touch Its Backlog",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlNCMmtoZU5Sell3OFJNYm9VOGUyYmFZbjNpVVRweGJMZVdQbUN6SkRDMGxfRHNVb1FBeWZBTThyRWZaZjdSRmg5MURBTkwzdGV3VzJBU0R2X1EzSnpyTWFiUlBGTU1BNXlKdXBDcG9NQ2cycG9nZEI5WlRqc3lLSUJOcHhrdEJDaDVNRXlGQzFPMm5reGdXVWVENHk0Ny02TXdnYm5qNnpZakE2NGd4WmZtd1k1Uld3QUxvM2E5bS1PenVjUWZF?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-21T23:55Z",
-  "companies": [
-   "Micron"
   ]
  },
  {
