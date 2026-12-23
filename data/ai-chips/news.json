@@ -1,5 +1,117 @@
 [
  {
+  "id": "439c4a75aee4",
+  "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzVzYjRaRlNuQUtJZktGejl3eXh3elZKakxBRXhMcVd3TkNlTUNDdlI4bHhlU21lSkdIdDYzNXZycWZ6Y1dmTGEwZUNCc1BRVlVmVWJTcjZvY2l0V0lNc3ZFdWVsZ2FhMWg2SVZNVmJ3cjVTS0RHMjJhcWsyZkxBeGpwbnFRd0wyc0pnRzR3SkJuSDg3X0FqMVUxVDhlZ1VXNDkxeGpB?oc=5",
+  "source": "Data Center Dynamics",
+  "time": "2026-12-23T13:18Z",
+  "companies": [
+   "CoreWeave"
+  ]
+ },
+ {
+  "id": "ffafb78d3c4f",
+  "title": "OpenAI says a small team built two video games with GPT-Ada",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwM1JwV3VVblZZNXJiNWRwRHFRVlNSTVdhaVFpQjF4aTdkekpqY01MbmwzM3pRbGtUUGkwX1VCVF9DbWwtTkFscmJTaXdfU3dQSFZjTWRfRVdkazdRZE9fSTg1Z3hTcXhHeXFfLWUxMA?oc=5",
+  "source": "qz.com",
+  "time": "2026-12-23T13:17Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "b79bf729a113",
+  "title": "OpenAI’s Skydive already has a free, open-source alternative – and I tried it",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXU4YWNDemtLTWlkVGVYak5PWWM4YWlJemJaSmgzdlRETzVOM3FMNGJTM0lXTlcxck9DeFBJM2tBUFY4VnhHRE1YNHZzbDJJVmI1dkh3Q0xDbWRLSThDUnBUemJGcEQtMGVBZ3ZHcXlKTTBIRWRqYmJMLWhjOXBXWG54aw?oc=5",
+  "source": "ZDNET",
+  "time": "2026-12-23T13:15Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "54c79bca0e0d",
+  "title": "S&P Just Cut Nvidia’s Credit Rating, and It’s Not About the Money",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLW42SWdvVTdMQkpfcXBxZ2VUamtaT1dTaGJ4emlaLXh0c3hfeEtwRV9IQTVDOTYzc25naWY0YWVXdy1LWVp0aEVRYUZsc3o3S2VhckNMWUh0X1ZaLWx3VXZkVHVOSm92clE1QTRJdS12RDFaekQ2RFhhdFN3a0JGU2QwT2RET2stUEJBWXBaU1ZDeENxbjlIV2VtMVo5VmRxc1RhY1k5WmQ?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-23T13:13Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "6eead8705f23",
+  "title": "OpenAI exposed to Nvidia downgrade: Here's what to know",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFpWY3dybEllclM5ajY2M2dHWFlNRlNfV09tUEllOWZyMWs1LWltWlJBUzlGdFF0U1dlaGtIWkRvNXBsZWRpVGpJSlY5Mkx0djItUm93eUplazBEYmt4RnlCZ08zeVo4MnNKbTQ4OFpLUjZlM0pJREh1Nm91ZVJOaU8zWEhwYU94S1RXVGpDTXFkRURQN2RDMEhCel8?oc=5",
+  "source": "CNBC",
+  "time": "2026-12-23T13:12Z",
+  "companies": [
+   "NVIDIA",
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "f6ec5d7bf37c",
+  "title": "OpenAI, Anthropic and Meta are racing to let users control AI with their voices",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01VWRjY3hOWFdLcVlqRE9nYUFBMXk4WF9INS1YbXhoamhEU2Z0VkMyTEVkaFdaellaTHlrajJ0VDZxM2pXb1BUWGRTb29TaG9POUVFby0tQVEzRk51SWJpdWtOMFc3YzJG?oc=5",
+  "source": "Quartz",
+  "time": "2026-12-23T13:12Z",
+  "companies": [
+   "Anthropic",
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "0650988868ea",
+  "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWGZqVGtKWDNPaDE5MU4yVHVfeTdhTmk4d3B6RXNQV2FmS29HTExVRzg0TThfUTQ5a1ZHSVVGR1JKWEptRE15UVhMa3dMOGdneGdfRDZ0dDdZemtCUEk1OEVOS1E3VXRzWjh6SmRKSXlFeV8zRjVDNHBjcFJVMjRkcTJuTkJjV3gxOHlIenFiZG9NZlp3WEpKMzRxZ2JLYUFjWkNBdDk1dFZPVHREUncxT2xNa2Fkb1dReUVVLXY5VlhLY3ROblQ4YldrU2pyMnJKelRpOGxlbmlDRFVQaXdKV015R25DTlZRaDc3NmctRFlCdjBfUUF2QjRUakdfVUpkYXpqZ0VleDZYdzNy?oc=5",
+  "source": "Stocktwits",
+  "time": "2026-12-23T13:12Z",
+  "companies": [
+   "Arm"
+  ]
+ },
+ {
+  "id": "5ea2f04b84eb",
+  "title": "SK hynix agrees to buy former Le Méridien site in Seoul",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUZVbFpqbUZsUFRFc1BudnZmVWZqSUdmdV91UFVOYVJfcEd6RDJxcV9EYXJHZVdNTUdyOE5DVHJVcG9GazJHX3BlVkhYaDQtWjRLT3ZXZ2V6NEIwdm5DaVFLNElZUW9MTjFhMlc1RjREMGxkalRrRU9tSzIzYS1vUHRR0gGWAUFVX3lxTE05ME00QWZIWDdXdEs4MndpNVR6dVA4ekxNYTVaMDRsRE1FdHdBc2k4Q0VUai0xR2x4NUZIY1ppVEZhR2NEWjhGa2ZHbzVqdlk5TE94M2x6N3Y1a0dwa0xfLUlxRUd5MUc0aXh1a0FET2tlRGF2TVZuR1VFRmwwZ2huU0o2cm1mX2YwZDgtcXJOZ2p0cjVGZw?oc=5",
+  "source": "Chosunbiz",
+  "time": "2026-12-23T13:11Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "ca5ba12491a2",
+  "title": "Amazon's Cloud Business Is Booming—But Is AI Growth Coming at a Cost?",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQlEwbmhYZzV0VzJhVHZaMnpRdTV6MlZwb2ZmdnlsLVhIMks4Tjl6Ynk5c3NhcTZna1BoZjlFMDQ4Z3VNUVMxbkhzQnF3X3pYb2tYYmhkLV9pX1FDVVNmaXlXWEFTYUFmSDItOXAxRFJEMjVkRTBvcUc2dEJqMEwwdjZQUW5pV2NlOUhSeGxiM2gtajlrak9sRA?oc=5",
+  "source": "inkl",
+  "time": "2026-12-23T13:10Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
+  "id": "135197fa0282",
+  "title": "SoftBank Has 64% of Its 13F Stock Portfolio in Intel. Intel Stock Has Dropped 53% Since Sept. 30",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGYwUXZtYlFUdFpBTGY5LWZnZXQ0U2NYbl9IaTNRbkl0WFMxR0ZnWEJHSVQxWDhacGVIc0I1cGx5SnB1ZlFUMGhRbE9PZTdabk5kc3NkNThxMVRoZXVhaXNEVEhDak1mbmhjYUVDZDdnVHRtazIwVWZEakFjVlo3RGFhcU80djFScjA3RkpFUlViZVo1MTBfMDhxX2ZfQVZLUmhwZTcxXzV2blg0b1BVTThxLV9VSlBhLWlr?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-23T13:09Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
+  "id": "76d2db5b2d6d",
+  "title": "'Wrong View for Jensen': Dan Ives Pushes Back on the Nvidia CEO's Stance on 'Heir Apparents', Warns 'Heat",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPclJFTFdnNVF2eTAwclZua0N1NjQ1dTVuUHZyd1ZUdDdKT3Z6MzIyWVRPM1Mwc0FVQkNUamF5WVpEYWlLUjB1UGloUWh0RGJ6UkVZaGlUUThqOEE4ck8xaDRxS2w0TVpfeVh2RGkxcFJ3OFJ4dXBidnJEOXJBSEF4dUFjZEEwdUY5RE1VTjJVOUNNUHhCRXRrWlZ6MXRKOE00OWZkMkRDckVwb0d4Wklhdk1wZlIwTGtOS1Z5Z0VtZnJhcjBXWHhqMWhZbUt3UzBVbktsMzVMSFRjbWZFejJzMGk0UWJnNGNvSGc1aU8yTWxHeGVxcURMWjFjYUppQklYSm1NTXNn?oc=5",
+  "source": "Benzinga",
+  "time": "2026-12-23T13:06Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "cee8c22fc37c",
   "title": "Google To Require Permission For AI Agents In Display & Video 360",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWFnQ3g2Vm9ERDZKdWlaLXlZa3ZUa3FYY3BXaUJJdEhLOXFsWDhGNHNBY3FXbnFDbnhET3VwaldUS3h0LXplbFFkdm9CQkxpbkgxdDlIdWZROXdVV2xlZFhaaUdONGJOVlZQa3kyYW16VGtLbkhDSFFrZ3hZOURoY2N5UVdybTRERkw4bTZIb0V6RTgyLUNRRDFqallLWXFTc2prS0h5Q200dFU?oc=5",
@@ -209,6 +321,26 @@
   "time": "2026-12-23T12:35Z",
   "companies": [
    "SMIC"
+  ]
+ },
+ {
+  "id": "b9ac39abecd5",
+  "title": "Microsoft Office vs. Free Alternatives: Where Excel, VBA, and File Compatibility Matter",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3JDdUlGTHM4Vi04UjFIUkttNW1vZExMRW53MHhHYl9zYU9LVXI1QTFhQVFObWlsWVNtbGRvcnFvM1FYUU9zdDYyMUhCaHROb3p2N0RFcVU2VGprVGRSZ2tSX2lva3pZZVpjNzRaaFdDTzAwcTQxakhSYThQaTROTDdQSTBPNGJMeG1Rdlh4UVBjVnhWT0QxaW0tWkZ1emxvTjBJcnBRTU9kbEpWMGs5NVp2Z0dyWnFyUzBIaE9B?oc=5",
+  "source": "Windows Forum",
+  "time": "2026-12-23T12:32Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "a42975b557b8",
+  "title": "Huawei Pura X Max 2 Enters Testing",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBad2FVOHp6TzFjVTI4SGZweU5Td1dSMGE3NnJObEx6aUx6UW0tWFhOSjFsWUU0NXR3QnB5Q3B3aEplWV95amJOQTlLeFY0dkFKRWN0YXJ2TjVCcjB6R3Q2T3VjdG5oXzFRLWVUeWFB?oc=5",
+  "source": "Andro-News",
+  "time": "2026-12-23T12:32Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -514,6 +646,16 @@
   ]
  },
  {
+  "id": "4e72a399f017",
+  "title": "Intel Core Ultra 9 4950K Geekbench Leak Scores 3,695 Single-Core in Unmatched Comparison",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGdYdGVtMTVpSFk0aklpZUJSem1KZjVyNTNmNjZfTGpmYlJsa2lvQ0FldkJTY2JHYVBCOW82aFFNRlFQenQ1dU85QVpkdzN4WmtIYXNQNElOZjNXdEI3V3g2aklOSTFYUEVqbVFnaWc2cUJkTEh1dmhpVDNrTnNmbXkweFFkZjFLY1JRUEZVUmtjb3E1RUFIOFN5SXNfT1VQUUZnSk13MXo0Wi1QVjVmSVZXMzA0cUVycklHOU42aERTZGQz?oc=5",
+  "source": "Windows Forum",
+  "time": "2026-12-23T12:16Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
   "id": "9ddccc9300f6",
   "title": "Is It Too Early To Buy CoreWeave Stock?",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHZRdDBrWTlsZjNlX29GZ1N3N0hnX3hkVmdVOWRpUVNDb25SZGV0X3hKM0VRdnlxV0JsTjh5OGk0bm9MTEpVcUNnR05pMTZBVE5iUlVvODlaRjNyQkdsdkoybVFlektKYWxaNnNLanpYdjhfMWRJVWVOTUYxblVCYS05cGlNVmdERFFaNG54c2lHMDVuQThYems4R3Y1ZDI0?oc=5",
@@ -746,6 +888,16 @@
   ]
  },
  {
+  "id": "51ed5bf7293e",
+  "title": "CoreWeave plans $6.1 billion AI data center in Mississippi",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXRHWnRTS1pTU3NCUGpmUlVyeEhRVk9laXl4WnJBWWlZV3B3WkpfbTkyckJoRnFEdWNreHFVM1o4Ymt2bmJJNzZUSDRoa05jVDVNYlRHQ1JDQ183Y0czV0JmMzUwMkZobWc0TTk4X25zMjdwZ3Y4YVo1dW01LWhLVlhYTUlkZ0VqQUhPUHA2c296eWExMXlYSnc4M1JtNjZJZlNXMk90WE15SFM4c2JmM0EyeVQ2VHphT1dCdHBvRVVKSG1lbktmYmpVRllrWHo5STFkaXRISnhTMWPSAdsBQVVfeXFMUEl0R1p0U0taU1NzQlBqZlJVcnhIUVZPZWl5eFpyQVlpWVdwd1pKX205MnJCaEZxRHVja3hxVTNaOGJrdm5iSTc2VEg0aGtOY1Q1TWJUR0NSQ0NfN2NHM1dCZjM1MDJGaG1nNE05OF9uczI3cGd2OGFaNXVtNS1oS1ZYWE1JZGdFakFIT1BwNnNvenlhMTF5WEp3ODNSbTY2SWZTVzJPdFhNeUhTOHNiZjNBMnlUNlR6YU9XQnRwb0VVSkhtZW5LZmJqVUZZa1h6OUkxZGl0SEp4UzFj?oc=5",
+  "source": "ET Datacenters",
+  "time": "2026-12-23T11:50Z",
+  "companies": [
+   "CoreWeave"
+  ]
+ },
+ {
   "id": "45645018468c",
   "title": "OpenAI Safety Cases Now Gate Its AI Research",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkp6SW9zTlR1Nld5RkM1cl92T1ZwVzdPYkVBT0tVM3RwVUo2V043SGpUREJJbGJqODZHUzJ4X1UyMmJ2OHA2QkNZbk1mVzExQVAyT0N6UmxRc0dlbHJQV0ZxUklOdFIzV1prVkM4cVdUU1prcHE1dUR6UzlqZkhBejlYQ0JXX1RaYkxZOW1jQzV6dFNUakwzeWt2eXdYZWIyUzB2Zw?oc=5",
@@ -786,6 +938,16 @@
   "companies": [
    "OpenAI",
    "Oracle"
+  ]
+ },
+ {
+  "id": "38b0fb1c31f3",
+  "title": "【FineMat Applied Materials FY2026 Q3 Earnings Call】Loss of Hongshuo AI Liquid-Cooling Orders Drags Down Results; Taiwan's FineMat Revenue Down 32% Year-on-Year Through November, Per-Share Loss Widens to NT$1.96; Company Bets on Drones",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EdEt0NUlQbW1HYlR4cWYtcXliQVpVekJTY2VoaDdMcVh5dmVWZGE1SW00SXAzZG42TFN1UVNud19jYk1MdUNqRnNILWtraWlOY0pMNzhPUjBoN0ViRGcwTEJB?oc=5",
+  "source": "finance.biggo.com",
+  "time": "2026-12-23T11:44Z",
+  "companies": [
+   "Applied Materials"
   ]
  },
  {
@@ -989,6 +1151,16 @@
   "time": "2026-12-23T11:25Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "508d33e5de31",
+  "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHlYWmRQUXVSWXEwMWxQM1NnM01lYlZ2V3NmQ1dfYTFlSGc0eEtydkNZdXNadDNzWDNNaWRMWGxLX25YN2xtbDVueGtfMUkyZjJoY1JPM0EyRTl2MktsVU5ZMXd6OVVMbGpTa0h3TEZWeGM1d0dFOHlYU3o3ejh3RkctX21ubDIxR3BPcEdZdW5NV2NKcGx2X3RzckhheDlOMXRyMi1OaWZJeE1vak9UWWVtN01oWGV3aEF0d19lSQ?oc=5",
+  "source": "Investing.com",
+  "time": "2026-12-23T11:24Z",
+  "companies": [
+   "Broadcom"
   ]
  },
  {
@@ -1468,16 +1640,6 @@
   ]
  },
  {
-  "id": "993a25acb050",
-  "title": "Nvidia chips found in Iranian drones attacking US forces: report",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVG9kZUdxNkNQNDUyQ0Y2UHhWYS1YM3BlZUp6MWxZQkQ5b2JaV3JqUWdNTkUta1NONkxEWU9IMUpzV1VJV3FEOUpqZVh5OXU5VWZGbmFTdHU1eG81ZkYyYUpMUFQyV1NoSmxoVFdYQnBDOUppcU1VcUtTMHZMYU11d0ZDVkVlUHFId2N5cllnZ3lOc0HSAZgBQVVfeXFMTVVXSmJHUWRMWi1uZjRHTTJZVVluYzdMbW1nWkVITERMeXR3Qnp2MzVoVGNVc2t6Ym1IMDI3VkJrcVdORDFCeUVDbm5JVnViR056MmVfYVZzT3ZJUTZLNHcteTdGTTduVHVqQ3U2alNlWGs1Q21neG1ITE5UeDNIY1dWRmE3Z091MUR5dlQ2S1hiRFhlRkY5SUY?oc=5",
-  "source": "The New Arab",
-  "time": "2026-12-23T10:56Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "165b3ddb2297",
   "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmg0S08zRXhNUVhNNURrZGVKaUY1al9BcVpfMUwyUFlTMHlUUzEwQW9LRkFiblZORjVTRUM5TW56eWEwUjc3dHZoWE14YmZ1UDUxc2VxMzFTcHNYUDdWdDhPc2NfWkhqZVZ1dkpQTFBlRUQ3NU5PbVgxdDNfTEpoLVFTMEMxalZqdXdXelNIZkJqSFhEQzVwM1hibDRjcDlheEVGTUVLeWhTcXB1QzdaeHRpbDFocTRJZFlyMml5bXk?oc=5",
@@ -1506,16 +1668,6 @@
   "time": "2026-12-23T10:53Z",
   "companies": [
    "Google"
-  ]
- },
- {
-  "id": "1eb026751051",
-  "title": "Nvidia chips found in Iranian drones used to target US forces: reports",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFhEcGVvTWV1VVNkaWtnNThabTBQOGFya2x1QTZxYmlLT0k4ZmxQTVVpZmVJUDIwRTBWRTF3YWYwdlZ4R3VUemk3bm5xcC1wTlptRTlKZUNGcVBhdXBYRkgtUEZUZ2ZCRUtTNEtZLVRUOXJucTltU1R5aHhHRVdqdUhoNlF4c3VEQk5YUXFR0gGTAUFVX3lxTE93NE9qdm5wSDFqS093ZVFEeUhjR3F5VGpPNVZBSU5xNC1HaU41NTV1WVUwTjVIUXp0QWRTNmxDdlYzRTdnSDF5bGhTUDlKTU1PUGZnVmpYZlNBZGlkbG5SY3dmUkhfdDZBY1FXR3haUFdOZ09lTFFQN01RMS1RenJUUmhSdW1GaEtPTkR2RXNfb1Q4bw?oc=5",
-  "source": "AeroTime",
-  "time": "2026-12-23T10:53Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -2735,16 +2887,6 @@
   ]
  },
  {
-  "id": "482424fe47f6",
-  "title": "Anthropic Bids to Buy Government",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHRqVVo3ckViblViVHA2MmF5M1BwRk12QW5wb05aWWxSYUlhOGlERFNtWmh0eVQ5OXJRT0lMYWJpT2lfWTlsYVEwM2JWbUIxMURNcWhaRHU5cHJ0ZHJZTEhldU9sbW1RTEkzb2hHQURFdFphdEVpQ2lHdWEtc08tSG5PeHFIejYz?oc=5",
-  "source": "Vidalia Advance",
-  "time": "2026-12-23T08:16Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "e65f093e5bdc",
   "title": "Redmi Note 18 Pro And Pro Max Mark Debut: MediaTek Dimensity Chips, 10,080mAh Battery, 120 Hz OLED Panel And More",
   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaFBJcTVEMGQ1aDV1SEJzNy1KRHJOdm9CZldOY25DY183Rzc3cldmMXlHN1ExZDlLaHpoV3RXeWZOZ3VyT0wtX0g4RTlzZm1OWHhaSGc1Ulh4a3VESjFPYzF3TjNzZ0t6eGZIZWFxWTRnNHEwbERjSGRCUHBMQ2p3Rk10ci1NbjhjY3U4eG5qeS10R2h6U3JHZUxpUnk5ZXZiY3ZqMDBra2E0cFZPZUpHc1JieFFDMXc5S04zUVo3aDk0SFoxVUpCd21kWlc3Zm5PWEo0UE54Sm9Wa0dKcFNJalVYWlA4a1BHQmRNNEhVVDFpR0NoYjhnQtIB_wFBVV95cUxPUmVvUE53UUh5bTBYajdPWkw0dkNSV0tia1NqV2ppUXdNZ1dFRTB0RXEySm9mZHZKcFZhQmpRSXE5dmtUMWlLZTBSRW9Wbk15QmZhRV9EeWVxOG9VSUZvZXF2T1kyTGlLYjV3VGNYVnJKTk15RzhWYXJEZ2xvRHZMbTlhTFM1OE1JQ2FkMW1CZks1eGtvdmZzbUtUeDBSTzVwOGdzU2hFNUR5YldPZXp3dVFhWFNSYmJNNDViM2pRSWk4SVJJM2FJcEU4WkwtZUFtWV9pb0hpalZ6SWdxeGVtaUw1UngzLUdCdnhEY0hUUmY2QmFSU1JqbUtTZUJNbkU?oc=5",
@@ -3340,16 +3482,6 @@
   ]
  },
  {
-  "id": "b81255d93d4b",
-  "title": "Dicker Data Confirms Cyberattack Targeting 62 Microsoft Cloud Tenants",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GeUs4ZEJlVnZNUW9fYThYXzJMMmZYZXpZZFFiTTViS0FDWnhOaVZiRmxrVDh4VDFJZ1VXNE9ManNQengtT19uRTkySXVwYVItcThxX2lveWkwRzM2ZmZDQTVqb3R3d9IBa0FVX3lxTE9sbW5IcVR5ZVZZTXBpQWJkaHRtX3cwbWlFQjN6SVVtNFpwU1lJOTduMVl4dmp6Y2xVd1lMamtoNlgyZEdvN3ZKSFhZR2hJTmd3MVdtM0N4R3ZwSlJkNEFRX25nakQ1blhMVW5r?oc=5",
-  "source": "GBHackers News",
-  "time": "2026-12-23T06:49Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "0c92890d3775",
   "title": "Samsung Sees AI’s KV Cache Alone Outgrowing Today’s Memory Supply by 2030. That’s Great News for Micron",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjJhWGVJNjlTSF8wM1BPSGtaZnNIY0hsNnV6YWNmNEhTZUxQZVhDVllWZHFvUENzdGdtU0ZuZGtzY3BBZUV2XzBpQWhZXzlnNk1NOTFENF9kUzJlT3FkTC1YNHFPY2FjZ0h3VUo4MWN5Y1l1RFRxSE01VEJJeE1EOEhCV25iUXFVdy14QXRlSUZOZw?oc=5",
@@ -3833,17 +3965,6 @@
   ]
  },
  {
-  "id": "b0e27d923afd",
-  "title": "EXPLAINED | Nvidia invested $5 billion in Intel. Can Intel now win over Nvidia’s AI chip customers in China?",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcE5NRll0X09pNDRkT3Uyb04tU0IzNmFVTGs3cVd2NWJfbUxqUjBVNzJTeXp6dU0tUFF4Yzl2X2Z6MUZKZ0x5XzV6aGwydHhEeS1DRTZkT0R0MDFsanpmQkVPUFdlT1M0OURKa0YyWHdvRER2VnpCNy1ULXpLdFJOa25HdU9NTWlkblU2MkVYdzhLU2w0RUVmRmdUMUVmejdnbk1sOHNxRU5UWVY1a0FzMWJnb2R5UnYyRWJEM1d4a2RER2hGZW9FcDRFclFWNzZ5d0pDOFFR?oc=5",
-  "source": "Open Magazine",
-  "time": "2026-12-23T05:33Z",
-  "companies": [
-   "Intel",
-   "NVIDIA"
-  ]
- },
- {
   "id": "fb55cd6f2945",
   "title": "Motorola Edge 2027 makes an appearance of FCC database, could feature a MediaTek chipset",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzNWtwMjdOSTlSaVgxVXp3LVNONnZmN0NCQUpqa19DX3k5WUdCWDF5WjV1ckNzMTZIMjRmVDN1SHZ2SDNBZWtiN1BzM2lieDR2a3lGNzhOMFNzR1NzRGtyUm1FSU53T2loWGVXVlphRFRMY2dCSjlfdVh30gGwAUFVX3lxTE5Ba0tNQ1ZIRlZyckNoUFlZdkNOcDRwZVpaLVVHOHpmcVR4NEptOVN1cWRJMlBPblVNY2pXdWxQLTYxUURyWVAzUDJFZEs5MEtVYXE3RW9qTU1ma3c5c1dYTHExdEl5QXhVRTF2UmRQMDB4Q1FLc1hnMzZLb2M5V0UwYnppNU5lcmVUUGlMcjhFVWEyMEtHWGdSc1V1aTI0SUxMUmE0dGhlTjF1VmY4Y0tY?oc=5",
@@ -3872,17 +3993,6 @@
   "companies": [
    "Huawei",
    "Samsung"
-  ]
- },
- {
-  "id": "017461ef6e92",
-  "title": "Intel lines up $20B+ China AI chip pledges as Nvidia stalls",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjBRbWVPcWRnc250T3dBYlg4Z3diLVBPMmhZeHJpbzJsMTBlZ2NWM0YzRmlheWMzYkFZblp2bHlldDZNaXBVcWh0Ry1wMHMzTVJWSzdZeDFRMmFoWEFGVDFfVjRxRXZ1TzExQ1I0MkdPajlteXlSWFJLSnloUF80bWRsZEhOdGRkTUN2RjNKVjh5dWZoelE?oc=5",
-  "source": "Dealroom",
-  "time": "2026-12-23T05:28Z",
-  "companies": [
-   "Intel",
-   "NVIDIA"
   ]
  },
  {
@@ -4435,18 +4545,6 @@
   ]
  },
  {
-  "id": "da601c838e8d",
-  "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmNIQmVJbGF5NlJhUmlqRGg1a3NzZGZNMTJqSGk0RDhGLThERHdQeGZJeGlNcVF1UEVybHhfTnZPMWRzcVFSQzNGeU9XTzRCZV96aVNzZG84SXNvX3E3aG1BYVhMVDdoWE82VWx4cEduaFk3Y0tuVFZvdFJ0bkY2bUR6MTl2RHFQcHY5YVdXQ1J0MWhqWERBRDhPU3oxYUt2OWJrNl9IZw?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-23T03:10Z",
-  "companies": [
-   "Anthropic",
-   "Microsoft",
-   "OpenAI"
-  ]
- },
- {
   "id": "ab3c9256e860",
   "title": "Apple releases iPhone and iPad security update after report of sophisticated attack on targeted individuals",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGxPUkZKYk1lTDVmTWE5WUNvQmdTcGN6MVRFZHd6dlRjUGNpdW5uOW5HbHdLbmhXMFRRWXZUbllHNGlwVkdzVEM3M2dfbU81aTM4TEpVclpvNlBKblB5QkJCRzZHVTlWTDY1S1VPOTlEM3Bad0JvSGY1R2k5SjdXOGtWb0VqOGFXUkhvYi1GY0ZxZVppeXVQT2dibTlIYW5FTEpDUFlTU2ZzbWhsNFNudjFlMXJqU0VxbFZlYTJxLWZybkdsbmVzdmF1WVRBRWpYQ1lLT0lGMFNfdlVpZlFaTERNRy0?oc=5",
@@ -4565,16 +4663,6 @@
   "time": "2026-12-23T02:36Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "b38675f02885",
-  "title": "OpenAI GPT-6.2 Cyber Launches for Daybreak Red",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
-  "source": "CASRAI",
-  "time": "2026-12-23T02:33Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -4916,17 +5004,6 @@
   "time": "2026-12-23T01:26Z",
   "companies": [
    "SK hynix"
-  ]
- },
- {
-  "id": "bda26c8e1fd8",
-  "title": "Kospi rises 1.8% as Samsung and SK Hynix rebound; Nikkei and Taiex slip",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeUFGTXduTDRGU0hlakxBVVZlcl9jcUtOWDV3QzEzbVpaNGVhdnNfY2h1dDNXOEt2UEUzN1BqR0Y2VTY5M1hzT2VaWXVmU0d0UDRuRG1tT3BQLThwaEJWS3EwNG9wSHBWd1ZSSGl6MkhSTWRxWllaVmZuN0x6emZtMzl3WS1YUWR3MjBkUE5ZTWpZYVE?oc=5",
-  "source": "MLQ.ai",
-  "time": "2026-12-23T01:24Z",
-  "companies": [
-   "SK hynix",
-   "Samsung"
   ]
  },
  {
@@ -5763,16 +5840,6 @@
   "time": "2026-12-22T22:00Z",
   "companies": [
    "Amkor"
-  ]
- },
- {
-  "id": "80491d18089e",
-  "title": "Huawei's proposal to restore trust in its technology",
-  "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPLVplakNpcUpQU0tZVm1Ka0w3NlBiQmlZd0E5V1BYTHA2dXUxWGY2WnJRX1JudkJqQlVNenlNNWpoalZYVEE3X0xPWU1JYzZGajlUSTA3NlpGTl9lRHozRXlfWXZuSVFtWkJsUUF4VWx0UUNjNlRlRVNKcTdwU19Ib2ZiYi02OUpfY2NnR3dKN0ZRS3U2MnlfVFFrTXRaZ0hqbjNxbWNlWnNUNjNMM1JyZW1XS0xKN2VOUVhRYmZqMHFFTUNyRnUwcDluckJOZllMeGtGelkySmxSSEhxbDFhbXNqc3RtV2hKSVdTV1J5MWFqV3ZPVm84MGx5empFYVI5RFhRWDR0VzFwR2dJd1hxclczVG1iVkJvaGhVRXJmU1UwcFk3MG1aWTBHbEVhUDljSzdaeWVMUFNuV01INjZvTVQtVEY1eGlf?oc=5",
-  "source": "TechPana",
-  "time": "2026-12-22T21:59Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
@@ -6771,16 +6838,6 @@
   "companies": [
    "Broadcom",
    "Microsoft"
-  ]
- },
- {
-  "id": "e5bd9b1daf7e",
-  "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVlqVDJ2Ull5V2FNM2MtaEhBc0VoRDhEOGJ4TjR5OWR3TTc3NTBkMWR5ZXZmWVI0TVpwdUdvUUpweFM5cVJSa1RHZXMtTVlCdjhzM2Z2M3pKN3RYSzhOOEVmWXVhYnEwTUdtMW5PTVJlWFRVRWhmTE4tUTUyVTRlN3lsM2xVSVJpNDJERzk3MHdqSUU5ZVBOVWpna0NXOHVTbFg4ZktFTWNfdkY3cGk1V1FMM2hfYjJwYU5XYjEzcjI?oc=5",
-  "source": "Reuters",
-  "time": "2026-12-22T18:38Z",
-  "companies": [
-   "Broadcom"
   ]
  },
  {
@@ -8693,6 +8750,19 @@
   ]
  },
  {
+  "id": "cc71662cc848",
+  "title": "Nvidia, AMD, Micron, SK Hynix, SanDisk stocks fall: how will US chip curbs hit them?",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZTVmZU9mZmFnOERJeDNGT2d4SmROQVhSQTJYaHNZZFVUT2tLeXZXQnVHVllwQUd3Z0VVQ0dIazBBbi0yQlJyWndndVB0bW9uMFdvOWo0UFFic3FXMTdrMFZobkxJT3o4UUkwWk03U05LbHl0UENuOFdUclU0TFJfdlVCVWZ0YTF6b2tERGpzdWloWlVoUGxqY1B0QTFPaFo1Nm9aOTdwZTVxLU55bnI3SDJsWjh6MmVFLVZ0WA?oc=5",
+  "source": "Invezz",
+  "time": "2026-12-22T13:24Z",
+  "companies": [
+   "SK hynix",
+   "Micron",
+   "NVIDIA",
+   "AMD"
+  ]
+ },
+ {
   "id": "34d4b47b9349",
   "title": "Cadence: AI Isn't Hurting Demand, But The Price Already Reflects It (NASDAQ:CDNS)",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFZ2bDZDMHgzWVk3ZU5rdGYxdDA2b1JGanpocHlfTVhlbjVOUzFpTnRTOWphLXpKeU5lM1gtX1RCYkhLNjJzVzE0X0YzSEZDODFYbHdrVExvUXR5RzUzalNGOEdZcWhReVdVVXhoNjFUYUJOWVF2OFViYlItZ0dYWUhvRDRqdFNyTWIxTFJ1Q1RrYzlsbXFDRmhyX0FDMmxPdUNXd2xvZVI?oc=5",
@@ -8775,16 +8845,6 @@
    "Amazon",
    "Intel",
    "Qualcomm"
-  ]
- },
- {
-  "id": "80b9f7e0363e",
-  "title": "Micron’s Revenue Jumped 366% in Q1. But Is the Memory Boom Peaking?",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTkpvOVRvZXNBNU41MjN3VUctLVJGQ2puVmkwd2M1b2p1OXlVUlBQWEF1WHdHcTdQcGJjb3cyMmlQZzcySjlfNFBZVWdsTVJWeVZlS1lKc09zTHUxMGp5S3k1R1ZoeG5mRTBEOUhSUlFIU08zRElxUkVyRzFhaGpCODU1TUQzdU9iMHJDMnYwM2xFRXB1b3A0d1cyay1GWTRSc1diVzB5NUw0VHJ5bVFZNWNYQnNJUi1abmVXNUlLXzlSRFM0N1Yyd19qR1lfWTBYRTFWUmRBZWw2cFV0VDJV?oc=5",
-  "source": "The Globe and Mail",
-  "time": "2026-12-22T13:08Z",
-  "companies": [
-   "Micron"
   ]
  },
  {
@@ -8876,16 +8936,6 @@
   "title": "CoreWeave Expands Data Center Security With Wireless Intrusion Detection",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0xrdlR0QVRVNTVJSzZGeGx2WU9XbEpxMVc4d1ZQdGJ0dEstbE5GdkticURINDBMRkprZkduSm9qTzFyN3pVZjhaUDFzc0wycTdvNU1tR1JRdktDNHRPcXBJX2MxdXBYZXZSTmk3NnR6RnBqMV9MSE1MNHB6cFNlQzZPZC1sTjFrdHpuc2dJU1F0emZnM3RzZ1FQZnNzeEtWaGJSTjI5N09DZnlNMC13ZzR4V3lGMHdNT3B2ZEFEbmwzdXJ6ZFlIeg?oc=5",
   "source": "Business Wire",
-  "time": "2026-12-22T13:00Z",
-  "companies": [
-   "CoreWeave"
-  ]
- },
- {
-  "id": "db5ff38dd750",
-  "title": "CoreWeave (CRWV) Adds Wireless Threat Detection at Select Data Centers",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWp5YjJkYS1WZmpGSXNoTlNQYUEza0lpRFpMTjZrSzRucVNZSnN6clVsbWVXcTk5RHdiOUdGeG01UmRrMHZOZG1CNjlfUTRsWTVPcXc1T0UtanZXYnlnQV84V1hfMkoxaHhwbFFCdzJfTkE5aFZiTGxEYUI2UWVKNGtCOVU2cWw1WWotcElEZTE3b2xPQ2ZjYzlxaDNXWC13R3NqenJFWG9QWmQ2RjNpZ3YyQVpLSE1BQzhsU2hUTXk5MVI5ZDNxVUhn?oc=5",
-  "source": "TradingView",
   "time": "2026-12-22T13:00Z",
   "companies": [
    "CoreWeave"
@@ -9084,16 +9134,6 @@
   "companies": [
    "OpenAI",
    "Oracle"
-  ]
- },
- {
-  "id": "2aacc6fb3c25",
-  "title": "CoreWeave Dividend 2027: Debt Comes First",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uczdYQmlNTUs3VXZid3h3Wnl3Q1Jqb2h3WFllTXdmdnJjU1BQRl9iQ3VYWldWOWNJMWJZVzhkUC1MOFBGNFF0T1RQeHRaTE1EVHFUb3psNXZaclR2dThkT3J6Z1NfUVFQeWc?oc=5",
-  "source": "AktienCheck.de",
-  "time": "2026-12-22T12:16Z",
-  "companies": [
-   "CoreWeave"
   ]
  },
  {
@@ -9613,16 +9653,6 @@
   ]
  },
  {
-  "id": "83aac05b6bcb",
-  "title": "Applied Materials earnings options implied move",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlPX08wVXF2d0JTSERLeVNVdy1QeURfWG82bHVReVlRS3Azc0p0UWM0TTRockJBbFI2S09TUEU4Tk5Sa0plRllsNk9jaUE3QkVHXzNOY0VzQmxLajkwZHc3d2IxUUgzT3p0N2N1WUU1OTl6T1oySFF6WGxjajhXcU9yYUViZw?oc=5",
-  "source": "Startup Fortune",
-  "time": "2026-12-22T07:01Z",
-  "companies": [
-   "Applied Materials"
-  ]
- },
- {
   "id": "1ea1eacf4cfc",
   "title": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWdCcDNac3NWZGJ3cXdVcXlmbFlUYkZ4SmszLXlrWnpieEpRMzl6RmxWeVhJWmlGYTFyc0daRHZVdkRRTUo2dGU2UWRtTTZua2pzdVp3TXYtVWxVdnJHZE5kRFlEN2tJUWFOTGhLRTRUUUlCeDREeDh2TEZfNnRYaDM4Ym5ueW1HZUNXam4yQWNPb0h4VndaekRR?oc=5",
@@ -10014,16 +10044,6 @@
   "time": "2026-12-21T23:05Z",
   "companies": [
    "Dell"
-  ]
- },
- {
-  "id": "b71315d9bd8a",
-  "title": "Skyward and Amazon Leo Showcase Remote Asset Management with Satellite Connectivity at AWS re:Invent 2026",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXJPMzJRVjQzUG9ZRklGa0xJRHp4UlM4Y1g2UHR1UkV3dG1vRGF0c1RxZFg5YWhjSnhzeE54R253UU9NSmw5dUFjamY3eTMyRWEwSXZKbGRqNkM2SWFDdDFEaG1IQjZmUTN0ODlEa2FMTnJwd0hCWklZTklWc0p5QV94X1I3WjhjQ2F5UlJNakV3SjRDVVFLcXozdTNULTlJaktGOHJ2NEtGT3B0bVdZU0VPZnR5UWM3djR4TjhzM0xFNDdsUUo0RWRLU1lSMzdkTV9FWWMzZHRoRk9kcjZLMlBvcV84TnV6X2hKeFMzZUdqZw?oc=5",
-  "source": "PR Newswire",
-  "time": "2026-12-21T22:48Z",
-  "companies": [
-   "Amazon"
   ]
  },
  {
