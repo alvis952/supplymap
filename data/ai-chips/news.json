@@ -1,5 +1,25 @@
 [
  {
+  "id": "a33657f5a0f9",
+  "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1lFWVRlM3JvQjdFNmdWU0Y2Q0xYQk9vNWY0N2RSQjBLOVFIbVVDeHcyU1VuUHBSRGd5RzdMRUdlZGtKQXpPTVJkMnd1WlVFSHlHcFN3Ui0yMG5laENCRG1VSnlHVUpYTjJmX08xdGQyb1htdlN1NWluRldGQ0NaTm5WdC1vcGp5OERXckw2ZmJfM1NmbU85UEdNNmE4a1hwaXFoQlotVDZRUE5LNml5TUJoRXh4Q24tN3c?oc=5",
+  "source": "StreetInsider",
+  "time": "2026-12-23T22:49Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "53307c40335a",
+  "title": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
+  "source": "Law Commentary",
+  "time": "2026-12-23T22:47Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "c1d5d9549236",
   "title": "Oracle reportedly weighs 41,000 job cuts amid $95 billion AI bet",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQnRuM25jVmUyN0RUdjRBc3JwX0VvSXNOU2ZETjRmNnZrXzdNNXQ3azdoZjNYZlNUX1NpNHNsZlFLZEp2eVpsZWNnenJORllMb3FtMklIVW1tOElKTUdkQnI3MmZudVE0RE9WTW4tbVhwWTBlMkYxa3hELXp5dVpGUQ?oc=5",
@@ -7,6 +27,16 @@
   "time": "2026-12-23T22:42Z",
   "companies": [
    "Oracle"
+  ]
+ },
+ {
+  "id": "df7abf7ae34e",
+  "title": "Microsoft used Claude to rebuild a built-in Windows 11 app as a web app, not native WinUI, and part of its code is called \"VibePhotos\"",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObEZoOF8yRGZpNmU5T0JXc25EZURNM0FzZmF2Q2xXYi10VHo4bExCblV5MGktdHFsZTVVdFplSHJ3M3A4RXZaSkNscmI1dzVNQm1mREZUSUdqeXppMmR2cVBoYWNubzFoQ2hGdERORVR0aGdOTXZqOUZfaW90dE1lbWwyVzhLclZRa1lZb2J3Z2ExSjFhYnJNXzE1RGdUSV9XeEpreHZHeFdoc2dFSU9RMXNybTFOcExfakt4WENDQ1Atak1YUjBDVWVDQW5tNFNCaDJPNkNIaFNxam9NZG9aM3NudmZZQUw0Y2Izb0FwSEh1WGh4X2NONU5KbEl5NXNjcWc?oc=5",
+  "source": "Windows Latest",
+  "time": "2026-12-23T22:42Z",
+  "companies": [
+   "Microsoft"
   ]
  },
  {
@@ -167,8 +197,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-23T21:55Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -364,6 +394,16 @@
   "companies": [
    "SK hynix",
    "Samsung"
+  ]
+ },
+ {
+  "id": "94f0fbaeec8e",
+  "title": "Qualcomm Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaC1Xek5BejFNSlFlN1R6U0pCd2g4QndQU2kydEFob01ha0prMDc5cWdZN0cySVFzNHN2X24zNHMxMkY2RDhUbU96a240YXVCMU5JbE13TC16YWp1bi0tRV9tVUNvV3g3RU5vRmhZRVlPUVRyU3I0clB5ajB5cnpWOVE2XzhXSUpYQVV6TFBaNUhoaVg0LWJMa001c2NSc2kxQXlWaEtrd2xHYjJ1N05WNVZJYm1jRGZ5d0JOQXVDN2xERks5bE9TUklSTDZrb0hoTmJKTnpVSEtZRC1US3F4Y19hVTZoUQ?oc=5",
+  "source": "MarketWatch",
+  "time": "2026-12-23T21:35Z",
+  "companies": [
+   "Qualcomm"
   ]
  },
  {
@@ -4088,16 +4128,6 @@
   ]
  },
  {
-  "id": "2a2a8f03b917",
-  "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT)",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-23T14:45Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "87ecabe228b2",
   "title": "Oracle ramps up its Gulf cloud and sovereign AI efforts: By 2027, the focus will be on OCI expansion, sovereign cloud, and enterprise applications.",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOXhvbXB0RE1ZTG0tS2hlcm1lVTg5V2RWXzhhZmVCTHd2YWl5VVlPZkU2TzNiR0FxdExHeXZlRDNRN1FXYTZabnRORFJPbFFFN2RyTUFUUlJGRDJUYmhNMlU0SDZxNkVnQ1o1RHBiWU44V19RdkZIX2hwTWtVQk5sTHhsazZnSE5mSDg3R1NuTTVqXzNadlc3Z0Y3UzNFTzg?oc=5",
@@ -6656,6 +6686,16 @@
   ]
  },
  {
+  "id": "b2ba72ac2994",
+  "title": "Huawei Connect 2020 begins: Five strategies for digital transformation unveiled",
+  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcUt5bG1sa1hidUtoNEhraXRNdWFDekNLWDF5a1g2QkZXeUUwcjR1ODhjcmhleDZwVTczdkxvLVl6ZFZzNUZnckNFRWlUdVFEX3NxWURDVWt5LU5PUHhaZkM3OGp5cmZocG9MVjI5VElhY3YwQ1c0Q3ROeHM1XzVJb2h2S010RW9yemtZbmxYTDVTcFk4d3B4c253MjBLR1NkaTJDQlU3dEV4QUhDaWYtMXU2UlptYVlvSlBtTUFLalBySmhQVEFCdEhYR1d2ZkN3YzV1VzlCRVdFTVNyQ2JsbkgzVnJPS0tZZ0RpWS02LTM2RHRia0xfendrSzAzUFpjbzhIcGhJSy1lbjYwcV9KajNEMUFDRDU1ZjlfeU9wZTM4QkdsT1h5cFhFUlVxczZhaThvNzF4TXBDRlE3U2ww?oc=5",
+  "source": "TechPana",
+  "time": "2026-12-23T06:44Z",
+  "companies": [
+   "Huawei"
+  ]
+ },
+ {
   "id": "86fcc587b860",
   "title": "CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating...",
   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTjk1Zm1vcTl1bDBITTQ1SXdGNEx3cUVQVERJTXdlc3EwaUNER2JCaEl3OWwxMnRMSWxxbWNraXdOUkhtYmxtS01fbGc0QlQ2dVBfNUlWcTl6d0JHZEFQcUllV1ZLNXZsdENIU016YXhULUdnY2FPNVJFYnVsYUtjMHBFSU1OM1ZYUDZsT01ZLU14czlHQ2twd0ZZbjdGeGN6cjdxWXRnUk1SbmNZaTh3R0JoM3p6cm5vOGFrQTlOdGVpRHVuZ3FpTkJNUDBSeUVWQmRWOTl0T3MwNGRzZ2tBZmJRQ20wNjZLbGQ0OXZqc0dNSUZEOEw1TWFnb9IBgAJBVV95cUxQR1FQWHk2NGlKNE01NHRaUGxvV0RfLUVxVTVnVE9HZFdhazZ0UVFEQ2V2VVFRMVkzVjZ1MjBKY0xqajBPRFhQUWJRNkJ0UlhxenZmdEU5N20tcGxONV9oOGNFQVFiYm1TS3FiMTB0dmdNTUhkbURxaThRRmI0d0pXb09YT3lFamJORWw0RzJfZGozTGdQUTJMWGtYOUZJV2luRGxKNGxuSnljanBsUWhwS3VBSEJYaGRSVkpQVUVZeGdVLVM3YWszeGlIVzVGRGdTQUNUSHpnODIzTUk1cHg3ODRQb3cwM2F0WjBOMHhMYmdmeUlEVDlaRkgweS03WnJN?oc=5",
@@ -6830,16 +6870,6 @@
   ]
  },
  {
-  "id": "1fb775a1b37a",
-  "title": "Huawei launches desktop computer under its own brand",
-  "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPVTVqdFdoWlNfVTY3MWdsZGNhZGVpZHR0VFBXeThhSk9NQm0wM1lxQVgtTUlwUzZ3aDFQdm41eHRHQ3BXaXFqei1PQktsLXhPa3Bzc3g1MTB2NENHMEVMLWJZbXgxWk95Q3RtU0dyU0JwQ2NId0hpQWp5MW1BenNGV1RCZmd0TU5QelU2OXB5T0VGdjVXNjVPWS1zd2RSaHdRbWd0cVg1Q2tKRF9MdTRuZWVMcHNjRk54VndJNThuTXhaTFJiRFV1S0RSU3ZleHp0eTVYZ2tWVVkyREMwUGhzMklPeEZRMHNKaWswSEFxNTloeXFTeUdtSG5UckZZWjY4UjhHZGxPSU9JbEFadGFaRlJXX3cyUjU2Yms1SERZMDJOcHpBMkgwU3dEVmgtSG1iYkxrc0VITTN4TERp?oc=5",
-  "source": "TechPana",
-  "time": "2026-12-23T05:52Z",
-  "companies": [
-   "Huawei"
-  ]
- },
- {
   "id": "65da1ab43315",
   "title": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40cFZ5a242SXFRVW5qRmpQTUlqS2V5VHJ6UnVsUTVGbnVQbGRZcUtLLUFyZjlmcGttNWpXUEEtLVNGd2VuY3BvVF9mSklXRHZaTWtmUGsxUQ?oc=5",
@@ -6931,16 +6961,6 @@
   "companies": [
    "OpenAI",
    "Oracle"
-  ]
- },
- {
-  "id": "5ec568f8d359",
-  "title": "SK hynix reportedly builds a 1-5 MW AI test lab in San Jose",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWGVmaGJyQmFBY3g5eWI4MzRVOVY2Zmw1anRRTGlxRkRteHZhdkZpNERXOW9ZOVBnMDhmbjM4ejI2YXlwUURmZERIb0luRlhCbmg1TVNlVTF2R3B0ZG9kT2RBd1V2QzRSX2JWcHJtYVFQekVFRWlaTUwyRDFCT1pSSVNtbm9Kc1E?oc=5",
-  "source": "MLQ.ai",
-  "time": "2026-12-23T05:24Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -10979,16 +10999,6 @@
    "KLA",
    "Lam Research",
    "NVIDIA"
-  ]
- },
- {
-  "id": "393d3c3ec39c",
-  "title": "DIGITIMES Insight: Mobile market forecast to shrink 7.8% in 2027; Qualcomm expected to gain in mid-/low-end APs",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWx0RTBoUDN6bUlkenFLRXY1cFBCVmVCX1lpRFlYQVN5N05lcGhFdXlQR2p3alU0ZzhmZmpmcXRDbmlpWlF4TDY2N2VHTW1PMkE3dXpyZklsUWs4Q1NVV0RnRmp0THlZM1ZHWVBUMDBEbmF1UkJmbzUwV0FtSUhTdUkwOVpmRnpFcUY3djBxcXNCWmRHMWxSLV9R?oc=5",
-  "source": "digitimes",
-  "time": "2026-12-22T00:38Z",
-  "companies": [
-   "Qualcomm"
   ]
  },
  {
