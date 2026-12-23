@@ -747,5 +747,12 @@
     "accession": "0001193125-26-501779",
     "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm",
     "company": "KLA"
+  },
+  "TSMC_0001046179-26-000884.txt": {
+    "form": "6-K",
+    "date": "2026-12-23",
+    "accession": "0001046179-26-000884",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+    "company": "TSMC"
   }
 }
