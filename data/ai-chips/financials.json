@@ -1225,6 +1225,21 @@
   "url": "https://finance.yahoo.com/quote/688825.SS/financials",
   "quarters": [
    {
+    "end": "2025-09-30",
+    "revenue": 16645743488.49,
+    "net_income": -2947916714.35
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 29715653446.81,
+    "net_income": 7154834279.01
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 50800145545.85,
+    "net_income": 24762031466.04
+   },
+   {
     "end": "2026-06-30",
     "revenue": 99509931212.15,
     "net_income": 52843196053.96
