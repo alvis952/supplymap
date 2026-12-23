@@ -1,5 +1,15 @@
 [
  {
+  "id": "231deb122cc5",
+  "title": "Microsoft: Hackers Use Ivanti Credentials to Search Email Accounts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEtMb2ZlYjV5Y1ljSVNhLXJ3Z3JRWllQYl8yMm9qU3lBNEVvRmVkUG9kSkJIWWltcUh2Qm1PcEtaZzJkN0ZZUTl4enlfTkFiN2dQOF9TNW9teUt4VU5JV2k0dGd6N1NvelhfdWV4bmZyYmk1MHlvbUNaLXE0MkpFaFA5cFZTS2ZUbmgwWk9PU2h6TXdHSjJKRXFyTnNfOUM0QkVucEVMLU1sX3h0UDl4UE9ROFhtdW1GRjRyR2FHdTJPUQ?oc=5",
+  "source": "ClashReport",
+  "time": "2026-12-23T10:38Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "63c92dc0b464",
   "title": "Amazon’s Nuclear Deal Equals Power for 300,000 Texas Homes",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVczY2tVbHd6Rl91SGloUXZpLXB1QTM2WHhOTmRQQmI4cF9iTmlpSHkyUmNqcENCQm10QmFDQkJuVE1uOTlxQXdFWVc0cDIyU0ZnT0dwcU0ybzhHa2JKdWhVVktRWGIxZEprb1VVV0pWQTU2VHN4S3lWSno3aEFrdEhJY1V2UlBUNDBR?oc=5",
@@ -57,6 +67,36 @@
   "time": "2026-12-23T10:00Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "acbf0ccf11f8",
+  "title": "Weekly Recap: Microsoft reports Q1 revenue growth and projects Azure growth of 49% to 50%",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ3Y5azZidUJpNXhtM1dVYmR6aV96ZlQ4Uy1CQ1daM3lQZHV1eURuTy0yWVBjMWpuWVRnQnJDSGpuS1oxMFpjekZha0R6ZW42azdTSHY3b1pQZjRfSHJiT25ScGZSNzJXc1hRcHhidFlQRnRHQ3VOUnBsSmdHM3pFWnlRVm1aV1gtcXNIZlhkOWxJYWtDNWVXZjJHb3luU2FvbUU4RFlKTW95VE9qVVBUeGtTS0ltNVZvZFRqWjJfYk9EWW11NjFuek9qX0RiS0Y2dFRoWDlySTNSZHI3eUVnc0h3?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-23T10:00Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "a053bd91f8b5",
+  "title": "Weekly Recap: Amazon faces NYC warehouse licensing and a block on delivery-law enforcement",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdHBickNmX2hEX0RqTy1TaElnZUUtQi1oYU5hZVFEQXI0WU9fQnRaR0NXNF96QVRpejlpQ1hJMjVEOXFac3IwWkRncHJ4SVNSWkFvNDBlRk9iOS1BMFlRSlRiWXFxdzBXMlAzdGtUaXNmN0lKT1lSeUxRdktuSmpYZkRGeEVlSUtOUldQU2JNRWM5S0JkZ2NVYkVYU3ZvbW9OXzdMUnBXMDhRbk1DOGJzT05JSjBaNjkxRllFaUU0Wl9FMkxkQUpid3JDZTZURnVuSDRBVmhXSVU0RXVzZklJa2VRS3l1QQ?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-23T10:00Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
+  "id": "552f031f8eb1",
+  "title": "Weekly Recap: CoreWeave revenue rose 168% and announces $3 billion offering",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOWNYY3gxUE96Q0t3R0Q5aUV0Wm9oREszbVRiQl9YQ0VyS1FLaG5yMTF5NXppbVZ1eEZ2VlZKdkJYY1pJV0pJSmdZMWdyeHJkcGNUTlNiWFlDNjlHc0FsZVNqSVJhTDhPYUl6clU1VlRPOGNtdThnRzUweHZ1TG5nbWNVUmxxbHFtallIaEozSGstSkRhOEphVWdoak41dFpWejZia1RaQ1lBNWxHU3JyblJkTmp3NUs3bzlYTEVMNElUN2VpVzhiWUpxMTgwZnM?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-23T10:00Z",
+  "companies": [
+   "CoreWeave"
   ]
  },
  {
@@ -1077,26 +1117,6 @@
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlZpRTBxQVBhamY4aXcwU0tMdFUwemlZSTVpemVtbDVkOWFhMW1mdk1JYzRUX3RmcFdRSkNQWEhYdzRvLW43X3BCYXBIRXNZS29GOTBvVzU5TUlaOXlWSTUyZDQxVUFFd1pXdVhWSjlXQ05FRHM0NXp1aEhpLU9aejUybnRKTklacU5PV0JURGlTVzRuRDlSMHpKdW9na1FmNnpOOVVobUlpRGhXUXZCNA?oc=5",
   "source": "Windows Forum",
   "time": "2026-12-23T01:25Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "bd3374e20bf2",
-  "title": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlplcEdhZHdZU1Z5UGQydmxpcEtpNUtfRUZiV1hIM3ZqUlNrbTUwTWhPcGczb3JRUThjZGNQVl9RN0JhYklLeC1xbEtMRTFrY292Vnl4dHQ4RlVBZE5Hclp1dHVzT1NPWjFBSWRmVUxUZUtVem1kTHh1Vmxsa3NXcHNUbE5UNXk2cVE3RmkyQXpsNlJ2M0NOYVczMFo2SDVFXzZvM3hJSExNTGVxV3pMWXpoWWJSdzFU?oc=5",
-  "source": "Windows Forum",
-  "time": "2026-12-23T01:23Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "44c6ddb7b91a",
-  "title": "Microsoft restores Xbox Live services following major pre-Christmas outage",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGRDTFduZHdLMEF0RFF4ZWVRclJJWEwta3NpeGM3bXFtX0xQa2NMaUIxYy1qaWoyNEZENVp3RERLT1pFMTdVT1ZjRkVNWlN2dUFsZWw1NklMaVgxSllfbmMtMmx4MnJ3RU1CbDdscmgtbGlTbzBzRkUtR3p1cnFWRg?oc=5",
-  "source": "UkrMedia News",
-  "time": "2026-12-23T01:20Z",
   "companies": [
    "Microsoft"
   ]
@@ -3783,16 +3803,6 @@
   ]
  },
  {
-  "id": "b676772986c5",
-  "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
-  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZUZBclhxRUU5S2NGNGQ0ak51dGZjOU5zUjdrQjk3bFBGS3g3UEJMNGNnQUpMWVRRWjdpV20ydnJmcHM3dG40N2wzVWItUjF1aEhBTU1Fd0pzZnNsSmRubWpkUUZuRFdneW1WbHFpU2N6ZVVGaTEzMTNlaUdleVl5R05yMnpWN0R6cEZoc0pGbFdIU0NVenV2UWNDSkVoRnZ5U0YyaWZ2NHdrV2s4M1lUZl95UkZabk1uUHVfTHlrdVVOTm1Db05WMTNmNE0wQTJuaEE4SG9VdFdsNTNJd3ZvOTBmaTBvZ2ljQUMzcFZYV0lPMjFjVS1OS1F4cXlYczZuWE5MVkZXTkhTNDM5M1JpeEI4TlJ6N3ZWUXI3S0MycVp3ZkFoTVpTS3hoaVhSdFVm?oc=5",
-  "source": "Tom's Hardware",
-  "time": "2026-12-22T12:55Z",
-  "companies": [
-   "Amazon"
-  ]
- },
- {
   "id": "5fded3395b13",
   "title": "Vestas secures four wind turbine orders totalling 125 MW in Greece and South Korea",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM2VqRWtQMXhjaHEwQ05yOW5HWVNIeWZuaWNYOW9oaE9JMGpfY0lvRVdhZnNPVXFjNjM0REt1TVFfWGhkU1c3NDJhWmVkWmowWm4zZm82SjlPaThkYVFvYUFEQUVGRGNtZ1lBSVBydWdlSDg3aDV5VE5PU3BGdU8wdVpNYkUtUHY0N1NaM3d0b0VQVWVaWHRkV0pTLTJkSVVhTE41QjFTdXd5bVYwZnF5MlBmbmFrM0NtS2xpTzNtbHJhNnMtcmRIcExEVFpmS1F6aklQS1NlRFZSOGVi?oc=5",
@@ -4593,16 +4603,6 @@
   "time": "2026-12-22T10:44Z",
   "companies": [
    "Iberdrola"
-  ]
- },
- {
-  "id": "2f146cc0aa6e",
-  "title": "CoreWeave Is Down 60% From Its May High. Cantor Fitzgerald Still Sees $104",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSW96VWhRYW41MDVRM3JJRGwwOFdJNnpCNGw4aHN2aUctbkotUzZCYlZoa2xrN1VaaWxjN0hBSTBGdTJGVVI3aVhLRndjOVR4QjZhbkVST3dMZDJscktpaGo1ZVE4Z01EN3EtWWktcWZSV2FLUkNpVDIwOE1zVGUyNDRQQ2RNZWpIVEZ3WEdaZVRVTmY3VV9yX0RIZEJvdw?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-22T10:38Z",
-  "companies": [
-   "CoreWeave"
   ]
  },
  {
