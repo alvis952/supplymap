@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 23:10 UTC",
+ "updated": "2026-12-24 23:21 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -10,10 +10,10 @@
    "moving": 40
   }
  ],
- "heading_to_russian_oil_ports": 31,
+ "heading_to_russian_oil_ports": 32,
  "by_russian_port": {
   "St Petersburg": 6,
-  "Ust-Luga": 15,
+  "Ust-Luga": 16,
   "Vysotsk": 5,
   "Primorsk": 5
  },
@@ -27,8 +27,8 @@
    "destination": "FIPRV",
    "russian_port": null,
    "draught": 6.7,
-   "lat": 60.020883,
-   "lon": 25.478633,
+   "lat": 60.020848,
+   "lon": 25.479015,
    "speed": 0.1
   }
  ],
