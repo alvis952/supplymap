@@ -1,5 +1,25 @@
 [
  {
+  "id": "cc29be2f780c",
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29CTGQ0S3c5VmZEUjF6aXktWmdlR3ptRVlaODFPTzhsM0gzMHg5S2dRWDlTZW1IZXJJQXhpSDhBdDBSSEQ1UEYycmItbzg1eEtLVkJKdWdiV3BDNzZjejY4ZGVZUEViNnBnd1hmelJRTFlDaXE0aHZDRFJvYTNkb2x3?oc=5",
+  "source": "The Hacker News",
+  "time": "2026-12-24T06:32Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "c547932ffaff",
+  "title": "Chuck O'Rear, photographer who took the picture that became Microsoft XP's home screen – obituary",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQy1oOEZLVlBYQWRGcnhGOUVhNlVmX24tTXIxWjhoQnF6YlotLU1DRloxV2xPS2FpQ0ROZmdJMFpwR29DeGttUHk4WUJwX3c1bE5heVdWLVJrb01RZWkxb1dpUkRIR2lhRzJsdHR3YVAtaUxaQVpycGZwMzBSWkVid3JSVHV1aVZPa1F1ekxVbG9IemNIZnBiaEhHN0N4ZEw3TEtkOTdn?oc=5",
+  "source": "The Telegraph",
+  "time": "2026-12-24T06:00Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "e726db68b56c",
   "title": "S&P 500 Stock in Focus: Bloom Energy (NYSE:BE) Moves Into the Conversation",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREQ3R2JOWExUOFlSMGRTLUtKVmtZNGxPNDlfQTFmUUVoV2FxTXJ2MFROSy01dlp0Q1BEWDRzZTdUQ01yLS1Cd1liSktBNTN6a1JmUzFkR1l3RHpqOXMyNkhyQ3pmOFJuUU1ZMlBHbTZqOWVPYU5UWXJsNWhDUVF2dDNmZU9CNEcyeW5Vekt0WFh4TVlvLXFfMndyRHd4aVBhS3FOSV9xLU5rY3FfYmhqdQ?oc=5",
@@ -1665,16 +1685,6 @@
   ]
  },
  {
-  "id": "82ec841c9fdb",
-  "title": "Microsoft Continues Drive To Remove Third-Party Software From Windows Kernel",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWl80dlVoT0drWmZTbFBYd1FGNXZTVTNNNWpRZGVaV0JXbE1JNmNnLXJaQzE2Y25UbksybmlsZlVLM3MtYVh4TDd1WDY5a2ZBYlhUZEhiQm5yTS1ZdDBzMjNWOTlWS204RjFJTV9aSWhzUXhiQnMtbFRHQmlYSkluRW1ZZVdSdkUtQklYd2IyTnFFZlp3NUltQ2VTU1V1OW9oeEx4SGMwakd6RlpuQUFYTNIBtgFBVV95cUxQcDYySkJfdUpyajVtaWFhZ0l0NlFVYU1fZU5wSU1iMHlnaEFxeVh5LVptYXM3NlZMRGdlQktqX0YxSHN1MlNiWUJtRnQ4TnN4QjFWNFJwRzBfVUVmMGhCbzVVVlVMUVNGOHBDanFRZ1I5XzFnanZJa0lCSEkzbjdkbVRtUWc3cDFnSmlMV3p3UjQ2TzBwdmN4bEh2N01EdEY3OUxZV2dWTmRUR19mVG4xUmhtRzZIZw?oc=5",
-  "source": "TechPowerUp",
-  "time": "2026-12-23T17:50Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "39fbaf62a1ab",
   "title": "Eaton Corporation plc (ETN) Is Positioned to Benefit From Rising AI Data Center Power Demand",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1NiWHFXNE44dUR4bjlWc0dLTHlWcUxmQzZEaUNKQ2gzUFhXZGREaHEyU09pdWRBSS1pZm1iR1RfQnVDQ09jSkw0X1FQZnZIQTM3WTI1ZUxHMXV3MmdKclh3QVJxZ1JCM3FGd1ZmQ01uY1V1QV9HeXlnaVMwSW1iS3F1b0hBY1RKTUtWbHgyUE1PMTRoWDgwSFQ4dUVQRUJxSHB3?oc=5",
@@ -1682,16 +1692,6 @@
   "time": "2026-12-23T17:42Z",
   "companies": [
    "Eaton"
-  ]
- },
- {
-  "id": "88a88d41c729",
-  "title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFFsZFZLUXdPRTd3aVJNai1WdnlwMG1tYU9zSWlvMUVKbDZQdWdFelhPRzRQcWRsVG0wS0hXZEJxbk91V2I3VjNyY0tmWEZZekR6U1Z2cURXc2E2cXdQajdUQVFUemtlRDBjeEVDcUNNVnVoV0FHMFJDLXZGOVhsaFFpUE5HU2hYLUVKQWk3VnRoeEhCNTBVVlUxLXNibmFqSGV3Y3RR?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-23T17:41Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
