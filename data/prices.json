@@ -1,75 +1,75 @@
 {
-"checked": 1798080368,
+"checked": 1798081579,
 "fx": {
-"AUD": 0.65121125,
-"CHF": 1.15713955,
-"CNY": 0.14947013,
-"DKK": 0.14295517,
-"EUR": 1.06894709,
-"GBP": 1.27697612,
-"GBp": 0.0127697612,
-"HKD": 0.12760799,
+"AUD": 0.65129608,
+"CHF": 1.15727346,
+"CNY": 0.149526,
+"DKK": 0.14296743,
+"EUR": 1.06906136,
+"GBP": 1.27713921,
+"GBp": 0.0127713921,
+"HKD": 0.12760636,
 "INR": 0.01078283,
-"JPY": 0.00618108,
-"KRW": 0.00074924,
-"SAR": 0.26656004,
-"TWD": 0.03023797,
+"JPY": 0.0061812,
+"KRW": 0.00074911,
+"SAR": 0.26665245,
+"TWD": 0.03023523,
 "USD": 1.0
 },
 "quotes": {
 "005380.KS": {
-"change_pct": 4.74,
+"change_pct": 4.26,
 "currency": "KRW",
-"price": 331500.0,
-"time": 1798079164
+"price": 330000.0,
+"time": 1798080374
 },
 "005930.KS": {
-"change_pct": 1.33,
+"change_pct": 1.55,
 "currency": "KRW",
-"price": 183200.0,
-"time": 1798079161
+"price": 183600.0,
+"time": 1798080372
 },
 "006400.KS": {
 "change_pct": -0.12,
 "currency": "KRW",
 "price": 431000.0,
-"time": 1798079159
+"time": 1798080374
 },
 "0175.HK": {
-"change_pct": 2.69,
+"change_pct": 2.21,
 "currency": "HKD",
-"price": 14.86,
-"time": 1798079460
+"price": 14.79,
+"time": 1798080666
 },
 "0386.HK": {
-"change_pct": -0.65,
+"change_pct": -0.54,
 "currency": "HKD",
-"price": 4.61,
-"time": 1798079462
+"price": 4.615,
+"time": 1798080652
 },
 "0981.HK": {
-"change_pct": -0.18,
+"change_pct": 0.76,
 "currency": "HKD",
-"price": 44.4,
-"time": 1798079462
+"price": 44.82,
+"time": 1798080671
 },
 "1211.HK": {
-"change_pct": 0.62,
+"change_pct": 0.8,
 "currency": "HKD",
-"price": 56.9,
-"time": 1798079465
+"price": 57.0,
+"time": 1798080675
 },
 "1772.HK": {
-"change_pct": -0.2,
+"change_pct": 0.65,
 "currency": "HKD",
-"price": 19.93,
-"time": 1798079461
+"price": 20.1,
+"time": 1798080673
 },
 "1810.HK": {
-"change_pct": 1.05,
+"change_pct": 2.02,
 "currency": "HKD",
-"price": 24.96,
-"time": 1798079465
+"price": 25.2,
+"time": 1798080676
 },
 "1SXP.DE": {
 "change_pct": 1.36,
@@ -78,10 +78,10 @@
 "time": 1798043724
 },
 "207940.KS": {
-"change_pct": -0.83,
+"change_pct": -0.76,
 "currency": "KRW",
-"price": 1428000.0,
-"time": 1798079162
+"price": 1429000.0,
+"time": 1798080376
 },
 "2222.SR": {
 "change_pct": -0.23,
@@ -90,46 +90,46 @@
 "time": 1798028370
 },
 "2269.HK": {
-"change_pct": 3.36,
+"change_pct": 2.96,
 "currency": "HKD",
-"price": 52.35,
-"time": 1798079465
+"price": 52.15,
+"time": 1798080676
 },
 "2317.TW": {
-"change_pct": 1.14,
+"change_pct": 2.05,
 "currency": "TWD",
-"price": 222.0,
-"time": 1798079158
+"price": 224.0,
+"time": 1798080372
 },
 "2382.TW": {
-"change_pct": 0.86,
+"change_pct": 1.21,
 "currency": "TWD",
-"price": 292.0,
-"time": 1798079153
+"price": 293.0,
+"time": 1798080371
 },
 "2454.TW": {
 "change_pct": 1.71,
 "currency": "TWD",
 "price": 3570.0,
-"time": 1798079153
+"time": 1798080370
 },
 "300207.SZ": {
-"change_pct": 0.52,
+"change_pct": 1.7,
 "currency": "CNY",
-"price": 15.35,
-"time": 1798079464
+"price": 15.53,
+"time": 1798080673
 },
 "300750.SZ": {
-"change_pct": -0.94,
+"change_pct": -0.72,
 "currency": "CNY",
-"price": 207.74,
-"time": 1798079464
+"price": 208.2,
+"time": 1798080673
 },
 "3231.TW": {
-"change_pct": 1.74,
+"change_pct": 2.44,
 "currency": "TWD",
-"price": 146.0,
-"time": 1798079155
+"price": 147.0,
+"time": 1798080366
 },
 "3436.T": {
 "change_pct": 2.24,
@@ -138,10 +138,10 @@
 "time": 1798079400
 },
 "373220.KS": {
-"change_pct": -2.0,
+"change_pct": -1.86,
 "currency": "KRW",
-"price": 342500.0,
-"time": 1798079163
+"price": 343000.0,
+"time": 1798080374
 },
 "4063.T": {
 "change_pct": -0.45,
@@ -162,10 +162,10 @@
 "time": 1798079400
 },
 "688825.SS": {
-"change_pct": 0.03,
+"change_pct": 0.46,
 "currency": "CNY",
-"price": 37.23,
-"time": 1798079461
+"price": 37.39,
+"time": 1798080670
 },
 "7011.T": {
 "change_pct": -1.0,
@@ -852,10 +852,10 @@
 "time": 1798059812
 },
 "PLS.AX": {
-"change_pct": 0.89,
+"change_pct": 0.71,
 "currency": "AUD",
-"price": 2.845,
-"time": 1798079163
+"price": 2.84,
+"time": 1798080373
 },
 "POWL": {
 "change_pct": 2.04,
@@ -1152,5 +1152,5 @@
 "time": 1798059688
 }
 },
-"updated": "2026-12-24 02:46 UTC"
+"updated": "2026-12-24 03:06 UTC"
 }
