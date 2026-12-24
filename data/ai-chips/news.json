@@ -1,5 +1,36 @@
 [
  {
+  "id": "f8705e7bd356",
+  "title": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNks4TGJBWlBBZlIwYVVXanNTNnZLM3ZQWlZqd0RyVjduOWVOT3hLWjFweGR6a1FSR1NqZDZNUFFtdkZxN3hJeUdFWXhqdWlPWXVlWVh3a3RKenhiVmNBYVU4empRRlBJb1Axa3NvaktRTHYzVmxocmNkWFhSQ2p3SUR2dXhlNEg0ZE5VS256S0VLdURsYjVMWEpLcklMMHItRGtnaFNGemZYQkx5SGZ0d01fYlVPQ25tMG1rdzZpc1Yzdw?oc=5",
+  "source": "Digital Trends",
+  "time": "2026-12-24T05:46Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "76ea46767a4c",
+  "title": "Samsung, Intel Bring AI Features to Commercial Networks",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1ZFVWZnXzZGSVYxOE9Ic3ZrS2Q2MDVqdEtkVllRWU5rWHp2Q3A1ZThqOEdNbUFCeG9hNUdsa3JtazBDZm82YnZ6aDk4WENwWTdRUlMxT2VvR0xBMExSd0I0STRkZWhucm1rV2NIaUZmRFFSMktfMWJvUXR2Ym1Bcm04b2lDYmdwUk9nbHBoSmR2aFpjZlNVODJPVXZoRXc2TENZMXdIM3hReFRIdWVnbTFiSQ?oc=5",
+  "source": "Telecom Review Asia",
+  "time": "2026-12-24T05:43Z",
+  "companies": [
+   "Samsung",
+   "Intel"
+  ]
+ },
+ {
+  "id": "df002afca679",
+  "title": "Oracle (ORCL) Named in $0.97B Healthcare Quality AI Forecast",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDBJUDRTb2lDaUNacmYxaDNVSEJHSHdLaGxHQ2czdmZiRkZ3YXBaWlJEYUotcU1WdEJjYy1fSVVRNFJ4SzRHRXNSVnVjeFl0QTNzSzlDeW80SmlrNUtLUm5EWmdmLWR5TXRmZGoyMV9DeGNrUEFJV05zclhGWS1udmZ1V1AtVHZuQlRUTnd3?oc=5",
+  "source": "Gotrade",
+  "time": "2026-12-24T05:30Z",
+  "companies": [
+   "Oracle"
+  ]
+ },
+ {
   "id": "5ba32d793a32",
   "title": "Nvidia poured $70B+ into AI across 148 rounds in 2026",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTm4xdTE2QWZ6NVJ2R3JLUWNDTkxWLWRfNm5DSE1oZWliU1lKS1p3dnFRaGNZOHhuMzhuLU5MeE9SRC12UnhyamoyTVdMTDg3Q1p5NW5oZXRaX3BlX29CX01vNnhtWnExaW9MdFRsM3E0ZFVWTWJ5OWwwMktpRVZBc2pLb2JHNVZZOTd2RG1B?oc=5",
@@ -46,8 +77,18 @@
   "source": "THE ELEC, Korea Electronics Industry Media",
   "time": "2026-12-24T05:17Z",
   "companies": [
-   "Samsung",
-   "Broadcom"
+   "Broadcom",
+   "Samsung"
+  ]
+ },
+ {
+  "id": "d83dba1241e7",
+  "title": "Intel Secures Commitments for 2 Million AI GPUs in China",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xNUZURWRsQlNHOGRNOExzTXVGY3hTMk1FS2hXNUNLOWF3ODQ4UHNpdVlYWU5admVxcThkYmFtWnIwMDZsRTVzMDN1NlFHcFRJVkhnanc0SnR6X2RibEV2VGREUVpzLXc?oc=5",
+  "source": "THE ELEC, Korea Electronics Industry Media",
+  "time": "2026-12-24T05:17Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -409,6 +450,16 @@
   "id": "4374dc388632",
   "title": "Argon Medical Devices retires 4 legacy services and unifies data on Microsoft Fabric",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVJkS1FTNENOYkttY3hnOVBFUXVWUjl3djRXdU8wTk5XN1B3dnl6V1NoUS1KT0xHTzB4VV84dW9YNFlQUWJWTURKNGV3RG5qRFdQendnMUNJd0VpbGNPSnVGUUtxVVA4emk5SzYwNVM4T2JrZW9kcnVKTkNfVDVYcDBscF9raG9k?oc=5",
+  "source": "Microsoft",
+  "time": "2026-12-24T04:10Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "84fd49e618e7",
+  "title": "Zones reduces order-verification time 50% with Microsoft Foundry agents",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTUJkTHFyQ1NLZmFrcW5HSG9sX3lvc2ZMUWVTNUJ6SmNIZ01SazAwYnRZR3NxQmZ2NXFSTldBWTZsYlJhSTRLa01JU0FhV18yMDdWZEdudmV1VlFRcHN2ZTN2SUJ6bGI2TURhTmF5V0s5VjhqaGw5TExEZ3psNzA?oc=5",
   "source": "Microsoft",
   "time": "2026-12-24T04:10Z",
   "companies": [
@@ -1381,6 +1432,17 @@
   ]
  },
  {
+  "id": "a70b2744fcb5",
+  "title": "Samsung Electronics and SK Hynix Could Be Re-evaluated as Share Cancellation Counts Toward Dividend Tax Benefits",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDFHNzMzOFlUaTJ1Y1Y2a01iMnhUdDY5LTAwWXFXYmxuVENkUmhka2F1ZnlDcTFKQ05Ia0U0REdhcU5NUHNpejB2SDFLalZ5U0I2d0xWT2JadnNqMndyQTh1RGxDaTEzQzBzREtSRC1tLW40WG9XcXgyeGRZbTlMcTJIRXNyUHY3a2szakJn?oc=5",
+  "source": "조선일보",
+  "time": "2026-12-24T01:24Z",
+  "companies": [
+   "Samsung",
+   "SK hynix"
+  ]
+ },
+ {
   "id": "ab13b16e743d",
   "title": "Is Advanced Micro Devices (AMD) Overvalued After 2.5% Rally?",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0loWTNWS2ticTFObW0wNmJJbFo2SGNLUHdpaVZ6dTBIdmR0MUE5NXdXc2p4NUZOYlZIbWFsUUtST3RybG96UjBMdkxHX1pZTU8tdmlvNHFNaFEyZTU0SmtoXzlBb2VXNy1sel9pTDBfaGU2NTZmaGRIdThybU5KaWQwZXh3ei1PenJWWHJtN1NkQ2RqTmpOUWFB?oc=5",
@@ -1943,16 +2005,6 @@
   "time": "2026-12-24T00:27Z",
   "companies": [
    "Anthropic"
-  ]
- },
- {
-  "id": "61749e974620",
-  "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkhKQ2d5ZTBNTGxFUE9LOG9RVHRUcjJ6akFPNVNmS1NTN2FMMmRkVVVEMGJzVHVEZlZLTndUajdXTDBaeHhBUHRRTGw5WUFXQ1d0Q3l6NS1HYW1MZnpxQm83S0dwSEUxaTk5TGRPbGhUV0EtOERjUDdEeHdhLXZsV0x5WWJUUUU?oc=5",
-  "source": "The Defiant",
-  "time": "2026-12-24T00:26Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -3147,6 +3199,16 @@
   "time": "2026-12-23T21:39Z",
   "companies": [
    "Lam Research"
+  ]
+ },
+ {
+  "id": "3f3f7246271f",
+  "title": "CoreWeave Closes $4.3B Investment-Grade Loan; Equity Offering Priced",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmVVYndjSGh5aGFmTm5oM2VwT0h2MmJGcDdscGNvdnlMc0tJQlVRZ2RvWlFmc3MxXzFobXBrOTRXc1pDZGtEVXlvUTh0UHk2aFZSR3kxbWdCeTg0dTVLeDB0NjBMQXZIeFFnR2Ftam5LNlhpRGNkZHJZcVdlLXByck9aaXN5OW40Y0ZhS2o0eWk4ZlZ3QlZFcGVTajB2NjFMZlpoUXdKcE11WmUyZjJhQVVEOTY?oc=5",
+  "source": "scanx.trade",
+  "time": "2026-12-23T21:38Z",
+  "companies": [
+   "CoreWeave"
   ]
  },
  {
@@ -5091,16 +5153,6 @@
   ]
  },
  {
-  "id": "60f79229b3db",
-  "title": "Microsoft brings GPT-Ada, GPT-6.3 Astra, and Claude Opus 5.6 to its AI platforms",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUNWcHI3WkZTSkFwVG9WVTgwTHRfbVYtMl9fQ0liMlFrRkhESkFBaW9sbThpblk3WXFXUFk4VWxyRzlOV1F4VVlnLVlvbXZvbUZqVFJTMnJKdzNSQkdWQnlzTFUySDAxaFZoUzkzOXhqYlVUZlpOaXdDVkYzSUJKRmEyakdzVFpSODg2MG1XUmtISUFlVjFiLTNmX19TVDlsWGlMeC1lcVM?oc=5",
-  "source": "Neowin",
-  "time": "2026-12-23T17:22Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "5d49a323c552",
   "title": "ASML stock concerns are exaggerated",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczl4eGg5RzhTbTdfblpRNk1uSWd5QW4yRklBd250TFo1VVVVTHF4Q1ZEYlQxNjJINWNFcm5pOVEyYTFMakJWdHN2REpWUnVqaFl5NUxBSk53SEtaaTlXU2JaV1FuaEVDWjZsUFVtbkZ3VXJ6SHllUzl6T1ZGcG5Cbk9QM2tiQzg0OHNrZ1BrYnljV3lMQWYyZg?oc=5",
@@ -6013,16 +6065,6 @@
   "time": "2026-12-23T14:45Z",
   "companies": [
    "Oracle"
-  ]
- },
- {
-  "id": "a304bd062dd7",
-  "title": "Iowa Football Roster Intel: The Significance Of Four Key Returnees For 2027 And Where Other Decisions Stand",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSno1NUpKNnVmN2ZSMU04YWxUUWhhbWY2ZVRZV3VVUi10Zzg2UWM4akQtb24wQTV6UkZDaDNkaVBXWC05M1dPYkNwSllueWpZMzlCSGJ0akoyWU94QTVyeU1nNDlUMmcwTUpIcDRpaTF3WkV3ZW9NTnJhOUc4UkFHejJueHQ3VlBkY2JFaGNVcTVaUTY3b05iSmpqYS1kN0tuUkpOZGMteE5ZWGMwNVFfVk5Zd1haaG56ZzlzWGNTMFoyVGdIWVBNUG4wRXdQcUlMQThDaWJWVS1OQTBVTEFTYTJ2VFRVaUprSjZkQmd1WQ?oc=5",
-  "source": "247Sports",
-  "time": "2026-12-23T14:44Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -7066,17 +7108,6 @@
   ]
  },
  {
-  "id": "8830d9e58a88",
-  "title": "Samsung and Intel Want to Upgrade Commercial Networks with AI-Powered vRAN",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb25aLUZ6a1ZqNnFxczFBb2dxY1YtN2RHNS13NWEtaTdRX2o5YlBwb0xTUjFlbUZkdWZDMWhTbHJWNk92ajhoUGdqNG5mVjhhMGplV0w3SHVOam9sTWJ3MlZ3WW1IWTFTSU9GWVBKaDZOeG1vS1lWSGYzQjNUR183LVIwT1ZDU0ExSHRndlJR?oc=5",
-  "source": "SammyGuru",
-  "time": "2026-12-23T10:30Z",
-  "companies": [
-   "Intel",
-   "Samsung"
-  ]
- },
- {
   "id": "d81341a44858",
   "title": "HKD985.6M Southbound Trading Net Outflow from SMIC",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMHBtQUc3RGE1T0pPSS1KTGR4OFdJMnREM01qRWw5NXd6Z1dob1JHREptNkhob0FSc0F4RXNCc3Q5eDJpQWpEb1ZhZDRPRmNlX1o1M2piWThvMkdTVmZpd3ZHXy1OaGs1U2lzR2hFYlR0aHgwZGNXTG9ZRENKMFZDLS1Iaw?oc=5",
@@ -7227,17 +7258,6 @@
   ]
  },
  {
-  "id": "cb5d822ce5c2",
-  "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to 7 Years",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1lIR0ZDSkFpLXh5b3JiZzVobzFVVm9NbkdpeXk3TVU1OGtNcnN5OVJWY3NzWkVKTkxNS3FmT0lEdjFXc3NYZzh4ZVpGaHBzZUdWdVJYUWRhUTRPLWpVMFEyelZEQ21ENl9CSUNBTklOOVFzZ09lSm1FUTAwaURUX1VlVWllUERwN1BhV2hSYVM0ZzJENHF5OGpGWTl2WWtLTTdNTzRn0gGrAUFVX3lxTE1Ldm9kNWVpbEp4S1VMQmcwWTY5NGF2V21ZN3hEZ2UxSy1WTVdLNnN3SGVFV0hBVGxyT1RJZkNlMmR0NmZoVklUTk1oZ1NzUndPSE1fLVA2LTRGME9QN0d5SWNjQTNNUHFYNndja0lQSVBGbklxZlMwOC1hZlFMMXVUSDA2S0FlRFROZTFsbDhaMURvLUdGQTY1VGM1Rkh1MnRtb1NZSlEwaVRqMA?oc=5",
-  "source": "TechPowerUp",
-  "time": "2026-12-23T09:57Z",
-  "companies": [
-   "SK hynix",
-   "Samsung"
-  ]
- },
- {
   "id": "d161bd26cd8f",
   "title": "Huawei P40 to be unveiled online on March 26",
   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNkRnYWtLenQxMDBtZlRnUEp4UzdaeGo0YUZlWjh1R0d5d2lubGFkWTEzQkY1YUtKMHFOUXEydHdQanRQcWJzLWhMclpDQlVuNTl0UzRJS2k3WExHODA1STl3eFpkOFRGSnpubXFZLXpheFJ3dHpRTzZuZHdtMjVrQTZieTA3YTRJMFE4Y0h3bUNSc3RRWi04amRqeVdzWER6VEVFd05ONFJBVFNpUEhqMV9GaDFwSlFfTTM1enRHd0cwWjBmNDc4RWg5djc5YmlmRk1IeVNDSDRMOVFGOXlLZ1pPX1VOYWN0MGVZNUd1a1p2Y05MaGhUWVdyLVU1UE5nLTVwUFFGclRzbllwWWQ0bDFYZGdyd1VXNTd6djROOXdsSGQtNlVYQlBpQjBfSE40cXMxdWJrdEVraTRDc0E?oc=5",
@@ -7245,16 +7265,6 @@
   "time": "2026-12-23T09:46Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "4f765aa2bbd3",
-  "title": "CRWV Downgrades - CoreWeave Inc. analyst downgrades",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5STVY5cnV0aEtiX2NpUzlmT3ZyVlZDdk5uMG1YZHJzZ0NDQXotWWN2bnRqOEtKc1hnTndaZ29kTGZuTjdncG44aWM3RGdiVkZITzRtU3ZQWGZZcm9CZ1hwRE1lcmlnNm5qWFE?oc=5",
-  "source": "Quantisnow",
-  "time": "2026-12-23T09:40Z",
-  "companies": [
-   "CoreWeave"
   ]
  },
  {
@@ -8000,16 +8010,6 @@
   "time": "2026-12-23T03:33Z",
   "companies": [
    "OpenAI",
-   "Oracle"
-  ]
- },
- {
-  "id": "f8b50d4d69eb",
-  "title": "Oracle staff report severe burnout as Larry Ellison pushes $263 billion AI Gamble",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82bk1pZFNycE9fbGpqWXVmaXF1QnpxRERocENLek93RUVGUldMb2YzWU53ZE9CRnNVdDBYdnpoT2FOVmxCOHNGbTJWcmNfUGRVUy1R?oc=5",
-  "source": "Erithazhal News",
-  "time": "2026-12-23T03:05Z",
-  "companies": [
    "Oracle"
   ]
  },
