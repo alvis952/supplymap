@@ -1,5 +1,15 @@
 [
  {
+  "id": "9dd6dbb156b6",
+  "title": "Belgrade Nikola Tesla Airport Departures",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGJWX2ZqSG1pbS11WWw2SThZMi1xTjdVZHZ1VmhWTjVwX3B4TG5KUkJpSVB3Q21QcGtBcnZLZzkzNzlsZkJ1VlZlUE44YTdQd282SXFFRVY5dDJ5Y3FTcEVpYXAzRFc0ZXJ2OUtUR1g3ZThLbTFhdGRMSWlpSG9rV1ZWUjZ2UHRKYXpGMjB2SmNueE1DRWlKRzZwWDZyZGFVNXpldlp6OTViNUtuNDB4NDFB?oc=5",
+  "source": "Flightradar24",
+  "time": "2026-12-25T21:50Z",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
   "id": "8e2985e069eb",
   "title": "BYD teases a city-driving update for its cheap God's Eye C cars",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlBsVWp2ek5CZlZNaEZ5V2ZHTG1MWHM5anFCbHhzc2hBWnpsSm42elpwTVVaTWZOS1RRTUZPYzRmM1NzTXFySEE2N1NtUFpDYzMyc0lOYW1Nc1J2aUtwOVJXLTFGOU9DWHpLTE5SX1RzYzcwRUc4azVuUXZqZG96UE1uakVsVkVTMUNITktncWtmMVdP?oc=5",
@@ -40,6 +50,16 @@
   ]
  },
  {
+  "id": "cdb66c5acdb4",
+  "title": "QuantumScape vs. Solid Power: Which Battery Stock Is Less Risky?",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk56YzFEVDgxRkYtdFQzT0tnMXdRM2g1ak1ObmZoY1dPeEs2M084a0pOMW5aY2ZLa1lIdW9ENWNHU1puSm1VZ0FFZ1Y1VlJUenV0MGlFdzhWdFkySkNIU3NqZzU0M3d3UnVKWjZaX0o4LXdiMlA3cjRwUVRkRnZmdDU5M1hBQnh2MVR4NHBsYUctN3Fs?oc=5",
+  "source": "Nasdaq",
+  "time": "2026-12-25T21:13Z",
+  "companies": [
+   "QuantumScape"
+  ]
+ },
+ {
   "id": "f4b07d127a4c",
   "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGRJS0ZHM2VKeXRtZndpeGE4QU9CelhndXB5WVZuUFhGRnlLRUJ1T09TTDJ3UF9LV2FUVnZEaUZMTjBJM1NuOTVCUFNPTlQ0Wk9KTjM0dGVYZ0pySGprdFJLeTVrdGZRX2lJNVZVLXMtZUxXNXRqU2RCSUVlSjQxSG1xZFpJRjF4aWtBQlNJaGxkcVlueldpYUZR?oc=5",
@@ -57,6 +77,36 @@
   "time": "2026-12-25T20:50Z",
   "companies": [
    "Xiaomi"
+  ]
+ },
+ {
+  "id": "99c555bf12e6",
+  "title": "Comparison: Ford E-Transit Courier VAN vs Ford Transit City",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmdFa1BpMVlLaWdqdUFmTVVVT0Rhalc3VGRGeTBJUEtsajFOT0ZpOENxUTYtOHlFX1ExTFRLR2NFLTZVYkY5M0hXbjJWV1d4akFNY09MUzEyOTc0eHdBcm43RXBzWE42eFR4eHZGOE9rTmJLcWIxUXJfVU5wd2J0QkxYN0p4UTgyTWVtdlBB?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:44Z",
+  "companies": [
+   "Ford"
+  ]
+ },
+ {
+  "id": "936548a0ee57",
+  "title": "Comparison: Audi A5 vs Volkswagen CC",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkRzFneUFSSEFVd0JTSUwtdGo4alMzRkFsVTdTMjZ2R2NKTG5qa0hYUlAzNjE5eVJLQ09QZWJqRGpzMUlYWFNMUHNkSFJtZUlXX2tqMF9mQlBiZERkSnY0RVB0cXNOczVMZm9CVHZwTQ?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:42Z",
+  "companies": [
+   "Volkswagen"
+  ]
+ },
+ {
+  "id": "874c0b76da25",
+  "title": "Comparison: Lynk & Co 900L vs Volkswagen Touareg R",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDFTaEdobXhXcVRWMHdwQUV2QXM1bmUtRlpWMERPLTFydER2SFc0TmJ6S1NnSHJsR3U4dE1iOFlMNlZHWndENExrelJObFNKN2x0MFVNX1JTTnh1bnI1b0FVZThJbjgzdnFOaWhqa0lTYUdFakczQlBMY0NsN09yX2FYU1o?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:26Z",
+  "companies": [
+   "Volkswagen"
   ]
  },
  {
@@ -80,6 +130,26 @@
   ]
  },
  {
+  "id": "bff70871938a",
+  "title": "Comparison: Mercedes-Benz S vs Volkswagen Phaeton",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUJUZE5GSWUxVm9tM0VDTG82TmtqMzB5WHpHNVR6LW1Cb3RQMl9nWFdmYzBPdHF6UHBGQy1EUGhQUzRMUzJtaFlyY1FwUkNlNm5lVlVrQV9kbW05ZzdrLTVMU0ZMQlZlYnlTSVZxOHBsdDhjSld6bGV6cjQ2QW41UA?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:14Z",
+  "companies": [
+   "Volkswagen"
+  ]
+ },
+ {
+  "id": "7ac5e304550b",
+  "title": "Comparison: Toyota RAV4 Plug-In Hybrid vs Suzuki Across",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3RXXzU0T2FFYjFCUGlrdko3QXJHN3RmbHZWU2tia2F0bDdyRjRiaU4yMzBtREh1ak9DWF82cHNjSEhsbjBJb0RoZVRBNGdUOXZZcHpmc3RSdXhVTlZiaHIzZEVqTjN2QzZ3ZU1PMGZ5MC1XYzRwRzQzOTBaMjh6TUJQWllBdWRx?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:08Z",
+  "companies": [
+   "Toyota"
+  ]
+ },
+ {
   "id": "5c1155fbed51",
   "title": "The affordable BYD Seagull electric car passed a dangerous test at a speed of 140 km/h",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenkyVWZ6WElPZmd3bkJONHRON2VHRmI4ZVVHY3NhbF9BOFMzV3VUcEdvR2JsQld6UTN6UW5DWk1MM2ViLWxUQ3pjT1M2S0xfVE1zWlFCMDNKN3hhaFVfTHpjcEVTUFZ3ZkZkMEhDZ3cwOE1TYzVRM3ladlFoNHdaY3BXbUt4Tk1qYkliV2tTN0pNc1M2TGtBamxGbjM?oc=5",
@@ -97,6 +167,16 @@
   "time": "2026-12-25T20:03Z",
   "companies": [
    "Volkswagen"
+  ]
+ },
+ {
+  "id": "db9e410f7ef6",
+  "title": "Comparison: BYD Atto 2 vs Subaru Uncharted",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TQ0NjNHdpX3BRRW5qc0JaN01tUVJMZ3htSmUwcFBicVVzZG0yU3AzV3hWSDY2S2MzTHNRaFVSM1NnUFZwLUtVZE1jUEFEWlFpb0xsY3habVRhQlZEOHBSTlE4SXJOZzVTOWtzTm52akFoOXZKRk5Z?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T20:03Z",
+  "companies": [
+   "BYD"
   ]
  },
  {
@@ -140,6 +220,16 @@
   ]
  },
  {
+  "id": "0630bee9d420",
+  "title": "Comparison: Lynk & Co 07 GT vs Volkswagen Passat Alltrack",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWVBMWNOYXh2Wnh1UFBpSTc4Q2xvVjlXZzdzbzVMeDlXS3hFeU9WNkVvbFM0aUZlRjlZS3dzaDZfQmtzSHNialRUaUU0WDltMnluVjVWZ0hLOGhFeWRhTXlzOU9iQ25GM1c5TVB6Z1B3WFBqdUQwQzI2ZVM4VDlWMkRBcXJqb0I0OHJuS1NB?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T19:55Z",
+  "companies": [
+   "Volkswagen"
+  ]
+ },
+ {
   "id": "2c72c0289915",
   "title": "How CATL's Naxtra sodium-ion battery works in extreme cold",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0FsUGlnNlBZa3d2ejJhcnFfa1ItY1hyeUN6MnluV21rekdwUVhGXy10cEFJakhrNFh0NG9mN25tY3FHYnpSb25KUUlVczZIRExwaUQ2c0V6VWItbHNsaHZRbHkwcjVlWmxSQlprZFpCS1F0NngzVEczRE9scGJYWFVXV2RvWG5lZmhSNFFFcURsbWx2Qm44?oc=5",
@@ -147,6 +237,16 @@
   "time": "2026-12-25T19:46Z",
   "companies": [
    "CATL"
+  ]
+ },
+ {
+  "id": "65fab6bd3fee",
+  "title": "Volkswagen CC",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nRmxjWTdPM0x5UExBWUNJSVVSV25lcXNNVkpQUHVQblBLbzI1SG92X3VxOFBFUC14QVZhcUVqUmJUaDVFZVJhWTdWNlpXRHZLSTN1cEM1Zk40eXUxOHc?oc=5",
+  "source": "Autohled.cz",
+  "time": "2026-12-25T19:41Z",
+  "companies": [
+   "Volkswagen"
   ]
  },
  {
@@ -1162,16 +1262,6 @@
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHZmd3FwRDMtLWszMm1iQm9wc0FsZDJGRlRUWXBqZk5wVTB6aDJ2RVJ1dlFUajhzWW90Y1BYSDZRN3hIZWxqbWtCX0ZxWFRiemRKZmI4aE1ueDlOYmYxMHA4WWwxZTBHMnRTUWthUGdpaTZHUXdSUkdLWndkUkF0TElfNzk1WDBLMlM3V2ZoS0hnaUo1UEM0?oc=5",
   "source": "shattered.io",
   "time": "2026-12-25T11:45Z",
-  "companies": [
-   "Tesla"
-  ]
- },
- {
-  "id": "02cf73e38210",
-  "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDBGY05VSk8tT1gxWFBBVjZpQ0M1UjlMaUtTbjY2Y3pSRGlTZlpPUFFYN21JaUdoM0tWcVRIVUZFWkJCaWZEbmdaelRGd0d4MWl0ZUxEQ21nSzRDWHBKNU5uWU5lRXZhSUlfVThWVTM3RVUzYVVubVpZSi1MdmswU3hpMkhqd0lmMjdnNmkxT3RxcmZJbGgtV0lJSTdnTTQ?oc=5",
-  "source": "Teslarati",
-  "time": "2026-12-25T11:36Z",
   "companies": [
    "Tesla"
   ]
@@ -2222,16 +2312,6 @@
   ]
  },
  {
-  "id": "6b9b3fe43c19",
-  "title": "The 2028 Toyota Corolla Cross Could Get Its First Plug-In Hybrid",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rZ0JPbi13d0RydGpYaVZaZkp2VmRFb0ZrRG5aX1ZlTGhONGhsR194QWxYSHhSa0RtaTVJTDU0NVZTTEdLMnlGVmk0ZDFyQ3k0bnRzZDg4eWJTZzh2NlZUMXNESUhGcmtobDF5enR5QzJmQnM4YVFTbWhIZmFsUQ?oc=5",
-  "source": "CarSauce",
-  "time": "2026-12-25T04:55Z",
-  "companies": [
-   "Toyota"
-  ]
- },
- {
   "id": "6365a508c2b7",
   "title": "The Lucid Gravity's Latest Update Brings Hands-Free Driving And Google Maps Information",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LVENPdEY4T3F1N2tJSlpoRVRxTXIxQWlWR2M0VmFMcmxic1dQeTFlS3dsNU9IdVdFNGQzWEtNUWJGWTdFV3o2VTRqQURYUEhLaEVZakphc0R6TUZ6SGFpUGY0MFI5Q1JnOHltazU0djVuUVQ4NEsxaWV3RQ?oc=5",
@@ -2577,16 +2657,6 @@
   ]
  },
  {
-  "id": "f0d58ca6755e",
-  "title": "Comparison: Volkswagen Passat Variant vs Mercedes-Benz CLA Shooting Brake",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHVEREZRVUJIU3dmRVM3V09jM1hsVHR1TlZnSVBTVE8takdPTWd4UElVNnNFcnBwTHVONGcxNzZnNGRoeGoxeUtjSDlkRHpPbjhkVDE4eXVUa096UG5KOUo3UmU4UFp3ZjZDbGlYTHlFM3lXeEdNeHlwd2l4TDNpbHdJLWpHQTlSeWxZbTlfZ2ZpdXdqR0J3clJkS2pDcnhy?oc=5",
-  "source": "Autohled.cz",
-  "time": "2026-12-25T02:39Z",
-  "companies": [
-   "Volkswagen"
-  ]
- },
- {
   "id": "7d3aaafcd155",
   "title": "iQOO 16 vs Xiaomi 18 Pro: Here's what makes these January flagships worth watching | Technology News\n(HT Tech)",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWjA3aFhHTVN5MmlnZkpDbkJDRFlGXzZoWmQ5bGVENzZiQUNYUDhzMmpQcklNem10MEphU2dxTDZITmFOcjh3TUJ0YjZTS29lN3ZzTnlUdjhxbU02WVhKY19pSVFfNGJPM2RETGdxZFYwUklhYUR2WDhudnczS2NaWW5IbnRIbzYtaWIteGdVSE1sT3Q5RnF4a282WVZNenFaOGtnc3FxaU9raU9ZXzNGUGI4VFpkNzBXS0ZPX1Jqc1U0Z3dtc0tja215dGNSeXRLeElYR3JvVUtrZzjSAeABQVVfeXFMTkxVbUZMUlhJXzFyTDUtM2M1cm13akdlVldacUJlT3E2cmNhdVVxV3BoSUVGQ1o3MUZ5UUl0cHZIeEIybzRzXzFwSGxMY0x4SFVoVjRHelFMN3dzSnlpbW80LUlYUTJ5LUVTa3ZmeGxMcVEwb0RkbDZvaXNZTjN6MEhyZlZwSHhKT1lzRS1SQl9NRG1zbFpwOWoydEIyQk5WNUJjWGNJYm5aZXBrWGFySXVxMXRFWnVzSGVWWDNDVGZhbXRKcGo0bk5CZEkxUFFkWmZVeG43TlpHMl9LenE1M3Q?oc=5",
@@ -2607,16 +2677,6 @@
   ]
  },
  {
-  "id": "9996960a6c97",
-  "title": "Volkswagen Transporter vs Volkswagen Crafter comparison guide",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUVjdWxlVzlaVnFSUVNYNTlfTU1LUWNLcmp0UDlaN2d1N2I5QnJmLTE3TE1ENTZvd2M5SHZ1MUc3X2ZVdG50alhLZTVnOE1fX0d4MTFRVWttdGZjZnhQVmJsdWFlQ3dsSDdlbE5Cam5mTVVVSXdMbnk2bGtwckN4V3hUQzlHYmd0Z3RMdFZoelpPbWJDZ1JET0EwZWd1eHVmWU9vWFJjaw?oc=5",
-  "source": "Van Reviewer",
-  "time": "2026-12-25T02:23Z",
-  "companies": [
-   "Volkswagen"
-  ]
- },
- {
   "id": "73020bb82e16",
   "title": "BYD's 3,000th Flash-Charging Highway Station to Open in Songyuan, Jilin on December 26-",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14MzY2SHJVano3T19PaWN3ZVJmNnRtZjlMSWtnd0hOTHdBeGZlZHB1RVdNWUJVZmlRNmVtRnBtLW4wMUJfYlhrN1ZwQ1NBelAtbnNGOS1mSXZhaTcxeHc5WDJn?oc=5",
@@ -2627,16 +2687,6 @@
   ]
  },
  {
-  "id": "9fba3f710ce7",
-  "title": "The 2027 Volkswagen Atlas Fixes What Wasn't Broken: Driven",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmNCZkZFdXlmcms0MGdUTXJvTUZXUUk3dWJ4aHJsSVZLTmozTk52WDNzQlhCdnBwdzlfWUM4X0hva2pfeDQtY3piNUtaQ3JWRkEzZ2tmSHVKcWNtN24teDhENklqd1AyMExkSll0REc3d0k4UE52bDB5bEtBVTJkaHpvRmJ5Zw?oc=5",
-  "source": "Motor1.com",
-  "time": "2026-12-25T02:16Z",
-  "companies": [
-   "Volkswagen"
-  ]
- },
- {
   "id": "a97d563ff4de",
   "title": "A Rear-Ended 2025 Rivian R1S With 7,000 Miles Sold for $30,250 at Copart",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWVKS1FvU1lTLVZFdkhocHVRMWxTWG55b2pTbEMxVm85c2tOVjBSZUJESFh2eHppWUxHY2ZvaGN6elo0N3I1cWcyaEFnVUFPLTJ1MXBqQnllUXBwWkxqZEk0S1pnNzlQUHRpbVoweDRCaDlKYXh4S3JHczVObHJsamQ3X05NMm1Xa1p2RURncF8yYmwtV1Jkcm9XOG04OGpq?oc=5",
@@ -2644,17 +2694,6 @@
   "time": "2026-12-25T02:12Z",
   "companies": [
    "Rivian"
-  ]
- },
- {
-  "id": "8e30767d14c3",
-  "title": "2027 Tesla Model Y vs 2027 Volkswagen Tiguan",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMlU4cFdINnJPa01EdEZqYXdFZ184ZEhscE1MXzEzb1gxMWwxSFg1R0FVLW1Td2ExYTlzaHd0NGRGQnlVUnZGdnU3bVZXRHZUQk5WZ1g1djMxQWlSbnRMWjMxaTMwcGZLZFBkTXFueVVvYk5jUkQzUVRMaWItelFMd2Y1bGdDbVE?oc=5",
-  "source": "Driving",
-  "time": "2026-12-25T02:09Z",
-  "companies": [
-   "Tesla",
-   "Volkswagen"
   ]
  },
  {
@@ -2685,16 +2724,6 @@
   "time": "2026-12-25T01:51Z",
   "companies": [
    "Ford"
-  ]
- },
- {
-  "id": "251d269d1ab2",
-  "title": "Comparison: Maxus Deliver 9 VAN vs Volkswagen Crafter",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnBIcFJiaGhtM3VNRXI1cmVHcTl3dW5sT2FfQkcwUEI0bF9hcXJMY1RHc1Fvd3VUY3lEcXlaSDE0LW1URTdkbFppY1lzQUFCRHdzRFNRYXRyRDkyRXF1UVBSTW14djlEODBkMUswZ1RyVjhpUi1pb0puNVFlR1BpYUw2ZXZXQQ?oc=5",
-  "source": "Autohled.cz",
-  "time": "2026-12-25T01:50Z",
-  "companies": [
-   "Volkswagen"
   ]
  },
  {
@@ -3230,16 +3259,6 @@
   "time": "2026-12-24T20:55Z",
   "companies": [
    "Rivian"
-  ]
- },
- {
-  "id": "b2f3624c705b",
-  "title": "BYD passes Kia in EU registrations for the first time",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHZjaXhhR01RSkJrV0s2S0lWd1pSbHJpMkE1dkdnQ0ZSeFJ4ZDN1WlZ1anpmb0VVS0dxZUhyc1pDSzlsRmpvNGkzM0N6RF81ZHVLWXR5U2pLTU9wZzJEUS1BNk9ESmpyLUhFRDJMbUtXa0dhNktmdmt2U254RmlFV2FVbGE2bHBTRHVtUGthU19RZw?oc=5",
-  "source": "GlobalChinaEV",
-  "time": "2026-12-24T20:52Z",
-  "companies": [
-   "BYD"
   ]
  },
  {
@@ -5896,18 +5915,6 @@
   "time": "2026-12-23T20:24Z",
   "companies": [
    "General Motors"
-  ]
- },
- {
-  "id": "f0f3dd04d497",
-  "title": "Tesla, BYD, Ford Caught in Argentina Bill to Ban China-Built Cars",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzdDYWZMYlRmRFhFd0IyaS1aWTU2WHVOSkVrUFZ3RFlsRm43WktUcm1qOGFuQXJPUURjaWdTR1lqREJ1VHRhdDNpMEk5RHlEWEtZZmw1a0t3b3A3RWpDaEhQOFpTY1BDdGRKSzlxZlZtOFNodWJZdEVOT29PeXdXMEZuNzlnOXFsb21MU2Q5ZDNpa0lSaEQ5WWpCbUhEZ2RG?oc=5",
-  "source": "eletric-vehicles.com",
-  "time": "2026-12-23T20:24Z",
-  "companies": [
-   "BYD",
-   "Ford",
-   "Tesla"
   ]
  },
  {
