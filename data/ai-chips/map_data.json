@@ -1588,8 +1588,8 @@
       "2026-12-25T18:20Z",
       "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
       [
-        "TSMC",
-        "GlobalFoundries"
+        "GlobalFoundries",
+        "TSMC"
       ],
       "Wccftech",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5",
@@ -1787,6 +1787,17 @@
       ],
       "MakeUseOf",
       "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvWHNuSURscWxyNkhiSk95Z3lka0JnYzRIc2lyd2FKa1lGX3kxYm1qU3JjNEZTdk9KRmZ3SEdsQk4tZ3NTVzJZV0RmLWtBUzkyQUNJVm9YZF9SVFZiZWhVdUhrWk5pS2lQNWVZ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T17:00Z",
+      "Amazon reportedly in talks to let OpenAI and Meta AI agents shop its store",
+      [
+        "Amazon",
+        "OpenAI"
+      ],
+      "Arageek",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX21rdi12YkVsYVBqa2xSUmp3VUFKcWNMSDlEQ0hVa0tCN0tDbkRkeUc2LVZ4ckF3aUk4N1pfajFzd3hNOWRtUzNldzJUTVY0UXhxcDdPN1lrVGdpVEF5X254bXFjaXdsZEJjOHk4eTdLa0NWMDRXSHBCUi1uSVZRclp0WHR0cnp4ZWM3MWlkWm90bFNzR0xtMFBSRnFXc0VFaGdF?oc=5",
       ""
     ],
     [
@@ -3627,16 +3638,6 @@
       ],
       "Breakingthenews.net",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnotV1ZsWWZSVVh1YTJQMDBxVzFzdGJBSlNfUzhvbThvZUo4d0FpTGFFOGl0Tkd4NzFOTHk2MEpSS0t1a0xLQlNodW9oQ3VmNHl1U3Q2RW9oQ3Q0SExGSmI4MjNKc1FsdVo4QmJQdjNwYlpjOVJmbzFtcE1TWWtDZmFMclZXTGZsRlR4amJER05MUV9yajNfZFozOUZiMENEVHc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-25T11:15Z",
-      "OpenAI brings sound effects, music, and speech to ChatGPT",
-      [
-        "OpenAI"
-      ],
-      "mediasat.info",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1YzSWk1Nm5iM1Q3RmZoeXNXbEgyMUtVYU9iRmlnNklLRmJBYmNFSUVGSFJBbUtfLS1DT1Q0NGFjbGs2MFhnRmExeUNrdEhQVzJfbkNaSWlBN2lFZ1NlakxzclZnWnU4MTdIendCVm1WYUI0RHM2eHBXNXZndTZhcm52MUFNMkRWQU9mOEFaMnVrNVlRaWxB?oc=5",
       ""
     ],
     [
@@ -9867,16 +9868,6 @@
       ],
       "Investing.com South Africa",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0pxRUJYYl9ZOU9SNjkwNlhKN0h5VXAyU0Y5VHBaQU1wMlJUdGFxSTRsalhBajk3MGcweUZucGdBWjZ3R1FtbHpudFlVWC02QU83MVBsazlNazA0RXhXUnZXVW1oNDZyeGU3TzJLVFoxby1qb2taUzNTX0dndWxjclF4d0lEZ2ZmVU16d1hqdlNQcFQ3VUE1cC1jQm8tUmI3YWN5UEFiTQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-23T23:02Z",
-      "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
-      [
-        "Amazon"
-      ],
-      "Amazon Web Services",
-      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjZabVlCUk5TMDBkS01sWTdHOVllQ1RCVXd5SWZyVXBTREJ1Z1AwZldKcFNZMDBJMmxwdWtickoyVzhxa3BrdFg4aXdYQko4dnZqWHh1WmIwbUNfNG1QR1NhakQyZC1EeHhUWVFRXzJ1cDJqRXdzN21QQmVkZldubXhPZ05Vam1uRXY5TkpIRkNlM29XRkZSQjROT01QUU44RXl2ZXdtX2RkMVBPNTJnR0FZYmZTSWZqV0JMRndSaWtjTUNMUjVfS3J5UEtYZ3FfUTN2REMzMjM?oc=5",
       ""
     ],
     [
