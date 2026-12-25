@@ -1,13 +1,34 @@
 [
  {
+  "id": "919db69b7b23",
+  "title": "'Artificial' makes the OpenAI origin story into a thriller",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+  "source": "NPR",
+  "time": "2026-12-25T23:11Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "6fca1ca5422f",
+  "title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDVlQlVkMnpyVGhjaUFHUi1vR1RiT3ItOG1veXRLX0lQc01yNlAxYTRLLTBCMWt5QmZFVkQ4M05hTHZ3dTBSV2dEeVBLM29BOHROdUtBZFFVb3JUZzZDZURpQV9LZEdCeVR0dEliUm9rbW0xSHZDWlYxOXBOV1QzZmowcmpsTjN6Q2F6VVRoREZNLVNwcjI00gGcAUFVX3lxTE5lR1U2UG9fRlB0MlBtT290dFhwMG1wYkhhcXQ3dE5ockUzWkI1dXFkcmV1eGFKeFdfaVF4VDBBbWludmZsbTJPTXhPWnVoeFhxRTl4X29nWnJOdFQzV1JJa2lLWHhSNFZCTDA0X01td2I1WHFrNFkzOG5WMjRwWnJCQTBfZy15MzN3YmdoTFFNYlkxazJHSDAwV1hGdA?oc=5",
+  "source": "TechPowerUp",
+  "time": "2026-12-25T23:04Z",
+  "companies": [
+   "Intel",
+   "AMD"
+  ]
+ },
+ {
   "id": "024401ea2b45",
   "title": "Intel Also Opts for TSMC's 2nm Process... Expands Outsourcing of Next-Gen CPU Chips [Taiwan Chip Watch]",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZkZfbXNvbFB4QS1VQTRqZWRwT2k0VGdRRUlpcnM2QmkzWkl0MXJIUHNGNlZmTFpZekEzM3lzUXRFQWUyVGVtX192VFlwOGJQem5RYzdiSmVFV3JkT3JscnZQbTQ?oc=5",
   "source": "아시아경제",
   "time": "2026-12-25T23:00Z",
   "companies": [
-   "TSMC",
-   "Intel"
+   "Intel",
+   "TSMC"
   ]
  },
  {
@@ -28,6 +49,16 @@
   "time": "2026-12-25T22:58Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "f862da33f275",
+  "title": "Nvidia’s $950 mn D&O insurance protects executives but not the company",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWxaTEhvWmxjdVUxX0VFYlkza3JMR0RTU29xWF83MjJROU5QQUI4VXVtd2ltVjFtQ3VQV2tOd1phemZFRmZ2RXNMVHgzODk3Wi1ZYXNSSmRXTTBEa1VvVFRsZFpCVFEtSmFBTzdBaUtnUnZfZEhodm1MMEExcW9YeV96X0xpWmJtTGlHbWJyNGZ4dEU3X01MUg?oc=5",
+  "source": "Beinsure",
+  "time": "2026-12-25T22:58Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -2276,16 +2307,6 @@
   ]
  },
  {
-  "id": "b02093ff14c6",
-  "title": "OpenAI Resumes Use Of Experimental AI Model",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDRZUnVfUzQzb3I1NFJIRTllbFE2Rk53NFg1Wm8yTXNBXzQ3Skc3Y0I5OFBWd1FlbmNTS3lmNENybkdZblF3SkllcEg3ZHlMRVphNXIybzZ4TUlnTE93VG9DaDJaZURrX1RiRVBqbDBHbXFIQVM3czlfVlh4T0s3Ry1ENHotbTF6cHNpbm9admJDOHFidmNIVHVR?oc=5",
-  "source": "Newsradio WFLA Orlando",
-  "time": "2026-12-25T12:47Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "1e07924232c3",
   "title": "Chengdu Ultra Pure Applied Materials Co., Ltd. Class A Market Cap – SZSE:301717",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93MzJsV1d6WlphakJldUw2c0dzU3g4aC04MVRVUFhGWlNsMGdYVFo4TVEwUFdBeHBzTFF6eGtaRE1XRktseWQ3MXRvV3pYYzdwS0NUUmV4bW9WLVVuMkFVTThQV2JfeTlMekxHU2VTYWlHZXZoWU1lWXZn?oc=5",
@@ -2577,16 +2598,6 @@
   "time": "2026-12-25T11:45Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "7f3cd50ac951",
-  "title": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
-  "source": "ABC News - Breaking News, Latest News and Videos",
-  "time": "2026-12-25T11:40Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -4693,16 +4704,6 @@
   ]
  },
  {
-  "id": "9f66c1a21eb7",
-  "title": "Intel (INTC) Falls 1.6%, GF Score 71/100",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aERTSTVtYlh0bDlLODRmcjh4Zkp2b0NyWGhwVlpVdmUxOTQ0Rmtiakp3VS1zNGhFc2hDVGpoME5ENGJVX09Pa3Zod0pOeTEzT3lMdlZLTmQyY3NOZVBMbkpLbWJkM2pteUl1WHNPZVVOR1laNVhPMDZwM1dxdw?oc=5",
-  "source": "GuruFocus",
-  "time": "2026-12-24T23:36Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "7ad656eab1a9",
   "title": "Is Lam Research (LRCX) a Bargain After 1.2% Drop?",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjJ3Y1VocjhsOFJPMHF2ZWtkZHVlY2Zkck9KbTZIUko3ZkVjX1pIVjFwcEFKQ09aWF90dk5pU3VWZXctcVhJUEpLZmI4enhlU3lCREtubjMxbDhiTm1razI5am1FWkxHN3lYUEJxdXNKNUc5RzBYNzVlVVU2ak43MzU3RmxKNXVzX1pv?oc=5",
@@ -4912,6 +4913,16 @@
   "time": "2026-12-24T22:18Z",
   "companies": [
    "SK hynix"
+  ]
+ },
+ {
+  "id": "19950024392e",
+  "title": "AMD Stock Quote Price and Forecast",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBndUxfbjJEeVZYMi1wd2lPajZ3LTVYZkF0NVZ2Q1RuNDBPWkhGN184UlFoQ09FdmNBdl8wNFYtMURTNUU0Qm14aWVwcXFuV28?oc=5",
+  "source": "CNN",
+  "time": "2026-12-24T22:12Z",
+  "companies": [
+   "AMD"
   ]
  },
  {
@@ -9206,6 +9217,16 @@
   ]
  },
  {
+  "id": "a37ec9d0fd78",
+  "title": "MediaTek MT6363FW Power Management Integrated Circuit Process Analysis",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGRQWmc1cmN4TE14OWVQZUNqZm11ejBBXy1RZnV4SkY3MW03bkF2Ym10YXlTZlI2ZXRmV2dFbHZRakFsc2xjNThKRkpFMWNZS3hLdVMwd09VZ1ZWTTRNUzExRmVrS2pBYW84bXZxQWtDTS1nMlJjYS1sTFFoRzNGb3RuUkdiaU9fUlpwUWR1RkFGdGhUb2FXX3paOVRQRk52ejZOcTZoZw?oc=5",
+  "source": "TechInsights",
+  "time": "2026-12-23T17:55Z",
+  "companies": [
+   "MediaTek"
+  ]
+ },
+ {
   "id": "064031d99dd8",
   "title": "SUMCO Corporation Market Cap – TSE:3436",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZdEV3Z2dsVXBtbjY4OGJzRFZ4dWQxX2EyUXRSem9ibXE0TWY2cGdRY0NTa3ZsMmVmcGNCS1oyeTBQZjBWN3VXcW1rbUVsX2lVYURhMFc1cG9YNTV2eUNLNGtiQ1FEWWdTTmw5aHNCYzZsMTZ4LVE?oc=5",
@@ -9348,16 +9369,6 @@
   ]
  },
  {
-  "id": "0100865bab7b",
-  "title": "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVBKcndlOVN2eFNTeEZrSUlMMVJNRmhxQUJFd2lhb255UnBuM3oxdHd3R3pMUzdNWlZEdnF0OXVTbWZYdDJaREF2Z2VpbkJEWVJBSFpKMlFPS3BQaXhDR3Z5SW9ZSkIwTFgyYXBrR3BndmM2US1OX3djSS1CaVZFdDV5NnhCYldIUjUxcEJoRzJJekZieDJVMGZweC1wb1NSX2JkNUZER180UFF2cXRJMG5OS25rZw?oc=5",
-  "source": "Benzinga",
-  "time": "2026-12-23T16:32Z",
-  "companies": [
-   "AMD"
-  ]
- },
- {
   "id": "7560d4c0cd04",
   "title": "Why is Applied Materials stock sliding today?",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW5IeWFDS212enVScG5ucWVacFJBb1BRV0J5N1dUSjhxSkRqZHJERlQ2czNHUWxaVEMwZmQydlczRTY3UnFFT0xyMy1zajNnTi1adlBES3k2U0Y3bDZSMk1CcXhySnM5NEJsSmlhNEViWm0yVTI5S3pTeGZ6Um5NaEJxcGtJVEJOXzhEellsTmpaZkV1TENDMWR3OENKV2RLVXR1cUJEcEJNdw?oc=5",
@@ -9447,17 +9458,6 @@
   "companies": [
    "Cadence",
    "Synopsys"
-  ]
- },
- {
-  "id": "95c436f17313",
-  "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnhmS0NwSjhCZmo5MF9vU3FtYnE5VE1IVmFCUVBtc0psTnkwOGo4dzVQdVZ5NnBWeFdDaldFZkRGMDZPdndwWUtuSm5IQXpZdldaT0tFYTA0QzY5eUtrc0VvUkY2TUlFQk5mSmtEZ1VTcE9kNWRjTGtoYlR6VkM1TWEwanpzWmhaSXU0T09weFZBZkxNYjF6cDM5Z1d4blVod3RoSg?oc=5",
-  "source": "24/7 Wall St.",
-  "time": "2026-12-23T15:33Z",
-  "companies": [
-   "AMD",
-   "NVIDIA"
   ]
  },
  {
@@ -14101,16 +14101,6 @@
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ac3M5TGlUbjM0RHU0S1ROX2RJWXFqZ09zVUNFeDVLUGJkVVQ5dGlsdWNFUlp2WGpQbjBGRTVVSXJMMnpVYU1aaXFBUTdqNDEzclExaXZBX1o?oc=5",
   "source": "Taiwan News",
   "time": "2026-12-18T11:05Z",
-  "companies": [
-   "MediaTek"
-  ]
- },
- {
-  "id": "20e8595eeeb5",
-  "title": "This upcoming budget phone pairs Xiaomi’s biggest battery yet with a new MediaTek chip",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeU5qT2sxUGFhengwX1J0cFM0TkdnQm9GQ3FHeHplamdTSDdSWE0wcUhtQ2lIbW5KSUpiSFNyTTIzNndjbnhRaUE2Vzdzd3ZkY245SE93a1RlejQ5UDFHRFFSSXhBaThjc2l0eTQtX2RJaERmWnN2MnJ4bU5iaXY3cTh4QmFaTHc4OVdUbWQxWm1JLUR1LU1mSDAwWGg0eFRRdDJUV2ZDMFA5X0xYd2VZajJIbHpsTTM3V3B2NDNqN1dqampaRUR3Zjhlaw?oc=5",
-  "source": "Notebookcheck",
-  "time": "2026-12-18T10:41Z",
   "companies": [
    "MediaTek"
   ]
