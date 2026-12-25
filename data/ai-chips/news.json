@@ -1,13 +1,44 @@
 [
  {
+  "id": "622fe4bc450a",
+  "title": "Goldman Sachs Adjusts AI Sector Allocation Approach, Removes Nvidia from Top Focus List",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWZIRm83MlJiUEdGRVpDVEhCckFrUy1NcFZrX2g4LW55eVlUamxLVWlFQ2o1R1NuYVVSUmdId19ZbGtuMjVoNUhQN1ZKd3NGRGR2RWlRay1aNjk3cG5YczFpYVk1SWlQVnpncTVPY3lDUGJaM21ETExWSVJ4NjBfS1ZUbnVGM3VLdzhiNUowX2ZTcG05VVJkaF9heS1acnVLM1JaWVUzTk1LUXBaMVctY1RGZVRNY3BEZlhV?oc=5",
+  "source": "NAI500",
+  "time": "2026-12-25T08:33Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "e088cfa1f92d",
+  "title": "OpenAI Ends Intel Mac Support for ChatGPT and Codex",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNWFDckFTVU5oSmNJWmozVVBZazB2Mk5ObHFmekZtVDFoVFp3Q0JGdzJXUG9oOHV6S0xFYWFSYjRQQkV0V1U5d3lpM3lNQ3I0VVBqck9iRFN1MDdNRGd6Q1p3?oc=5",
+  "source": "cwibc.co.id",
+  "time": "2026-12-25T08:30Z",
+  "companies": [
+   "Intel",
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "20ea09283b19",
+  "title": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JIVG95aUVHS3lYc1p3UmdpUzJ2VHhDUy1fRlVLUnNwRE9XQmZSSmMyaFl6SXhJUG9EenhRV01VWHpCc2ZTTmxsdDlHaVFTTmxnZmloanphdnVZWkFHenZIMW8wdDFhM0NTX2VycnlJbmNkOU52eVpvdXhVdnVUQWlGTE5zLWgxanN6a0xSWjdCd3BycUFqSDFR?oc=5",
+  "source": "Fortune",
+  "time": "2026-12-25T08:29Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
   "id": "0ace90b9acca",
   "title": "AVGO: Michael Burry Buys Broadcom, Exits Nvidia Position",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmJpZWlwY2M0S2p3bE1PRjMxNVNWMjlFRHd0d2ljQ05yaEsxeWVmbXI2bm5aaXRpQXNveEJxS3licU5way1kZF9UVE5weTVUQW1hOU9mWVNpNFlHLWliYnNmSVRVWnFUS0hpX2g5ZUtXS3lFZmRId2JKWmRrWFl5MnlLdjI1c0ttbDJpb3NjOTNIMWN0bnZIaw?oc=5",
   "source": "GuruFocus",
   "time": "2026-12-25T08:25Z",
   "companies": [
-   "NVIDIA",
-   "Broadcom"
+   "Broadcom",
+   "NVIDIA"
   ]
  },
  {
@@ -17,8 +48,8 @@
   "source": "theoptimist.news",
   "time": "2026-12-25T08:20Z",
   "companies": [
-   "Broadcom",
-   "Anthropic"
+   "Anthropic",
+   "Broadcom"
   ]
  },
  {
@@ -29,6 +60,16 @@
   "time": "2026-12-25T08:19Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "d6a7b62106f6",
+  "title": "Google Antigravity 2.43.0 Adds Plugin Sync and Free Remote Agents",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNzNJdzNYZ0hmQUI2Si0xYXRZb3BZNlk1SGR2SjVDWWo4N3FleVZtd0hwQnpYVUpaTHBZQWFUVVpKSGUwbjRITU9KYldlUl9kUGlpaThfaHVpMFRqbllpMHZaMVlaeXRtOFZkTGNnV2x0cnQxVjVSYm9PMUR6NC03NjF0b3V0RVJibFU2eVlVMHQ?oc=5",
+  "source": "gbookhub.io",
+  "time": "2026-12-25T08:14Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -131,6 +172,16 @@
   "time": "2026-12-25T08:00Z",
   "companies": [
    "Broadcom"
+  ]
+ },
+ {
+  "id": "2683b3aafc0c",
+  "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+  "source": "The Decoder",
+  "time": "2026-12-25T08:00Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -1006,6 +1057,17 @@
   "time": "2026-12-25T03:03Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "7ac060b7e398",
+  "title": "AMD vs Nvidia in One PC: 14-22% Prompt Gain, 2-4% Tokens",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXNjUmN2WE1OVFlsRmQ5SHFGX0NsdTBkN0lZRFlENWhvWTd4cExmMThoRjU1bXVISHBwZzQwcWZ3Z3dDN1ZwVmJPTVRRSVk5aGl4VWRHRWx3ajZvaGJ3QjhTeDBTREpyQWU0NGI3TFl3d3dXM2s5cklzRUQyTnp1S3ZsZFExdFF0YjZqOUhELXRmb2w2ZnAyY19ZT2ZHcks3eEpPYVk0OA?oc=5",
+  "source": "shattered.io",
+  "time": "2026-12-25T03:03Z",
+  "companies": [
+   "NVIDIA",
+   "AMD"
   ]
  },
  {
@@ -4273,16 +4335,6 @@
   ]
  },
  {
-  "id": "0f569f97eced",
-  "title": "Ives: Google TPUs Turn Merchant Silicon, $400 Target",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV3VfWi0yMEY3Qy10aWE3NnNiMi0xQlFNa0xUUGdUV3hySUpLUzNjN3Q4dVIxX05qdk1nLUZ1SnFXREhhZUtLWXZUZUFKWlNIYnBNQUpwZVNLMnZ2SFFleVdjVEg4SGhNbXl0dlFTdERTMWtsdjh3cGlKYW5lVHJ3RjNqV1FRQQ?oc=5",
-  "source": "shattered.io",
-  "time": "2026-12-24T15:58Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "e2a70591b0fd",
   "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDJTRE5sdGowcE1nSzRfTFpMcUNzNVJkWTF1LURVY211WVZPamQ3dnZpNnJzZjFvbG0zY2pTb244ckZOVVVyRUVzbFo5akpsRHFZQlpETThpVlY2VjlyMHhSUjZQUUFpeVZURVZucnlwT2lVanlxRXVGcDR2VG5xZi04UFVzcXhkWVNrMWdCSzhTX2VUTkdhLVBlbzVrVzhpY1lQSVFydHlsS2V4TGhRcU5veVl2dnBKTTZJRUlfTWVMcGRnekJ4VWtqVjQyeE1YV29WcmF6M0dvaWlyaGc?oc=5",
@@ -4485,18 +4537,6 @@
   "time": "2026-12-24T15:30Z",
   "companies": [
    "Dell"
-  ]
- },
- {
-  "id": "3309049ba036",
-  "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMDE5akZxM1NYaWNGRWJIckhON0YyRnRwcEhYQnMwVXE1cUk5cThpNmlfT2dvQnFqa0FENndzejl6QWJGOEdjMHFvb0FqZnUzRGQwOTJoYVVuaTVyY05qX2R6ZWk3U0tmbzVXWHYwaC00WUN6cHRyMXpHeG9DQlpTRXMwRnVBUjRKeVQ2RHhQZW15Tlg1Vng4enNJbVprc0RXM1BLUHZTcDNfM1NfV0JFbEx3a1hIZ0U5bU5Rc0JiUi1HR1FpSGxHaHBBNld3OThQYU1QbXRVZWpqakVlaXpzSU5tWVFYWmJaU0t2ZmtDdEVibm1VNGFaN1ZoVEJwdDdwVDB1bWVBTQ?oc=5",
-  "source": "The Globe and Mail",
-  "time": "2026-12-24T15:28Z",
-  "companies": [
-   "Google",
-   "Microsoft",
-   "NVIDIA"
   ]
  },
  {
@@ -5122,16 +5162,6 @@
   "time": "2026-12-24T13:52Z",
   "companies": [
    "Qualcomm"
-  ]
- },
- {
-  "id": "7087eae9cf75",
-  "title": "Intel (INTC) Options Trader Buys 1,048 Calls for $79K",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjVjQk1EMmlIVWhIX3hfelVsODctMnN4RUVpWmpIOV84cUZLckhTQnZ0WmdHaDNHc0ZDYjc5bnpuSGFWTnJ2YXdPQTNKT0NhQmtSMEhnakVwbVVjMFJRU2V3QjZKbF9meFhyc2hsc3EtOFM2YmxVeDl4SW1rOEpyVnhwX184ajRWNkR3eWtROUFvdw?oc=5",
-  "source": "GuruFocus",
-  "time": "2026-12-24T13:50Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
