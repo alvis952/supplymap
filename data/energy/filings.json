@@ -943,5 +943,19 @@
     "accession": "0001104659-26-140294",
     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm",
     "company": "NRG"
+  },
+  "X-energy_0002088896-26-000015.txt": {
+    "form": "8-K",
+    "date": "2026-12-15",
+    "accession": "0002088896-26-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/xe-20261213.htm",
+    "company": "X-energy"
+  },
+  "X-energy_0001193125-26-456659.txt": {
+    "form": "10-Q",
+    "date": "2026-11-12",
+    "accession": "0001193125-26-456659",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "company": "X-energy"
   }
 }

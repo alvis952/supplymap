@@ -1466,6 +1466,43 @@
    }
   ]
  },
+ "X-energy": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2088896&type=10-",
+  "quarters": [
+   {
+    "end": "2025-03-31",
+    "revenue": 20804000,
+    "net_income": -10212000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 21504000,
+    "net_income": 0
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 30427000,
+    "net_income": 0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 43423000,
+    "net_income": -166217000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 54601000,
+    "net_income": -59090000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 66340000,
+    "net_income": -59444000
+   }
+  ]
+ },
  "Cameco": {
   "currency": "CAD",
   "source": "Yahoo Finance",

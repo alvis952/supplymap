@@ -1,0 +1,1287 @@
+{
+ "L3Harris": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=202058&type=10-",
+  "quarters": [
+   {
+    "end": "2025-01-03",
+    "revenue": 21325000000,
+    "net_income": 453000000
+   },
+   {
+    "end": "2025-03-28",
+    "revenue": 5132000000,
+    "net_income": 386000000
+   },
+   {
+    "end": "2025-06-27",
+    "revenue": 5426000000,
+    "net_income": 458000000
+   },
+   {
+    "end": "2025-10-03",
+    "revenue": 5659000000,
+    "net_income": 462000000
+   },
+   {
+    "end": "2026-01-02",
+    "revenue": 21865000000,
+    "net_income": 300000000
+   },
+   {
+    "end": "2026-04-03",
+    "revenue": 5744000000,
+    "net_income": 512000000
+   },
+   {
+    "end": "2026-07-03",
+    "revenue": 5881000000,
+    "net_income": 600000000
+   },
+   {
+    "end": "2026-10-02",
+    "revenue": 6060000000,
+    "net_income": 632000000
+   }
+  ]
+ },
+ "Northrop Grumman": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1133421&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 10686000000,
+    "net_income": 1264000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 9468000000,
+    "net_income": 481000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 10351000000,
+    "net_income": 1174000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 10423000000,
+    "net_income": 1100000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 11712000000,
+    "net_income": 1427000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 9881000000,
+    "net_income": 875000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 10876000000,
+    "net_income": 1094000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 11122000000,
+    "net_income": 1124000000
+   }
+  ]
+ },
+ "Karman": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2040127&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 91238000,
+    "net_income": 1683000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 100124000,
+    "net_income": -4798000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 115097000,
+    "net_income": 6807000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 121787000,
+    "net_income": 7644000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 134492000,
+    "net_income": 7713000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 151210000,
+    "net_income": 7794000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 182063000,
+    "net_income": 14032000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 201623000,
+    "net_income": 20908000
+   }
+  ]
+ },
+ "Redwire": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1819810&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 69560000,
+    "net_income": -67169000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 61395000,
+    "net_income": -2948000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 61760000,
+    "net_income": -96979000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 103432000,
+    "net_income": -41152000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 108794000,
+    "net_income": -85473000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 96972000,
+    "net_income": -76502000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 117074000,
+    "net_income": -40971000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 109035000,
+    "net_income": -23178000
+   }
+  ]
+ },
+ "Howmet": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=4281&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 1891000000,
+    "net_income": 314000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 1942000000,
+    "net_income": 344000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 2053000000,
+    "net_income": 407000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 2089000000,
+    "net_income": 385000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 2168000000,
+    "net_income": 372000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 2313000000,
+    "net_income": 580000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 2547000000,
+    "net_income": 534000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 2703000000,
+    "net_income": 567000000
+   }
+  ]
+ },
+ "Hexcel": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=717605&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 473800000,
+    "net_income": 5800000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 456500000,
+    "net_income": 28900000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 489900000,
+    "net_income": 13500000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 456200000,
+    "net_income": 20600000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 491300000,
+    "net_income": 46400000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 501500000,
+    "net_income": 37200000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 529300000,
+    "net_income": 49300000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 496400000,
+    "net_income": 38600000
+   }
+  ]
+ },
+ "Honeywell": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=773840&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 9169000000,
+    "net_income": 1285000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 8925000000,
+    "net_income": 1449000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 9322000000,
+    "net_income": 1570000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 4929000000,
+    "net_income": 1825000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 9758000000,
+    "net_income": -115000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 9143000000,
+    "net_income": 821000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 9719000000,
+    "net_income": 5682000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 4994000000,
+    "net_income": 664000000
+   }
+  ]
+ },
+ "SpaceX": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=10-",
+  "quarters": [
+   {
+    "end": "2025-06-30",
+    "revenue": 4071000000,
+    "net_income": -1008000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 5576000000,
+    "net_income": -1054000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 7814000000,
+    "net_income": -541000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 14575000000,
+    "net_income": 4404000000
+   }
+  ]
+ },
+ "Rocket Lab": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1819994&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 132388000,
+    "net_income": -52345000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 122569000,
+    "net_income": -60616000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 144498000,
+    "net_income": -66414000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 155080000,
+    "net_income": -18257000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 179652000,
+    "net_income": -52922000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 200348000,
+    "net_income": -45022000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 234066000,
+    "net_income": -49258000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 267834000,
+    "net_income": -79677000
+   }
+  ]
+ },
+ "Firefly": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1860160&type=10-",
+  "quarters": [
+   {
+    "end": "2024-09-30",
+    "revenue": 22370000,
+    "net_income": -40790000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 55855000,
+    "net_income": -60093000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 15549000,
+    "net_income": -63778000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 30778000,
+    "net_income": -133412000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 57673000,
+    "net_income": -41057000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 80879000,
+    "net_income": -96676000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 117683000,
+    "net_income": -92319000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 110682000,
+    "net_income": -94198000
+   }
+  ]
+ },
+ "Lockheed Martin": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=936468&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 18622000000,
+    "net_income": 527000000
+   },
+   {
+    "end": "2025-03-30",
+    "revenue": 17963000000,
+    "net_income": 1712000000
+   },
+   {
+    "end": "2025-06-29",
+    "revenue": 18155000000,
+    "net_income": 342000000
+   },
+   {
+    "end": "2025-09-28",
+    "revenue": 18609000000,
+    "net_income": 1619000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 20321000000,
+    "net_income": 1344000000
+   },
+   {
+    "end": "2026-03-29",
+    "revenue": 18021000000,
+    "net_income": 1488000000
+   },
+   {
+    "end": "2026-06-28",
+    "revenue": 20063000000,
+    "net_income": 1836000000
+   },
+   {
+    "end": "2026-09-27",
+    "revenue": 20711000000,
+    "net_income": 1845000000
+   }
+  ]
+ },
+ "Boeing": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=12927&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 15242000000,
+    "net_income": -3865000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 19496000000,
+    "net_income": -37000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 22749000000,
+    "net_income": -611000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 23270000000,
+    "net_income": -5337000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 23948000000,
+    "net_income": 8220000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 22217000000,
+    "net_income": -4000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 24560000000,
+    "net_income": -444000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 24188000000,
+    "net_income": -116000000
+   }
+  ]
+ },
+ "Airbus": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/AIR.PA/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 17826000000.0,
+    "net_income": 1116000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 25984000000.0,
+    "net_income": 2580000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 12651000000.0,
+    "net_income": 586000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 20525000000.0,
+    "net_income": 1657000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 17469000000.0,
+    "net_income": 1344000000.0
+   }
+  ]
+ },
+ "MDA Space": {
+  "currency": "CAD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/MDA/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 409800000.0,
+    "net_income": 27000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 499100000.0,
+    "net_income": 24000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 464100000.0,
+    "net_income": 29600000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 498600000.0,
+    "net_income": 27900000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 498100000.0,
+    "net_income": 30900000.0
+   }
+  ]
+ },
+ "York Space": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2086587&type=10-",
+  "quarters": [
+   {
+    "end": "2025-03-31",
+    "revenue": 106252000,
+    "net_income": -11729000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 83839000,
+    "net_income": -24234000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 90763000,
+    "net_income": -20081000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 116343000,
+    "net_income": -114842000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 92547000,
+    "net_income": -39343000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 84171000,
+    "net_income": -807398000
+   }
+  ]
+ },
+ "Intuitive Machines": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1844452&type=10-",
+  "quarters": [
+   {
+    "end": "2024-09-30",
+    "revenue": 58478000,
+    "net_income": -55400000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 62524000,
+    "net_income": -11396000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 50313000,
+    "net_income": -25181000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 52437000,
+    "net_income": -6842000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 44785000,
+    "net_income": -39875000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 186730000,
+    "net_income": -37387000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 206168000,
+    "net_income": -46445000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 269348000,
+    "net_income": -4016000
+   }
+  ]
+ },
+ "Voyager": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1788060&type=10-",
+  "quarters": [
+   {
+    "end": "2024-09-30",
+    "revenue": 39599000,
+    "net_income": -14967000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 34507000,
+    "net_income": -26938000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 45674000,
+    "net_income": -31382000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 39587000,
+    "net_income": -16273000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 46651000,
+    "net_income": -30221000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 35246000,
+    "net_income": -43983000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 52746000,
+    "net_income": -46490000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 88715000,
+    "net_income": -55680000
+   }
+  ]
+ },
+ "AST SpaceMobile": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1780312&type=10-",
+  "quarters": [
+   {
+    "end": "2024-03-31",
+    "revenue": 500000,
+    "net_income": -19730000
+   },
+   {
+    "end": "2024-06-30",
+    "revenue": 900000,
+    "net_income": -72550000
+   },
+   {
+    "end": "2024-09-30",
+    "revenue": 1100000,
+    "net_income": -171946000
+   },
+   {
+    "end": "2024-12-31",
+    "revenue": 1900000,
+    "net_income": -35857000
+   }
+  ]
+ },
+ "EchoStar": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1415404&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 3966938000,
+    "net_income": 330279000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 3869758000,
+    "net_income": -202669000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 3724959000,
+    "net_income": -306132000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 3614258000,
+    "net_income": -12781196000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 3796014000,
+    "net_income": 13238097000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 3667489000,
+    "net_income": -146885000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 3576164000,
+    "net_income": 8462372000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1127611000,
+    "net_income": 2782249000
+   }
+  ]
+ },
+ "Viasat": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=797721&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 1123767000,
+    "net_income": -158413000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 1147082000,
+    "net_income": -246053000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 1171054000,
+    "net_income": -56434000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 1140893000,
+    "net_income": -61444000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 1157045000,
+    "net_income": 24968000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 1171288000,
+    "net_income": 58824000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 1156543000,
+    "net_income": -51741000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 1179996000,
+    "net_income": -128655000
+   }
+  ]
+ },
+ "Globalstar": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1366868&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 61177000,
+    "net_income": -50219000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 60032000,
+    "net_income": -17331000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 67148000,
+    "net_income": 19208000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 73845000,
+    "net_income": 1090000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 71961000,
+    "net_income": -11618000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 70064000,
+    "net_income": -17420000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 64772000,
+    "net_income": -26539000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 70903000,
+    "net_income": -15682000
+   }
+  ]
+ },
+ "SES": {
+  "currency": "EUR",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/SESG.PA/financials",
+  "quarters": [
+   {
+    "end": "2025-03-31",
+    "revenue": 509000000.0,
+    "net_income": 29000000.0
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 469000000.0,
+    "net_income": -15000000.0
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 847000000.0,
+    "net_income": -16000000.0
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 755000000.0,
+    "net_income": -160000000.0
+   }
+  ]
+ },
+ "Planet Labs": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1836833&type=10-",
+  "quarters": [
+   {
+    "end": "2025-01-31",
+    "revenue": 61554000,
+    "net_income": -35154000
+   },
+   {
+    "end": "2025-04-30",
+    "revenue": 66265000,
+    "net_income": -12628000
+   },
+   {
+    "end": "2025-07-31",
+    "revenue": 73386000,
+    "net_income": -22592000
+   },
+   {
+    "end": "2025-10-31",
+    "revenue": 81254000,
+    "net_income": -59185000
+   },
+   {
+    "end": "2026-01-31",
+    "revenue": 86822000,
+    "net_income": -152455000
+   },
+   {
+    "end": "2026-04-30",
+    "revenue": 94150000,
+    "net_income": -138872000
+   },
+   {
+    "end": "2026-07-31",
+    "revenue": 116052000,
+    "net_income": -9353000
+   },
+   {
+    "end": "2026-10-31",
+    "revenue": 107070000,
+    "net_income": -16827000
+   }
+  ]
+ },
+ "BlackSky": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1753539&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 30370000,
+    "net_income": 37855218
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 29544000,
+    "net_income": -12813000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 22199000,
+    "net_income": -41239000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 19618000,
+    "net_income": -15340000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 35214000,
+    "net_income": 69462260
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 20774000,
+    "net_income": -29663000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 33316000,
+    "net_income": -20834000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 42844000,
+    "net_income": 18515000
+   }
+  ]
+ },
+ "Amazon": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 187792000000,
+    "net_income": 20004000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 155667000000,
+    "net_income": 17127000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 167702000000,
+    "net_income": 18164000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 180169000000,
+    "net_income": 21187000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 213386000000,
+    "net_income": 21192000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 181519000000,
+    "net_income": 30255000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 200606000000,
+    "net_income": 62647000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 201944000000,
+    "net_income": 20685000000
+   }
+  ]
+ },
+ "Apple": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-28",
+    "revenue": 124300000000,
+    "net_income": 36330000000
+   },
+   {
+    "end": "2025-03-29",
+    "revenue": 95359000000,
+    "net_income": 24780000000
+   },
+   {
+    "end": "2025-06-28",
+    "revenue": 94036000000,
+    "net_income": 23434000000
+   },
+   {
+    "end": "2025-09-27",
+    "revenue": 102466000000,
+    "net_income": 27466000000
+   },
+   {
+    "end": "2025-12-27",
+    "revenue": 143756000000,
+    "net_income": 42097000000
+   },
+   {
+    "end": "2026-03-28",
+    "revenue": 111184000000,
+    "net_income": 29578000000
+   },
+   {
+    "end": "2026-06-27",
+    "revenue": 109417000000,
+    "net_income": 29789000000
+   },
+   {
+    "end": "2026-09-26",
+    "revenue": 114477000000,
+    "net_income": 30711000000
+   }
+  ]
+ },
+ "AT&T": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=732717&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 32298000000,
+    "net_income": 4080000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 30626000000,
+    "net_income": 4351000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 30847000000,
+    "net_income": 4500000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 30709000000,
+    "net_income": 9314000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 33466000000,
+    "net_income": 3788000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 31506000000,
+    "net_income": 3829000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 31558000000,
+    "net_income": 4627000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 32322000000,
+    "net_income": 891000000
+   }
+  ]
+ },
+ "Verizon": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=732712&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 35681000000,
+    "net_income": 5448000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 33485000000,
+    "net_income": 4879000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 34504000000,
+    "net_income": 5003000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 33821000000,
+    "net_income": 4950000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 36381000000,
+    "net_income": 2776000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 34440000000,
+    "net_income": 5045000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 34253000000,
+    "net_income": 3835000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 34313000000,
+    "net_income": 5198000000
+   }
+  ]
+ },
+ "T-Mobile": {
+  "currency": "USD",
+  "source": "SEC filings",
+  "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1283699&type=10-",
+  "quarters": [
+   {
+    "end": "2024-12-31",
+    "revenue": 21872000000,
+    "net_income": 2981000000
+   },
+   {
+    "end": "2025-03-31",
+    "revenue": 20886000000,
+    "net_income": 2953000000
+   },
+   {
+    "end": "2025-06-30",
+    "revenue": 21132000000,
+    "net_income": 3222000000
+   },
+   {
+    "end": "2025-09-30",
+    "revenue": 21957000000,
+    "net_income": 2714000000
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 24334000000,
+    "net_income": 2103000000
+   },
+   {
+    "end": "2026-03-31",
+    "revenue": 23107000000,
+    "net_income": 2504000000
+   },
+   {
+    "end": "2026-06-30",
+    "revenue": 22791000000,
+    "net_income": 3239000000
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 23584000000,
+    "net_income": 3455000000
+   }
+  ]
+ },
+ "Anthropic": {
+  "currency": "USD",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ANT/financials",
+  "quarters": [
+   {
+    "end": "2025-09-30",
+    "revenue": 1382000000.0,
+    "net_income": -12138000000.0
+   },
+   {
+    "end": "2025-12-31",
+    "revenue": 2040000000.0,
+    "net_income": -16858000000.0
+   },
+   {
+    "end": "2026-09-30",
+    "revenue": 16956000000.0,
+    "net_income": -23291000000.0
+   }
+  ]
+ }
+}

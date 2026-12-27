@@ -1666,5 +1666,83 @@
     "status": "pending",
     "confidence": "keyword rule",
     "id": "0931f2296dcf"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "AEP",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "As we continue construction and the buildout of our fuel fabrication facilities and transition to commercial fuel production operations, we expect our costs may continue to increase in future periods, including as a result of higher costs to complete construction, long-lead equipment supply constraints and the expansion of our workforce and operational capabilities. 30 Table of Contents In addition to its technology leadership, X-energy has high-quality customers and partners across its four existing projects with Dow, Amazon/Energy Northwest, Centrica and Amazon/American Electric Power (“AEP”), who we expect will underpin the deployment of the initial fleet of Xe-100 reactors.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "01bc27004655"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "Amazon",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "As we continue construction and the buildout of our fuel fabrication facilities and transition to commercial fuel production operations, we expect our costs may continue to increase in future periods, including as a result of higher costs to complete construction, long-lead equipment supply constraints and the expansion of our workforce and operational capabilities. 30 Table of Contents In addition to its technology leadership, X-energy has high-quality customers and partners across its four existing projects with Dow, Amazon/Energy Northwest, Centrica and Amazon/American Electric Power (“AEP”), who we expect will underpin the deployment of the initial fleet of Xe-100 reactors.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "b3657a692339"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "Amazon",
+    "kind": "stake",
+    "detail": "",
+    "evidence": "Amazon made an equity investment in X-energy in 2024 and announced options to bring more than 5 GWe of new Xe-100 projects online across the U.S. by 2039.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "7cc50cd04860"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "Amazon",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "While Amazon is not obligated to purchase, its rights could limit our ability to allocate capacity to other customers and may lead to underutilization or planning inefficiencies if Amazon delays or declines to exercise its allocated capacity.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "1715e549ec8e"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "Amazon",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "Under our agreements with Amazon, we are also obligated to offer Amazon the most favorable pricing and commercial terms available to any non-affiliate customer, including minimum TRISO-X fuel allocations commensurate with our most favored customers.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "81523c887c34"
+  },
+  {
+    "type": "edge",
+    "from": "X-energy",
+    "to": "Amazon",
+    "kind": "supply",
+    "detail": "",
+    "evidence": "In addition, customers such as Dow, Amazon, and Centrica have rights to delay, reduce, or terminate their commitments, and any such changes, along with potential modifications in the scope, scale, or timing of customer 52 Table of Contents projects, technological or engineering challenges, or shifts in energy policy, electricity market demand, or public acceptance of nuclear power and data centers, could materially impact our ability to achieve our estimates.",
+    "source": "X-energy 10-Q filed 2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "status": "pending",
+    "confidence": "keyword rule",
+    "id": "1000309ef69b"
   }
 ]

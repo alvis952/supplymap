@@ -1,0 +1,3771 @@
+{
+  "updated": "2026-12-27",
+  "industry": "space",
+  "title": "Space",
+  "columns": [
+    "Parts and engines",
+    "Rockets",
+    "Satellites and landers",
+    "Satellite networks",
+    "Big customers"
+  ],
+  "nodes": [
+    [
+      "L3Harris",
+      0,
+      "Makes rocket engines, sensors and satellite payloads",
+      "l3harris.com"
+    ],
+    [
+      "Northrop Grumman",
+      0,
+      "Makes solid rocket boosters, satellites and cargo ships",
+      "northropgrumman.com"
+    ],
+    [
+      "Karman",
+      0,
+      "Makes nose cones and other rocket parts",
+      "karman-sd.com"
+    ],
+    [
+      "SpaceX",
+      1,
+      "Launches rockets and runs Starlink internet",
+      "spacex.com"
+    ],
+    [
+      "Blue Origin",
+      1,
+      "Jeff Bezos's rocket and engine company",
+      "blueorigin.com"
+    ],
+    [
+      "ULA",
+      1,
+      "Boeing and Lockheed's rocket joint venture",
+      "ulalaunch.com"
+    ],
+    [
+      "Rocket Lab",
+      1,
+      "Launches small rockets, builds satellites, owns Iridium",
+      "rocketlabcorp.com"
+    ],
+    [
+      "Firefly",
+      1,
+      "Launches small rockets and Moon landers",
+      "fireflyspace.com"
+    ],
+    [
+      "Arianespace",
+      1,
+      "Launches Europe's Ariane rockets",
+      "arianespace.com"
+    ],
+    [
+      "Relativity Space",
+      1,
+      "Building the reusable Terran R rocket",
+      "relativityspace.com"
+    ],
+    [
+      "Lockheed Martin",
+      2,
+      "Builds satellites and the Orion crew capsule",
+      "lockheedmartin.com"
+    ],
+    [
+      "Boeing",
+      2,
+      "Builds satellites and the Starliner capsule",
+      "boeing.com"
+    ],
+    [
+      "MDA Space",
+      2,
+      "Builds satellites and robotic arms",
+      "mda.space"
+    ],
+    [
+      "York Space",
+      2,
+      "Builds satellites for the US military",
+      "yorkspacesystems.com"
+    ],
+    [
+      "Intuitive Machines",
+      2,
+      "Builds Moon landers and satellites",
+      "intuitivemachines.com"
+    ],
+    [
+      "AST SpaceMobile",
+      3,
+      "Building satellites that reach normal phones",
+      "ast-science.com"
+    ],
+    [
+      "EchoStar",
+      3,
+      "Satellite TV and internet, sold spectrum to SpaceX",
+      "echostar.com"
+    ],
+    [
+      "Globalstar",
+      3,
+      "Runs the satellites behind iPhone emergency SOS",
+      "globalstar.com"
+    ],
+    [
+      "NASA",
+      4,
+      "The US space agency",
+      "nasa.gov"
+    ],
+    [
+      "US Space Force",
+      4,
+      "Buys military launches and satellites",
+      "spaceforce.mil"
+    ],
+    [
+      "Amazon",
+      4,
+      "Building the Amazon Leo internet satellites",
+      "amazon.com"
+    ],
+    [
+      "Apple",
+      4,
+      "Uses satellites for iPhone emergency SOS",
+      "apple.com"
+    ],
+    [
+      "AT&T",
+      4,
+      "US phone company, adding satellite coverage",
+      "att.com"
+    ],
+    [
+      "Verizon",
+      4,
+      "US phone company, adding satellite coverage",
+      "verizon.com"
+    ],
+    [
+      "Anthropic",
+      4,
+      "AI company renting computers from SpaceX",
+      "anthropic.com"
+    ]
+  ],
+  "edges": [
+    [
+      "Blue Origin",
+      "ULA",
+      "supply",
+      "Two BE-4 engines on every Vulcan rocket",
+      "ULA, Vulcan page",
+      "https://www.ulalaunch.com/rockets/vulcan",
+      0
+    ],
+    [
+      "Northrop Grumman",
+      "ULA",
+      "supply",
+      "Solid rocket boosters (GEM 63XL) for Vulcan",
+      "New Space Economy, Nov 2026",
+      "https://newspaceeconomy.ca/2026/11/11/united-launch-alliance-atlas-v-vulcan-company-profile/",
+      0
+    ],
+    [
+      "L3Harris",
+      "ULA",
+      "supply",
+      "Two RL10 engines for Vulcan's upper stage",
+      "L3Harris, RL10 for Vulcan",
+      "https://www.l3harris.com/sites/default/files/2025-07/l3harris-ar-rl10-upper-stage-propulsion-for-vulcan-infographic_0.pdf",
+      0
+    ],
+    [
+      "Boeing",
+      "ULA",
+      "stake",
+      "ULA is its joint venture with Lockheed Martin",
+      "New Space Economy, Nov 2026",
+      "https://newspaceeconomy.ca/2026/11/11/united-launch-alliance-atlas-v-vulcan-company-profile/",
+      0
+    ],
+    [
+      "Lockheed Martin",
+      "ULA",
+      "stake",
+      "ULA is its joint venture with Boeing",
+      "New Space Economy, Nov 2026",
+      "https://newspaceeconomy.ca/2026/11/11/united-launch-alliance-atlas-v-vulcan-company-profile/",
+      0
+    ],
+    [
+      "Karman",
+      "ULA",
+      "supply",
+      "Rocket parts; its results name the Vulcan program",
+      "Decatur Daily, Apr 2025",
+      "https://www.decaturdaily.com/news/morgan_county/decatur/karman-space-defense-opening-facility-in-decatur/article_e4066df0-fd4d-451d-9044-d41ca39bcbea.html",
+      0
+    ],
+    [
+      "Karman",
+      "Blue Origin",
+      "supply",
+      "Rocket parts; its results name the New Glenn program",
+      "Decatur Daily, Apr 2025",
+      "https://www.decaturdaily.com/news/morgan_county/decatur/karman-space-defense-opening-facility-in-decatur/article_e4066df0-fd4d-451d-9044-d41ca39bcbea.html",
+      0
+    ],
+    [
+      "Blue Origin",
+      "Amazon",
+      "supply",
+      "120 more New Glenn launches ordered in Dec 2026, on top of 24",
+      "Amazon, Dec 2026",
+      "https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      0
+    ],
+    [
+      "ULA",
+      "Amazon",
+      "supply",
+      "Launches Amazon Leo satellites under contract",
+      "Amazon, Dec 2026",
+      "https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      0
+    ],
+    [
+      "Arianespace",
+      "Amazon",
+      "supply",
+      "Launches Amazon Leo satellites under contract",
+      "Amazon, Dec 2026",
+      "https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      0
+    ],
+    [
+      "SpaceX",
+      "Amazon",
+      "supply",
+      "Launches Amazon Leo satellites under contract",
+      "Amazon, Dec 2026",
+      "https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      0
+    ],
+    [
+      "Relativity Space",
+      "Amazon",
+      "supply",
+      "More than 70 Terran R launches for Amazon Leo",
+      "Light Reading, Dec 2026",
+      "https://lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
+      0
+    ],
+    [
+      "Amazon",
+      "Globalstar",
+      "stake",
+      "Agreed in April 2026 to buy it for about $11.6B; closing expected in 2027",
+      "Quartz, Apr 2026",
+      "https://qz.com/amazon-acquiring-globalstar-apple-iphone-satellite-services",
+      0
+    ],
+    [
+      "Globalstar",
+      "Apple",
+      "supply",
+      "Satellite links for iPhone and Apple Watch",
+      "The Next Web, Apr 2026",
+      "https://thenextweb.com/news/amazon-agrees-to-acquire-globalstar-in-an-11-6b-deal",
+      0
+    ],
+    [
+      "Apple",
+      "Globalstar",
+      "stake",
+      "About 20%, from a $1.5B investment in 2024",
+      "The Next Web, Apr 2026",
+      "https://thenextweb.com/news/amazon-agrees-to-acquire-globalstar-in-an-11-6b-deal",
+      0
+    ],
+    [
+      "MDA Space",
+      "Globalstar",
+      "supply",
+      "Building its new satellites",
+      "Quartz, Apr 2026",
+      "https://qz.com/amazon-acquiring-globalstar-apple-iphone-satellite-services",
+      0
+    ],
+    [
+      "Blue Origin",
+      "AST SpaceMobile",
+      "supply",
+      "New Glenn launched BlueBird 7 in April 2026",
+      "AST SpaceMobile, Our Journey",
+      "https://ast-science.com/our-journey/",
+      0
+    ],
+    [
+      "SpaceX",
+      "AST SpaceMobile",
+      "supply",
+      "Launch agreement for its BlueBird satellites",
+      "AST SpaceMobile FY2022 10-K",
+      "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+      0
+    ],
+    [
+      "Firefly",
+      "AST SpaceMobile",
+      "supply",
+      "Multi-launch deal worth about $1.3B, signed Nov 2026",
+      "Yahoo Finance, Dec 2026",
+      "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-intuitive-machines-225402123.html",
+      0
+    ],
+    [
+      "AST SpaceMobile",
+      "Verizon",
+      "supply",
+      "Agreement to connect Verizon phones by satellite",
+      "AST SpaceMobile FY2025 10-K",
+      "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+      0
+    ],
+    [
+      "AST SpaceMobile",
+      "AT&T",
+      "supply",
+      "Commercial agreement for satellite phone coverage",
+      "Orbital Wire, Dec 2026",
+      "https://orbital-wire.com/satellite-infrastructure/att-mobile-verizon-ast-spacemobile-partner/",
+      0
+    ],
+    [
+      "Firefly",
+      "Lockheed Martin",
+      "supply",
+      "Up to 25 launches over five years",
+      "Firefly FY2025 10-K",
+      "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm",
+      0
+    ],
+    [
+      "Rocket Lab",
+      "Lockheed Martin",
+      "supply",
+      "16% of Rocket Lab's unpaid bills at the end of 2025",
+      "Rocket Lab FY2025 10-K",
+      "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      0
+    ],
+    [
+      "Rocket Lab",
+      "US Space Force",
+      "supply",
+      "$816M contract for 18 missile-tracking satellites",
+      "Rocket Lab results via Scoop, Feb 2026",
+      "https://www.scoop.co.nz/stories/BU2602/S00423/rocket-lab-announces-fourth-quarter-and-full-year-2025-financial-results.htm",
+      0
+    ],
+    [
+      "York Space",
+      "US Space Force",
+      "supply",
+      "Two task orders for its Space Data Network",
+      "York Space Q3 2026 results",
+      "https://www.financialcontent.com/article/bizwire-2026-11-12-york-space-systems-reports-third-quarter-2026-results",
+      0
+    ],
+    [
+      "Firefly",
+      "NASA",
+      "supply",
+      "$144.2M Moon delivery contract, June 2026",
+      "Motley Fool, Nov 2026",
+      "https://www.fool.com/investing/2026/11/23/nasa-is-handing-out-moon-contracts-again-intuitive-machines-firefly-and-redwire-all-got-paid-only-1-has-the-balance-sheet-to-keep-winning/",
+      0
+    ],
+    [
+      "Intuitive Machines",
+      "NASA",
+      "supply",
+      "$148.3M Moon delivery contract, June 2026",
+      "Motley Fool, Nov 2026",
+      "https://www.fool.com/investing/2026/11/23/nasa-is-handing-out-moon-contracts-again-intuitive-machines-firefly-and-redwire-all-got-paid-only-1-has-the-balance-sheet-to-keep-winning/",
+      0
+    ],
+    [
+      "EchoStar",
+      "SpaceX",
+      "supply",
+      "Agreed to sell it wireless spectrum licenses",
+      "EchoStar Q3 2026 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/0001415404/000110465926121675/sats-20260930x10q.htm",
+      0
+    ],
+    [
+      "SpaceX",
+      "Anthropic",
+      "supply",
+      "Rents out AI computing capacity since May 2026",
+      "SpaceX prospectus (424B4), June 2026",
+      "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      0
+    ]
+  ],
+  "facts": [
+    [
+      "SpaceX",
+      "One customer (Customer B) was about 34.5% of revenue in Q3 2026",
+      "Bloomberg, Oct 2026",
+      "https://www.bloomberg.com/news/articles/2026-10-29/spacex-s-largest-revenue-source-is-a-finite-deal-with-anthropic"
+    ],
+    [
+      "Rocket Lab",
+      "Completed its purchase of satellite operator Iridium on Dec 17, 2026",
+      "Nasdaq, Dec 2026",
+      "https://www.nasdaq.com/articles/rocket-lab-completes-acquisition-iridium-communications-inc-2700-cash-and-04000-shares"
+    ],
+    [
+      "Firefly",
+      "Three customers made up 71.2% of Q3 2026 revenue",
+      "sec-api.io, from Firefly's 10-Q",
+      "https://sec-api.io/insights/firefly-aerospace-fly-q3-2026-earnings-revenue-110-7m-backlog-1-67bn-ast-deal-about-1-3bn-sec-filing-analysis"
+    ]
+  ],
+  "news": [
+    [
+      "2026-12-27T19:56Z",
+      "Alphabet gives investors about $102 of indirect exposure to SpaceX and Anthropic per $1,000 invested, the author says.",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tVnVKTFE3Z0p2dzBrdS10a2hHcG4zYmk0OGFMaHh2LVE4NzhqSGNqSGFqSmFpSC1UeTl4SGY4a3BKQ0xTQUdxNlp3cFg1TmNrM3U5dmR0aUxaVkRTTXQ2X2ZEbUpvMkI4RDBDcDI0d0JoN1VQeEZRMGxpS2o?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T19:55Z",
+      "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "The Globe and Mail",
+      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYVN4R09ua21ac3hsd01GNFpVbjZrMS1Nc0xJa1NFTWpyNU8yVmZnSnktVEN5WjVuY0RzdjVaWjRHR0dZTGJkUlh6WXVsMHB1MXlqVHBlbDlNemtZOG1mcHhtSHlQal91aHZXYW0xN2RUWjhLdWJ2WXh1Ymh4bnhvTEUyQ3ZyYUFhR0hVa2g2UFFKVGVlMzlJWHIwTXFmMXVpMEFlOF9vMG91dU9LQUhHT29Oc050aXFITkJUTTZmTHlhLVVsUnRiT2RSOTd6Y3VxaDdzc1A0YmQ2T3VlbUsxenhQdHllLVU?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T19:47Z",
+      "Elon Musk’s one big wish has SpaceX stock investors watching",
+      [
+        "SpaceX"
+      ],
+      "TheStreet",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzFpemR0OENzZklRSER2dGxLd2JUVmRoMHo4MmRDQVZoVjk3SUNFWkRkdm9Na3k5RlNpTURONWlKTnptQmhHS1oxbV9NZnZlY1RrZGZWcVZWTXQzckhtS2hlOU56UDlOenJyVHZRVkxlUmF4cDlJRExKSVF0RE10aGxHUlM1cUZ4YUJWcHZPNnV2YzRzMlBBU1VSYjdDYlFCSGpxMQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T19:33Z",
+      "Engineers Advance NASA’s MoonFall Rocket Drones Through Field Tests at JPL",
+      [
+        "NASA"
+      ],
+      "TechEBlog -",
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jTm5WQnVlTnBad1RPS1JoSHJkOExReUN3cHhLXzlPUnRfZDlXU0N0RWFFYzM2UVBNa3UyNXgzVTRGMXN0RWJVaU8wRnJzandLOWpYV3lZSjdfRTdKTVE3SWxxVlJxbkVS?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T19:16Z",
+      "Musk’s Christmas wish is for “excellent Grok training,” stating that the self-developed technology stack has significantly shortened training time, in response to questions about why it lags behind Anthropic.",
+      [
+        "Anthropic"
+      ],
+      "富途牛牛",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmoxMEpkb042SkNBSkxwRDJ4akpRUGFfVFVDWW1YRlFzQS00T1VyaURGa0c2RUJha0p5dkgycEI1RUtYV1dpbE1ySjRHakVWT2V4V2g2OWJCSlJCTmxDeG5qbGFCa2NzUUw0MlplNW1IMFVNZXhuYnQ4YTdpSG5KcGhsN05FYlU5SEhCY1JNNFNvaUNONHVNNnRpclRFYVlmQWdGSmNR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T19:00Z",
+      "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+      [
+        "SpaceX"
+      ],
+      "BeInCrypto",
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRXUyLXhKU29TM2gzLUpxck02VUpKNnNCZlpLWWZlbW9IT2x2T09mT0xrTlB4WVdBdFROT0pGd0thOGdTU1hmY190Q0tPeEFNS2hBZ09kZ3BqYTdFUkJlTWt2ekNsMHhH?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:36Z",
+      "Rocket Lab sets launch record as revenue per launch falls to $7.8 million",
+      [
+        "Rocket Lab"
+      ],
+      "Techi",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aa3ZUQkdJM3JhSnZNdThYSnRVaDFLM0k1TllrSFhIRzcyRUJiTEIzRkotS3B3RG1QbEVTeUszZi1Ed1hxYkdIQnFQTC1wNF9OS0dBcG1TU1VwSTNKWXJDeU9zamM2MmQyaEdpQjB6M0R0dUljc0JJbmpPNA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:26Z",
+      "Rocket Lab wraps up 2026 with Electron launch for confidential customer",
+      [
+        "Rocket Lab"
+      ],
+      "SpaceNews",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1F5VG1JNGVzdTl1WlVqOTdKSmFaZkpaUkRvTUFmUHZrTlhYZWllNUtfM3ZmQXZlQzV0NjBpd3BEOXpBMjV0RWwyMTZtd3F1RTJEMzhnVnVZRnM3eUVzYmRxYVktbG9rTWJPQXAtZUNEUV9EV2hHNEhlbFhRZk9wWlRzSXFMVG1UUFM3Z3VfOGxCZURja19WeGpB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:20Z",
+      "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here",
+      [
+        "SpaceX"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTU10QUlOTjVxRTdFbWF3MnVQMXdqLUVoVEZBX2d6UzJjYVM3Yl85eDBYa0dqVFFZdTJyYzFQZGJjWk5aZFU3Q3oyWlREOWtBSXFBYm9QVkNwQy1MWnR6ZVdYbjFBVTBLenJGaG9mdmhRc1RLWTJxeXVYRUU3S1N2WlhEbGpzdnl2cE9JMzF5VFF2Vl9pdGs4QlpfYVJpWktw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:14Z",
+      "Where Will SpaceX Stock Be in 5 Years?",
+      [
+        "SpaceX"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVB4T09CdU5mSmlDVmVhb2J3OUtsNkRsWFN3Rlh2VDVlMFJWVmw2ZDY1cnVtNzQ3R2NIcWtSc2lZT1U1ZkNuVWhmSkI5OVduZHRuQmIwVmdmcDk1YTZ4V3hIUjdHcDdrVWFKb3h3ejRTR2ZDRXNfVGRXZ1RRRlVjMnNwdTNRN3M3VXE3NkpJRzRZMFFfblE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:03Z",
+      "SpaceX's New Southaven Factory: What It Bought Near Colossus 2",
+      [
+        "SpaceX"
+      ],
+      "Tesla North",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUxGZy13UVdTblRRM3VNTjF4MHZHYmx2eGFSSE9JTXEtXzdMd3lpUHlsUzNTWk5pazNKMVpnOUtzSHdDOEt1NU9qNjlyd05jMXdKMmpvUk91M2VtQmtoNzBPeXRveUVWTUVvdFRISHVGUWVhbFh5UkNENk5seUJaNzVnVzE2cjY5MlNVMzd2MENoQk04V05lN3lB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:02Z",
+      "Elon Musk says SpaceX will donate more shares to Trump Accounts",
+      [
+        "SpaceX"
+      ],
+      "PrimeXBT",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2JNWnc3Q2NqYlVTV0x2RzVtZnVsZHhEQmZ4MU1HU3JOLVYxaHhPYl9mVDRjVmZWaWloVTRid1pNTlI1MnM4dlVUajVkRDVaXzRvUTBCemlXbXBvbXlMTGg3ZG53RkJFNS1qbXVYdkZVVm9aTXI3NFVyb3h2dmhIcUVPeTh6Y3Nhc1hnckZXaXd5WG9Z?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T18:00Z",
+      "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
+      [
+        "SpaceX"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMihAJBVV95cUxNREFSdWlERGxzY2luYXNHVkYyVXBWMFRGX2JJSXZNbU54VUdMVmMzeUhUN08ycTd2dTdSYUdyekNDTEE3Nkk5RG1ranVjbm5QNml3OV96N0dFcGwwY2o5WjVOMmdkcjVBUmd6ZEpVckR6TnA5NExOR2kyTy1FbU92R2xIWDQ3ZnR6QXVLOHJuNWFINUw1TDlsUFAxR3NxclFqenhqQUllMWQ2cDhuLTlEQ1JzTzFZaUQ4NzdVRWpuNkJSajlYdmZ3VklrMWJYNndlbGJTd3I0aTZTVFl3aUIzRGtLSGRobk5DM0pac0o2ZjFXNDV5c1hJejhPcTZBX0dvOXpNMQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:51Z",
+      "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible'",
+      [
+        "SpaceX"
+      ],
+      "Business Insider",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWtDSXlBR29sRVYxVUJGUS1WOTQ5RUh3aFd2eFc1dGxBc1hQT1k0b2pKSGNiUkN6VWc4aHNGUjhKanlYdEJRQXBlVGpoWEdNQnVKRkZUbTh2MTBkYVdMc21OUEd0ZVREYlZKMllKRGZDQmpLcUFVTEZUUE1iajZxMk9KREU?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:40Z",
+      "The King in the Cockpit: Willem-Alexander Now Flies the Airbus A321neo for KLM",
+      [
+        "Airbus"
+      ],
+      "MiGFlug",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHgzSEdaY0NtZk96QkJ3WFl5NDhJYkRIOHJrOFpvcm9OVTFYZlp3SXBKTm9LckNJM2ZuYjk5YXpOZUN0WFY5cmhndmxkVVY4Q1FkWWpBOGpqZU5oZHpTT0Y4SVhjTjF1WGdGS1BjZXJURmljMW5KZmZ6V2lQcW1hek54WV9qYVhkamdraUt6NVRWVWVocnptam9SaVlRLVlkenc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:30Z",
+      "Verizon and Partners Join Forces to End Mobile Dead Zones with Satellites",
+      [
+        "Verizon"
+      ],
+      "Small Business Trends",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnBIeW5EUVAtWVdwUWZvc0c1WXlKNC1xaUhlYkVrTk1QRGhMZ0tuUEpSYndwbTJLQ2dpRjBsckE1VTJrd1B1X1pjbGJlYnRDNXpvZnV5dk83TjhXb0NzV1B6aWZNVDdPNHNmcVAtZGxlNVk5VzRnMno5Qk9LSl92WDFWSmJDT2dyVmpjR2ZPTllMUkVaNHlSbmpOa0lmT1VjaERF?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:16Z",
+      "SpaceX launches 27 Starlink satellites from California on Christmas weekend",
+      [
+        "SpaceX"
+      ],
+      "The News International",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakRxMkdVWFRhMDJ2RC03TUlyS19NQzFvdjVrSTdreURTc2NsOE9VUlhSb3hrNzV5R0ZrUFhYbnY0eG1sb214YUFvV3RjZDUwc3NMOU54Q1VzREY2UGhYc3p2Y1lsd0ZZQk1CVDN5VU43aFlvWjVCSUlrSVBqdV95bGhJVUxIUmFGaFU1WWlnNTdkNTItQ0RYWE93emN5TmxFcmRyUGR5czVfM3BqY0U1azdRN1Z4VThX0gG0AUFVX3lxTE1JQ2R5b1M3M25KRV9WQkpZTGxFZmFTQXVsZjEzN1R0cldkSlQ5NVV0VXdZenktbGxEdHBpLWwzUEJOVTlhWkVtd0FZbVl3ZTI4ZS14TGhpb3dMYmtvcWdtVzJ6dHVURFc1eE9UdnpNODlHRGJKUGZkYkJDQ3lEeG9PTEtwZElUbWpONGVLWVVOUTZBWVYzZUUyTkJ2d1JsMXRUQ1pZbXBKeGJXanB2ZGU5N2g4Rw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:15Z",
+      "🚀 Rocket Lab SMASHES its annual launch record with a mystery payload Electron successfully deployed an Earth-imaging satellite for an undisclosed customer into orbit ~292 miles above Earth. It's Rocket Lab's 26th launch of 2026 and its 105th overall. The",
+      [
+        "Rocket Lab"
+      ],
+      "X",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNFdJdnVFVWYwMzN6U09KdHM4YXlpcDhTckFBYzh3NjAzU1BDbmtpVVlNT2ljeDV1dHdrV2ZJMEtoZFNmVWk1eVlBU1RjaVJGX3N0cmFQcEZuLUpVQnVOU2hUVDR0bkJLaXFXdQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:14Z",
+      "Airbus officially welcomes the A220 into Airspace cabin family",
+      [
+        "Airbus"
+      ],
+      "Runway Girl",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0lXSEhyZGJaRVYyMDRLZ0lsa2x0RlpQREhYaUM1UEZIWU0yNjFKNjRvYnNrV2JUZTZyM0hZUTRjdnU0c0FrNmw5S3VGeFhqMzVzSmlLSEtPVWJrUjRCc1owQzU1NXRRTEE2MDhlUWJCc2ExQjZ6N3ZxejhabXdkbkdqUHdmaTZUV0VJd2gtMGdYV3BvdlNnNUNMZVNJY2I4ZHE4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:12Z",
+      "Elon Musk Says Late Trump Account Claims Will Get 2 SpaceX Shares, Too",
+      [
+        "SpaceX"
+      ],
+      "The College Investor",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUXlNTjYwX0tXcFpLLWVOY2NUY29wMWRoenVrLUtfeDJ6aGswRWlSdUF0b0tqTHFEdUxhZ3A1X3dVcnlYLXV2ck9HNUc5RHNacXlNNXo5RlpIamh0RGVNejU5MTFsMDNtZmVHcG5MSEFTdzhaek1pdjdaQURoUTdMQ0ZnRQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:09Z",
+      "Northrop Grumman E-8 Joint STARS — History, Specs & Stories",
+      [
+        "Northrop Grumman"
+      ],
+      "MiGFlug",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xZlUxU216enYxUm5MdGl2cWZrVUZIQl9leldOMXRDVWd5cTE1M3lUVkQ2U1BtTThNdFg1b3Rya2VKM3ZTMVdWTmoxSFRZSGNjNVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:07Z",
+      "Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns",
+      [
+        "Lockheed Martin"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFd6VXo2TV9nVW1jSWF0UjVFSHdNb3p5YnhjRllnT3pMaC1KYjdUMzFfOTRmRnpraklXcWpQdjV4bmlSYXo3RVBONzhjdno1ZzY4UTZJS3owazliUkZBSTJfSUFHVHFNY29CMnRfOHpCSjlPRnA0VHhzT0poY1dwdzBzNTRScmJ1SENPb2pnbExmSHJiMVNTVXJycTl4N21CR1E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:06Z",
+      "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
+      [
+        "SpaceX"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNDY20yZ2pwRXFTc2lzTU1NejBqOHY2T1dXTWNLX0RackhBeWtpOHQxbjZoRlZqLWFYU05qUEhpWTJGZm53cklqZmlzamZjbkh2dzNrWk8yaFN4MEJsM1AzdFlUd0xxbThQdGRjWlF3Z0l4WXN3NXM0STZkb3JsTXNyS0lpS0d4REhkc3RYTm8tZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T17:03Z",
+      "SpaceX Resumes Falcon 9 Starlink Launches After 57-Day Gap",
+      [
+        "SpaceX"
+      ],
+      "Drive Tesla Canada",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVEUEVQeVhBWldsdnN3RGdaY3R0ZnJjVXNJelppUTh1TGtYVWRibFF2a0pWMktINl9iVFlMNkhsdjdyUzcyd1NGSU54eXFKb2lQNzZVRDFMYWtnUFk4WlRSdklBQkVQM0M4TndxT2x1dE9BMEpsLUdWRFNjeHpPRA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:42Z",
+      "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
+      [
+        "SpaceX"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeHhmNUlDSDdTY09Bc3l1dEJ5d2lUSFVNeER6NGpBb0NJVHdXYVFFMnpfampoZ3hlRXV3V2RnUkVLd2hSd3VKbWdQVXlORUxNX1Y1SUdsRHZiTjlGdHlfZzJEMF9WZDc4YWtsODc4aEZhTkZRak42eF9VQXpBUnZjdm5rSV9xSmwtSmlQeFowTXRKN193bzNXOS1xSnJpMTNfbURBRjlTY19nM1FIbVhEaVFyOG5adnhCUTlQWHk5M1lSZm5nQU9leVlsclZZeGVlclR5YTBnTG91N1dWa055SmFTSi1TMUFPRjd0eGF3ZHZXakRnSkpnREFlbm9MWE51VWpEb2NPczhQNkpvYm9r?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:38Z",
+      "Rocket Lab Ends 2026 With Record 26th Electron Launch",
+      [
+        "Rocket Lab"
+      ],
+      "TechnoSports Media Group",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSE5WRGJVTE4yQnNWNGNSTElCWkd6aUYzS2pFejZTbWZ6ZGwwaE1XZjZEODNtUmllYkg4LTFaV2gtMVpkbHg2bUI5aFFhdGk5X3FieUlGZHJmNHJiUWhkNFd4b1FlbWw2NWYydWd6MHV5X2hvWG9qM2Y2dkxRaVlsSV8ycFFBREtG?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:30Z",
+      "AST SpaceMobile: This Is Not A Golden Buying Opportunity (ASTS)",
+      [
+        "AST SpaceMobile"
+      ],
+      "Seeking Alpha",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlljZmhMTlZGeC1PeC1Jb0g4X3Z0VlZEVllkNUVHdU1OcURNZllkQzdzeWNFT2lvV3M1NVBqWnJYRnhiVDRXOWVjelBzbjkyRFdDWVgwQlBTLVY5dHBDamRXNGs4OWZtNmtQdV9Jb3h2Z1l0T2cySWxLUVV4NzdVX2x6OXc5SVpjUEFSdFJjTDVUWjZqaExxdkdwS0M?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:25Z",
+      "Rocket Lab ends 2026 with 26th Electron launch, a fifth straight record",
+      [
+        "Rocket Lab"
+      ],
+      "MLQ.ai",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFNkY0xTZkFWWC15MGtHUmFJa2E1aFQ1VWxscGdhZklQZ1NMN3hhT1VWWUh1dkMwV1ZGZW5HYVVqd1hNZnhYVnA1TkpkQVRCeW9sa3k2bkZkTTVHcDVMcXhITS1XY1dHMm9mQTc0R0hhTHZfVjFLTlVoRlpkd1drdGU0QXNraGtlOVVUak5pbzdqcnJnZnc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:19Z",
+      "SpaceX patents system to route mobile traffic over Starlink laser links",
+      [
+        "SpaceX"
+      ],
+      "mediasat.info",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWlTQWx6NEZMWklKRDNhbnkwZmVPc1Ridl8xc3FKSzAzUmpINjBfYTgzSmdMZVVkOHh6cE9na2JMSGtndUxpUEF4djl1XzNoUDRNWmxfYmxseFM0ZHNBemtnbmRfQnRIUXpyVjVXb1U4LW5rQVNyNVdCck10RENYZF96Q3BZanQxRnJjcEZNTDBoX0p0U25JdTdXSlVQaHFsT2FDUjRQSTk3dWNu?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:11Z",
+      "Blue KC and BCBSND face unverified Redwire claims",
+      [
+        "Redwire"
+      ],
+      "Hacked.com",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VLVdJT2prUEhLZFlfeWM0ZnZNNngyNFpFZThOblZJOTd3alhhdWoyS053cjRVNWpsU0NVTndPdXpPUVVndUN1cV84dE9QTUF2Yk1GcmtGVlN1eFZ2NFhPR3RETHlnbGRBbmFuakR3V2hMNDllUmc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:05Z",
+      "Musk's Two-Rocket Reply Spotlights SpaceX's AI Compute Push as $1 Trillion Capex Looms",
+      [
+        "SpaceX"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GN2UxZ0NsWXJYZE9naV9xTnNKVFBUaUhtS0haOGo2Yjh5bGNzTEhyQ0tJWThWYUxDT05RQnB5eGFSdm1TVDNXblZlNEJRQWtnS3p1YXRheERlb0hfdnM4dUJjaDM2NFpiV2xQVTI1bmhfbFVpa1E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:01Z",
+      "Record IPOs from Anthropic and SpaceX, and a 466% debut: How 2026 made IPO history",
+      [
+        "Anthropic",
+        "SpaceX"
+      ],
+      "Oninvest",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVENDJOb2xTdzBoM2psQTl2RmRwY3BIN3Vkc2RBTXBDSXJKVm1vX2U1dWh3cGpmSWxMVHhKVy0xMW1ySFZIMkNaMzhNVndzMi1Nd211ak5UalVNVzVNZnRkeG5weVNGcU53d3JjX0YteGtnb2NxRzVMZzVQenhCU0dOUzNMN3JRQlNXUFJ4RnhET25ZZGxlR0F2NkIyTndka1VqTkwxNkVad0lzcF9wYg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:01Z",
+      "Anthropic and SpaceX Set Records, and Stock Prices Soar 460%: How 2026 Will Be Remembered in the IPO Market",
+      [
+        "Anthropic",
+        "SpaceX"
+      ],
+      "Oninvest",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaF9iNl9ZZmJaalV4ck1FYS1sSWRYWDBBbHVZNWFBeGY0NkJlU1psTkk2Wi1Vc085TjhQM3dFd1hORnF4eWJ5N3BuMkdJVVFKd3pHSlB2VVVYMWx3N0dsSV95OUtiMlpTNm82RWhBWjZxbjdzeDJLYWVLanlydWRNcThweHRULXlZSGtJU1BteEQxQjdZZEM4bmFsVlk4c095NWg5eV9DRU1mbkVxa0pMUGdqQmRiTzVvRGkwbjNsMWlsRk54TFNBbGtmS2lHRGRnREE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:00Z",
+      "Re-read 2026: The workers sharing in Rocket Lab’s riches",
+      [
+        "Rocket Lab"
+      ],
+      "National Business Review",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQy1GeWREN1V5TE5SdnNBajRtNXpzUW9YY0VKOHByN3ZHNGhENUZuak4tMjdVTE9yQ3hvS2RwLWVjUmxYTUJ4b1ZobFZTcklObk1EVy12Q1JHSFJKQUpyS2l2UlFoQURxNXJ1Y0VaSDBobWwzX1VUQTJFUDhaSGxXSkF5M05tUnh6VDZ5emc2blpUSjZHSTMybEJOS0pRbk9u?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:55Z",
+      "AST (ASTS) Owes $3.7B; Turned Into Shares, That Is $1.1B",
+      [
+        "AST SpaceMobile"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEhLdW5OSXFTMFhyQW5oLTRPcmdVQ080RGRNUWRhbzF2aVBrMnhNdFFGU0dTajdjSXc2TlhDT3VKWlhyNWUxN3hOY184Z3dkX29ndERhbUdnYjQzelhSb0ZLNXFMTVAtMVRkOVY2ZXh0dWpZUjgtdmhfZTJtVTUzeHNNYUpjcjdqQ182RjdYVXRLNDc0UzBV?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:37Z",
+      "The new Boeing 737 of Ryanair will have 228 seats: what changes compared to the planes it uses now",
+      [
+        "Boeing"
+      ],
+      "Demócrata",
+      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRUVOWWJHZXY1eG9QZzJqaERaQVFLbXo1Ty1wMzFyX1U1all5blVWTzVfWkMyYXZhNWpYR1RfajNlTUhBQzNXUGlXaEg1UFVrVnRBZEc5UF85OXltd05IT2Nhc3dVRGhDT3A1THpJemthZjJaYTJidXB3TC1SM0JELUVpQnN4eVhwb29EekxXTVE2WEpHSDcwWVpUNG1BTVpIY1BSSVhTY0E0bkhVVEt6ZG1XT0pxOVdlQjdKVHZ4dXJGV0t2bGJpQ1BSUnBHUWdiOXJaYkUxRUrSAd4BQVVfeXFMTTY5SlNPaGkxNXF6X2lJVmNFSnJaQkVkTGVQazdYNVNiMWRWZ0pFWnlUSEIwaHlxd3VLZkxvNXR2endjSDhsaUd4WmQ3Y25Vck9CNDB1Q19tQy1rM3hrV1lFaVg3dThoSHhsSG02RnFBTnhEMW5adDd3eWlYVFFlYTRERk9WU1RzU3l6eFlRSVZRaGhCVEVaNGZtTHRuQVNCV3phZDVDZ0R5d2NveW4tOGI4Ym8tZm1LNWlLSTJIWmdFWTBDTlgtOWJnUEVwTExuX0tZSGNhNlVqQWRhSzhn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:34Z",
+      "Rocket Lab completed its 26th Electron mission ...",
+      [
+        "Rocket Lab"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSURUWDZjM1doOG5QcFNXM3RkU05SYTVoYWZEV1FhcUoxLTdZUVJWNHN5M3p6eW5iNDljVjY2RTZDREVaTV9CSFpjLWxMalB6cEVlVThuT1dseVJsYzhPblJjbEJ4M0NCa1RFd1R1eXMzX1djS3BGUk56VXFFQkx6bXNKc1RaU1ZFMHFQNTZn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:25Z",
+      "AST SpaceMobile (ASTS): One Lost Satellite Cost $158 Million",
+      [
+        "AST SpaceMobile"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSC15R1VzeU1VUmhQTW5RcVNIZHBZY05uQmJUNG1xUlhycGp0OHNZc0lweUl0NUxpaU45TG9WaEtscEY3RnZOenRCR0R3OFBMYlZLVUt5Yzc4OFNSdTlON3Z3VjJoVXRUekpYeVZyOXcwVUctb21lRE82ckxIc09NNFhybFVOOE0wNy11ZGJFMVJIdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:15Z",
+      "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch",
+      [
+        "Rocket Lab"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUtXNUNfSTZidzR0N2I4bkJnMWlmRlRVcTlKS29tS1Y0d3dHRTFNeTFKTEUwaERqbEtzekpiSDg1dGtLUTF4RUNMNHQtVkw0dktIMzEzb214UnRzaWxCWjlrUHJ1ZDJudmZLYjdpbVJTdTNscFVkM05QLVNFQ3VfWV85NTNBTG5ta29uRzloTFNjbVZaU1VQOEVn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:15Z",
+      "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch | Stockwhiz AI",
+      [
+        "Rocket Lab"
+      ],
+      "Howl.link",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USWI5UTlrV3FJVlRmV1ZfMGZaX3RDSEQ5dlY5Uk1NeThVbEZ6b1dWdWMtSlQ4RkIybjVR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:15Z",
+      "Rocket Lab Ends Record 2026 With 26 Successful Launches",
+      [
+        "Rocket Lab"
+      ],
+      "StockTitan",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE5iaHRwSDJSeXpwNnRxQzhNUmUxeGFuUHBOYjhSalVqQk1oUGU4TE5pbE5TUXZ6a1d3NXFWT1RsSllJeFBwYUE1WUxqeFhGUFZuckMzdVhmTC0yRmZKTE80UDBxM19yLVhNTVpkVUJCdnVOWXBubHh5akZwa1hJZVYtNnNCSlM4cWhwTVVLQTNnTmJaUF9nM1JZZWw2WDMtcHNudFlPS0J4RUk0RFNZdXdzR1VmVHJib2c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T15:04Z",
+      "SpaceX (SPCX) to Send Shares to Late-Claimed US Accounts",
+      [
+        "SpaceX"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMUp6VHFOLVdKeGNsMVQ1SDZRdGpaNVJ3LUMyZXRKMVpYUkNOcFR6WkpMMzFFWXVrU0JiVFhSTkJITEktZ2ZLQVY1clYzaFVWRU1sTGJJVHFSZ0R3Unc2Q29CRFF1NFNqNW1sTHcwYi1wTlRWYlp5MldSeWhKcE4tazlsMXY0a2FIdFNUUWFvUDhYakRqWU1V?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T14:50Z",
+      "NASA Says Its Moon Base Will Need Military Protection",
+      [
+        "NASA"
+      ],
+      "Futurism",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SzlQa0JpSlQyb0hHR2hZYmxMdkh3UVBKYnZVTzVuSnVKZ2dzSV9MY0dYQ3JaWW9oVGdIVF9XTjBtR1Q4WTBGUTUtaXBtck9DY3dkYk5EdWg5OVNick9oVF9pMm05U0xkSUVLazN3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T14:49Z",
+      "Rocket Lab Locked In $63.61 a Share; Its Stock Is at $56",
+      [
+        "Rocket Lab"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm54T1pvSHRXZjkyanE1U0Z0N1JZSjFoOWtZaEZ3aDlHWURIRXZxYV9falU1dGt4R3kxT0RCTHl0enIzUm0wOEJ5dk92VkNmUk5BNUNORmtGV3ZZRkxpTDlMU2VVY2laYWRUOUxMbGtOb29wTkhicEc4NDM4ejF0UTM3ZVQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T14:34Z",
+      "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute “at a Premium”?",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbjA3TWJ5bXRYbTMyX2g1MFNsY0xZUXVXV2JzRTZ4TTd4Y2FsNmo0TVRJMGtjZE9QUHZZRzhuS1FpLWdkakgzV3Z5VUdZenJqdFdKVXhVY0VsT1FEQktDN2N2dUZ6WUtuelJSSnRUeVFKX2JOX2dJREJ5eEt4bnptakJ0YW9TZ3NSVUZzYTZHeHhRRVpKNnpPVGVyNnJPZnRrVTBHWHhZdHEyTWFOZjcyYjBDR19mTmw1WDBHNi1VWWZ6WUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T14:31Z",
+      "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+      [
+        "SpaceX"
+      ],
+      "Payload Space",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T13:59Z",
+      "Parents claim 1 million Trump Accounts in a day after SpaceX gift",
+      [
+        "SpaceX"
+      ],
+      "The Next Web",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0NCNlg5NmxUQzIzblo5QzFiT3BhQWhOR3Vfc185NktFNkYwdi0waXkzSTVSb0VmaGMwbUFHSDBKU0k0VzVKeUlQNVoxM2t4RU0zMmJJa1UyNzZQQTVFMnBnUkZVMFJXSWgwa1RaM2FlTVJ1NUlxckJxbXIyT1NDSVZHQU5GZC1ZVVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T13:51Z",
+      "SpaceX achieved its first full Starship recovery on Flight 16, returning…",
+      [
+        "SpaceX"
+      ],
+      "Buttondown",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FbGllUkVZUC04ZllTaWstM29pLXRISF8teXJRaXB1MnQ0NG9rYkdSYmdVVVBBRUsyaWtCaXd6dlRJcnBta1NGWVVXNXZjMXZrcG5UOGhsb2V0eks3WHZNTzhXd3pVQTh6eWNyVHBIcEk0R3djMEg4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T13:20Z",
+      "Elon Musk's $50B SpaceX Data Centre Faces Four Appeals After Proposing Expansion to 1,351 Acres",
+      [
+        "SpaceX"
+      ],
+      "International Business Times UK",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RuV0VtY0l4bkdjMDR6Nkl3VTA4OUhkMnFzNEw1dkhGS0hvbU8wYTVZZ3lYUGV3NEpZa2h2M3REOGhDRFppX052Z012OXpQNmJySGlwU19HZHQ4ajN1VFM4NXEwU0tWcGhJZ0U0UklVaFNGR2ZaSVhtenFheFNxaDVDTEM5bjBFc2lhQ05XSU92bm9xVXlMY01JQmJzLWFEMExRMFYyZE5LYjNtX2Z5MDNTaERqZG4wSXk3UGh0d3U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T13:17Z",
+      "SpaceX $74B AI Data Center Plan: Texas and Arizona",
+      [
+        "SpaceX"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T13:16Z",
+      "SpaceX (NASDAQ:SPCX) Stock in Focus as Elon Musk Expands Share Giveaway After US$2.8 Billion Donation",
+      [
+        "SpaceX"
+      ],
+      "Stocks Down Under",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTFBka3kyZzBTYmFya25fbkVKbmRhQzBha3V5b1VzUHJqMmJ6X2hpY0pKbXdGeVh2dG5OdE91U0pLU2Y3aGhjMjE0d0lKWlhnRUtJWDg3aEI0QWNleHF4djBuZm9ZNTYxbFVUNnJRTWtyMS00SDhX?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T12:12Z",
+      "Lockheed Martin says Australia will host its first guided weapons factory outside the United States",
+      [
+        "Lockheed Martin"
+      ],
+      "Defence Industry Europe",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUkzM0tQMXJsenlQLTNoc3RHQmNyWG9TdWVrQ2xsb1JCS3B3NzRLODhaeXBobF9xZ3JRcDVNR0hNbS01WWdTR3gzUVJPdng2ZkItS2YyMTZtNHFOM2VqelBxUFdUQ0k3dk9HLVpJdXNnMDRMNTl1N1JPdkFhRWIycXVYZ2hqUFJEb044YlBuQW9tR0o3cDlEU09kSEF1UDdWM3dNTmtVaWxlTjV6bTJ3QTVBWmJFd0taTGVyM0xNMHVPZDcwOU1z?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:58Z",
+      "Musk: Grok’s 3.6T Run “Would Have Taken Over 6 Months” on the Old Stack. Anthropic Should Worry",
+      [
+        "Anthropic"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZS1tYjdOcGYyTU1VWlBaQi1XMDVvZ2hqM19NMFlHbDVJN050STZDa0FqcTZkMWRERDZrQlFyeFBiN1ZoZXl4ZGJtbGRJM2hnWW55Z2t3b2xvaGhkTmdqZm5yeDNUYTlVUEZHTEtQajUtQWo5RkJNMXN5WjE2eTFfcmtsVktuNlloNlBpa3hlZ3VQMkJDOFJMc3RtaE5yWnAwNGlpYmswaHdtY240cnVHRFBON3pLazA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:45Z",
+      "‘We Caught the Booster!:’ Elon Musk Celebrates SpaceX’s Starship Milestone as It Eyes Historic Double Catch",
+      [
+        "SpaceX"
+      ],
+      "Yahoo Tech",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTNDMVJqRTVSMGFiZnhGZkFwS3RqQV80MEQ2c0pZcTdPdzlqT3h5akd2WEFYM05URzJrVG5IUy1Lb1VwbEg2ZW1fTm92OGJPZU5qMG1mZHBNZExBLXFndnA1OVR6RHNkWHBjdHJ0NGxsQUVHZUJ4WkxFdExDRFNtQ3ZKUGdzRVIzbC1USFpNNkF6Z1kz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:16Z",
+      "SpaceX receives patent for laser technology to reduce 4G network congestion.",
+      [
+        "SpaceX"
+      ],
+      "Vietnam.vn",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEVmREJpM0pyaGpXcEcxTlhXd3F5UTdTSk5wbDlycEY5U1kxYjd1QWVKdnFxZTdwaGQ5ZHFMVXduWVF3cGpVbVlGYVVzQWkzOHNIbEw1VXBPRnVwZGZObFVmUGg3eUJ6eDkyU0R1YVdhX3N1TXh1alNwS184SllJVzMyQlhONS1LY1dGYjZ3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:13Z",
+      "How to research SpaceX (SPCX) using filings and company disclosures",
+      [
+        "SpaceX"
+      ],
+      "Yonkers Times",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSE5McnhtZFl5TUtxUWhTc1daNFZzOFoyR1RXVnFhejgtckhaNzNvaHhxSTRFSzViYVpXZHptOV8ySkRnQTJQbjBhY1J5YlJQVTFMblVaVGVoSVl2N1l0MVhjSnRkOGRpS3d2cTA5NFdZZXBVb2lzeEh3M2RWcFdIcHZrOGYyS3JqZER5aU9JUmZtLVRMeUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:00Z",
+      "SpaceX C++ Rewrite: Why Grok Left Python Tools Behind",
+      [
+        "SpaceX"
+      ],
+      "Tesla North",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRVJFS0RvNGxGaUdqWEZjakdrelR1MklENXo5eXFZMkJKWFBhRUFaSWtqRU5INnN5TTd1MC1ZVzM2WWtsVVVyVUlDVE1neGdEWG9OTmJ3akhWQ0tGOFlHYjZRUTJ5ZmtqMHlKTW1WblRVa1BZallVd3VZdzB5YUt5SWZlc084VkE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:00Z",
+      "Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in Economics",
+      [
+        "SpaceX"
+      ],
+      "TradingView",
+      "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ2tra0llcF9SMU1tcTFQSmszS1JjUHdsQWJRQjZBUW9jcnc1QUdxYWpKUndCS2pDNXpnSVp5YUxZS0lYUFVQUHc0aC1qckZ4OEMzcnE4S0JtRU5Bb3hWdTlqVzVkMmxzRTVCemduYW1hZWpUS0c4akVtY3RxeFFSc0wzRWpMOG5nS1lFOFZaazhWQkZfaHJSTktwWWZfb09iYXp4blB1NVVDdWIzbGVueFRCSkJyNnQ4cHBteXlaNU41N0JIYUVCVWJYbm5HUUFlRVE4S0JXMWJWLVpYZGk1Vk9mMHFPVFE0ZWxBTXYzQkNGXzQxV2IzeDZHUjQwUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T11:00Z",
+      "How The Airbus A321XLR Is Reshaping Long-Haul Travel In 2027",
+      [
+        "Airbus"
+      ],
+      "Yahoo",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUliR29yYlh3d0Zkd2hGTlZEWjNHRk41M2VEbkNUMTNleXhjUlQwbU1STU9PZUJKVl94TldxWnpjenV6NGQzaGlsdXZOakVnWDFDQktrYm9wSmJ2WXdqWko3d3hRbTBUUkROQW1sN3I5QXBySnNIT2Z1X210T21RSlVCOXAzWXd0YnpsWTUyVW5MSWNpaUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T10:47Z",
+      "Equatys awards Viasat $2.6bn contract for first 160 satellites",
+      [
+        "Viasat"
+      ],
+      "SatellitePro ME",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdy1UcG8zS3JiMlZJczE4WDJVRTVxQVEzZWo1Ml8xRnFibVZBa2szTHNOYUJaU0FOVjB4UjJlTHZLLUEzaGZsR2FGdzZDVndGUHQxek1BcGJxME1SRDZMbjhCYUZIalo0MlQzOWNLRTRqLXRFWjBsRXFpcXhYR3F6SDM1WFVEZTVhMFFzZldyU0FVV0k1cUFCeWF3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T10:43Z",
+      "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire",
+      [
+        "SpaceX"
+      ],
+      "WEEX",
+      "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSUlabVFSa2JHUHpuM0dKX2FCN3ViamJ3Y1NmQUF2bTJQTV9JUVRMeWx6XzhDYkV2cW9fZFNaSXBNSUswQkMzZjg5RmVybGY5eWRXSGw2cUpJUjJtOUtrVndnek9UYnpab2NaLU44SW9LVDVIQ3ZPb1lNNjZHa191QVkzOVBJcmlJN0FVN003b3l0OVUyT2xZUEJhQ3FsYnc0OS02VWp4N3RDNEVqMS1MRmxwdmtYYXpSMmJLTEJHRTR1OXIxd3JwYzR4RVVYNnBrN3FSenI1RVAxNXdSa01Yc1BrRXM4eUx3UjBHZkdENTU5d0gyQm1oX3BLWQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T10:02Z",
+      "SpaceX trades near $155, about 12 times next year’s sales",
+      [
+        "SpaceX"
+      ],
+      "PrimeXBT",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1l4Z043NEU2em95cGh1RU0yRFVtRGgtd0tTSXNCWWpLV3lReTMxSjNLMmZXMFZQOE9KVl9pWTR0U0tXUGZqcUFsYVUxQVhKUFZ4VlQ1WWlpOF9lSTRUMUhHSGdqbFk5QzE5TUMwLTZFS1hlRmxiUEJoTjNDckFWMzdPQ09BS2c4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:59Z",
+      "Musk Promises Two SpaceX Shares To US Children Whose Investment Accounts Were Claimed",
+      [
+        "SpaceX"
+      ],
+      "Arise News",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1dqSkpxVzc0YjZFemlRQW9WYjZvOEJIM254aXNlR2pubUs4ZThyVWJjUmlEajNKRF9kTVpHMjd2RTVVSlBfR3ZrUFp1Sl9fMk5HN1YxczhSSVIwNDE2SGhmWFpFcExXNjdsQnBVeDNvOFkydElhZnRzblFhekhnUF94TzNfcjJ4WWNaWVlkdDNYdGl4aE5XSnplalZ4Rk0taFlTS0VhMlNJSWM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:48Z",
+      "SpaceX Stock Valuation at $155: 11.5x 2027 Sales",
+      [
+        "SpaceX"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDgzeDU1WVlYc3JuMXdqc0hCYUtQMkJZWF9WUDAyU0dEWERtZXRHZ2ItLXBqNVBaaEJnMWs2T2ZTaU9vcW00aXlRc1NkOVhSaFRZNmR6VjdUdDV6eU1LYTUtQUxDSGVlOEFpR3ZsaHBtaFJ2SVlnT1hRRkhsQVBwODlrM2xjTXZDZ3c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:45Z",
+      "SpaceX Launches 27 Starlink Satellites on B1095 Flight 10",
+      [
+        "SpaceX"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR09ZemlCZlp4eG5sTEpzUXdWNTJtb0JLNTU2RmxSOTRvWGJRbTFSQXFVM3cwRFNvbHJNd29XNzFkTGM5MFVyRElnTDFieEYybUpxREdUdDNDYUZqdG9Tbl9wNVJrSTd3bVVIUXNzUUMyNGEyd1gySGhHNzNJZVgwc25DTFkzeWlCcUUxTV9DeU5kUnRyd1pkbTZ0dng?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:35Z",
+      "Air Astana Connects Almaty to Langkawi with a Fully Loaded Airbus A321LR",
+      [
+        "Airbus"
+      ],
+      "Aviation A2Z",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pqYmwzMzRDRjNoWTFKaVFPaWExY0lTa2JWc3BnQUxoQkJyVERCajVLUjFNZHIteGJ0QzhzV25Kay0xbEtqNkRMTVhXZjFjRGZzNnhoWmxqMnpvazFTODlLazg2cmhVV2xlVTVpOUt2b0NaUmRxLWtxUkJjS1JNTUs2alYtekhiSGxUWA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:30Z",
+      "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+      [
+        "SpaceX"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ19GUUJOVW1EVXhfQ25IWkF5cXluM1paRGkycWZmOUJpLW15SFVqX040NjQ1VWhHU0QwcHdjN3pZWEUwUzlibWQzUkhhR1pSRC03ZnVwc3JBc0YzeFRhTEh6Vzh2OElwS0I0UEVCbmFSU0hBLXF0M3VMdDZyM1I2bG1rX3VjQ3NJVktFb3BFUDZFaVQ0c1JjWHg4c3FRZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T09:14Z",
+      "SpaceX Recovers a Full Starship for the First Time",
+      [
+        "SpaceX"
+      ],
+      "KeepTrack",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE5rVkNWd3c1WUNDMi0yOTd2YjlMbE1QMGt2Ui1ZUHVOY2JZbnFNMFNrOE13aDdyQ013enAyMHUzYTBXNEZUdUp5MGR1czRCUDBvTXp2Yk1hSFRlTUtraHV0SXpwdm5taW5RN0tFcFdLWTVjQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T08:53Z",
+      "Cramer Dumps 30% of Nvidia Stake, Pitches SpaceX as the Better AI Bet",
+      [
+        "SpaceX"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBib0hXYWZuYjlQVjRvNHAzWHpyUG1DeE1GWVdYcjZ2WUVwNm5NWnNwYTVyYzZvUkdrRGg1WmJJRkh0Z3dkTGtxSzhfTGlVWTZaRGJGQVZVZ2lFQ0k0WnQ1WkxOTm5PNGFJYlhkSkdHU0hCY0hlb1E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T08:36Z",
+      "Space News: NASA’s Hubble Telescope spots host star stripping planet’s atmosphere",
+      [
+        "NASA"
+      ],
+      "Lake County News,California",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZTQ4UVpxcHRtajEwanM5SVJSU2JhdTRUTzNzN3h4VHJlYmFIU0l0Rk5NaF9nUGpNdDlRekQ5Sm5fdUZOWXlDV2d2Zm5rNGgtamJua1ctMmNBUUx1YWI0MjlFYkd2dExfUnBzR21qX01UNkt2cDhfUUJBc0dsanQ3N2VvTjB1cEVEWmpzRHJVWC1GZ1NNMmMzUXZ5T3BJb3NGQTFDb3QxN3k2QUxKdGg2bTVsRTA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T08:34Z",
+      "iPhone Ultra Foldable: When Apple Decides to Break Records with a Thickness of Only 4.5mm!",
+      [
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX0hNNDZBN0lLNkNhbzVFSzEzLTRJeUJUdUtoR1V6WHpZRnhkbWpvQzc0Vlo0RGZEZFF5dXRTUzM4ZWQxcTctWnBxdnpOeEVqN19EZ2w3T2ZzaTRSVm9WOWFfUnQzSDhhUFZTMzlfbDVuaVlCa1lkYk5HdUs1QzJ0a3Zyakd4VUlhUU9XX2xuejZ4UURUb0pKNFZ5QVBBdFFQZHhNcUZLbE1XRXhtZ2I5WVNKblVKTHdUZHIzYjNxMUFBeHh0Y1NIMGEyS1BZNk01bTlFMG1B?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T08:00Z",
+      "How Many VIP-Configured Boeing 747-8s Are Still Flying Worldwide?",
+      [
+        "Boeing"
+      ],
+      "Simple Flying",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUVsaDNGdnZjc2FkQTZjUlc3NzV2MXVrRU9TX2YtTFJ3c2ptQ0RXeHVoWGZCQmVGT0ZEMENBUTgxREo1T3R2MFRJak9iZTFxRnROX2wwM0xCWTRoM2oxZjYyaXlnRHJ4ZjNGRmdNajF0bC1lZW1IV0M0NUpXTWpUQ0M5VlNUSVptNDZ6YnNmRQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T06:45Z",
+      "Starlink rivals: how many satellites Amazon, China and Russia have",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "Around Prague",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTZZR2VZaTJtZkoxOEt5T0wwZ19IdmhBc0o0aGdMbEdkSjdoakJsNTVPZnBXSXdSR09lc09NUDJqcDBWeEpWWWJyQ3JVZ0NVcnI1VXRmNHJUNFF3OTlzTE5zbzJKcHdPd1d0OS15cVJHVWVzWGZQOWJDa3lydlVwUXA3dTdwNGVpN0Q2NFJZV0pBUVllLWZtZkFBYmdnOWZIdXhJZTVwZ3BHUzFnczRjcS1vTUNBSDJ4ZFI3VQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T06:40Z",
+      "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+      [
+        "Anthropic",
+        "SpaceX"
+      ],
+      "Nasdaq",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlZOWDJtcUxOWi1qNGV5V1lBQjZrclppcEZaZjVXN2dYYzlzTi1VZnBaUGx0WkdlZ0VqRm15RFJGRV93SGpoSVhIcUJZRGl5SHdjcFdtaEVtTVBlMVdLVXNHbDdOUHJOZHJOZmZmRmZzSmJBaHAteE5LYkNkZHJKa19venU2RlNOSWVjN3R3OHJ2dFd6TkFvOGhQUTZ5Ql9saWZuNE5hdnJ1QVVHbTZxTzI1X09haTM5QmRqSkxzUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T06:33Z",
+      "Anthropic’s SpaceX computing deal has expanded ...",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZldxM0RFajQtYzdZaTUwY3EycjFiTWdLVGdFOEs5SFBkOTZyMUZTaFRsXzhRZXhBdV9LN0JwWmdPWG5SMmg4MzlRUVF1ejd2Wk9CUTljMFBxOHp0dTBRc3l1aWtBd2tsZVpyRHFfaEVsTGFDQ0o4bllJOFUwekhURm5veThIdm1VWlZwSA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T04:46Z",
+      "AST SpaceMobile Stock Down 62% in 2026; Sold Shares at $97",
+      [
+        "AST SpaceMobile"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGlCQk9zODhTNVhMOWNReWNnd29QU3JCNVVxSXlMTHNrd3NJdjBvV3lTSFNhSGQ0UjRJbjVTRE5TQXF4TEFDcTlubXg0Wm15Sjk3VnBzVUw1R252UWFORzk5bDMtYnNuX0ZfTEYydHFNRmwxU3BxR01WS2pNS1BHOWFxQkZZY0ZDbGtrVnd1aUxaNktk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T04:31Z",
+      "Anthropic's Market Cap Hits $2.099 Trillion, Just $8 Billion Behind SpaceX — Eyeing No. 6 Worldwide",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNGpzb1gtUzlKeWhNb080ejlSLUpXd1FuUHpxY1YtMHpGV2ZwdW5UcFFWZDUtNEYyckVFOWF3OVZXWm5BVFZpbEpMaEN2YnpCWlNVQXUwaUdzc0c1cVJpWGhtWEdxS1VvWG9xYUFoYjI5bjMtTEE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T03:27Z",
+      "Analysts see Amazon falling further behind Starlink in satellite internet race, and reason is that the co",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "The Times of India",
+      "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNOTFSWHZiUlBMZVNZQ3RpS0pTWC0tUXc5VXYxY0dDWm1Vay10RExVeHhRclJsV0dDRkpDNlFueTVSbVVFc1NQbkpMN2ZnenZGYlhOUFByQmJMcy12azgwOWZkZWdhblNhMFJ0QXRMRk11cFpFRDRaMkRxd0NYOFVYTUhNQ3ljWmFCSkRBRFppZ1ZsT190dWJoZXNUa2lGWTdnTkNva1ZTSXpjcThMY2c1TW1zMFNWYnIzLWlfU291ZWJfOU1PTmdHazE5RE4xRkhsdHg5dDFwVm5fLWtobHJpQW54Zjk0bVlLOHdpakJYQWo1TUdnYkFlVF9nekZFNkVrdUo2QmtYTUkwWWI1b2dPREdqUE9EeGtWSE92RDhmd1p2MzRvQXF2MHMxS3hlWm9ZNUJVbEljUzNuVlNNY19sbHBzOVV4cHc5ZjJTZnZVMkoxYk3SAdgCQVVfeXFMTnlBVWxpZmlHRGdTa2JNQWRYNTNkQ1JnSDNCdk91cU5PWmJMQnNqbW9tNmRmTUVpcVNjWDhOUVRCNlVtemN4M3QxWU1lMmt2VTNJUTM5eG5rd1dWeVBuMnZHal9wdE9Db2dZVTFNc1ZsRjRnSktMdHNYek5fSGhSdmVCX3ZHc3EwWHpwZ1BUandFQmlMbEFTN3V5blR0NzdnOHlWWUZzdHg5V2VqYjBKdG1XUlV5elp2MlNtVFVxcnJxRXJjMF8zTEs3YWt1R3dIVDUwT0RlcDJLQjczRlNFcjZILUxhSzRibG56cFF1T2E4djRMZ2lscEN0Z0JCYmxHbE9DejBkbHFocS15SUlZZUlXMjhvTll3YS1OTWdGNnczZ2RjVFpWNlhLNkxMYkFCZzk1XzZGWnQ2ZkxQSHQ1aW5tSVZQTVdpVGZVTWFVTW1PRVA0cnBoT04?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T03:06Z",
+      "Q3 2026 BlackSky Technology Inc. Earnings Call Transcript",
+      [
+        "BlackSky"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0TjlCcjJZWnVoWWtfQkhGSlNRTkdwZHB5OXR2U01RVFR1YkJtRTJjWW1vdl9INDdiS3M3aHctazg0QUFHdW1UcXN6MlY4bVpBTHJjbmZqRjhhbmdUQ2JJY2FqU094a25C?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T02:43Z",
+      "America's Three Biggest Carriers Chose AST SpaceMobile (NASDAQ: ASTS) Over Starlink, And The Stock Still Trades At A Deep Discount",
+      [
+        "AST SpaceMobile",
+        "SpaceX"
+      ],
+      "Foreign Policy Journal",
+      "https://news.google.com/rss/articles/CBMihAJBVV95cUxPazBoVklMUkZfYXgtc0NkVS1aeF9WRUt4bnJNUVZxMDBPTWFOUjgzUmVwbGJHYWQ0Q1RVV25oMDRzVk04V3k1dmN3NEhydGpEcXhQRWd2LVRNQWN3QUdLY2IxemhqZkFzRERMUWxVV1EtdEdaeUMyWUM3enFPZUVmRWZITDNodDJ1WnFQYUpZMHdBNTh1QzVFN3ppeUk3WTJoZ20yNFRxZnB2bWZMX0RBaUhvb2dsX1BRZ0tXZ0xaQTFsNVR0bjRXb1BfSEl4V0V6clVEZnA0aTh1dkVHNjZnQ1JSeDJZcjVhaVNNMGZ5NnVabDNhdzNoWlozV0FZRXRRRVJCZg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T02:30Z",
+      "Neil deGrasse Tyson Explains Why Elon Musk’s SpaceX Will Never Replace NASA: ‘That’s a Very Short VC Meeting’",
+      [
+        "SpaceX",
+        "NASA"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWG44ZjFEeU9hUXVMQmlfS2o5eXlHY3V6NktSbmpNYWVKZW9hSFYyS3dfMG9aWjNMSmoxMXppZmMwdDBRUFdtUmdwTGpYUmtuWWNpQ2t1d0N1M0wzbDZIVDZYMXJvV25BRDdSNjllbWFoNEdoRXB6dU92bEloVnJfTlFZclVuWGFEU01tZW10YnhaV3oyTmVzOA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T02:19Z",
+      "NASA’s Golden Age: Historic 2026, from Moon to Mars",
+      [
+        "NASA"
+      ],
+      "North Texas e-News",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TUnNpS1dkSURpM2xtZElfcUpCRXVGNVBXcjRNWnNyUnliSXNnMS1TcnR0ZmFHYmVFM2VYQmc3RFN6ZDljbTRyV0VneEJKZ2dXUktiODZzVVhvYzNxVFpWeWhjN3BZVGExbXJfcVVB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T01:51Z",
+      "Musk: SpaceX’s AI Is “1/2 the Age of Anthropic.” Anthropic Briefly Passed SpaceX. Can Grok Catch Up?",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXQ0eTh4RHBzWUNrTWVuXzJnOTR0WUcwZWJQb1VvMlRoR0dNTDkyUEhWTGNOaW9jcW1aRHhRZEp4ajlGYUJfYlMzZ1BRbkFzb1RhLS14ZnkzeGJLNF9jUzNqc2JPdjI0UTlmTTVWeE9za3NRMHJjRDZESm44Y09ObTc5OGpWbXA1VXZkZEJOVDFaRGtHcS1DdUhqQm1aeXZVd3Z6S0pmS2tWY3otRTlCYk11bVNOVllyZ2Vz?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T01:30Z",
+      "SpaceX (NASDAQ: SPCX) AI Compute Revenue Surges 830% As Rocket Lab (NASDAQ: RKLB) Bets Everything On A Single Rocket",
+      [
+        "SpaceX",
+        "Rocket Lab"
+      ],
+      "Foreign Policy Journal",
+      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOFdmQ2Vlcmg5RTB0enlpX0h2cDBsTFBIOTNvUGxuQ2FTcDFBNENfYmhwSGE3MW9oY2hZOGdHM3AxaXVVQVdBMGtVSWhlcFBQU1k2SzBZdGpzMmZNVFJpWmxKVVA3ek5hQ0o0LWRubFF2WEJja3R5VlBLY0g1ZnRHSTVqcVY1Y0xSZzZJWkx3NDM0d0hFbkpiVGs0QTF4T2VEVkFNckdPV2ZpWmEzMW96SmV3dmJ4enFONHF0eXFvQUt1V0pFakItNWlGSmMwelZXQUdZbnYwcEE4WFZ1T0toVG82UEFOSFVDdENCeVE3NA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T00:05Z",
+      "Behind Blue Origin's 66.7 Billion Yuan Series A: Can Rocket Launches Support a $140 Billion Valuation?",
+      [
+        "Blue Origin"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cVZldDBiZjZMMHBJQWNWTV8xSk1jNWwzZ2hLbzA3djFMS1ZOX05FRDFyZllwZ29lbGI0cFZJZ3lHeUdkUUJ1LTUyUDl3b3hKYkluYmF6TE1mTG53WnpVUjJQQ2FkejZ6TFFyTV8zbF9HRVlPTUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T23:42Z",
+      "Rocket Lab's (NASDAQ: RKLB) $8 Billion Iridium Deal Reshapes Its Business While The Stock Trades Near Annual Lows",
+      [
+        "Rocket Lab"
+      ],
+      "Foreign Policy Journal",
+      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMVM5YjhBdGNkcmxDQmxjVUQyMHdkai1sVXdZb2xGQ1RqbGl3Y3llZzlxbnljUVB1U3VDZk9vUGM4MUtRYjJxTFdJeVBCSTVjTWxUdFdXU3g0M2VqNHN2d0w2Tzk1dmpVbENxeU1oRUl4RGZNYUtYNzYxWno1YWY5RGJfeGM1eF9feEh3cHc3MDV5TThwY3l0YWIxRmlpd3E5dW1qSXhZZUZldEhiWktTSzAtZURyOEE4VFVTUVZnOTNUT3RCM3pudTgyTUJoRXR0YXpkVlFIdWhoNnE5RC03WFlMRmN6ajFPYjA2cUpR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T23:28Z",
+      "NASA prepares three rocket drones for the lunar south pole in MoonFall 2028",
+      [
+        "NASA"
+      ],
+      "Foro3D",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEIyYmZmSy1fb0p0MlItUW1UN0FNTWRCbXpZc0hFS1h6SUNxNjhqTXZ5dUp0eG93aGxoczJ2eGlTb21UNHBzbUJxeGhsMUJsczRsTGdnLUQzQ3p0cDNTSE4yd212N0dRN3VUTm5rOTl4OURFNklYekpWR3FhakR3cXp5NVduUmd1WndzZTVEY2otWjhaQVRoYS1mSU55X0dRZ3Bvd0FnQW1fRk1JWFlfSw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T23:14Z",
+      "Air New Zealand Slashes Auckland–Houston Capacity by 36%, Replaces Boeing 777 With 787",
+      [
+        "Boeing"
+      ],
+      "Aviation A2Z",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHI0ajRVOUZ1NDdPb1kzUTZtLURTTnZHR1E3eUc5R3dTV0NXTXYyem05X2JlelJ3MGY2dms1SkI1X1hlelhlR3d4SEJZUEJrWkRYUHdueDVBd2VjN1VuNEtMckh3YmY3UVlhYVJGRjltRUwzMHlRTno1UzNCMmJKaDBSVS1ULUsydjREUHloYW41WTk3MFVpTEJRcw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T22:00Z",
+      "BlackSky’s latest spy satellite returns first images",
+      [
+        "BlackSky"
+      ],
+      "UK Defence Journal",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFF4dnV4cmVZRC1RYk92OWFSX2dMaDRTMkk5X01JYU9DQ3czdjVhcjh4X2I2aVVUV0hocHdvVUVCSS1mWl94MXIyWk8xenI2U2dUSE0tdVBGYW9BMUJtLUZONGI1S0RaUEhVOEFsZXJmRENkaFgxZnZqeTZhZDRPSk5QSjVwLXlFRFNSNw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T21:59Z",
+      "Lockheed Martin Australia marks Aegis support milestone",
+      [
+        "Lockheed Martin"
+      ],
+      "Asia Pacific Defence Reporter",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3ZrQkNlTW5PcXBWMmM0dlBPZktodVlFSG5LbnFDbXNjbHA1X1V4SU5JeS1CSGx3U1F3SGR2UU9BVnRUMzFtUzZQQ2tPTzJDR1dYdHZMSnpxR29mcnBIY3ppdmQ5OEVXNHEyODJtTlBtamVjdGw2NXpEUDRwX2hfdXhoMmx3aTItd1ROOTJvUjJsQVU3M3RSRUJsQUpxdGlSWHc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T19:26Z",
+      "Anthropic hisselerinde açığa satış yüzde 19'da",
+      [
+        "Anthropic"
+      ],
+      "Borsatek",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yMXJHVE9nVkJ2RUlNRlNCN3Q2UVhoa05IRGxHRHRZamkwSFVYdm9lVF9MalRlek1LbWNCWVFpR2lQRHRxWktaam52X3JqZWgycllpb21jbl9zZHdmZUh1NGxpN19QMWs?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:52Z",
+      "Amazon Leo falls short of its 2026 launch plan as Starlink keeps adding satellites",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "Howl.link",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Zek51MG5RcXB4TUJpdTBxWXJiQVQ2NXJ4QkxPX3M4OS01dDluNHBITlJjSEdSdHVuOVc0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:45Z",
+      "Apple Watch Ultra 3 Drops to $499 at Best Buy, $300 Off",
+      [
+        "Apple"
+      ],
+      "AndroidPure",
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EbUNGR0MzaWwtM2tRSmdWbjlQMnE0c2NxenlvbG03bmN2V0ZNZlJDV0tKVEtBREk3dHdITnJpWFp6Q1IzNnBXZDN1X3M4VzNZZXV0RTRSUkNYdmxSQU1qMm1rMk5BLUpK?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:35Z",
+      "Intuitive Machines trades far below SpaceX’s va...",
+      [
+        "SpaceX",
+        "Intuitive Machines"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmx6YjdlX3hJbEttUi1BTV93T3QxRnlraFJVdV9Ga1U3cC1OUVVfTHBvbVlkejBwcWlEM09lRDItaTNNUm9FZUluMmFNUDg1bF9jNjh1WGhWNERiR2pTWUlBUWpQdndaTVV0UHJQWTRQbFoyc3laazZrdDhwR2p3d0xBU0Q?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:18Z",
+      "Musk: Grok 4.8 Gets the 1.8T Looped Model That “Far Outperformed” the 1.7T. Anthropic Faces It Sooner Than Planned",
+      [
+        "Anthropic"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVAybmludS1WR0F5V2FqbFV4N3Vkdk5EenJYVVh1WHlMLWswME5rcnpxak92blZRVmE2YmJhdUpYaDVSU3A4SExtZlN4U2g2WlpjU19NVmRJZnNPMnJoZG15ZkQxV0t5M0IzLVZaZW92UWYwT2l4alFrTnpETmlJS3YyZnZRSERrMXN1bzlhZjN1cGh2eEljS2ZQZFVUYXVrX1NpTnZhNGVMNmVxeTBVcXl3WXVtYzdCb1l2dHZKTXBoRUpxNU5SY3ljTmVDZlpVcXc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:17Z",
+      "Boeing adds 787-9 orders; production is the test",
+      [
+        "Boeing"
+      ],
+      "JournalArta",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGo4ODgyc3pUUmRRWUZIVVl3NGM1WTRpMGZLTWc0UjRXTS1Idkk4a2VoM1hCMXZEbUlyZ296RmtOQ3FkN3JPTjBGUmFMYU0zdThLbGRUd0txYmRxUXByQU1hMkI2LXlISk0xZ3VQaHhvSHF6X3FCRFVIS1hqR2c3bllWazhwN3MtRE9Sa2hTLU95el8tUkxTbHJjUXZ1SFhWWlM5Um95eXQtTURnc0lxRTVUYjhIVDcyWXB1TjJR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T18:05Z",
+      "Stronger Dollar Shifts the Earnings Case for Safran and Airbus",
+      [
+        "Airbus"
+      ],
+      "JournalArta",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0lTN3J3cmNGaFk1Nk9SS0hZN3d2MWZvb0ROWHluTVJxbW5Uc3RxVnB0OXRkeTl4cEVtVTk2RWxhOTdvQzJTRUpXODByTG5HNDFkUVRoWDdNNGJOU3RYQV9XZ0ZGdHgxcHFXeG9zVG9SLW4wYURSR3dCbjhoSHJoajdHcUJUTmpmWUNWQlNWU0Q3eGJXdjZRSXRvWDNEWUhtQTVZ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T17:57Z",
+      "Apple Watch Ultra 4 Leaks: Thinner Design and a Battery That Makes You Forget the Charger!",
+      [
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdjZtaGNJS25xWXdoU1o1bGVhUzVwU1cyemVYWTJkTUdoN29Va3ZqZHNhelRzQzRfa0dWMmpZTFlmZXQ2TE5wUnRJeTdpMDF1U01KQVlIa0ZOamdMLS1pOTlQazV5ZkhNWWMzRHI4MThHVV9uWWdvdEpLam5CNHhKYUhwU0hIU0o0dmZFMTdmYXZtdmhjUDdGeVlSR0NBbmVtTzIxcnJ3MVFSM3JHOVhaSjlGZ2pYc1R4NURKS0hSMXlJTm1DNlVSdENPNEJ6YXBLV09BTDdR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T17:41Z",
+      "Apple Watch Ultra 4: Secret 'AppleMesa' Feature Leaks.. Are We Saying Goodbye to Passcodes?",
+      [
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFdNcGp1dnc2RnRGY0JPR3BYRVdyQnNuMEpWRWxuZUxqVkpZMzdxVDFlYWJZXzdfd3NzeFR2OUZqR3Y1NlRtTXJPTUw5RVQ5eW5qaXhSZUFmRFBTLWVqMDJNS0R1UEVrcHpSQWZobExMdGdwOWJWSkN4ZE9KMkN5bEJNRUNhajh3Qk9PN0RsUnVoMHU1LUpkNDNuYVBaVWNUMXNIemlfSDZNUFpaQmxJZUR0RXJyVk1uRll0NVNuMy0tdHZ4cWl3TlAtU2VDd1pVLUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T17:24Z",
+      "Amazon’s Leo Satellites Have Some Catching Up To Do – DTH",
+      [
+        "Amazon"
+      ],
+      "Daily Tech News Show",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYU5kVG10SG5pRE53UVBtVnFxQ3ZuVjc2cElVRXQ2X3dOSF8zeHpuS1ZsS0YwNUg2MGhOS0hWV2R6MVVjQ2FfZ3RvNlBXQkFaM095VzY5TThDeVhNQmp4RmZ1LWlLX0FSWmRCZWVVU3k1S2JnYkgzczJGVk5ES242LUtRRXBzem1lWEk4TkRKd25MQTl2NXlnTFNGNnbSAaIBQVVfeXFMUEk0RHBlZzBmZXl5VXNpanVtaUFSQ3Y4SmdvUlNjTVZjUURzclJqWDJBelhFcHYwV1JRNHE2ekFmbV9FaXlsaFh2bWs1ZS1OZC05cGVDZmhBYlowWm1ncVNocXpzMTFKdmhncXJaYjB3Y0Y5UnZkWjN3a09XeUZfRGNzWkRwRF9HM0pOaEZWRXJZSnAwVmdGeV84cXpnWVAyZ3J3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T17:23Z",
+      "Amazon's Leo Satellites Have Some Catching Up To Do - DTH - Daily Tech Headlines",
+      [
+        "Amazon"
+      ],
+      "Acast",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSU1oR3JERURUc28zTnYxYkYwUURYdDQzQ2EzcEt3UEpmZjVqelc3U0xETGNNRmxSUnd5RDZ1OVZLam1vYlFMSFZtQzVydjZPRXEyaVlvVVFBaU50bjdTNFJ1RmNpWk5DVm5QZkpFd2pZN1JEa21GaV9sYkRzb3h6UWpWbWNrYXRjUW9YenBybkgycFV2ZGc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T17:01Z",
+      "Terra Nova Asset Management LLC's Rocket Lab Corp(RKLB) Holding History",
+      [
+        "Rocket Lab"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPalZYaVhDMjBuTVg1cmNocFZRdEFhb3hlZS1TaGRRaUJ0dC01akE3TFl2QTNXQndHTkR5dWNDdE1LVE1MZkpNV0tjcDlBbnBqck5jeVR6dVVkQjR2aDhYbkc4UXpKb0xUbVJLOU5nZEFVOG1mSWowRERTUmgxWWhUTmRQdGd2dE9uWndET0NR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T16:43Z",
+      "ASTS Stock Rises Overnight: Partner AT&T Questions SpaceX’s Plan To Disrupt Wireless Carriers",
+      [
+        "AT&T",
+        "SpaceX"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUNUV2tYRjVpaHp6dmw1TkdhOVdHbndyOWwtdGtXVGVpT0JxVjB2ZFRneTk3dzQzMHpnVndqa0kxZF9lY080OVh3R0I5M2NQa2lQdEZVVmdMU0tueFUxM3lNNDZOYmpDcEkzTTJVemFveDlYNjBSQXh3eGR2M3paZFlXenUtb3Zfc1RfNDJyZFFpTi1hQUNkU0pfa25XYU5feFlrOG1neW93T0Q0Zi1GX0VCVThXUFNJUFN3cEREMVYzVXpUREE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T16:35Z",
+      "Rocket Lab shares rise after 101st Electron mission success",
+      [
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeE1Qczh1QUJEUDh6MG1DSVYyd082MUZ4QTd5R0ZPNjQtbDJKbUJnZEZ3OGZmdzlMcHh6M05XSUdlV1dFSC1wUnhWOEJPR1h4TnFOclMtY1YyMmV0MmsxMVlLVy0wYnR6cXdYOXdwOGM4RnY4dEpPam5JLU5ZRm51cXA2MmdEZ01ZdzE3ZEdTLXVkWnNXcV81aXFzV0ZteWtvV05FLVMtQUhjWnF5WE5xdVUyUEJMcUdh?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T16:27Z",
+      "Transavia Turns to Morocco for Airbus A320neo Heavy Maintenance",
+      [
+        "Airbus"
+      ],
+      "Morocco World News",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2MtVHM1YU9nV2VMb2NiRktVV0tCZ3p1NlU5aXd2SEdBRS16SGFkb1ZjQ1RIbHJ5b3FpMGNMcGdBZmE4bm94bndlMGhtRnkwWnVsVjJHaURiQlJ6eXlBOGNHaVhqanN6WFpIam1CbEZPajN6TGlJSmpJWTVvb3VfMXVGUGhBeWJOZlJ0SF9TajEtcHZnUjdQTDhBWTIyek55TTkwWEpwbmc2dXhMeHVMVUJn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T16:08Z",
+      "British Airways is converting the entire upper deck of its Airbus A380 into the world's largest business-class cabin",
+      [
+        "Airbus"
+      ],
+      "supercarblondie.com",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmpQd1BSbjhVWW1ybHdpZlJsS09icXBjOW9xRkhWSTc3c1V5MUVCUHRxNC16VjZxcGRUaG5tVkNkTlA1MDU1Tm5OZU5XR0RUUnFpM2g1d3FrM3F6OVhoU1BKWkJvSDRjZ3FIMDVJYXF2R014QXpKc3pJa1YwaG9fMmRjTTU1MzF3cF85cVFn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T16:00Z",
+      "Karman Space & Defense says $950 million in long-term deals set to grow as missile srders firm up",
+      [
+        "Karman"
+      ],
+      "Defence Industry Europe",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUVjVGlCRHg5M1RlSGZBMmxrQk4wQ05aSm9UN0l4YWxMSFE1SFJOZG5EZzk2LU9CQmQ3TVZySS1QZWxSLTdlVU41UFJ2WlhmMkhXZW1zX095S2NKaU5KU1pFMHlaSlNTdFIwbHF2WEo2NEJLeVdEbDRXQlRjOTVCUGpVazg0S1NrYzBTTGR0TXoyYWVJeW5GdkZDMzFERVRQVF96bl9IU3NOMlBaQ3JpZ0FZLVNMZ2pwNFFRb2x0ZmY?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T15:37Z",
+      "ASTS Stock Bounces Overnight: Vodafone Questions SpaceX’s Europe Push, AST Presses FCC On Spectrum",
+      [
+        "SpaceX",
+        "AST SpaceMobile"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNXzd1Qmxub2ZvdE5KYVFxaW92eXBiTnVVYktyUXR1Ny10eGdvZFhqMDlTbXhib0RJbXRoTk02WXh1VWpEY0lQeXpOV1lrUV95MzlWYlR5YjNpc3U3ek9wbVdwdnJqZ3dZazFVVHFKaWowOXhkZ25KTXpfQ2doVDdqTVdlMGljRVJoVVZHaEh3RVFGcnVxam9PaEZNWGk0SmhrcjdaaUhKQmVENXU2M2hvN01PU0wtQmxhM2xXMWdpZDctYVNXSVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T15:28Z",
+      "Viasat stock closes at $60.96, down 4.63%",
+      [
+        "Viasat"
+      ],
+      "The Cryptonomist",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTFBZQXJhQTUzLVliTnlFbWpMVktMR2FFRWtlc0JYcUEyYjhnamNEVnhweTVDWHhJUDh6UDg0VTVkc240N3h3bDRTOWFlU0NSM3BZWWVxRjFpajA0VWhFZEVGY3hHSjFGX1hBZkZvVDBWV0RrUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T15:23Z",
+      "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTFsZDlsUWMwZ1F1dno0R05rRDNISm16WkJVYWxDWldvdjd2TW1PeE1Vd2FxcVVRVU1tbTVpOWZrcy1icWhrNXhBUGF6S0tsSXVZMEk4c3lXOGl0YU5ZVnFyTFZZLWhub0NFbnFXa0MxcTJQMWxMdTl4MnJGSFFseXdVZGx5aURFNVBNWm8xWnFITkhiX2JGMXB3N0NCR0U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T14:58Z",
+      "Rocket Lab Stock Is Down 19% in 2026; It Sold Shares at $76",
+      [
+        "Rocket Lab"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnNhMHJ4MGxmRklWU2tKRjRNbnF0S05UelhxOWtpRHJ3b2YybWZaa0cyTE9sUXlNeEtvZE5Gd19hVkZzTHh4NjFKSUFwai1VTldMS01WR3dXZU9nQm1WYm45TW1pUkdlQ3FKR2RhRG9qYkpzUXBhWnBDanZXa0Y0akdBd1JxTkE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T14:55Z",
+      "Amazon Leo needs rockets!",
+      [
+        "Amazon"
+      ],
+      "Sebastian Barros Newsletter",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMC1NbjI1V1kySksyVWdVOS01b3I2a1hnRHdCUkJOZC1qVHQxU0ttRVU2VjdLU083YlRzQUJBN1k5MFI0ZDQydGxPQmpxWmgyT1ptbEpuV3lsRzUzanRZUFUwcUhkU3ZQTFBRWm1LMzg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T14:10Z",
+      "Amazon Leo launches fall short as Starlink passes 11,000 satellites",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "The Next Web",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEQ1MW5XRnpBSG9VcFRqSktOR0RZbkJyOE9sRDBJbkZOTFJtZHByMlplSFNKbW43MjY2TFlnN3lzMkhKeXM5WE5qZHR0bk5uTjlDMmlxemNCUHl6M2dTMU9idDNCWlFSbEdydlh6ZGtuSm90blRJUmplWl9BOXdoUE5OckpaeTd2?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T13:45Z",
+      "Voyager Technologies Awarded $160 Million For Lunar Lander Mission",
+      [
+        "Voyager"
+      ],
+      "The Globe and Mail",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckRNNjd2WnhlNkN6R3FPX2pfNDF5NW9CbUg1cG5ROWJ4UG9uMHV4Uk1BMVhEa1JaY0QxRGNLdVNZeEFTVEI3c3hpMmJGci1vUS1tT2dzOU1SeVpGenU1b2swMjRNVTZBcUd6dHE2VDlaQ20yRm04eGtTUDQtaWVWLU5Gb2ZoRnQ1RnFxQkhnUkVaWXZKVHI3YUx1bk9YQ1g4aVdlOHYyZFFUUVVGZVBPQ200UEpDWlVaanlIaW0yWFpMLVA5RGpzZ09JV1BFR3ZDejhRc21UeFp4S1g3aUpGUjcwTU4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T13:10Z",
+      "Mitsubishi Electric Invests In Starlab Space To Pursue Commercial Space Station Resupply",
+      [
+        "Voyager"
+      ],
+      "Pulse 2.0",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2tETjhXVVRtRkNYNWRZQ3ZrejRER0k3U0UySUZQTjVFVDVnTURlZzFaTFctQm92bjFfcmE4V2k3WElJSzQ2Z0NJVmFvdjVJQzNkMUcxTG0wbzMyWHZXMnUxbV9tRmV0T3dSMDRMajBLeFJ6UEphWHB4bGdmQTJvUnRkamtVSWFYU2s4QTJmSW9sY3AyaUZvUVI3c1hyUS1YQkNLWW9OWUhBeVZk?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T13:00Z",
+      "How Many Boeing 747s Are Still In Active Military Service?",
+      [
+        "Boeing"
+      ],
+      "Simple Flying",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTE82XzEzTmx4eDRWVlI1M2dGcDVLcXUxRGoweURTYnl3N0lDWTlZM1paX0hIT2xDTjN0enc3UHRHRmlteVZGcUtWWC1SRjJKNGs1eGNBTHR3QmpEbjh0QUV2T29Fa2JMc2VlazFzM05tdTZ3REZPQnNMRzlGSHY?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T12:36Z",
+      "Delta Air Lines partners with Airbus for connectivity on new A350-1000 fleet",
+      [
+        "Airbus"
+      ],
+      "https://safariindia.com/",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BMzJKUlFZTk1PYThBTFlkekk1R083Q1VnUWlhSTFkUUszRjJoRTZtNmNmaTBGUUdKQnFsc3RQRTRpUmozVDUzdHBjVml1Y2gxNnVuZHY4UzFJM3hBWmdTN2NMOERCV0dIbjllclZn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T11:39Z",
+      "Watch: Flames Erupt From Overhead Bin On Airbus A320, Forcing Emergency Landing",
+      [
+        "Airbus"
+      ],
+      "Live and Let's Fly",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T11:00Z",
+      "How The Boeing 737 MAX 10 Will Change Flying In 2027",
+      [
+        "Boeing"
+      ],
+      "Forbes",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUxqVDJDTU12WGJYa2lvUGdJUzNpRGU0R1lGbVpUcXJNc01LUkdDbDhSWW1ZMXFhWUpLWHB2WjZ3THFOUkRkR1BfQ0U3TTFOQWpIdFZ4cC1yX3VBZmRGa0swdDYxLXBYRUlyUmo3cE42NG81R2RUU1F4TzRrYlJKNEIxd2pwcldYYmFEOS1oN0tFVFNoejFBeDRfSGdsYldhXy0xZnBqTlBJQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T10:55Z",
+      "Amazon Leo Flew Half Its 2026 Launches, 4% of Starlink Size",
+      [
+        "SpaceX",
+        "Amazon"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUmlILXVodG13dVRqeWRFX0pMUG54MjE2OHJxVDhKb3NUQkI0TU1iZEVuTk5vNnJpeGxiak1LSWJjX0N0QzdOZzVxVmhENEtkZzJrUWM0VWVUbDhUd2U4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T10:20Z",
+      "Viasat views Uzbekistan as gateway to Central Asian satellite market (Exclusive)",
+      [
+        "Viasat"
+      ],
+      "Trend News Agency",
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TYmxoZkUwczRma2VESy1CbEthOTV2R005ZG9hcTZaUlpuOElncGdwYmVTdGpwanBLb19qVGEyc0lieUR6TFVrY3FnazE1ajJpbmtQak52c194VktHUmQw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T10:12Z",
+      "Rocket Lab Launches NASA LOXSAT, Completes Iridium Acquisition",
+      [
+        "NASA",
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORm1OTGx3NmVvNGc3RVBxTnBRRmdaemNnaFpzSkx1d3FFSkN0bXNaVmZ5cjRYd182T3VtLTkxX0pVLS12TnhxSmNreWV0MWVJRElUNGxJLWFKb0RleEZrV2FIemRKbFlWcE5hOF93bGoyM0VZXy05WjRIU3c5QmNhNGV2WXY0ejRRMmlPQ1dUNURJNXRNcS1QRGFrNjJUNktNRTE0WDdJOU5nYXhYSHIyZWFWMS0tZ0FIcDZKS1VhNXo?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T08:25Z",
+      "Amazon's Leo Satellite Deployment Stalls: 431 in Orbit, More Than 11,000 Behind Starlink",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NEtZYUJEV2NiMFFyVmFiVDNiS0QtRFVKR1kxRjdIb1NUYVY2ekJ3eVlHM2ViSDd3WXhLLW42YUp4Q0tNS1lKenF6Z2IzSmpsWDdyTzdNTjEtMC1aVjVQNnV3ZHItZ21WSkdNV2V2a3A2anhfdGc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T08:06Z",
+      "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch",
+      [
+        "Airbus"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanE1RGZMYzZZV1JfT0trazRwZWpTLTlOQmdtTlhWVjl4aUJPTnNEanpyQ0ZYZUxIc2R5Q1NqeUotYWRuN1F0azMtWlBQOUFCTm5hWVJ1dVRadVFqd01MaXRGakQwcU1TZzFvTjdNTVNNU3JwMFp1elNDcmxTYXJuX3dmanBzenVUNWNYbTFTMFVuX09ZZkNGQTFDY0VsRDA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T08:01Z",
+      "In Germany, the Eurofighter’s successor divides the Chancellery, Defence Ministry and Airbus",
+      [
+        "Airbus"
+      ],
+      "Meta-Defense",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkgxZFQ0RXpueWJFX2FxR3lkT3VzYVRSX3ZEQmNFRlZEMFFSRTAtaEt4eEExR3VHWmRRaTdFb00wRzhOMWdUUk9hbVhVMHVWUTBTZlZLX1JzbV9BVDJBZDZCTXR3REpoODFRT2J1eDlsU3ZLek1jVUtiOWRzYlpmNXZhb2VkRHJhUXdfWDRrWUoyNDYt?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T08:00Z",
+      "L3Harris expands public-private partnership with Naval Surface Warfare Center Indian Head Division to advance Tomahawk production",
+      [
+        "L3Harris"
+      ],
+      "Defense and Munitions",
+      "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUlNoUEx4VGVyaE0wemRtdm50anNzUHV1ZHJabGwtZzdzUXFpa2VYLXhldEZFRF8yazk1cmhkZ1JvUnVHLWpZQl93ekNpeU5JS3ktOGR1WW1RbHlNSDlENVdIVXM3UWxjZmk0a2FpQlVTT3AyUnRZbVpSX3NieWRIaVVUckd2Vi1aZWFVaDE4MEpKWXk0MUhKUXQwTWQ4ZWxsUHRpbUFDSWlyRVVpcUxZbDZCelc2aGo2UWw2RVlod28tQzd5SGFLU3BvUHZMd3lRTmFWQ1NFVkFzVXlOXzdfZTQyYlcyN3AyMnJ1MTI0ZDRlczJHU3NkVnBBb1pVU2Vs?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T07:49Z",
+      "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them – A Look At The Latest Defense Deals",
+      [
+        "Lockheed Martin"
+      ],
+      "NewsBreak: Local News & Alerts",
+      "https://news.google.com/rss/articles/CBMioAJBVV95cUxOV3FJSXZPd1l4LWZXZ1V2emZKQVhRWFluRl9fVWxTMDlBQW0tZHZMLUlYZ1ktSERxM2dSZENwRTJabHZ3YmlUd1ZxeEhER1lmWG5FakEyVy1WWnBUSktORmFSQ3d3MUNZUjNlckg4cUg3RUwtSVRjLTZjRFJUOEl2dXl4MS1oT0UyOEtxTWxFWTdnZlJQVUN2U0RBNnNiVll2ZjYwMDNwa2d6cTJ3TlZPMzZENTlFOUtjMlFjSmg0a0gxOWJ6V2taZjF3cG1pM2pFa2ZYVFo3ZGU5V2pISjFQRHZXSTYxc09kOGE4UUdicTJnX1o5ZE9PUlFrUTBhZi1CbVVybDdzNFJyMWk5b1BfSGUtLWFfdk5aSVF1X2FDSU0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T07:45Z",
+      "Airbus factory in the Netherlands",
+      [
+        "Airbus"
+      ],
+      "ESA",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWlozVmlPYVhIOEN2WWQwNHpRMmZRcmVEOGRrdi1ZbEMzdzliUWJTR1JPMkI4Y0d1b2xkVmI1eTJnVU1sWWE4MEh2Ry0wQnVuWGh5LU9qdURyaEgyZFV1Qm92N2wyWUNsX2N2RkdhUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T07:30Z",
+      "L3Harris receives $544M contract to deliver Viper Shield electronic warfare systems",
+      [
+        "L3Harris"
+      ],
+      "Defense and Munitions",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3U0bHNYLW0zZWNiVEZ0YWcwZ0xxaGRLRGFlVEMxeXJXOHl4WUwwN3pkZWJKMUJHaVE1c0hmcHhqNzNXY1lmVkVia191Ti1ORVRZOVY1SG8tT1RJSE81dDJtdGtnRkFHQlFINlppallKMnRjSndhT3FwelNnOW5WNTd5bjEtWnZfMnVJRHBOLXVrQ3pHemdLRnhfXzRCakVYVDdpT2NsLUxxRk9GUmlPalo2ODlJUlFfQzJRRV9hbHdNeWRsdU9lN3ZpRldDcjNKUHk2Ng?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T07:11Z",
+      "Singapore Airlines Airbus A380 Returns to Changi, Replacement Aircraft Damage Causes Further Delhi Flight Delay",
+      [
+        "Airbus"
+      ],
+      "KarloBag.eu",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDdrNXQtT21FMG5zNVh1OFRrRXBiSVF3TjNqemFqeGU1RWRmeUdjbkowQzA1eGZWOTkySTNaaldLemZ2eS1FV1JoLXI5bEtjRmhhVFFSUElST3hXb1c3SW1JNVdXT1JYTEdlbTFGa2xHZFhibk93RUxKbDBMRktiRWlPLVdSWlJWcXRQU1FielZZWUtER3o1Y2ZjZEZBV2F1V1E3S2tjZFNBSkRFWDBUd0pjb0Y2YkNO?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T07:00Z",
+      "US Army awards L3Harris $500M IDIQ counter-UAS contract",
+      [
+        "L3Harris"
+      ],
+      "Defense and Munitions",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmtFUllFSDJIMHBkRm9xcmpYV1hlSmNLZVFjdlV0SHFZU1h4SllQdXNFNER3T21oV0hOOHJrbXhMcmROZFRQM21aUXZCakZXQmwtMmtTUDFVSU83YkZXTTI2LWdpam5EZmRrSUdIa1BSMnJWWU9jTmVxNG5Kc2xQbXVWdXB0MXhoSGs0dXlKYzJ2YlZHZC1fci1KaVBxS3Q4dTVFVEtYWjNEUE1EbnZZ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T06:25Z",
+      "Boeing 727 — History, Specs & Stories",
+      [
+        "Boeing"
+      ],
+      "MiGFlug",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HU3BiQkR2SldTakZuMUtaQkhWU0ZwLTZGVVNiUWdFNGtfaHJPMU52TjRWR0NVS3I2RUxCal9yWnVyMnUwb3pGSmVmMWljZHJMN1E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T06:00Z",
+      "Here's How Many Cars The Boeing 747-8's Massive Cargo Bay Can Hold",
+      [
+        "Boeing"
+      ],
+      "Simple Flying",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVVTMHo0SThzbzNfOS1iXzdKbWNOdWlNbldCV1ZVb3pfNHduRGlmbEZDbnFmYzE4dE5tSHk0cldEbWJYZjlkSTZkLUdrTng0Ymh3OE9wZGltOGc0V0FxX3NDM3ZZOC1qUC1vSkxnemtSZmI2Ni05TjZVRDQ4b1o0Tw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T05:28Z",
+      "Amazon Leo Has 456 Satellites; Starlink Has 11,100",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3ZFhpaUdoZjEzT09ieDM1UXhXLUFSNDFKd0xZVE1LR2xIOTRKREEtcG9pcERiWURpLTBOUHdyTkE3SGhyWU1aNlhRRGQ5TVJ6N1dZYTJwUVpKUmp1Wnlob3RNSmJOOXlSb2ZnVVItaG5WMTNDT2NCMUdzUUs?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T05:18Z",
+      "NASA counts down for first crewed lunar mission in half a century",
+      [
+        "NASA"
+      ],
+      "DD News",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDIxT2QzbDhsRGdFR1NOZUVaQktfb2JSdlNEcDMwVWVyT2ZzZ29wMEFkejdoMFZGdi1yOGk4ekRwemYzeEw0X291dVRmZXdiNEZxejZ6UFFhZUtSVDBaaEx5ZnExcUpyUUFMS3ZVcV9XWWdQYTBZQmppV011MmtWd0pwRDhWWDIwUHBjT1FTSjF1VWNmbEE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T05:12Z",
+      "Amazon loses ground to Starlink as launch capacity limits satellite rollout",
+      [
+        "SpaceX",
+        "Amazon"
+      ],
+      "Traders Union",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVl6Y1NVdVFGOVQ3WXVBdzFSNFprUDhZOERQcHNmN0w4QmtOQWd4eEFkOTNxcW5icUpEallJOHBMNWJhZjkxQXJZWWpGM2RDRV9NMXozT0xvZG1OaUlLMXRZN0gyOFhWd2hUc05rUUhpRVBxM2RFSlBuVHdmand4ZHpWeUtKUWUwLW9kVWxZOHZhTWlQLUxER21qcWpyRjJyczZDblhR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T05:02Z",
+      "Amazon falls further behind Starlink in satellite internet race",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "Financial Times",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T04:07Z",
+      "Redwire Navient extortion claim",
+      [
+        "Redwire"
+      ],
+      "Startup Fortune",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NNkFwaGoxZnpRSVdiMFNwX2I3Wm54eUpYTk43OEREOVdhRTQxSkp4dFRMLUJ3QzUtcmtFdTNLZzY2SVExLW5lQ2FGRmx0QlF0M2Z5bG83Z2JCbzhldUM5aF9meW5DWnVIdTJaTHVkRXE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T04:06Z",
+      "SpaceX vs. Blue Origin: Who Has the Upper Hand in Musk and Bezos's Battle for Space Dominance?",
+      [
+        "SpaceX",
+        "Blue Origin"
+      ],
+      "TradingKey",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEtfMjdhazFfSlZTVTdGSVNNX0dyNzF1dWVoeUxMV1hSa0s5cU4tVmhISUV4dFdHOEZzUHpPWmRpQmRiTG9Jb2JjQVNDQmxZSzhJc0d2eUdETkFwVnp4T244VWlfX2ZjWTczNktQN1V0ZWE1aV9HOC1aeHBpM0ZnblpNa0UxcXk5NFY2WFpIM0FVSVhBZXpXSS1BcmMzc3ZTSGV5T201YUNNb0RfejduYXlaZ0tjNFFwV1VEVGNTZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T03:15Z",
+      "Rocket Lab Q3FY26 Results: Revenue up 73%, EPS misses as Neutron delays weigh",
+      [
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamR0OWhvaE56LUFEV08xVUxIRHluOXlpdFVPRFBqVWlaS2JmQ1gzOFhvTndZWmZoYWZqdk91T2VsQlBJQUJ5OUNPWnlaRXR6YXdIQlpfRzROX2xzOTVlNVVTT2F0VWhXeWJES2RXRHdqQzVoTGRsXzg2N0o0QWpuQVFmN2NLNk5MdXdqUUtkMlVZOWx2eXpub01PTzNhdWl2QUQ3NDlmS0dyTXFERkdrTVIzUDNLUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T03:04Z",
+      "Planet Labs PBC Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events",
+      [
+        "Planet Labs"
+      ],
+      "CryptoRank",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0blhBd2tqUWh2UUI3QWx2SFJIRi0wTkZNeE9hZ19qajdhZTB1a2JEMG9GMFdnSFppMEZoZDExS0xZS0Nnb1dib2xkeTM1WXlTbGlUdkhxYXBVbTRGcEx2clc5MDZwQ1NIWFRQS3dlUVd5cl9HZ09z?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T02:51Z",
+      "Minneapolis stands against Honeywell weapons manufacturing",
+      [
+        "Honeywell"
+      ],
+      "Fight Back! News",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2JGanBTbXRIdUpwRjZOYVpaMkU5VGVMTkVUQlV4SDBMSmNNdm5DeDV2a3p6ZXVKX3ZZRHNjZ1RrNW93bV9Cb1ZMTFJZTkVISjJJRTJtdHRrQVY4US0xZHNmNkRCZ0hObVpZVUJlNXN3RGd4S3VKelNwazA0X0hPZmZWNHlqODdvN3BSQ0x1YVQ2Tkd2a2FxVw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T02:00Z",
+      "Lockheed Martin Built Only 195 F-22 Raptors Before Congress Ended Production",
+      [
+        "Lockheed Martin"
+      ],
+      "Simple Flying",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0FoN0w3ZGFMV0J0UkpueDNXWGxuajA4Nzk5QzJLMVlub0lQSzJiSjFPTkQ5ZlJBdjhva2NnTkpVWW1RRjN5Q2ZnWk5iSDBrcWtxWVhuUUxLZ2l2WXRPd1cyZS1fXzdVS1ZnZi01THJ2dlNaSExsMHQ2QVFuMFp1MUljV0hTOVJ1bzJ5d3EwWU9uMms0RlphQ3RVUE5Rdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T01:59Z",
+      "ANA to Offer Free Wi-Fi on Boeing 787s and Embraer E190-E2s",
+      [
+        "Boeing"
+      ],
+      "Aviation A2Z",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZVhBa2J6T09nUmRCQWlOWG1ldWd2cE94NHdiV1VUeXBWa01RMV9VUlZ4VnBxZHJBYVlibVY1Z0VtRkNXZW5xdzVid1JZb2FDQVZYRXYxRlZtbEhaemc0SDF1bWdzeW1sa3lLdU9KMjQ4Rm1FYWl3QW9oTnZBSnc2MERYalV6NkhaQ2dlaGQ1b04wN3Vm?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T01:55Z",
+      "Mitsubishi Electric Invests in US Starlab Space, to Enter Post-ISS Resupply and On-Orbit Services Business",
+      [
+        "Voyager"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tVS1nUFNnaVVXOFVTYU9ESmVvb2kxQjNWd05GdUt1ck1mSm1FLVY2eXRZOVpPZ2xnQTNaeVVSZDJlOW5CMHM2M3JzLUR6cS1mRFVEZGRUNVd0Z3dkT0gwNFF6UlNnM2ZycHZ0RGxMWk9HRnEyd2c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T01:27Z",
+      "The Garmin Boxing Day deals are strong at Amazon AU — save up to 46% on watches, dash cams and GPS units",
+      [
+        "Amazon"
+      ],
+      "TechRadar",
+      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSUluQjFLUnBFWjUxcmpMcTl0NDI2T1ZzNkw0ZjFZU0d3S1l6Y2dhbjFLUTNUTTRmZWpUUUZpOXdVRERtbGVyb1prV0lPcXZxN1FWcW5zNW44dXlXMWR1c3I0ZERTZFpTbl95elpOdEtMZDBSbFMxQ3NWMG9zTW5mSW1TbUV0NmpFakJIT1piemtHcVpVMUFYSnpHTXRRZlVEVENZeEJtZ2pQdnVJZEtsMUVUZm1qbWMwRG1iR1NoSFVxVXhsbVZwc29iX2lUeXdvYUh6djBPa1hrMHFLMlIyLU1iTF81eTg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T01:06Z",
+      "Eutelsat Communications S.A. (ETLN.MX) Seasonal returns chart",
+      [
+        "Eutelsat"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbWdwZzN3NzY3ajRfelY0b1RwYlNPSWJoaTNnUzFKRVVDNTAydTZ1MWxfNXVvS1B6ckRWRE5taEZFTHk5Q1FHc2tydWw0cHNnVlloYWFGMjZXbzdyVXc2Yi1UbkREUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T00:18Z",
+      "L3Harris appoints David Zack as President of Space & Mission Systems",
+      [
+        "L3Harris"
+      ],
+      "SatellitePro ME",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0h1Y0RwT2FfNzNGd3VFenR0aE10aG1iaFNsZ1B1clc5V3lHZnRQb2RlRFdkcDBrZTN5Z1A3RnJMSnJHT3p6bkhRTi1CUFN2Y1VZU1JMVnJOaUVJMXQwYjN5c1NHVldsX19oUVlxM0NCc196MzV2U0NZQkY0cXpBbUJKV1k1Z0ZfbkczenNyT1FvMXo0YWRCTFUwa2NQNU81cmkw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T00:08Z",
+      "NASA Eyes Starliner Comeback, Artemis III in 2027",
+      [
+        "NASA"
+      ],
+      "Newsmax",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjRKTzcxR2dzUVllMVZyQ01BcjUyOUc0Y1phMDdxUkxSZ21FZ2JaNDA2aThZbkxNUWtPREtDbEdfNkg1UmJPSFlGb0xUV0Vya1pTYzhIMTlrS3RyZVllU25Kb0VDR05wdVUtdEFfN2diZmtqNzFuaXoxdXJQTDVLSWU2WG4wYVU4dGtF?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T22:08Z",
+      "Anthropic Got $117.6B in Cash, 1.37x SpaceX’s $85.7B IPO",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0d1bDdMZFFCdDRQUE1GNlEtZFRNdUlld3FGM05YZ2xuVDNFSXdrNG5VQVotanFXLUVDTkc5U1FVYW81YkREXzVTaWNiMjA3TDNJYUJlOGhWOExYZnBKcWdGOXNOQlk5VmVHRm9WNHV3SzMwdkR3MTFNb1lwOWwzNXhsVlJxdWV4WnBacWJsSlh6TlJqNjMxVmRnamxncE1ZRFZPT3ZUWlF1M3RHbDNn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T21:46Z",
+      "Intuitive Machines, Inc. (LUNRW) Seasonal returns chart",
+      [
+        "Intuitive Machines"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ed3dQMkhUb29lblpyN2NOTTM1T2ZDb3V3NXlyUnNVUVBOSDVxTllDRGVvZDR6eENKWGJXUVFWLTZQNFlPNTV4d1g5ZUZUbTd3Qjc5dHNVSFZxa2ItMnNEbnFjZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T21:37Z",
+      "Airbus Revenue Rises 7% to €50.6bn as Aircraft Orders Surge 92.5%",
+      [
+        "Airbus"
+      ],
+      "Brand Icon Image",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWs3RDNWVWhRZlZEcF9fVlA4Z0N3MVQwSkJObFVJNi1uNEtxa05EZmNVU2V0MGdWOEt2clZwTVRFdWJwZW4wejdqb0NEYTJ1NDd5cUljck0tOWh5NlFPV0Q3ekxVc2tQZi1OVHJ2RVVrd3AxeTJaSGxGdmxkdF9LRGhDTG8?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T21:33Z",
+      "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Good?",
+      [
+        "AST SpaceMobile",
+        "AT&T",
+        "T-Mobile",
+        "Verizon"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeTByTjBMRWtsUXhneHllRmIwaHo2LUhmOFBIWjVZYi1XTjExbDd0QVR6TURHYW9XVjh4T1ZVQWFJcFBFM011bEZYbTNLei1tNEhVOW5aTE14ZXMzSENwTUduTEZ3aG9kTFFDejc0Q1FSRGFWWTVNc1k5MkluU3pnR3FBcHdyYkY0cjhzZVZ0d2k1TkNNVFkxTUxLNUVsWVM5OUxRcmxFS1ZOeEhPZEQ5ejZhZHczRVlxT0tYRTI4Ul82MDFsT1o4MVZtOXQzRmxU?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T21:24Z",
+      "Eutelsat begins 669-satellite OneWeb renewal programme with SpaceX launch",
+      [
+        "Eutelsat",
+        "SpaceX"
+      ],
+      "SatellitePro ME",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMng5eTFDM3pVODRDMWhtanNIU0JjeXVHYlRRbTExZUZFQmVjZHBXSDF0N0xENU1lTTdiX29DM0tWZF91cFZRMDdfY0R2TGxMajJtWjJJSDlYZklaQUFHMnI3elM3c3J5MFl0YWRMZ2tvZ2E2Tk9yZ0JCRHRmbXpTdVRPX1N3WHRIZkdteXBQVnhPSl93d05pLUhLbHZXR0tEZWxQTnJidTdyZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T20:33Z",
+      "NASA's MoonFall lunar drones move into hardware build at JPL ahead of 2028 South Pole launch · Kardashev News",
+      [
+        "NASA"
+      ],
+      "Howl.link",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iQ3BhTk0xRTJKTUtkMnF0RXlRUGFNaDlDaDN0NEpNT2kyeUI1d040RGtLWTlPbEFLVTVR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T20:09Z",
+      "Learn Why The Bull Case For L3Harris Technologies (LHX) Could Change Following $6 Billion Radio Contract Extension",
+      [
+        "L3Harris"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS25YOHZKaHFFWlNzTWJWb0QteldjbHhBbmtxSDktNmdfSDVHalBMQl9jUlFLLXgtY0ZMNFB1MXFMUW1xdV9YeFM4NVlCUDd4QmJrcnI3T09Ba1lvSGJvX0NpX1VNSjhKR1JTZm9RaHhUSFJqbmE4UndTYkVxdXhQUlJnSkcyY2tESXRrRUZXSi1WY3VVc2Z1Ug?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T19:57Z",
+      "AST SpaceMobile Options Spot-On: On December 24th, 61,226 Contracts Were Traded, With 1.26 Million Open Interest",
+      [
+        "AST SpaceMobile"
+      ],
+      "Moomoo",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVURVOUNmNng3d0t4UGQxNkZRc3J6SWY0cGVHODA5eDVxaVhrR1ZmcTJCVk9tMEdZUFB1UkhOcnVEU3VST3hSQkVBYkhjdnBXOW5jWG1CdUxfOFNwLWZjcjAyRFJiS0hyaUROMTVPbTNadERUVGRTU19PWEhIRER2LXJSQWNvTEhfa0dyT25NeDdxaV9KZTlET2JKTDRJNzJzSFljX3ZpSXBzS0h3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T19:51Z",
+      "Rocket Lab USA (RKLB) Stock Forecast & Price Prediction 2026–2030",
+      [
+        "Rocket Lab"
+      ],
+      "CoinCodex",
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wUTk4emV5S0JRU2ZWb2FCR1JBMnBEYTVnRXBaUXFKV2pVTGdvcnFBTHZNVXVtS0ZwaFk2YWZsR0lOZFE3dXFRQTFIaWRzSmg5Wk5HX3l1VnVJc2YyZEVB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T18:42Z",
+      "Northrop Grumman Chip Switches Qubits In 5.6 Nanoseconds But Disturbs Neighbours",
+      [
+        "Northrop Grumman"
+      ],
+      "Quantum Zeitgeist",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vUk1nT3ppLVhjaEQzZWNyc2dhWjZiZm4wQ0c1V05JSFpiTmFWVmdxeFZYOHRsUjZSbldNUEx0VXB2VjUwVEhLeDlYc2loV2FyUno2UlNrVHJ3ZkJvX29Oa0UzakV0VHJXQlpwWTdhbl8yQzdsd21HNVpMZlp2WE0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T18:30Z",
+      "NASA is developing three lunar drones to scout sites for a future base near the Moon’s south pole",
+      [
+        "NASA"
+      ],
+      "NEWS.am TECH",
+      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wVnV4XzNfQU9QTkMwRUE1UWdtRnJpVGlPOFZqNERiZjgwTFlLZkFEQkJFZVZXb0Q0cXVmazlreEVFQUVFanUtTA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T18:13Z",
+      "Apple Watch Series 12 or Apple Watch Ultra 4, which one should you choose?",
+      [
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYjVGTExIcHVXWHJpUEpvYXM2N2oxOUkzQUZJTGx5SHB3MzZ0UWw1THhqSDBMc01qdmVOR1hRWHRoNVJKRWl2d0E5V3R1eWpFclA4bnF6dmo0ZHNfdHhoQ05sQmFyX2U5d0tZb0JsZG9RX1F2LTVzNW9XcHNMdkJ4R1hBQjgxV2VFUHcxdVF0aW83V2Z2UVFuaVdGX1lXQjRNWFJsX180QmhjTWJ6am13cUdxdVhadFBHWmh5N0ZqTjE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T18:11Z",
+      "Alex Sirois says he is buying more Rocket Lab s...",
+      [
+        "Rocket Lab"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVDQwVUhpY2o0ckxZQy1DMWVGUnJVOWVlRndGelRXMkVyODVUcTRMUldOYXd0WEFJYmFCNS00YVBRN21tYWJMTUh2LW4wR0llZWVxaTJEQ0Iya3Rtc2pNYlExd0JYa1FhMXhPQmx0MmZFd0QwSEVKZ3JDSXpKTFhTVXhIQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T17:17Z",
+      "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+      [
+        "Rocket Lab",
+        "SpaceX"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeExITXdfWEt4ZkJCajlmdkZ5ODhWemMtSEZhNllQWFRwdUo4Uk8zMktSS3JwdG1MTDdtaHFKeDA4NXJsRTU0b2JrcmRfVkJyV2NXNVkycXJTd0lXSUJkWHFoUjhyRF93OGtCVXdhR1BQcXhHX2UtdEdqUEFGcHJZRlY5VFZJZ1RUa1NCaVlUN29IRVA0UWVlUmZMZkVjTUpmal8xZ3BjLUNOUHJWR1BkWEJ0MzlkbnBGT1FTUGRFeHVzVjBGVDhEQUV1d09Lb2ZJQ1lVVWtBNExXdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T17:17Z",
+      "ANA Picks Starlink for Its Boeing 787 Fleet, Free in Every Cabin",
+      [
+        "Boeing",
+        "SpaceX"
+      ],
+      "Tesla North",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE9kR3pkenRCeUQzanpFX2xpNlFmS3VaRW5zdDRHSG9jX1ZTanY4ZkxaU1hJS3FEeURDZmctang1eWtpX3pEc3RTV09obUJaTGxFY0JpOVF4SFNsTC1GNFVuZVJMUHJ0MERsQ21YX3JfSUZjUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T17:02Z",
+      "A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone",
+      [
+        "Amazon",
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzdzUUZnMVYzSEk1QzFncGt5ck1QQkR5aDFWanAzVk5DVWE1bUdrYUFGVFhiRlpWUUs4WXcwNkV1Vk5jZmVVZURES29YVzNGVFVsMll3T0FPUzdwV0xKYkJwNnlrd2lQd052d1hyUFROZGdNS2RoRTd4SThiOGpoOEw4VmlGZFU0dE5EcnR4RE0zdG14RjRQYWNncHpvcFp0blhjckVySDlPdWVRcElGYTMxbFBEc0hyNHZUZkt1MVE1WFM0YnpvVENiaVFqdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T17:01Z",
+      "Rocket Lab Corp (RKLB.SW) insider ownership and holdings",
+      [
+        "Rocket Lab"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE1femx4Y3ZqeUk1cWd2ZHROajBZMlFnT2h1aV8zOUgwYkx4QUR0T2ZYSkdDbC1Hd3VRVndoeDg2dkhqTkg4bDlWV3c2NC1PNWsyZWxnZ0NOeTdZSUZXem5ud2oyVjdvUWNPWnc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T16:58Z",
+      "Rocket Lab Corp (RKLB.SW) recent insider transactions",
+      [
+        "Rocket Lab"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUURiZGpVS2JwYjdqdldoS0NyenE3Q2piZVR3bmNFdlZVLWlDOXU0U1RZQW1HNy1jT0xCdHM3ckxJazdmUUVtMW84ajVuRzFWWkhJUU5DcEZDVEtGREVKYzhrN1diaVIwMTFWRzBhRWxFZw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T16:52Z",
+      "NASA Awards Voyager $160 Million Contract For Lunar Infrastructure Mission",
+      [
+        "NASA"
+      ],
+      "Aero-News Network",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWlZbGtxblFqN2owUHFiMjdNY3d3RE5zX0xKMlNBYUxuZUJRODZUeXBPU0ZvWW9MaHVqazV2S3pKck42ckpIYkJNdVVGR2pRTjlZS3BPSWhuMktVRUdOb3JWS09vNDJDV3RVeV9KdGZmMm4ycWwtaEdoNlBLTU1DcTJNNEl0WWNzSk5SaG1fNWZIME5wVnlB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T16:38Z",
+      "Rocket Lab closes 2026 with 100% success rate after 26th launch",
+      [
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTBoLUx2UHgyNXhFNG82NWtfZ3hfQklnVFpNR0RGR1ZJb0xPenNUUTZmZkdXcE9sM1N5S1hkNkNvallMcHBFV0N1bmdGQlY1cXJ1M28yZ0kxbXB4V18wUWF2MFlaMXd6ZTQ5ZGtQOVo2aER3TzRjbUdTWFNaSXRFZmpRcDR0NU9Mbmd1Mk05RnZGRTJmcTlBemdtaDk5bDVkQ1NyckJrRUNyTmlC?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T16:18Z",
+      "Half a Century of Innovation: An Exclusive Look Inside Apple’s Secret Exhibit at Apple Park",
+      [
+        "Apple"
+      ],
+      "آي-فون إسلام",
+      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdzh3REVtdEwyaFNYSHZoZDRqNzNGakdHN21yVjNzcWZnR1FPVnpISEhHLXlJb1drN3gyYi1PRlJMVEF6bzNub2lXaVc5WGxtMU5QMVFGVTZpdGVWUkt0aEhhWm0wWXBqenctT1dwbTVJM2tGLVVTR245bTRPQndEZnptVEVObm81VjdqalNoOVhTT1BlUmVkYUtybG5kNTZ1aUZFM2o5NHdVTWNxLWVRblBRU19CWVdQNkhxRXBFMFBCZzN2S0pyYVFqRGN2LWVkQjc1ZjQzYw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T15:50Z",
+      "MDA Space Ltd. (U0O.F) insider ownership and holdings",
+      [
+        "MDA Space"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80dmRLdU1wdGFVYXdkdXZPVUtPS1pEOHl3VlFoY2JKZThMMWdlVS1GSDA5eTZtN0RrMEFjZ2NZN09peTBILVkwQXlzTWg2N24wMlRiMmFqNmk2YlRzSmNqNFJtS2pTb1E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T15:35Z",
+      "Airbus revenue rises 7% to €50.6 billion",
+      [
+        "Airbus"
+      ],
+      "Peoples Gazette Nigeria",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEYkp0bkdCWm5COWpNQ2ZlNklQb0JlSFNJc25RN3RGYktocjQyYUhKR253WXRQS1ZQYnNhNURpN2JRc01WVXE4MDBFel9OLTVYX05FUGxta3BWd0VkalpWQmVWMkV1QnNpbzBxTlpyRUI?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T15:28Z",
+      "MDA Space Ltd. (U0O.F) recent insider transactions",
+      [
+        "MDA Space"
+      ],
+      "Yahoo Finance UK",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ETXU1ajJZMkFlemZVR2U2dzdHSi02X1JjWTdWVkhFMHhmVXowNFMwQ3ozS3UyZ1NZSThadXFBUjh2dzdKc2Jvb3V1aTMwOWc5VTFrOVladkNkUUMzcjhrQllKZDUxeThJZHdaS183UQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T15:08Z",
+      "AT&T (T) Stock Looks Like A Bargain On Earnings",
+      [
+        "AT&T"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWRDME02ZUZNU280dGFNb21qMDVKYkE3ZVFUZ2tEdUEtQXhaWFdYSV85TEJ1d3hOSVhkZm5DNmlHSWJEaEJUX3Jpd1NPY1RkZ1B4TC1YaldVUDVRb1NVb3UyVjVRc1NuN0JvQjE2M1ZFVldJR0FiSWlmdHNydXhlbk5mdmF4NzE5a19UMHVyclZ5UQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T14:54Z",
+      "RKLB Stock Climbs Overnight: Rocket Lab Targets 12 Hypersonic Tests As US Pushes For Faster Weapons Development",
+      [
+        "Rocket Lab"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWE5qYkFaM3FzYko0eGkxVFNmc1VncUFtMmRCXzI4Z3Y5eE5kekowaXpwd2c3azB0OWM1bjFJRGVuVFdFOF9Ra29qMW1fOHFZVGJlOFkyZUhyR1VqdVJkemtxNzBROHlQOUQxWnBKSFhZTlBDOFFyQkFEWmZ6TU92bmlwNnVDaWdIbEcteTNnZVFNMUhoZzdlaGFhWDBJS2c1VXFUYi0zRXJxQmI1czhMaTlKWDVvUkhDRTVvRDlQRFZza2ZoV09na29KclQxQXN5?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T14:28Z",
+      "Rocket Lab Backlog: $3.57B Order Book vs SpaceX",
+      [
+        "SpaceX",
+        "Rocket Lab"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjc0Y0ljNXY4ejViYjBhQ2JHVGhkdFVfRGxpdlpvN2hiX1Bpd1V0V0Nfb1lqQk1uOFh5eENMVkgxWUVNYmFWZ1ltSUpMTEtMYUFzVmJHZ1JELTBnd2RsMTlvTk1XeDNNcU16aVhIT0otWlVhTG1lV0tpLVdNakZDalVpLXk1RWJ5MFZLYjgxbkxiSURhR0E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T14:22Z",
+      "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T14:05Z",
+      "Rocket Lab’s backlog reached $3.57B as SpaceX r...",
+      [
+        "SpaceX",
+        "Rocket Lab"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdm1pY3ZvM2VWVTFmcFVjUktIRkVkMjhZeGs5R1NhQ01UVTVGWTNPOWlhTmZpdmRFaWhCaVg2ajJFazFWbzVMYlduRWNWdzFobnRxY3lBMXhiTjV0SzRNU0xhVFZTZ2JYdTlOaHg5djhLVUphZHpDM0xESS1hWldHby15MUtNdmNoV050M01MQXdCb0U2?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T14:00Z",
+      "NASA awards $160 million contract to Voyager Technologies to help build a base on the moon",
+      [
+        "Voyager",
+        "NASA"
+      ],
+      "Yahoo Tech",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMl9jbkYyTGVmNklZRjZRQkI5eEV5cWJ0SEE4dTVtd2NYS2hMQjN0ZWw1aWZtT3VMeXBrUlhxT1ZnRHQxNEdTa1VzQlBHeVoxTUZ4S0s0RmQ3RkxyWUpxTUpfSjYxdnFjc2tHcTdBTGRZYlRWUGx2UWZyYlFMNUlwM3ZITjI4T0FDQm90b1hPOE8?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T13:38Z",
+      "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
+      [
+        "Rocket Lab",
+        "SpaceX"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1B6X3pXZXdvVjJqNUVZTTZ4a21MMWMxQjJuZUYyVzlTUHdBaHZBNkxFY1d3YjFGTExlWHk4VEM3azhhMWF2cjhmNV8yemNUcG9PWHdqaTlBVTRKZTY0VlF6UjhPbnVzNTYxOXhJYkhhbk9GSGRNVmh5a1lVQjZtQUNZZEREZ3UtTXFobXI2VHNJaU5XMDUzLWZIVm1ra2xnWWMySnNhT1FvbFY0OHJEcUVzMlNlenA5VlhlcEJmdWE5cTQxN19iUkVuWnBsazRGbVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T13:21Z",
+      "ANA to bring Starlink Wi-Fi to Boeing 787 fleet in 2028",
+      [
+        "Boeing",
+        "SpaceX"
+      ],
+      "KarloBag.eu",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWxwZFNlVGs2allIb2dQMjM3NWt5dTRuZHREbHFqRExmLWVvVzFETjhYSEx1c0FJbnpMTUJFakNfc1REX0xDRTBlenQyVGlGcy02RHI2eE1qSldZcm1Wc0JKUkdodmphZUhLTmRuemF6MzFyVEFSN0RsNjZyS1JnVjFBa3VSRVM2MEwxZEpqVno5N2xRMmduLVNLUlNpYy00THhVa21vQVEzcDh0STdjVFFwZ01CM00?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T13:06Z",
+      "Airbus Offers Eurofighter Typhoon to Replace Portugal’s Aging F-16 Fleet",
+      [
+        "Airbus"
+      ],
+      "The Defense Post",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T12:38Z",
+      "Verizon or AT&T Stock: Verizon Pays More, AT&T Grows",
+      [
+        "AT&T",
+        "Verizon"
+      ],
+      "AktienCheck.de",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fbTlqc0NTcEp2NHNacWFRZWFFRVFMQUdhOXM3M0Nwc0ZUSXJuWi14MWtSNkMtRTFxNk1aTEVTYjIzVVY5dXlMb0hEYTQ5aTNyX2IzRjhoQlhkZUptc3g3NXZFTlJUTVRMOFQyMzd4TkhkdG9q?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:37Z",
+      "Rocket Lab launches germanium-free solar cell; stock rises 1.8%",
+      [
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZm9HVlQ3b2FSZjZzXzJybEhPZ0o5VGItTkpEWm1NUkd3Wkk3UGswTjcxWGYyQ3pSdUpxUEs4UnFsaWFFc2RYdmgyMF80WDJoLTdPN1ZITHBQSUpjM2hKSFZzb2IwdFR5dGk0dmxIbWprTWNSVEZQZHhkUGxsYk53UFpNMGdfa0twWlRLMV9GNnN0UjlsZTBTMmxBeW9vQUI0S2xfekNZUGdWMGNISmNBV0lwQmhSMlVkT2c?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:09Z",
+      "An opinion column favors Anthropic over SpaceX ...",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "Pluang",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUt4dDBIQXFMQVV6aDM2bEItQkdYbDRacUJvVzgxdldPeTZNMF9IN0JpSUllS3F5b1Rubl85bEpOQTlNU1J6bWtoUWVBV0EzWTA4WUo0cWE5MFNwa1dZMTMtb2J4YVdoS0JLczdtTTNVdkVJay1ILURlUng2ckZ5OHpHajZwRnpl?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:07Z",
+      "Amazon signs deal with Blue Origin for 120 New Glenn launches from 2029",
+      [
+        "Amazon",
+        "Blue Origin"
+      ],
+      "SatellitePro ME",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0s2VnR4TG81OUNFdE5RbURwME1leW5xSnltRDdUSF9ZOTFyMEI1TFlyS1ZHdlYtUEIxdURKU0lNUjJaWlhrb2JvS0VadWc5Ukx3VU5WNmxvRzBxTmJIaThLWVlSVFFab0o1YkEySUVEZElPSzlYQkJPVHcwNV8tS2JIN0JkcTNmUklqejR0SUd6WTJfNkVJNmZuUTVUR2hRUnRNdEdsUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:03Z",
+      "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+      [
+        "Anthropic",
+        "SpaceX"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2lhREFzM3FjaUh5aVBGMFB6bE9ZTkVmaWxkczhQcDlEY1U1V1VzOE5NTW5MSzhYZllGWGd2dnNfQ3dkdGlkUmhoTGNUODRKLVVEaEtJMWJPeGs2RU5WUldJM2RIdTRTbFV4OGFLaVlmT3UzQWxoQkdEd3NCcjMweVFYZ0x5alZ6RHUwZllpR0VGWGZTYkZubTgxWVpwQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:03Z",
+      "Anthropic surpasses SpaceX with $2.1T valuation as shares surge 119% since November",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "FlipItMoney",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWhvdnNDclNLZkU4VHJ6YjFfSGVsRlVpWDNJNDUxNzY0LWJFTEVUcE1tQ2M3SUhEZ01YX2tiX1p0NTBOZHZMUmx0UGE0YXpBblRFSUZrWVRDeGl1ajg3cDVOOTB6RDNZZFBOWDlLLW91RWFERkxmQnlKMVJlYm8tV3Y1M3E1ZHYwWWVIYVMtWjJfbFFCRUYweFhoNGVVVWF4akhnMTlVdWQwbU0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T11:03Z",
+      "Anthropic vs. SpaceX: Which Stock Is the Better Buy? (Dec 25, 2026)",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "www.sharewise.com",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSnB6aHo4YThSQ1JsRmlhcjV3d1M2VWwzSzU1UlhmMDhxWU5vNkM2bUU0b2NZUjhLeldCekJ5eUZZaFd4ZTlqd01QaU1HaWwxaFUtM2M2STdTVERKdllfalktQXdWSk8tSFh2bmZaajZic2ZqTzBlX0xNN0tTdFJpa1RxNTl5dVQ0RnZDbkttNF9tNzhOVkZsRXUzNm12QTdVWFRFZWJsNU9ZMk9jaXpQend6NHM0US1qeDRqUQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T10:39Z",
+      "Boeing 777-200LR Worldliner: The 2005 Record Flight the Long Way",
+      [
+        "Boeing"
+      ],
+      "MiGFlug",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMks0NXBnVnZBajBsMXJwaFJfckRXWkszcnUxRGNnSjlkVmYzX1N1RzZNUjJKN2V2VnFnbGxCRUZuci1OUXBkOHVRQkZEZEV2SFFJX1lHTzNCc3gyTEFoVTd0NVB6Z1laemJzRkNRSTJvMUZRMk1IS3J4RDB4Y2tfMGZvMWFzazhHUkIwR19nc0NpcEw1dkdUeGZ6NW0?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T10:30Z",
+      "Boeing Production Delays Threaten 737 and 787 Delivery Targets Into 2027",
+      [
+        "Boeing"
+      ],
+      "gadget.qoo10.co.id",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNank0SFNVVURLWFBJTGYxeExNSS1vMXFrNF9OZGJkcWZka3lxZnpORFV5X0FIaThONjRxZkNULXlKa0ZOWjZ2TWVSTVI1UGtQdHF4RkpCSkZZdGhvaTJDTUs5RWhQNWctNDBNbXA0OVAyVldCbFRsN25qRm44YkdZa3hVWENKR3dpUUxkWg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T10:26Z",
+      "Boeing Says 737 and 787 Production Delays Could Extend Into 2027",
+      [
+        "Boeing"
+      ],
+      "gadget.qoo10.co.id",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFlqM0V0SzNtZFF1N2dlR3psSW5XUHJYSG9EdkdqcUpXU2dVMkt2RGtNbUtBQVp6NUR0Z0FwSjdma1FpWTFrUkJRa1hrMm1zSUpJd0lkVU9mMUVoLXREOXRMWXZLYXdlMWJnMzZDbGRyZGpBQTcxRzZjaG1GamxIVkdfNHhkc1NMdUhneldR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T10:17Z",
+      "Boeing Extends Jet Production Delays Into 2027",
+      [
+        "Boeing"
+      ],
+      "Demokratis.co.id",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CQTM0YUhTeFZoS2xPNDNoZThEa1hDSVRYeHVuMXEzbU43RmpVc3VGejhxU0FYOER4ZkpYLUxYc2FaR3dPOEJnandZWVIwd0dHZ0wtRlFGN2xDT0JKckxQTWZUR3JOZ1U?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T10:17Z",
+      "Boeing Delays Jet Production as Commercial Unit Reports Losses",
+      [
+        "Boeing"
+      ],
+      "BeritaJejaring.co.id",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXWkppN01BaEcyWm80MHpMVlNIbGgwM3F1RWpBclZmUldDVWU4STVrZlRQQjU0bHFRYnoyRU42UFhVc0NsYkpjTEV2NmhKc3Q2ODlSTk1vSC1QR2RnY1hmNWt0VFlDazhfaWhCSE1zeTVmVkdRS1NHaG9Wdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T09:31Z",
+      "AST SpaceMobile (ASTS) Stock Forum and Discussion",
+      [
+        "AST SpaceMobile"
+      ],
+      "Moomoo",
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwcWJSTVNVM0E0OEw1R0t2NWdUdnBvTUxzbklqWDNBclhCNFdtNnppSTlUWmR4dWlyTERfWWJNaGxfcF9KZ3RpdGdpbFl3V2NzbUJkbU5rWk9IQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T09:19Z",
+      "Blue Origin could get tax grants for new Hutto facility",
+      [
+        "Blue Origin"
+      ],
+      "NewsBreak: Local News & Alerts",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajZ3aTlHYVVYYTQ4UkFhZnVQNWNYWC1QdjEyOEYzczNtcUxFMWx4Rk1HN1lvbk1DWlFYdW1qa3Q0TXFDa2liZDN6enphcENmd2RTUXF2RWdfd1lXVVZjNHNXR1Z2R0dmdDJhbDVPU2dURlZHcTBGSFNoNmoxUEpqNVRlMzJEaXozdGhEb0dhZ3BPRi1CelVITkc0dXFpZEx0VVlJUVA3ME9PX28?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:42Z",
+      "ANA selects Starlink for its Boeing 787 fleet but retains Viasat on long-haul jets",
+      [
+        "Boeing",
+        "SpaceX",
+        "Viasat"
+      ],
+      "Air Data News",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW5ZSUxjdHVTY1JLU0RRaUtpVXB5OWhKYi12M0lDQVZsV1lUYkl0NDdtbjRISUJTQTAyOWNuR0R2TmVtOURkbENqX08xUEJYMzVyTjJjWjBKQlpDRU1yV0tSWkNpQWFhM1hOR3J0OXV0YmoxLUxxU2NIM0tNa3VSWTI0MlhrelZZRUpjeUFBQzA4ZDU4VEdhZlhDLXBFRVlpOXp0LWVwY3M3NVR4ZWZvbg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:12Z",
+      "ANA to Introduce Starlink on Boeing 787 Aircraft from 2028",
+      [
+        "SpaceX",
+        "Boeing"
+      ],
+      "TRAICY Global",
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VUVpDWUhmd3p2NDg5N1l1NDRCZWdkbEcyZk90ejN0aHA0UWVMYXdyUXlPZXcyaGZGNE80SnFrejdObUF4Ti0wN0cxTm9wUlB1MTRnNw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:00Z",
+      "\"Redwire Tokenized Stock (Reality)\" price data",
+      [
+        "Redwire"
+      ],
+      "Crypto Daily",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE10a0FXM2E2Z2VMOU94ZnJhaVNsTXhXcEpteUtfcE9aZGhrNk5MQnIxeXFiWEttTTFWQzJ3eEpvTDgxczZ5QWxUajFXWjZ6eUVlR3F5YUppdnpoSG5GaUM0SnZMa0FGd2pDRC1JSU5hRW8?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:00Z",
+      "Amazon Leo's 120 New Glenn Launches: 70 Need 9x4",
+      [
+        "Amazon"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeG9DcHVqb1FXak9GY0RMZ1pmc1FlUFB4QU1sdnJmVlhadTM4ai00YlVyanRReDcybFFQYUh0RUtHci1UbFFWLTE2SzNrVmtkSW04WmZNcXEySzFTb091YmZxcUktZHVsc2lOSTJTX0Z0R0pjZ1l2SGZZaXpsWlMtd0FOZjRoOVFDRVdfcG4wcjh0QQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:00Z",
+      "Apple Launches iPhone 17e: Everything You Need to Know",
+      [
+        "Apple"
+      ],
+      "TechRepublic",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE85YW5xaDk4allpMFFFdEZ0d25wX3RjNFhVV24tbXVYWktjNWFuTzQ4Ml9zcThmLUtxRUczbl9FcnFHcUZxbU92NzFRSWF0ZWlobEdiMzl4dGRaLTJReWRtNnR5LXNvQ2FRbXJpdUt1Y19neTVjWFA2dA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:00Z",
+      "Apple Watch Ultra 4 Review – watchOS 27.3",
+      [
+        "Apple"
+      ],
+      "the5krunner",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FbERBaFpqQ1c0aUw5Ym9qNVZtMHFneHZQRDhrTVNLZHNYRC1JbVpleDV1NGdEUXdHTC1PRF9hajZtaXlWc21pa2ZVQlJPb3k3aHZubXBwb2MyOURpUUkybGlZaG5RNzc2ajJCRGczaw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T08:00Z",
+      "AI Daily: Anthropic, SpaceX, Google Sold $265B of Stock",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNTJHM0VxZkNudHV3clloUVp5ZHhqRFc4MHpTZGh4Yl9Dbk04ZUxscnhsMmNBNW9hS0FLS3pkSW5yMmRHZ0lTbGZjZ0xENWFkYnk2WWtmZVZRNEdrSUdCem5vUzkxTVFKQjZlRUFiQXM0Y25meVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T07:35Z",
+      "ANA to Equip Boeing 787s with Starlink, Offering Free High-Speed Wi-Fi in All Classes from 2028",
+      [
+        "SpaceX",
+        "Boeing"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXMnVFeE0yV2xSREZ2bzVTVVNKQ0d6N2w4Z3ZUZEl5VzdDbWdYN1hKZ29aMTI2amlueEpQVFZLZG44RXk0Z3N5NldBeTZlVEltQzF3cXV2LUcyQUJRT0NLZ1hpUm9peGlKSWFPUnZMUHBIU1pfbUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T06:09Z",
+      "Anthropic hits $2.1 trillion valuation, briefly overtakes SpaceX | Tap to know more | Inshorts",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "Inshorts",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkd3b1p2NVRVUWV2dlBTVmJjR3F1NnhDNDctdlA2M05ibUlYaWdfdHZfZnFCMFNfS3ZETURnZzZTYkdKNXNadVo1M2tncm5Bcm5fSy1FNlNNb2xRTXNLR25Ca2NGU3ltS2I5VlRiZnBZck5pcWNWVVZXYnJ5Vm4yNVZoQXJRRDBSRVk0bVVkSVczcGRUSXdDUjVlajJPd2tj0gGmAUFVX3lxTFBWOEZEWnBmeExrWjlpU0ZIanZ5NlR3XzZfSDlmb1hBdmhiRmVvMnpjTGdudGhTS0dULXc5Q1RpeG4tUkd6N2dsNHRjeUNxbjNWTkJHbTJvMHM0LWphSjlMbDk3Sjcxd0RzT2lPLWJESVYxeXdXTlZWWXJpUGVnUVBkd0FNenBQUU9CaUdROXd3UmNBaDNrMk1ESmtndDNNZ2ZPX1NlRHc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T05:20Z",
+      "Watch Why the Boeing 747 is an enduring American icon - American Built",
+      [
+        "Boeing"
+      ],
+      "FOX One",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTJvNlpmYWNZT2p6MUpTN2dOZkl4ZFNQUHA0cVI2UkZFUXpCWWwxcUpCdVNkVl80SEhYc3pZaXBJVlp0UUxHVldRRXRlZmJTMGNROEV6QkhUcVlFZ1pDSi1NandZTUJndlQtLTZkSzk5R2gtTnp1ZGphZ2xycTR6Z2FYNThpb3dCcnlrVkd1WU5mT0RuMXQ1YVZlYWhwRzRp?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T05:14Z",
+      "NASA will photograph unexplored areas of the Moon using three drones",
+      [
+        "NASA"
+      ],
+      "Baku.ws",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2ZvMWNtclY0dDV3NjJnOHlMX1RZUDREQ01BdUNJX01FRE1YMWFVX0hhNk9JUi1LcUE4eEQ4NWt5aXhtU3NLYnp6dmtxLUc3R0lueGlZa2Zybk5ka3RpSUxjazZ4bWJFbGd2WldyaFNaSWpiSFptb0ZUZTNLVmo0ZzF3Qm56VlprZE9sUFQzRkdBSEZtdHdYTw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T05:12Z",
+      "What Is L3Harris Technologies (LHX) Signaling With Its Missile And EW Progress?",
+      [
+        "L3Harris"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmdnRUt1cWhSX1JJTkhyVUNBaEJYOHRXcl9LTzVoejc2emxCcF9CME1VdWxpdzQ4QmNaYnBaN01sWG1Md2dkTS1GcE9RdTlnazhTN19qWFJkWFFyOTlSNnNPdmNQeE9JUEVTdlNzNk5mb2o4NWF1TTg4QV9pMjV1YVJkajFYUWE0YjVXNFZhX0JZMkl4d2dMZHc5R3JaRWs3VUhBVHhkVURCY2kx?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T05:10Z",
+      "Watch The genius behind the Boeing 747's iconic hump and cargo nose design - American Built",
+      [
+        "Boeing"
+      ],
+      "FOX One",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFF4T196VVQ4SU5JcHR0SHhpb3NtdkxObVo2RDVLcW1JZjllM1pZbFBFSlVvUklUNVJBdTJGY3JSS1Y4dHdhRU84dmxMZHVVUm1qOV9BSGFoYmJQUlI2VElhajB5X1d1NlBCMm1WdmtqaFliMm1YU01SNmoxTFpuZmhwb3U2bl9aVTBOUjdMS0dLejFCX1U3dEhzamI1WGxvMUVGLU1IZE5WV3FZczBUYjNkdHJNQkF0T0pXcg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T05:07Z",
+      "NASA Chief Says Space Force Must Protect Astronauts and Planned Moon Base",
+      [
+        "NASA"
+      ],
+      "The SOFX Report",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUFjSmZCSDFVUDJnNkNSdzY4ZWxId01ERndjaDI2LWZDQkg0cHYxR3JsZTRjeHJ1V3NrY1p2YjFJWDRlNnN3R2hRRzhXLVdEaEljWFVZemx5cWNZRWZFR3cwUmZjLUpZeUZBWXk3aUdCQi1kS1VtdEw0T2liZTJkMnpXekNsTzJCN2hJbUNSNmg4aElUNXNZZFBlWQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T04:35Z",
+      "Anthropic valuation reaches $2.1T, briefly tops SpaceX in trading",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "NewsBytes",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEZaNFc5Y2JTb0NrcVJ2M0RpNV9wT3M0TjR4RXpqcWt6N200S3pNLU0waU1LcFExUEtLWi0zVExPQWtXcDY1M2pZWkcwYVpDc0lxdGhmYlhDcnpLZzlkZlFzdjZ4OTNmajRWQjViRFROdjV1VUlQbHdzdnlWZFRJSXdKLUdlZzh5V0VhVjdneVhfSzNSbE1ER0Jnc2lkaTFfYWV3elpubV9NLW91SW5z?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T04:21Z",
+      "Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's...",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "Moneycontrol.com",
+      "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYlpqajYtVEIwcDBlUUd2ZjdLM3hNcHJYV1lmblZTNG1QOW1lOFcxb1ZCMWhIRllERDlvYmFTUHMzRmxoRzBYSDh5ekxIYXM1ZzFaSnBfSmVfamg4ZHhYcWtVbGI4LVZRY1gzbU55WWRxV1lfWG1ZZ29XekRZblp4UFRDSTVOamxQU1JNVUxKdTlwQ0pZc0hwZ3V3Zl9QaTZTcDUxOGZZTkozRllna0JkdDctQ2NzY0VQclN0SXJ2QTlsejY1ZWdtbVNjdFFlWTc0TV95eGFfMEZ1RThiVlAzUnMzZnRoMHdGZ2hURHU4WGFuTUJpdTFhbV9CQUFvWnpxOHNhTGtBNi1MZ9IBjwJBVV95cUxNUlNBdXBPZzdscTFMaGR4US1EZ1l6VjJpUXJGaGZ3SnVxVE8zTl9hR196a2dJVTljSkJRSDkyV1piUDZXSzYxU2RXaEpmTjJKcDdxUnpqVHdvUTgweVhLMTNDZVFVZ1ZWeXppbGlOTXNGZW8tNUUyaDF6WmFjQ3B4Vk8yZzFBNGd6bDFQRGxwQmozb0diUGhLZW4wNjdtVDRod2J3Wm9iY3pOejlwVG1EOTZ5NUdPOUdyZ3BRVFdPOFlqNUtOUkVDXzFkdW9QVDZUbEdUVUxHUmRCc0F2czViME1LbVdIMkMyMVZWMEwzVjlpWVVMc21aQnlGdzVRb3U1dFJIc1RoRjJQM215a3FB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T04:15Z",
+      "Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000 federal grant",
+      [
+        "Anthropic"
+      ],
+      "Livemint",
+      "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQy1yYmV4dHFwT25XcVRwYXRsQWEwR3A2SVduTHE2akp5TE1CNXRHZEhhdHMzekNfaDlmSW5MNVRKWTl6T2NpWjlueGtUWXlGVlFOLVpaZzFYRXEtQy1VLXhkZUVVaS1QcmJscmZ0bmhaUDFxNUFuem1TRjdUR19jU1FJcmhmc0pWbjhXQjE0dTlFcWp2ai05OVdVaGlaVThWSGtqaDYzSlU0cjNfQnUxdEZiaUV6OEQ1WGJTM3hST3JTc2FpbU1hcFhzNnA4eU5ycXRQclprOXFXU3RIc1hFNFFfYm82LWJZeWxjNEc5WGdrcVZ6S3M5MXNDQ2FpUDNaOHhINjYyUdIBjAJBVV95cUxQSWRoTjItb2lxa1QwT1hJTVh3T2lsal81MTRmTHJpNm4yN08tYmJtcTc1WmR4Xy1sTGRrdS15MGtFWjhSalVNcEF3dkhkcGZjM1RWa3NwaGFPQmhCcld2YXZ0bkZZUUlMa3VSTkxXbXYtcFJ6WE53em00RnlkWlhwOGw3MFlxNV9BNzNUdkRRRk1GWDloVVZ5S2NrMnZYeXVsNFdjRVU4cElKMG5TNFZtNHRBU2s3S1ZxZUMzUnR2WG1xT1NpREtZaFhwTnBsaEw0YVZNWVI3QzVIbkFTazE1Nmd2Qnd4cTVVX2h5c3dwYlF5QndDZUJzamtuT1BseFdoUEJ1SzQtUXhPUzRF?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T04:02Z",
+      "‘Look Out,’ Says Top Investor About Rocket Lab Stock",
+      [
+        "Rocket Lab"
+      ],
+      "NewsBreak: Local News & Alerts",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFkxWkdkOFRmQlYyMGlsTzJLdlZicmlEWjJtUW9yRjM2VWFxRVkyZTNFclBYRDdLRUl2N2JLQXRVRm9GMFhyNWVZcllWMG5mcXhiXzhMdVkySV9RODE5SDNTYm9yVXMtYm9WcjR1alFscnl3Z1g5NFJHX3VFWldOWkpSaDhFOXFtNEJCYjF2cklTZjQ0QWdfVkxaNm9lMVhXLXZCcWFITWtkV2Rj?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T03:35Z",
+      "Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High",
+      [
+        "SpaceX",
+        "US Space Force"
+      ],
+      "TradingKey",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0R1NS1ZMURsaHI3SEJDNjZCU1FWVWRzUFFhdjBZeDhKMnFybXlGb0hPSU1ud0Y3Rm9OZ3I1VHVtNGpQT293ci1BS3lLVWdPYmdiUjFYNlU3cFBrVjg4LTFuUzRfZEZrb2s1TDJxbmc4SmpuQl8ya1FZRjZVZG4xNzY3a3BMRXgxSUpPcHJmcUZMcEZPYXQ4ekt3dk11ZUVQV0pKVGFBeDMyaFZ2Z0U0VjZsOU02MDVILUxBZUNUWQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T03:08Z",
+      "Navient says data in Redwire's 1.1 million loan record claim was already public",
+      [
+        "Redwire"
+      ],
+      "Startup Fortune",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3R2OEcydXEzd0gtVklUQzVHeEVrVmxMcUxZbjM0UmhHNzdIQWpoaW1xbDhoWnZYSEpIRktYcWhhTFNST2w4VzRYRzF5SFdmUG1NeTdNWFVnd1lCb0RzMUVUcnZwUExOSHNaMG43ODJfSVRZOFV2aTY0UTRtYkhrb0xabGk4ZzA2Yno2NjF5ZkdNWnpyMXlmeXRKVDRJaERGS1R2a3huWVQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T02:54Z",
+      "Anthropic Hits Post-Listing High, Narrows Gap with SpaceX's Market Cap",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "news.sbs.co.kr",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlbVVzOUo0WnJKSjRUWkp3QTdvRzVhOWduQUtmakFhYmNoY0RNUURVTWlPTXp3YWFocXBBenAtQTd1YkcxbFlTeExnVWdLZEplNGRrb184ZzZ1UFg2V0Fod0Jub0xtRm5zWlRuYTNR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T02:39Z",
+      "Anthropic, SpaceX and SK Hynix Take Nearly 80% of U.S. IPO Proceeds This Year",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "국민일보",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlTFRQV3Yxb0c2UURhOE5maUh6YXBrSU82ZDc4YXVaZFM3Vjc0MWRmQ1FuMWw0c2lMQ0txOG53VVltb3FXemdiYWxqdzE2SDRtRGhyOUxqb0N3YVBh?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T02:12Z",
+      "NASA Awards Voyager Approx. $160 Million Moon Base Contract: NYSE Content Update",
+      [
+        "NASA"
+      ],
+      "ACROFAN USA",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10RktEc1NOZDQ1X3JnbVYxX2VSMWliemwtd0V5Wnp6UDhCMTNBRVZQekdOUU5ibkxHSGJtYjBNNnVyLXViSFlvd0Z3Rld6dmt6cHE2cmZXNXlLSWVR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T01:36Z",
+      "Airbus revenue rises 7% to €50.6bn in nine months",
+      [
+        "Airbus"
+      ],
+      "Punch Newspapers",
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EUWE4blpnUW1uSlRlLXptV0VDOGhVTnVMMGpabnpRRDdOU3AtTGRVb1FKSDZOTjVGMGRhVXBCUENuNDE2VDlVSHlIdGRNRzY3cWE0V0lMaG1EbEFJc1pEamMyeUM?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T01:32Z",
+      "Howmet Aerospace (HWM) Up 0.9%: GF Value $222.79 vs $249.84",
+      [
+        "Howmet"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFZjX3VYZzFmd0lFWkFSVEM4QVFHdXI2LW1POU1vUnZDampQOWpFMHFuemVJT3VnRVN2bk9Pczd6VnpPNHJDMnM0SUg0T2JWdlkzLXhSaklHcmsyMER6QWtWNGxNV0o3OHFyWXBTb0UyRGlMY0VCNS1mck8yMjhzRzFieFFtWl9hMm1SUnhtWU5YWEE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T01:15Z",
+      "Anthropic Hits Record High Again, Closes In on SpaceX",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "국민일보",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5INGt4NHJYYTJXVnFkdGU1MkJ1NXJBb1F2Vkc1elhlZWxQaDBrYmNPaUN6N2lyZXFuNlhfdjZYVGRaMHhYLXNLYUhaVmFMYXJldTRkUlNfNmZ4THBG?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T00:55Z",
+      "Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares",
+      [
+        "Rocket Lab"
+      ],
+      "scanx.trade",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUlGRjFUVHJDV0lSdldwc1BBYUlnVVpFRzJXSlByZ192RjFkWjZoLS1aOWZkNE9HS3VkWWVfNkpXZkt4T0RoNkVHRm1tcmtLVEh1VzFUYk15TkRlVkl2a1A2TjRnc1p2b2R4Mm92X3lBT2E0ZUtSSXBRU0psNTZHZ1ZEdEdYMHlEWXloM3hfcWIxSWpFSEFBaXpEMXVUUDhMUFRuMEJzbGNOVUhPbjc0UHJRMDVPQVcybkpwcnR3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-25T00:26Z",
+      "Rocket Lab Options Spot-On: On December 24th, 43,812 Contracts Were Traded, With 1.14 Million Open Interest",
+      [
+        "Rocket Lab"
+      ],
+      "Moomoo",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWkxDTEhiS0JLVE1uci1ncmRyUDhmaFcwcWl2V1dvRjVjWFpLRzF2N2tXYzBZUjhRNVctSTFZYjhRSTZRZU5BNFk2UEg3THdIMUdvT3lKenN0ZmtrenhmZmR6NldtQjFoajVKOVdiVnJyRTBoNEtGT0tTOXZMLXo4Y0tJM1Awd01RVFhGejhZbDhtQUtKY3A1Rlh0ODU3QzlzQVNOT19n?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:52Z",
+      "Viasat (VSAT)'s True Worth: Is It Overpriced? An In-Depth Valuation Exploration",
+      [
+        "Viasat"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVJNbGRxbkpxS09HRUVhZDd5a0gwTkZDRi1MdDlteDJYMFFaTms4anNIU2JXdEs0cXJfUEZ3bUktZmRvTktqc25rQktVdWN4dk5FM19xUTNZWVRLaVdvdDVwV0JRcmVQd3JwM2lFQkd3SEJUanRwVGtSWXpVVmhMZVdiTXJBYzNDc2hSME40NGU3bW1uR2ktazJXS3EtWVJod3RGSHN1aG1DWGRVQjRUNjVR?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:36Z",
+      "Tesla SpaceX and Rocket Lab Face High Valuations",
+      [
+        "SpaceX",
+        "Rocket Lab"
+      ],
+      "Limapagi",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE50UzBrcF93dFJiZG55OXZfWEQzUjZyRFl6aW1XRUVXY2hFR0J0dXNKMnRYTTNXbGVBaC1sUWVpYllRbzd2VEFOQUpWbURLamhVVVk2X203U25NVUZVZUlWM0RueTNzLXU0YVVIeVlB?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:35Z",
+      "NASA Completes Design of Three Lunar Hopping Drones for 2028 South Pole Mission, Each to Travel 5 Kilometers",
+      [
+        "NASA"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zcTB5UzVrazgzbG9mT204LUZhdERPbUNWQjZOQUJPcndkVWFIbDhJVnhJR3hGWjdRRnBwUnMzd2ZrNm5QUkR2NlFUSWhZOTJMQnNlUmQyWmRXZVlZT0J6NndkbC1XeWRUb3N0SmU4LXdjdlUzdEE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:25Z",
+      "Rocket Lab Backlog Reaches $3.57 Billion as Neutron Debut Moves to 2027",
+      [
+        "Rocket Lab"
+      ],
+      "gadget.qoo10.co.id",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDd4MllmUC04OFdDYy1FRVB0WVhrd2JDdjV3TEJMclY5ZE9Ta0dHWjZGeXhsUzhaVldINEpBMDNXU1pJcjljVVdEVWdqTzlRUHRONk9PWFVBbXZkajlmRGVJZDBzTWNNYkpfYVluSnp1WXo4ZkUwdmZUR3RGbHBhM2NiRFFKTkRvOEFrRzh4NA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:19Z",
+      "Rocket Lab Expands Backlog to 3.57 Billion Despite Neutron Delay",
+      [
+        "Rocket Lab"
+      ],
+      "Peradaban.id",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWbU1HN2dGQ19RY29nUXVhMHhtOU5oeGpOMnlaMjhlMk5fakJTcXFwOEozcDhYczdsTHItbGE1MWMyWlFSbHF3cFpDUXo4alVHaVpnQVZsa096V2RHakt6Z0RlcmgxQ1hJVnhYY1RWWmc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:17Z",
+      "Rocket Lab Expands Backlog to 3.57 Billion Dollars Despite Neutron Delay",
+      [
+        "Rocket Lab"
+      ],
+      "Demokratis.co.id",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6eFVyS01lN0tWRE9LdWhmcldrUjlSUHhrRUlyOUI0ZFRqeHA3V25jR2V1NWgxVDRwcENrVklZSEswYlRuQjhqWjN4akRJU3RoOVlOQ0hGUTdaOUpfN1pNeTZQeXNFaGs3RlNsRnpDOEpVSkJabUE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:15Z",
+      "Rocket Lab Builds Record Backlog as Neutron Launch Slips to 2027",
+      [
+        "Rocket Lab"
+      ],
+      "cwibc.co.id",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRFhPSHE5UHhzYTBwWVVWelE5UXpEZHMwUHF3dDU4aHl5dHZyM29zTTFScld2MFZ2YUxmRVU5SFdBM3hqN1h5NlpzZHNUS1d3Zl80VXBHMFBxejQ4S3c5TGQxLUdJUEwxSEZtcGxYYw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:15Z",
+      "Rocket Lab Expands Backlog as Neutron Launch Slips to 2027",
+      [
+        "Rocket Lab"
+      ],
+      "bsinews.id",
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54TEIzRnFmQmFyb3o3N2pmbVFEeTl4bDkyazZUZm1nTjdLVk4wNkx0NEZrZnZYVWJNaGw3ZVZOeGFoZzFvODFIb3p2WGRMNUVMNkZyY1ZJQXhqS0NMUlF6TTZ2dUo?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T23:13Z",
+      "Is L3Harris Technologies (LHX) A Bargain After Its $6 Billion Army Contract Extension?",
+      [
+        "L3Harris"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVFmQ1FtLUQwRjFORFhSd0xyNzg2LUJsclc3QUZfOTdSR0VDSFRRRW9aQWpuemVSMGtobnc5Q1RER2VIWGFpSG5HV1I1NGdsN3RXV0NROFdiRDhKVG9CcG5WU1p3ZmU3SkU5clp3MWxaaVlaMFh5bHJQdXJfcFVTYWVMTlkydEJ5djFFMGJpb0tyN0NYWjdwenJ0Z3I2NVdHeVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T22:45Z",
+      "Anthropic Hits All-Time High After Listing… Nearing SpaceX in Market Cap",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "재경일보",
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uaW5yWW0xcHVXXzNwRXRWSExudHgwcmlDOHlHSDlscmFKekdqU0NZMUdXampRbW9ldTdqMG95RnI1RG1OSU9MbDhDZzFscFk4QXpfR0U4cGV6aHZ0SmpsajN3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T22:32Z",
+      "Viasat (VSAT) Falls 4.6%, GF Value Says Overvalued",
+      [
+        "Viasat"
+      ],
+      "GuruFocus",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkg3ZlZicHlOTG1nNXJublhmOVFCeUQxNXZHZEtQckdWYUtaRDBjU21ZNE1BVVRNNkZJeUtOa3dPNGdtenpSX1NtZW1hVHR2c1VIYW12cVNfN3VTbndFU2tVZ1pLUnN5ODNrZ29XSmVseTBlV1kzNG5ZVjl3eTF0ZHFZVmpWbU5WTU1sdQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T22:04Z",
+      "Drone Stocks In 2026: How Ondas, Redwire And AeroVironment Stacked Up Against Defense",
+      [
+        "Redwire"
+      ],
+      "NewsBreak: Local News & Alerts",
+      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS2tMVUJORFdHM1JpVlN5QmhhckdQa3BLYUdKMEtSRjhfb1JkeDc1c2hzODFEanJ4ZHVNdmdVb3N3MVVHR3hBd3c0R2toczZBZ0M0SVQtLTVKUnhNQ1hETjd0ZW04OTJwMC1uN1R6UjFjY0Uwa2x5U1Q5R3dVbW1fUm92TEx1MGZOWHU1WlZwTWs3end6a1c4UkVyX2tWblEtMzBUUE1GNWpIelk4UjZuc2R0NWlMQ1hNUUNyUUhwZGg2NFd2OWhhQVNPLXRhYXI1VUpsa21SOFJuazA2?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T22:00Z",
+      "Viasat (NASDAQ:VSAT) Joins ESA to Bring Satellite Signals Straight to Europe's Phones",
+      [
+        "Viasat"
+      ],
+      "Kalkine Media",
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaklCTm5YQXpsMDNNZ25ReFpxNmNoMnMzTDdzdlZFZnBNYlVpUnJrMm9uNDFyc3EzRnB4TW5QMWZhNHl0QWgxNERTRWdIMXRwYTBFQ3B0V0tiUXNnWm1UMGhBZWpKbl96OUJqajF2OUFad0pLSGFQVjRaS1ZCYU9VYUs5UjJoRmI3YTJPa1RsenY5SkhIcG16bW1vSW1qbk1wZ0pXSVhRVTBsblJjcEhzWXlYSy1kb29IWVNLWXdyV0I1SnE3OXhVRmF3?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T21:36Z",
+      "Boeing completes South Korea’s first CH-47F Chinook with 26,000-lb lift capacity",
+      [
+        "Boeing"
+      ],
+      "Interesting Engineering",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlY5V2d1VTIwd1FlNk9ZYlBCcnhmUFBMcXBRTXQzUjJsaUF2TF83WnVaR1I4dnlrbk4xdGJMcGhJSUM5MTQyMUJZZ0w4Z2VVZ2tFeXIxWmFPN1NmTXAxb1N6YWR2WXFveGZ3RWU1RHZudXg1ZGtMZFlPT0tJWHpvcVlycFd4MmVmRHFn?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T21:29Z",
+      "Rocket Lab (NASDAQ: RKLB) Eyes Deep-Space Market With NASA Refueling Test as Analysts Price In 58% Stock Gain",
+      [
+        "Rocket Lab",
+        "NASA"
+      ],
+      "Foreign Policy Journal",
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeGtlb1A3NUlSSHZzMk9rYjVVNkxrb3YzMlpqM2lzNmNyUVFONXNzcG82YjhkekFGVmIxcDJMLVRNUDdpLUQ0Y2dhS3RxaGJhdURyM2huWjlCSWdROGNudVFEUjFQd0NKQkl1MC0tYWlmUlItZjJnbmQ1Y2VFRUJXbmdlbUFQSmMwRWFMMjlYeWFxaGhLOEY2M2o1ZVdraExCTTg0WDNOQWZpRnpFOXMtd1ZkZWttQXVBT096ME5DTExJMlFzYkdkV29GQlhYc3hiMTFuVkRWQXhpa014ck80VlBzUWg5bVN4UXc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T21:25Z",
+      "SpaceX already proving to be a fiercer rival to AT&T and Verizon than T-Mobile",
+      [
+        "AT&T",
+        "SpaceX",
+        "T-Mobile",
+        "Verizon"
+      ],
+      "PhoneArena",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rMWRXZXdOX3U1RU5YWUt2akVSZFQ4ZGJKby1NdnM2S2JVX3kxbzBTb1gwOENsVkhWQUh2QVV6XzBaMW1NQ2EtQTBnZVZ0VVFlY2ZGVlc1UDQ5MEotUGxwcEdpNE1nc2cyTnBZQWRibFFrRGpjWTlOejdTTlNtbDA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T21:14Z",
+      "Mark Juncosa, Starlink & Amazon Leo's Redmond War",
+      [
+        "Amazon",
+        "SpaceX"
+      ],
+      "theoptimist.news",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSDRnbjlvNG5tWjFSRTRrVDVqenRqaE1iZy12UHNoSGFQV2ZZUUQ3OVJDd1NyU3lUb1JHNWhNY21GaDY4dGFMcmNMRDhTeVRnblQ5aWhXeXFhRVE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T21:00Z",
+      "MDA Space (NYSE:MDA) Adopts a Rights Plan to Guard Its Orbit Against Surprise Takeovers",
+      [
+        "MDA Space"
+      ],
+      "Kalkine Media",
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcEhuZEN1bElVb2JkUmt3ZmJza2VlMjNER09uazU2NUdDUFphRHJiOVJUbkdfVGl2bUVURkNaellDeUtrM1Z0cGQtXzBTUFZPcklVcmlfTlhYSWRySmJTdlV2aGs2cS1rYk1IM1pOWnlXTWdYU25HSUtmMktyZGE3MHoyMDFrMFdMQnMyUWR2dlRORVhud1M4QkNXSkhnQU56Q0l2NVlCR0JpV29neklSS0dxM0VmTi1pdjRfamFjNHB4V2FtYlJNbUlVSlNUdw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T20:57Z",
+      "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+      [
+        "AST SpaceMobile",
+        "SpaceX"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTW43V3k2XzN0MG5LZmdVd1JVLU1pLVFjMV91TnRFNlpZRFlTdEZpV3BYQkF1Z3poMTZMckFibkx3VFJsbDFrNzVGS1BoVW9OdDN6ZkhmRW9hN1Bkckt5MUhjQjNkaFpxeXhsVnlsa1pRcEtCRG1KUGdJcDRTZWNfNkh3djV3cUxHU2NzRUVQdzhvZzFQU0NJbldyRHR2SXNqX05xOU9ONGktWHRpcGxKZG5WVmxsQmVCN1hFN2VlLTltVWh1VTRDX1h2QQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T20:31Z",
+      "Howmet Aerospace Inc (HWM) Share Price Today, Live Chart and News",
+      [
+        "Howmet"
+      ],
+      "TechGraph",
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BcGxPNm9xSFJyM0FIa2k3THJ4MEQ3dUJCdFoxb1VMMzNHS1pSeDJGSjE4TnlaY3F2ck1uU21idzhnWXZtaTRsbVVqdWs3OWJaZ1c3MlJqRQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-24T20:05Z",
+      "Howmet Aerospace Tokenized Stock (Reality) (RHWM) Price Prediction & Forecast 2026 - 2030",
+      [
+        "Howmet"
+      ],
+      "BeInCrypto",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE5INHZjbEJVcG1xbUF6TmNYSGQ5alB6WG53RVpiNFdyX0I5Z3pBM20zOHVub2V2STNMMVcxaDFpMEZOWDM0ZWtZRmNxMGJJTVJCdzRPR1J3Y0NQNUhxMTl0M2hldmdSM292eU9nbk5sU082aG56a3JwT2F3?oc=5",
+      ""
+    ]
+  ],
+  "financials": {
+    "L3Harris": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=202058&type=10-",
+      "quarters": [
+        {
+          "end": "2025-01-03",
+          "revenue": 21325000000,
+          "net_income": 453000000
+        },
+        {
+          "end": "2025-03-28",
+          "revenue": 5132000000,
+          "net_income": 386000000
+        },
+        {
+          "end": "2025-06-27",
+          "revenue": 5426000000,
+          "net_income": 458000000
+        },
+        {
+          "end": "2025-10-03",
+          "revenue": 5659000000,
+          "net_income": 462000000
+        },
+        {
+          "end": "2026-01-02",
+          "revenue": 21865000000,
+          "net_income": 300000000
+        },
+        {
+          "end": "2026-04-03",
+          "revenue": 5744000000,
+          "net_income": 512000000
+        },
+        {
+          "end": "2026-07-03",
+          "revenue": 5881000000,
+          "net_income": 600000000
+        },
+        {
+          "end": "2026-10-02",
+          "revenue": 6060000000,
+          "net_income": 632000000
+        }
+      ]
+    },
+    "Northrop Grumman": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1133421&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 10686000000,
+          "net_income": 1264000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 9468000000,
+          "net_income": 481000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 10351000000,
+          "net_income": 1174000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 10423000000,
+          "net_income": 1100000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 11712000000,
+          "net_income": 1427000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 9881000000,
+          "net_income": 875000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 10876000000,
+          "net_income": 1094000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 11122000000,
+          "net_income": 1124000000
+        }
+      ]
+    },
+    "Karman": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2040127&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 91238000,
+          "net_income": 1683000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 100124000,
+          "net_income": -4798000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 115097000,
+          "net_income": 6807000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 121787000,
+          "net_income": 7644000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 134492000,
+          "net_income": 7713000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 151210000,
+          "net_income": 7794000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 182063000,
+          "net_income": 14032000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 201623000,
+          "net_income": 20908000
+        }
+      ]
+    },
+    "SpaceX": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=10-",
+      "quarters": [
+        {
+          "end": "2025-06-30",
+          "revenue": 4071000000,
+          "net_income": -1008000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 5576000000,
+          "net_income": -1054000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 7814000000,
+          "net_income": -541000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 14575000000,
+          "net_income": 4404000000
+        }
+      ]
+    },
+    "Rocket Lab": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1819994&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 132388000,
+          "net_income": -52345000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 122569000,
+          "net_income": -60616000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 144498000,
+          "net_income": -66414000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 155080000,
+          "net_income": -18257000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 179652000,
+          "net_income": -52922000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 200348000,
+          "net_income": -45022000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 234066000,
+          "net_income": -49258000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 267834000,
+          "net_income": -79677000
+        }
+      ]
+    },
+    "Firefly": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1860160&type=10-",
+      "quarters": [
+        {
+          "end": "2024-09-30",
+          "revenue": 22370000,
+          "net_income": -40790000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 55855000,
+          "net_income": -60093000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 15549000,
+          "net_income": -63778000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 30778000,
+          "net_income": -133412000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 57673000,
+          "net_income": -41057000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 80879000,
+          "net_income": -96676000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 117683000,
+          "net_income": -92319000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 110682000,
+          "net_income": -94198000
+        }
+      ]
+    },
+    "Lockheed Martin": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=936468&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 18622000000,
+          "net_income": 527000000
+        },
+        {
+          "end": "2025-03-30",
+          "revenue": 17963000000,
+          "net_income": 1712000000
+        },
+        {
+          "end": "2025-06-29",
+          "revenue": 18155000000,
+          "net_income": 342000000
+        },
+        {
+          "end": "2025-09-28",
+          "revenue": 18609000000,
+          "net_income": 1619000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 20321000000,
+          "net_income": 1344000000
+        },
+        {
+          "end": "2026-03-29",
+          "revenue": 18021000000,
+          "net_income": 1488000000
+        },
+        {
+          "end": "2026-06-28",
+          "revenue": 20063000000,
+          "net_income": 1836000000
+        },
+        {
+          "end": "2026-09-27",
+          "revenue": 20711000000,
+          "net_income": 1845000000
+        }
+      ]
+    },
+    "Boeing": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=12927&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 15242000000,
+          "net_income": -3865000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 19496000000,
+          "net_income": -37000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 22749000000,
+          "net_income": -611000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 23270000000,
+          "net_income": -5337000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 23948000000,
+          "net_income": 8220000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 22217000000,
+          "net_income": -4000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 24560000000,
+          "net_income": -444000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 24188000000,
+          "net_income": -116000000
+        }
+      ]
+    },
+    "MDA Space": {
+      "currency": "CAD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MDA/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 409800000.0,
+          "net_income": 27000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 499100000.0,
+          "net_income": 24000000.0
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 464100000.0,
+          "net_income": 29600000.0
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 498600000.0,
+          "net_income": 27900000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 498100000.0,
+          "net_income": 30900000.0
+        }
+      ]
+    },
+    "York Space": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2086587&type=10-",
+      "quarters": [
+        {
+          "end": "2025-03-31",
+          "revenue": 106252000,
+          "net_income": -11729000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 83839000,
+          "net_income": -24234000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 90763000,
+          "net_income": -20081000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 116343000,
+          "net_income": -114842000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 92547000,
+          "net_income": -39343000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 84171000,
+          "net_income": -807398000
+        }
+      ]
+    },
+    "Intuitive Machines": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1844452&type=10-",
+      "quarters": [
+        {
+          "end": "2024-09-30",
+          "revenue": 58478000,
+          "net_income": -55400000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 62524000,
+          "net_income": -11396000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 50313000,
+          "net_income": -25181000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 52437000,
+          "net_income": -6842000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 44785000,
+          "net_income": -39875000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 186730000,
+          "net_income": -37387000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 206168000,
+          "net_income": -46445000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 269348000,
+          "net_income": -4016000
+        }
+      ]
+    },
+    "AST SpaceMobile": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1780312&type=10-",
+      "quarters": [
+        {
+          "end": "2024-03-31",
+          "revenue": 500000,
+          "net_income": -19730000
+        },
+        {
+          "end": "2024-06-30",
+          "revenue": 900000,
+          "net_income": -72550000
+        },
+        {
+          "end": "2024-09-30",
+          "revenue": 1100000,
+          "net_income": -171946000
+        },
+        {
+          "end": "2024-12-31",
+          "revenue": 1900000,
+          "net_income": -35857000
+        }
+      ]
+    },
+    "EchoStar": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1415404&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 3966938000,
+          "net_income": 330279000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 3869758000,
+          "net_income": -202669000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 3724959000,
+          "net_income": -306132000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 3614258000,
+          "net_income": -12781196000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 3796014000,
+          "net_income": 13238097000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 3667489000,
+          "net_income": -146885000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 3576164000,
+          "net_income": 8462372000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 1127611000,
+          "net_income": 2782249000
+        }
+      ]
+    },
+    "Globalstar": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1366868&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 61177000,
+          "net_income": -50219000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 60032000,
+          "net_income": -17331000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 67148000,
+          "net_income": 19208000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 73845000,
+          "net_income": 1090000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 71961000,
+          "net_income": -11618000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 70064000,
+          "net_income": -17420000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 64772000,
+          "net_income": -26539000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 70903000,
+          "net_income": -15682000
+        }
+      ]
+    },
+    "Amazon": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 187792000000,
+          "net_income": 20004000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 155667000000,
+          "net_income": 17127000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 167702000000,
+          "net_income": 18164000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 180169000000,
+          "net_income": 21187000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 213386000000,
+          "net_income": 21192000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 181519000000,
+          "net_income": 30255000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 200606000000,
+          "net_income": 62647000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 201944000000,
+          "net_income": 20685000000
+        }
+      ]
+    },
+    "Apple": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-28",
+          "revenue": 124300000000,
+          "net_income": 36330000000
+        },
+        {
+          "end": "2025-03-29",
+          "revenue": 95359000000,
+          "net_income": 24780000000
+        },
+        {
+          "end": "2025-06-28",
+          "revenue": 94036000000,
+          "net_income": 23434000000
+        },
+        {
+          "end": "2025-09-27",
+          "revenue": 102466000000,
+          "net_income": 27466000000
+        },
+        {
+          "end": "2025-12-27",
+          "revenue": 143756000000,
+          "net_income": 42097000000
+        },
+        {
+          "end": "2026-03-28",
+          "revenue": 111184000000,
+          "net_income": 29578000000
+        },
+        {
+          "end": "2026-06-27",
+          "revenue": 109417000000,
+          "net_income": 29789000000
+        },
+        {
+          "end": "2026-09-26",
+          "revenue": 114477000000,
+          "net_income": 30711000000
+        }
+      ]
+    },
+    "AT&T": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=732717&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 32298000000,
+          "net_income": 4080000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 30626000000,
+          "net_income": 4351000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 30847000000,
+          "net_income": 4500000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 30709000000,
+          "net_income": 9314000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 33466000000,
+          "net_income": 3788000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 31506000000,
+          "net_income": 3829000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 31558000000,
+          "net_income": 4627000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 32322000000,
+          "net_income": 891000000
+        }
+      ]
+    },
+    "Verizon": {
+      "currency": "USD",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=732712&type=10-",
+      "quarters": [
+        {
+          "end": "2024-12-31",
+          "revenue": 35681000000,
+          "net_income": 5448000000
+        },
+        {
+          "end": "2025-03-31",
+          "revenue": 33485000000,
+          "net_income": 4879000000
+        },
+        {
+          "end": "2025-06-30",
+          "revenue": 34504000000,
+          "net_income": 5003000000
+        },
+        {
+          "end": "2025-09-30",
+          "revenue": 33821000000,
+          "net_income": 4950000000
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 36381000000,
+          "net_income": 2776000000
+        },
+        {
+          "end": "2026-03-31",
+          "revenue": 34440000000,
+          "net_income": 5045000000
+        },
+        {
+          "end": "2026-06-30",
+          "revenue": 34253000000,
+          "net_income": 3835000000
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 34313000000,
+          "net_income": 5198000000
+        }
+      ]
+    },
+    "Anthropic": {
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ANT/financials",
+      "quarters": [
+        {
+          "end": "2025-09-30",
+          "revenue": 1382000000.0,
+          "net_income": -12138000000.0
+        },
+        {
+          "end": "2025-12-31",
+          "revenue": 2040000000.0,
+          "net_income": -16858000000.0
+        },
+        {
+          "end": "2026-09-30",
+          "revenue": 16956000000.0,
+          "net_income": -23291000000.0
+        }
+      ]
+    }
+  }
+}
