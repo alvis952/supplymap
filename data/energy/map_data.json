@@ -964,6 +964,16 @@
       ""
     ],
     [
+      "2026-12-27T14:38Z",
+      "Microsoft Expands Efforts to Strengthen Security with Post-Quantum Readiness",
+      [
+        "Microsoft"
+      ],
+      "Small Business Trends",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3h6cHIzSWl2Sm44dS1pUldvMVZxLWd1dUp0RXhvX0xZMFVaWlFWdjRrWkFLTWYxOXpmei1GMENHRXVBVTU0WnRRb0RTZk1EaC1HMWZ6SFhQVEZWUVVLaDVtb0Vob2ZNUUdmdGlFUFV6X3RnaXctOURpMVV1dmVueU1yeC1meVl1M0RXNGliQ2RCc1Bfb1pDZGpWbDJ4YjFBcDg2ZmZtYw?oc=5",
+      ""
+    ],
+    [
       "2026-12-27T14:34Z",
       "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
       [
@@ -1981,16 +1991,6 @@
       ],
       "Windows Forum",
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFFQSmZmWmhwT0hSS0ZyY2tXMUgyQnhnQ09CZm1La29CTmxSUFFldVd3dTh5dXozWU9zN0NyTHRsVlBZOXotM2NxN21NMjA2TDk1WTBNeXh0dzlydW50MHk0WlJReXdzaVlmbGRtMzF5ZFkzdFo3emEwQ0o4NnVlV202RW5Bd3h3emVhMVN5djg2NC0xTTlwX2w5dlUtM3V6ODhMeWZHRUJtMFVDOHl5MDk5S3JfYTlwV1dLMXg3SVRTVmc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-26T21:05Z",
-      "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
-      [
-        "Microsoft"
-      ],
-      "TechRadar",
-      "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWWxEWHN0OFQwNnpiNWxXSUtrdEJJUWtubFp6UG1WT285SENLQlR5VEtmV0xCdVlvYVgwSlVRRGp3ejlrTzZ5UElGa0pzbnNQT1dHZWpzdTE2Z2hVN0ZDR3NoYVdJZzdCNzRFZWRUTGV2UWd6Mk1kWjJQcmVfWDJySkRRVEk3SlZwdW1rMWFMQXhaVS04SktUbUQ3WVFLZC03VEUyNHA2Umc0cXlGMDRlQVF0MFVCM1JkUHVLQ1R5aVpVdVNreXNpcml6R085VVJkRHprSXRBOS1NSnJWYXNKbUdHUlBJTE9UZEVTT2N0ZEk2Z0prXzkzTk5yaWoxMlNrMUJsOUgwWEc5c3B5NnhEOGVmZ3dIZDVhLVRKeDhEODFGYVVKNXo4WHRkdEI?oc=5",
       ""
     ],
     [
@@ -21446,6 +21446,11 @@
       "url": "https://finance.yahoo.com/quote/CCJ/financials",
       "quarters": [
         {
+          "end": "2025-06-30",
+          "revenue": 877016000.0,
+          "net_income": 320888000.0
+        },
+        {
           "end": "2025-09-30",
           "revenue": 614555000.0,
           "net_income": -141000.0
@@ -21459,11 +21464,6 @@
           "end": "2026-03-31",
           "revenue": 845365000.0,
           "net_income": 130751000.0
-        },
-        {
-          "end": "2026-06-30",
-          "revenue": 813772000.0,
-          "net_income": 25219000.0
         },
         {
           "end": "2026-09-30",
