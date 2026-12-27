@@ -6,7 +6,7 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 const CUR = {USD:'$',EUR:'€',GBP:'£',JPY:'¥',CNY:'¥',KRW:'₩',TWD:'NT$',HKD:'HK$',INR:'₹',BRL:'R$',CAD:'C$',AUD:'A$'};
 // Ticker suffix (Yahoo style) -> TradingView exchange
 const TV = {T:'TSE',KS:'KRX',KQ:'KRX',TW:'TWSE',HK:'HKEX',SS:'SSE',SZ:'SZSE',AS:'EURONEXT',PA:'EURONEXT',BR:'EURONEXT',
-  DE:'XETR',MI:'MIL',SW:'SIX',L:'LSE',CO:'OMXCOP',OL:'OSL',ST:'OMXSTO',SR:'TADAWUL',NS:'NSE',TO:'TSX',MC:'BME',AX:'ASX'};
+  DE:'XETR',MI:'MIL',SW:'SIX',L:'LSE',CO:'OMXCOP',OL:'OSL',ST:'OMXSTO',SR:'TADAWUL',NS:'BSE',TO:'TSX',MC:'BME',AX:'ASX'};
 const app = document.getElementById('app'), tabsEl = document.getElementById('tabs');
 const cache = {};
 let menu = [], sel = {}, lastId = '';
@@ -30,7 +30,7 @@ function badge(c, size) {
   return c.logo ? `<span class="mono img" style="${st}" aria-hidden="true"><img src="${esc(c.logo)}" alt="" loading="lazy"></span>`
                 : `<span class="mono" style="${st};background:${COLORS[c.col]}" aria-hidden="true">${esc(initials(c.name))}</span>`;
 }
-const symbolText = c => c.ticker ? 'Stock symbol: ' + esc(c.ticker) : 'Private, no stock symbol';
+const symbolText = c => c.ticker ? 'Stock symbol: ' + esc(c.ticker) : c.agency ? 'Government agency' : 'Private, no stock symbol';
 // map label: US ticker as is; otherwise the name if short, else the ticker without its exchange suffix
 const label = c => !c.ticker ? c.name : !c.ticker.includes('.') ? c.ticker : c.name.length <= 12 ? c.name : c.ticker.split('.')[0];
 
@@ -49,7 +49,7 @@ function priceOf(I, c) {
           small: q.currency !== 'USD' && u !== null ? fmtPrice(q.price, q.currency) + ' on its home exchange' : ''};
 }
 function dayOf(I, c) {
-  if (!c.ticker) return {txt: 'Private company', cls: 'flat-t'};
+  if (!c.ticker) return {txt: c.agency ? 'Government agency' : 'Private company', cls: 'flat-t'};
   const q = I.quotes && I.quotes[c.ticker];
   if (!q || q.change_pct === null || q.change_pct === undefined) return {txt: 'No price today', cls: 'flat-t'};
   const up = q.change_pct >= 0;
@@ -239,6 +239,8 @@ function finBox(F, fx) {
     <div class="key"><span><i style="background:var(--rev)"></i>Revenue</span><span><i style="background:var(--good-bar)"></i>Profit</span><span><i style="background:var(--bad-bar)"></i>Loss</span><span>Quarters are named by the month they ended. Source: <a href="${safeUrl(F.url)}" target="_blank" rel="noopener">${esc(F.source)}</a>${F.reported ? `. Shown in US dollars at today's rate; reported in ${esc(F.reported)}` : ''}</span></div></section>`;
 }
 
+// exchanges the free TradingView widget shows (checked Dec 27, 2026); Reliance works through Bombay, not NSE
+const TV_SHOWS = new Set(['AS','PA','BR','DE','MI','SW','CO','MC','AX','SS','SZ','NS']);
 // our own one-year chart, for exchanges TradingView's free widget won't show (Korea, Taiwan, ...)
 function ownChart(el, c, h, fx) {
   const v = h.c, n = v.length, lo = Math.min(...v), hi = Math.max(...v), W = 600, H = 170, pad = (hi - lo) * 0.08 || 1;
@@ -256,7 +258,7 @@ function ownChart(el, c, h, fx) {
 
 function chart(el, c, I) {
   const h = I && I.history && I.history[c.ticker];
-  if (c.ticker && c.ticker.includes('.') && h) { ownChart(el, c, h, I.fx); return; }
+  if (c.ticker && c.ticker.includes('.') && h && !TV_SHOWS.has(c.ticker.split('.').pop())) { ownChart(el, c, h, I.fx); return; }
   if (!c.ticker) { el.innerHTML = `<h2>Share price</h2><p class="muted" style="margin:8px 0 0">${esc(c.name)} has no stock symbol, so there is no share price to chart.</p>`; return; }
   el.innerHTML = `<div class="row"><h2>Share price</h2><span class="muted" style="font-size:14px;font-weight:700">${esc(c.ticker)}</span></div><div class="tv"><div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div></div>`;
   const s = document.createElement('script');
@@ -308,7 +310,7 @@ function wireConn(root, I, name) {
     const [o, verb, es] = G[b.dataset.g][+b.dataset.i], c = by[o] || {name: o, col: 0};
     const p = priceOf(I, c), d = dayOf(I, c);
     pop.innerHTML = `<button class="x" aria-label="Close">×</button>
-      <div style="display:flex;gap:12px;align-items:center">${badge(c, 44)}<div><small class="muted" style="font-weight:700">${c.ticker ? esc(c.ticker) : 'Private'}</small><div style="font:800 20px/1.1 Nunito,sans-serif">${esc(o)}</div></div></div>
+      <div style="display:flex;gap:12px;align-items:center">${badge(c, 44)}<div><small class="muted" style="font-weight:700">${c.ticker ? esc(c.ticker) : c.agency ? 'Agency' : 'Private'}</small><div style="font:800 20px/1.1 Nunito,sans-serif">${esc(o)}</div></div></div>
       ${p ? `<p style="margin:10px 0 0"><b style="font-size:18px">${esc(p.big)}</b> <span class="${d.cls}" style="font-weight:700">${esc(d.txt)}</span></p>` : ''}
       <p style="margin:10px 0 0;font-weight:700">${esc(o)} ${esc(verb)}</p>
       ${es.map(x => `<p class="d">${esc(x[3])}${x[6] ? ' (estimate)' : ''} · <a href="${safeUrl(x[5])}" target="_blank" rel="noopener">${esc(x[4])}</a></p>`).join('')}

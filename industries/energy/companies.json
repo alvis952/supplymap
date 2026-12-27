@@ -38,7 +38,7 @@
   {"name": "Enel", "cik": null, "check": "ENEL", "aliases": ["Enel"], "col": 5, "role": "Italian utility with grids across Europe and Latin America", "ticker": "ENEL.MI", "domain": "enel.com", "news_query": "\"Enel\" utility"},
   {"name": "Oklo", "cik": 1849056, "check": "OKLO", "aliases": ["Oklo"], "col": 1, "role": "Plans to build and run small nuclear plants", "ticker": "OKLO", "domain": "oklo.com", "news_context": ["nuclear", "reactor", "power", "Aurora", "OKLO", "energy"]},
   {"name": "TerraPower", "cik": null, "aliases": ["TerraPower"], "col": 1, "role": "Develops Natrium nuclear plants", "ticker": "", "domain": "terrapower.com"},
-  {"name": "X-energy", "cik": null, "aliases": ["X-energy", "X-Energy"], "col": 1, "role": "Develops small gas-cooled nuclear reactors", "ticker": "", "domain": "x-energy.com"},
+  {"name": "X-energy", "cik": 2088896, "check": "ENERGY", "aliases": ["X-energy", "X-Energy"], "col": 1, "role": "Develops small gas-cooled nuclear reactors", "ticker": "XE", "domain": "x-energy.com"},
   {"name": "Kairos Power", "cik": null, "aliases": ["Kairos Power"], "col": 1, "role": "Develops small molten-salt nuclear reactors", "ticker": "", "domain": "kairospower.com"},
   {"name": "Cameco", "cik": 1009001, "check": "CAMECO", "aliases": ["Cameco"], "col": 1, "role": "Mines uranium and co-owns Westinghouse", "ticker": "CCJ", "domain": "cameco.com"},
   {"name": "Microsoft", "cik": 789019, "check": "MICROSOFT", "aliases": ["Microsoft"], "col": 6, "role": "Cloud giant buying power for AI data centers", "ticker": "MSFT", "domain": "microsoft.com"},

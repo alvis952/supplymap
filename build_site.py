@@ -71,7 +71,7 @@ def industry(name, logos, prices=None, hist=None):
             "name": c["name"], "col": c.get("col", 0), "role": c.get("role", ""),
             "ticker": c.get("ticker") or "", "domain": c.get("domain", ""),
             "logo": f"logos/{c['domain']}.{LOGO_EXT}" if c.get("domain") in logos and c.get("logo", True) else "",
-            "sec": bool(c.get("cik")),
+            "sec": bool(c.get("cik")), **({"agency": True} if c.get("agency") else {}),
         } for c in companies],
         # only links whose two ends are on this industry's list
         "edges": [e for e in m.get("edges", []) if e[0] in names and e[1] in names],
@@ -113,7 +113,8 @@ def main():
     if (ROOT / "logos").is_dir():
         logos = {p.stem for p in (ROOT / "logos").glob("*.png")}
         shrink_logos(ROOT / "logos", OUT / "logos")
-    found = [p.name for p in (ROOT / "industries").iterdir() if (p / "companies.json").exists()]
+    found = [p.name for p in (ROOT / "industries").iterdir() if (p / "companies.json").exists()
+             and not load(p / "industry.json", {}).get("draft")]   # drafts collect data but stay off the site
     names = [n for n in ORDER if n in found] + sorted(n for n in found if n not in ORDER)
     menu, all_data = [], []
     prices = load(ROOT / "data" / "prices.json", {})
