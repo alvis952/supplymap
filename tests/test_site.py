@@ -29,6 +29,15 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue((out / "index.html").exists())
                 self.assertTrue((out / "app.js").exists())
 
+    def test_search_pages_are_not_thin(self):
+        import re
+        with tempfile.TemporaryDirectory() as tmp:
+            with mock.patch.object(B, "OUT", Path(tmp) / "_site"):
+                B.main()
+                for f in (Path(tmp) / "_site" / "company").glob("*/index.html"):
+                    main = re.search(r"<main.*?</main>", f.read_text(), re.S)[0]
+                    self.assertGreaterEqual(len(re.sub("<[^>]+>", " ", main).split()), 60, f.parent.name)
+
 
 if __name__ == "__main__":
     unittest.main()

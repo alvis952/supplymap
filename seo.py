@@ -17,6 +17,7 @@ from datetime import date
 from pathlib import Path
 
 E = html.escape
+JUNK = re.compile(r"market cap|technical analysis|seasonal|total return futures|returns chart|stock price|how many shares", re.I)  # quote-page titles, not news
 
 
 def slug(name):
@@ -61,10 +62,61 @@ def _src(e):
     return f'{E(e[3])}{" (estimate)" if len(e) > 6 and e[6] else ""} · <a href="{E(e[5])}" rel="noopener nofollow">{E(e[4])}</a>' if str(e[5]).startswith("http") else E(e[3])
 
 
+def _join(names, n=4):
+    names = list(names)
+    if len(names) > n:
+        return ", ".join(names[:n]) + f" and {len(names) - n} more"
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1] if names else ""
+
+
+def _money(v, cur):
+    a = abs(v)
+    n, u = (a / 1e12, "T") if a >= 1e12 else (a / 1e9, "B") if a >= 1e9 else (a / 1e6, "M")
+    return f"{'-' if v < 0 else ''}{'$' if cur == 'USD' else ''}{n:.3g}{u}{'' if cur == 'USD' else ' ' + cur}"
+
+
+def _day(iso):
+    d = date.fromisoformat(iso[:10])
+    return f"{d:%b} {d.day}, {d.year}"
+
+
+def summary(name, c, I, g):
+    """Plain sentences about where a company sits in one industry, built only from the map's own data."""
+    cols, i = I["columns"], c.get("col", 0)
+    stage = (cols[i] if i < len(cols) else "") or I["title"]
+    sup, cus, riv, own = [sorted({o for o, _ in x[1]}) for x in g]
+    out = [f"{name} is one of {len(I['companies'])} companies on SupplyMap's {I['title']} map, in the \"{stage}\" stage"
+           + (f", which sits between \"{cols[i - 1]}\" and \"{cols[i + 1]}\"." if 0 < i < len(cols) - 1 else ".")]
+    if sup: out.append(f"It buys from {_join(sup)}.")
+    if cus: out.append(f"It sells to {_join(cus)}.")
+    if riv: out.append(f"It competes with {_join(riv)}.")
+    if own: out.append(f"It has ownership ties with {_join(own)}.")
+    if not (sup or cus or riv or own):
+        out.append("No supplier or customer link has been confirmed in a public filing yet. Most companies only have to name a customer that passes 10% of revenue.")
+    return " ".join(out)
+
+
+def results(name, I):
+    f = I.get("financials", {}).get(name) or {}
+    q = [x for x in f.get("quarters", []) if x.get("revenue")][-4:]
+    if not q:
+        return ""
+    cur, last = f.get("currency", "USD"), q[-1]
+    t = f"In the quarter that ended {_day(last['end'])}, {name} reported revenue of {_money(last['revenue'], cur)}"
+    if last.get("net_income") is not None:
+        t += f" and a {'loss' if last['net_income'] < 0 else 'profit'} of {_money(abs(last['net_income']), cur)}"
+    rows = "".join(f"<tr><td>{_day(x['end'])}</td><td>{_money(x['revenue'], cur)}</td><td>{_money(x['net_income'], cur) if x.get('net_income') is not None else '-'}</td></tr>" for x in reversed(q))
+    src = E(f.get("source") or "company reports")
+    if str(f.get("url", "")).startswith("http"):
+        src = f'<a href="{E(f["url"])}" rel="noopener nofollow">{src}</a>'
+    return (f"<h2>Revenue and profit</h2><p>{E(t)}.</p><table><thead><tr><th>Quarter ended</th><th>Revenue</th><th>Profit</th></tr></thead>"
+            f"<tbody>{rows}</tbody></table><p class=\"muted\">Source: {src}</p>")
+
+
 def write(out: Path, base: str, industries: list):
     """industries: the dicts build_site.industry() returns."""
     base = base.rstrip("/") + "/"
-    urls = [base]
+    urls = [(base, date.today().isoformat())]
     # merge each company across industries
     comp = {}
     for I in industries:
@@ -88,12 +140,16 @@ def write(out: Path, base: str, industries: list):
         cus = sorted({o for _, g in groups for o, _ in g[1][1]})
         tick = f" ({c['ticker']})" if c.get("ticker") else ""
         title = f"{name}{tick} suppliers, customers and competitors | SupplyMap"
+        if not any(items for _, g in groups for _, items in g):   # don't promise links the page doesn't have
+            title = f"{name}{tick} in the {d['inds'][0]['title']} supply chain | SupplyMap"
         bits = []
         if sup: bits.append("suppliers include " + ", ".join(sup[:4]))
         if cus: bits.append("customers include " + ", ".join(cus[:4]))
-        desc = f"Who supplies {name} and who buys from it: " + ("; ".join(bits) if bits else c.get("role", "")) + ". Every link sourced from filings. Free."
+        desc = f"Who supplies {name} and who buys from it: " + ("; ".join(bits) if bits else c.get("role", "").rstrip(".")) + ". Every link sourced from filings. Free."
         body = [f"<h1>{E(name)}{E(tick)}</h1>", f"<p class=\"muted\">{E(c.get('role', ''))}</p>"]
         for I, g in groups:
+            me = next(x for x in I["companies"] if x["name"] == name)
+            body.append(f'<p>{E(summary(name, me, I, g))} <a href="../../industry/{E(I["id"])}/">See the whole {E(I["title"])} supply chain</a>.</p>')
             body.append(f'<p><a class="btn" href="../../#{E(I["id"])}/c/{E(name)}">See {E(name)} on the {E(I["title"])} map</a></p>')
             for label, items in g:
                 if not items:
@@ -106,11 +162,31 @@ def write(out: Path, base: str, industries: list):
         if facts:
             body.append("<h2>Key facts</h2><ul>" + "".join(
                 f'<li>{E(f[1])}' + (f' · <a href="{E(f[3])}" rel="noopener nofollow">{E(f[2])}</a>' if len(f) > 3 and str(f[3]).startswith("http") else "") + "</li>" for f in facts) + "</ul>")
+        res = next((r for r in (results(name, I) for I in d["inds"]) if r), "")
+        if res:
+            body.append(res)
+        for I in d["inds"]:
+            col = next(x for x in I["companies"] if x["name"] == name).get("col", 0)
+            peers = [x for x in I["companies"] if x.get("col", 0) == col and x["name"] != name]
+            if peers:
+                body.append(f'<h2>Others in {E(I["columns"][col] if col < len(I["columns"]) else I["title"])}</h2><ul>' + "".join(
+                    f'<li><a href="../{slug(x["name"])}/">{E(x["name"])}</a>: {E(x.get("role", ""))}</li>' for x in peers[:8]) + "</ul>")
+        seen, heads = set(), []
+        for n in sorted((n for I in d["inds"] for n in I.get("news", []) if name in n[2]), key=lambda n: n[0], reverse=True):
+            if n[1] not in seen and not JUNK.search(n[1]) and str(n[4]).startswith("http"):
+                seen.add(n[1])
+                heads.append(n)
+        heads = heads[:5]
+        if heads:
+            body.append(f"<h2>Recent {E(name)} headlines</h2><ul>" + "".join(
+                f'<li><a href="{E(n[4])}" rel="noopener nofollow">{E(n[1])}</a> <span class="muted">{E(n[3])}, {_day(n[0])}</span></li>' for n in heads) + "</ul>")
+        # when the page last really changed: its newest headline (no date at all is better than a made-up one)
+        changed = heads[0][0][:10] if heads else ""
         url = f"{base}company/{s}/"
         p = out / "company" / s
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(page(title, desc[:300], url, "\n".join(body)))
-        urls.append(url)
+        urls.append((url, changed))
 
     for I in industries:
         body = [f"<h1>{E(I['title'])} supply chain</h1>",
@@ -128,11 +204,10 @@ def write(out: Path, base: str, industries: list):
         p = out / "industry" / I["id"]
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(page(title, desc, url, "\n".join(body)))
-        urls.append(url)
+        urls.append((url, str(I.get("updated", ""))[:10]))
 
-    today = date.today().isoformat()
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{E(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{E(u)}</loc>" + (f"<lastmod>{t}</lastmod>" if re.fullmatch(r"\d{4}-\d\d-\d\d", t) else "") + "</url>\n" for u, t in urls) + "</urlset>\n")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     return len(urls)
