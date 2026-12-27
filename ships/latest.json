@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27 01:47 UTC",
+ "updated": "2026-12-27 02:24 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 96,
+   "tankers": 97,
    "likely_loaded": 9,
    "moving": 42
   }
  ],
- "heading_to_russian_oil_ports": 32,
+ "heading_to_russian_oil_ports": 33,
  "by_russian_port": {
-  "Ust-Luga": 13,
+  "Ust-Luga": 14,
   "St Petersburg": 9,
   "Primorsk": 5,
   "Vysotsk": 5
@@ -27,8 +27,8 @@
    "destination": "GBTHP",
    "russian_port": null,
    "draught": 11.4,
-   "lat": 60.313423,
-   "lon": 25.5552,
+   "lat": 60.31339,
+   "lon": 25.555215,
    "speed": 0.0
   }
  ],
