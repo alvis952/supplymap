@@ -934,6 +934,16 @@
   ],
   "news": [
     [
+      "2026-12-27T20:08Z",
+      "Microsoft is updating Voice Typing in Windows 11 with voice isolation and a new UI",
+      [
+        "Microsoft"
+      ],
+      "BetaNews",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczlCNVFDVTJlT1RhUVh2WWdlc0ZfVjhRbEJickdDNUJ0OUJkbGFEMWgzSHY4N0taNjJLMk1jV2Q4d1dBSk5NQmczLUJUY3lJTFRqelptWDlNU016MU94cG9MaUVsclF5U0dkT3UxaGJXejkyS0ptV3lRaXV5cG9GTGdDQllSQ3Fmalc1dFJMcTI3S1k?oc=5",
+      ""
+    ],
+    [
       "2026-12-27T19:40Z",
       "Claude and Copilot helped Microsoft rebuild Photos app with over 1,000 AI-written commits",
       [
@@ -1117,6 +1127,16 @@
       ""
     ],
     [
+      "2026-12-27T16:31Z",
+      "CES 2027: MinebeaMitsumi to Demonstrate 22-Joint Robot Hand Trained with Microsoft Azure",
+      [
+        "Microsoft"
+      ],
+      "Windows Forum",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXpVdTN3TFJ3QVlnUXZsanBVWTJGaUgta1BielBzRHpLNGxTcHFKd3pKV3p6bGZ5M2t5dWQ3VW1sc2pEN0I1UUkyeTcyY0NRaDBmbTFQME44R0lhUnhXckdxcHhJdzhzQ0hrWXhZaGhwSkZ1X24wb09Rdkc4Z1M5V1FpT1JDbllhZlFVb0NPeW5LYm03X3J5emZRQ0VpN1B6VGNHZXZ1emhxQXAyRVJBS3p2ME1fam9VdWtzZnY3aVBvUExjaFN1UmUxTQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-27T16:30Z",
       "Tesla preparing to supply energy to UK homes and businesses",
       [
@@ -1144,6 +1164,18 @@
       ],
       "Windows Report",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWFQOHFWSFRUWkNPQkVvVlRZWlpma09YU01ZU3MxaU1CcTQwd2Nfc0JIUEFwTG9LSThEVjJzaVRmT2IwLS14blVwLVQ1UE1wSTFQdUpZX2pVeFpyOWVIZ2ctQ293QnBPVnB6RVY0REJLeFVqQ0NCeWhWZUY2TzZkZWJlbEVuRlNMYUQ5c2d4aGlLU2RZbW9GTmdmMkc2OGtuTDdsSHEycW04V2Z6NzBaWjIxQQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-27T16:11Z",
+      "Proactive AI Agents from Microsoft, OpenAI, Google and Meta: Availability, Approval and Privacy Risks",
+      [
+        "Microsoft",
+        "Google",
+        "Meta"
+      ],
+      "Windows Forum",
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPODBUdDZCRFpseVFWNS1MTEU3RHVxMjlUOENnQnVXa2NrVTVPeHVqcTZGbFkyRjNOY2hPVlZrUlBXUkc4Q2hyZmJ5MTBTTWtCQlQyQVRGSVprVDZqSDlfUnpyMW5MTnR2emJUblNZeXZ6c0YzbHR2LS1WRDUydTRGUDF2VHkyb1E5WDAyVkg1RXk0SGRyZmlLVE16Ym5rUzFORXBhUFpyYjhrWVZ2ekRwZ2cxX0o0SW9kTDNzQUxOYnNheWhmUkR4YzRFeGptZFhf?oc=5",
       ""
     ],
     [
@@ -1858,26 +1890,6 @@
       ""
     ],
     [
-      "2026-12-27T03:52Z",
-      "Microsoft Copilot Autopilot Preview: US Rollout, Work Account Requirements and Admin Controls",
-      [
-        "Microsoft"
-      ],
-      "Windows Forum",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX29SZldyUVRTLUotUk5PVmdhODJWa3B0OHN6OWNTbHpmSTB2YmstQXF4eTZhbFh5UEd1T3dEdmE5bEJtLUNLZ2VvYTQ2Q0x5Qm5UcUFQbkNzUzQyd3Y2VXM1SGJyLXh0TDktQzRYdjNOaFF6djVaVEtidzVvem16RFdVNHVnUHBvUkJFX1pTN3dhYlVkcl9meUlZa241SFVRbjBZZnc4Y3hjYUlyZFpRN0hSbjJ5RW4za2ttSTBWTGNYLU92cThtYg?oc=5",
-      ""
-    ],
-    [
-      "2026-12-27T03:41Z",
-      "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
-      [
-        "Microsoft"
-      ],
-      "Bangkok Post",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVdoSUU1TDQtMzI3OGFJeGk2bnJacjVSRFItTllQbUtFV2NjR0Q1TllhY0lVaUF4QzVXTEw5VlVuX3dOd1RUQzJlUTFMdXZEaWFRWHdtMTdYcTZHWW9mX1FPb0hsLTJCMm11b2ZUelF2bFN1RzdJMnc5QVR2VEg1RmJvM1FVWG5yT2FiNEN5YmFTaHBRekN3RjNtZF9TcjBwS1plekxpZE5sUTVuaHhwYlBmd1dBSkNS?oc=5",
-      ""
-    ],
-    [
       "2026-12-27T03:35Z",
       "Pat Cummins loses his stumps",
       [
@@ -1905,16 +1917,6 @@
       ],
       "Bega District News",
       "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1JvMXdEaG9EN2tIUWwwRFEweHJuZmU2cmJGRnlhMGlaZUJIODNVc0lTdXpDQ3FVenc2TnpmcDIxYmU0amFhem1HZU12ZGhESHVTeGljcDRtQzhFTEhER0h1MWpFV3FIR2dWZi1mSlVUYVpMdVVhaVhvWHp5a1JNdTFnS3Z2RFRLSTdCLWcxY1lmODlOdllKeU9TZDB5UEJvMWdWb09uWQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-27T03:13Z",
-      "Microsoft says AI agents built Windows 11 Photos Gallery",
-      [
-        "Microsoft"
-      ],
-      "Emergent",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVlNSU1A0QktuSDFsWE1kR0dHcXZnYmJWWS1mZ2Q1UTJuTGZXTFVvejFyVkppV1RkNUhhNDJQSFk5d1FJODB1U3JlWWlnclpMb0MtWGVXM2tWeDhOSzZYVENzUEJEWEw5ekd6SnllSzYxQzVkSlRRZms4U0o5SFhxcGFR?oc=5",
       ""
     ],
     [
@@ -2606,6 +2608,16 @@
       ],
       "Seeking Alpha",
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEQyZ0wyY1VzdFQ0bTRLemg4WjRzM2EyTl83Zng4VnYwbFB2Q0g1Rk1CUWFjN3VQUE5YVUstbUlORmdCbXdsd1ZRWDlvbW1tdjZIRkZjYV96dkxsb19heS1ZSnhNSTV1SGx6enp1RF92Qjc3OUhLN1RPbmRzWXFCelhkeTV6VldJQmZISllYTW8yVEhlREdWVlJTdDF5bXFDUHV4WVg4ck1wZ2dJb3N5VnRLYktEUkVBbGVLUnR2WG9QSUNX?oc=5",
+      ""
+    ],
+    [
+      "2026-12-26T13:32Z",
+      "Tesla Prepares UK Energy Launch as Europe Gets Vehicle Power",
+      [
+        "Tesla"
+      ],
+      "Demokratis.co.id",
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FUUc1Z1E4X3BWWm1pbElSTFFYMXpLcE9RWFd5aWVDdHFZZVNwVlU4Vm1xRFNZQTRsblh5MkVDM0hwNlFXVWtmZGV1VVhRX2NFN21KUmFRRGc0WFFFVExabWEwUzk?oc=5",
       ""
     ],
     [
@@ -5090,16 +5102,6 @@
       ],
       "Yahoo Finance",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUk1TVmRwMDdvUjVFT1d3a2NoVW1oZHRjUms0bkRoV2o4TzMwcHJNekxMeXpITnZVdWw5c2NzaWFYX0lXWXZJcHpHenRlVXJfT2E1VDd0R0RrekZZWjRjcVFKWGctN3M4WmtJbU1Xa1NPRzNwRjJBS3lpekJzamNVa0xvM21CZWpmdUJF?oc=5",
-      ""
-    ],
-    [
-      "2026-12-24T20:17Z",
-      "4 Common Problems With The Google Pixel 11",
-      [
-        "Google"
-      ],
-      "BGR",
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ET25UYjNIRlNWTmlKWi1BcGRNV1lEdEpjSnJoZzI1Vkc3SUtHQWJMaHAxblg1MFp4Q0ZTdERrZk1UMC00TFd6cjZSaTNSU1Y1SjF0aVZyMWNxZU1JeGdOOThTdDBsR203eHZMX3RCdFQwOFU?oc=5",
       ""
     ],
     [
@@ -13430,16 +13432,6 @@
       ],
       "Yahoo Finance",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGNDWUtuNjcwaE1IaXdRTWR3eGN3Z044UGNnOXpZX1NMaE96UGFRNnd4eUZwVjJlN291SjhqSG1uU2QtRFFTMHkzMXpkMWZfNFVQTlB2aHBWbU5ndXlVdmJMdzNYdzQzbFliclBZOUFaS001THUtalFRVElkb0x0MVVBWUlQNVVhRmpuTUhiMkIybUU?oc=5",
-      ""
-    ],
-    [
-      "2026-12-20T17:30Z",
-      "SpaceX Ends Tesla Merger Talks as Both Companies Abandon Combination Plans",
-      [
-        "Tesla"
-      ],
-      "Analytics Insight",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0IwTlNzOVJaVEVSZy1sQkZWa1NvUXk1N2lXV2tPZmV5OFQtb1NRaEw4UzFYbTVzbjBWVE9JWVFJeVN6elk5OHRWd0hJV1BEcEFVSEJEaGQ5OU9XMlNYbjlNN2hxZ3hhU1lsWGNYQ1dobjh3aGktMkVmZVlQYjROY3d2LVlfdzItbzVCeUZRSU5EcWtuZHBtRnpYWXRScDlXT3BDRWxwU3JCMzB4XzZOQUF30gG_AUFVX3lxTE5malZuN012VVNCNFYxcTJhZmc4MmN6S2JQLU1ZUHpOaHRrYVVsUGptZjJfUW1iVnNfOUdHM2U5V2FrN0I0Q3VHa0RBM0V4YXpTOHhkaXZoelp3cnh6UktjalEwZ2N3Q1JpT2x5UTRwMlBCLXdoMkxlTUx2RFZiNm82NzZPZElEeXMxVFpocDJZNy1LVUFQbnd5M3ZKbDNkbVZoUG9Peklfcm5ZME9iNXRQUkhBbzVHVnd2ZFdXUjFn?oc=5",
       ""
     ],
     [
