@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 17:15 UTC",
+ "updated": "2026-12-27 17:25 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
@@ -7,7 +7,7 @@
    "zone": "Gulf of Finland",
    "tankers": 106,
    "likely_loaded": 8,
-   "moving": 43
+   "moving": 44
   }
  ],
  "heading_to_russian_oil_ports": 41,
@@ -27,8 +27,8 @@
    "destination": "GBTHP",
    "russian_port": null,
    "draught": 11.4,
-   "lat": 59.594123,
-   "lon": 23.086822,
+   "lat": 59.588393,
+   "lon": 23.040888,
    "speed": 10.1
   }
  ],
