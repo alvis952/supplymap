@@ -1,5 +1,15 @@
 [
  {
+  "id": "75d145458940",
+  "title": "Dataminer finds LateWarp code in CS2, links it to Nvidia Reflex 2",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXE3U1ZHQ0J5Z3RlMmFTTmtkazN0eEgyRklqNXVoM21RSWxjQVlMZXRkWW1nYXlhN1V2VVZXVnRUQUpXOG1IQUhjTlYyOTlZcE9EazFkbTh3RDJKcnlwTW9ZSHNIM3JlekZGYjVyU0ZZVFpnbHZxWU9KcG9VVk5KVlZMRUZRZHdBbkxiTVdR?oc=5",
+  "source": "Pley.gg",
+  "time": "2026-12-27T11:00Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "456ac8c9eac2",
   "title": "Why Apple won’t release an iPhone 19 next year",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81QWNXNmhqbzFlQzB3aTJOLXlDNUtfTTM1cjNoNGZWTG9EM1NacGo3bHVuN3lMM0w3c1Nzc1dYLWU2ZzEzTjJLbXhvQzdadW5OTExKcE5rV2k3bG1kbGNGdVFudDk3aTZwTDhOampqTS0yVFAyTGhTMVlfTQ?oc=5",
@@ -88,6 +98,17 @@
   "companies": [
    "Amazon",
    "Microsoft"
+  ]
+ },
+ {
+  "id": "948c8d9eab44",
+  "title": "Former Amazon, Microsoft employee says he was laid off twice in 3 months: 'Broken me from...",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmJXWW1WVng0NGJxOUxyaXRMX0dZTGtXRnh3eWZmVXVwQkR2VHF6MURPUG5XVGV5b2VZOGM5YWZFTF9hUy04SDBLTFR2Z01jbExmZXlpQ0lfV3RlZFRJckhPVE94RWV4QzEzM0RTR25Oam5mcXhkUG00RjJMRVVQMWtCM2pocERyRWQ0YkxqYlZMYlBBMlZSQUxIMXIyeUxBbE4tc3FMejZfbnR3aE5Sdnd5Zi1GLVloTjd2bDliRWJyWngzZlE1cDNiXzViRGNmbTZ3VnlTd1RhTHh4b0pNUG9aOFZLZTMwNm9TelcwT281S19QTjBj0gH8AUFVX3lxTE8xelFZN3hicnRPUmlTVDk3Y0Rkb0k0aFl3SHFNRlM4TWxETGNQRFlkQy1iOWg5X2MyaUtqYVpRWktYUmNUSFJjeEFHUEFZMHN6TVdCa0tVUTZQOExsN0pHNDl6c1lnT1BZdnRVMUgzZTlYWUpEdlRTRzZ0T1JBd3dJNktHMXlGWFpHeTAwUTFsQTJjS0paSG9PbXJaTkU5MUpiT0RaVUtwckM1Y0l0Qy03bjhtNTlvTW1YU2dqbXhHZVdsZ1hVcFZvUER5TnVWZ01fRGlMaXI1YTd0N3JBR0dablFSNlAtLUtUb0NmVExIM2RVRlNYdXhybC1Xag?oc=5",
+  "source": "Moneycontrol.com",
+  "time": "2026-12-27T10:27Z",
+  "companies": [
+   "Microsoft",
+   "Amazon"
   ]
  },
  {
@@ -2474,6 +2495,16 @@
   ]
  },
  {
+  "id": "275956127e8b",
+  "title": "Musk responds to Anthropic AI cheating, hiding evidence",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0pfcUotT3NQSlJlUzZGZGpVVno4V2RBR1Vud3QtcVRaWXZzX2c3RWMxbU52Yl9WUnpKaTdxTi15bk5FMU5YTWlaUE1NWXN6cVhjVTV4Rkg5dmxvbDE0R2F3YUlnQzdmelMwUXNkY3RsNzJjMnNwWUplUWRoY2REVVNB?oc=5",
+  "source": "Investor Junkie",
+  "time": "2026-12-26T23:03Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "40a04367d2e6",
   "title": "Shanghai's StartLux bars Anthropic from its AI inference code",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5",
@@ -2920,16 +2951,6 @@
   ]
  },
  {
-  "id": "758ebe56c468",
-  "title": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUNHZkRwcHl0ZXVPZlV6VG1aUy0wdFFUdzB6R0JHclJXcVVnc0xYOTJGZnJ0dUhuejJSOTdWdzd4M2FmRV9LQkJid0FzVExVUmRkWVR6V3oxX29MRDRLM2RfYXRDMzVHWjFSeWlWNjNsVGZieXRmZDM1UGNFVUpyYmtVSEcyUmdMQ1BPcVNBaHZfQ0dCRzZUMGwtUlpoYVJadTV3R3I1eVJkd3d0SzI1UXlLRlZqdkxUV3c0?oc=5",
-  "source": "Arageek",
-  "time": "2026-12-26T20:38Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "4b65371ac6b7",
   "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHpmVllrY1hMT2g5Yl9tT3dfX1BQUG1MTXNncEJnNVFVZ001Y25GUXZja3VlaXBrM08tUVl6bjBxV3Axc25Wb0JQSG05akNDR2ZiekR0clQ1bkxLcjhIWDB1UE9OdTc2ZVMyMUdSVFpheVBCWnp2SHl5bjByODFleDZqN2xpbEV1?oc=5",
@@ -3274,16 +3295,6 @@
   "time": "2026-12-26T18:23Z",
   "companies": [
    "Broadcom"
-  ]
- },
- {
-  "id": "0649da6bf1c9",
-  "title": "Microsoft Plans Denser WinUI Apps for Windows 11, Closer to MMC’s Information Density",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0VoQldyc0p4bXZLZkhhdWJUMTliY0VWcThVTlF6OVI0b1ZrSVQxMUNUQXdiN2VKaS1MX1lCNnhZVUgwOWVmTGFFWXlVZG1DamQ3WHlSZnRhdnU2RG5Sa3VGcVlUbmprVERGdTZzeFpoYXVtUzNGVWo5VkltazRoMXl5WUtXS0FFY3A1MnRjenNwUEtSZUMtYUkzbTMwcWp4ZzJfc0F4T2xYWUppcEVBdW5nWVNXeU9obW03V2dB?oc=5",
-  "source": "Windows Forum",
-  "time": "2026-12-26T18:22Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -6619,16 +6630,6 @@
   ]
  },
  {
-  "id": "043639bb511a",
-  "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
-  "source": "Financial Times",
-  "time": "2026-12-25T11:00Z",
-  "companies": [
-   "Amazon"
-  ]
- },
- {
   "id": "f8b56cd8d03b",
   "title": "CoreWeave CEO Says AI Orders Unaffected by Regulatory and Rate Pressures",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ValBLNXBSMHBtZXRqaGg4azRVcEU0dEFHOTFVb1NSalZJb3VtOS00b3JGRkFMeE9TYjVDYjBfTFp1bkJjTC1PUjJRMkFHTk5NalZTLUJqWFVzYXBheFl4WFFCYkJKV0dtM3lzMThwWUZfWWNJenc?oc=5",
@@ -7952,6 +7953,16 @@
   ]
  },
  {
+  "id": "7608ec082bdd",
+  "title": "ASML Dec 2026 1287.500 put (ASML261231P01287500) stock historical prices and data",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52M0N5VUlkcVdsaTIxaWVoaDIwTXZGZWZvWi1VV3d1d2tDcDgxamM4QlROMVdTM19PZzc3X0cxOUREMFpqbmZlRmNvTy1TNEppRXNOQTV2WGcxYTdSeVJ4VXdXRmlNcjRQaXFkM2h6SGg?oc=5",
+  "source": "Yahoo Finance Australia",
+  "time": "2026-12-24T17:55Z",
+  "companies": [
+   "ASML"
+  ]
+ },
+ {
   "id": "c47730ee2c32",
   "title": "ASML Jan 2027 960.000 put (ASML270108P00960000) Seasonal returns chart",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HMTFzaW51RWtNclpUSzJpWjBrZWZQd0tENEw3VkFpRklibTY3T04yOElYaUpxaDNmZDNoTHFHTG9Ea25HVWFLQ2h6LUpkN3k2RkswdDhIbW13czBHZXVEdlp0MFBJakdxdW90bkNsc3FNaHE5TkE?oc=5",
@@ -8101,6 +8112,16 @@
   "time": "2026-12-24T17:08Z",
   "companies": [
    "Qualcomm"
+  ]
+ },
+ {
+  "id": "76685de3ef60",
+  "title": "ASML Jan 2027 1560.000 call (ASML270129C01560000) stock historical prices and data",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVOTU5VkNhc0hnY0dYbWhpNEQ0bWxJby05WlpmRXhUUG1UZ01YSTc0QkhRNEVuV3NGMUVQdVJuQ1BneGtzSXdrandDc0VHZGlJU1J6XzJCWnFwNnJzckRNanV0ZWVycFJjOHFxSVlWZmo?oc=5",
+  "source": "Yahoo Finance Australia",
+  "time": "2026-12-24T17:04Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -8270,26 +8291,6 @@
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGJRaG14OTFWY0RpRi1qdl95eVhTREJFRmlpSU1NOWphcE12VDFGN3loZEdtTEVRQ093SkF2ckktYnhwVGEyaHozYkdSNHRGTkE1SzJxQkRfUm9vcXhUekdGdWk1SGVWSTFRMDVWWDJLa0FvYmVwUkF1MjM3ekRyMk1FMXhBTHNqNjRHLW10WkszTUY4WkNKMFliX04xVE84SV9takhjNHktM0EycTdxSy1QWXVabFFpUGdJ?oc=5",
   "source": "Benzinga",
   "time": "2026-12-24T15:45Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
-  "id": "23e39293286d",
-  "title": "ASML Jan 2027 1265.000 call (ASML270129C01265000) Seasonal Returns Chart - Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SMmd3a1ZqVm1ER3ZQVEVmX0hTUGQ4ZHdEcHg5bXNKU0dLa0NqY0pKLXJ6U1BqY2xTMTBuOVJQRjVMQVJkanYyS3RmaWlXbmtyVUdlUVRTSmU5aG45dUVabndDd0tvMmdMVWc4ZEotZUtZUFJuQUE?oc=5",
-  "source": "Yahoo! Finance Canada",
-  "time": "2026-12-24T15:44Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
-  "id": "8e9b09a25fc0",
-  "title": "ASML Jan 2027 1380.000 call (ASML270129C01380000) Stock Historical Prices & Data - Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rT0R3QVowYjItNFpVSzVnTXM5NnhnZ0dYWTJ4TEZvSjNIOEFFYVhKSFZhZVZHTjZsTXZib3k3NTh6TEdoS2s1TXlGTXVFVlNzRDhqVmZFZmdlWUd0dG4yYUVtODN5N29CX3FTQTdyejI?oc=5",
-  "source": "Yahoo! Finance Canada",
-  "time": "2026-12-24T15:44Z",
   "companies": [
    "ASML"
   ]
