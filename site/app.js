@@ -429,11 +429,13 @@ function viewLegal(kind) {
       <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>
       <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>
       <h2>Contact</h2><p><a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`],
-    privacy: ['Privacy', `<p>Last updated December 9, 2026.</p>
-      <h2>What we collect</h2><p>Nothing that identifies you. There are no accounts yet, no ads and no tracking cookies. We count visits with Cloudflare Web Analytics, which uses no cookies and does not identify you. Your watchlist is saved only in your own browser (local storage) and never sent to us.</p>
-      <h2>Others who see your visit</h2><p>The site is hosted on GitHub Pages, which keeps standard server logs such as IP addresses. Fonts load from Google Fonts and share price charts from TradingView; those services receive your request when the page loads. Their own privacy policies apply.</p>
-      <h2>When accounts arrive</h2><p>We will update this page before collecting an email address or payment details, and say what we keep, why and for how long.</p>
-      <h2>Contact</h2><p>Questions about your data: <a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`]
+    privacy: ['Privacy', `<p>Last updated December 27, 2026.</p>
+      <h2>If you only visit</h2><p>You don't need an account, and we show no ads and use no tracking cookies. We count visits with Cloudflare Web Analytics, which uses no cookies and does not identify you.</p>
+      <h2>If you sign in</h2><p>We keep your email address, your plan and when it ends, your watchlist, whether you want email alerts, and when you joined. We use them to sign you in, show your plan and watchlist, and send the alerts. Your browser also stores your sign-in, so you stay signed in. We don't sell your data.</p>
+      <h2>If you pay</h2><p>Polar sells the subscription and handles the payment. We never see your card number. Polar tells us your email, your plan, its dates and a customer number, so we can unlock Pro.</p>
+      <h2>Emails</h2><p>We send sign-in links and, if you have Pro or Team and a watchlist, at most one alert email a day. To stop alerts, untick them in your account menu or reply "unsubscribe".</p>
+      <h2>Services that help us run the site</h2><p>Supabase stores accounts and watchlists, Resend sends our emails, Polar handles payments, and GitHub hosts the site and runs our daily jobs. GitHub keeps standard server logs such as IP addresses. Fonts load from Google Fonts and many share price charts from TradingView, so those services receive your request when a page loads. Their own privacy policies apply.</p>
+      <h2>See or delete your data</h2><p>Email <a href="mailto:hello@supplymap.app">hello@supplymap.app</a> from the address you signed in with. We keep your account data until you ask us to delete it. Polar may have to keep payment records for tax reasons.</p>`]
   }[kind];
   app.innerHTML = `<div class="legal"><h1>${T[0]}</h1>${T[1]}</div>`;
 }
