@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
-ORDER = ["ai-chips", "energy", "medicines", "ev-batteries", "oil-gas-shipping"]  # menu order; others follow
+ORDER = ["ai-chips", "energy", "medicines", "ev-batteries", "oil-gas-shipping", "space"]  # menu order; others follow
 
 
 def load(path, default):
