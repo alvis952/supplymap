@@ -1,13 +1,63 @@
 [
  {
+  "id": "b6fd7d73a317",
+  "title": "SK hynix starts HBM4E production as lead narrows",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaFJaWVNQQ0M3ZzR2aUFrNWpseVZlZmdQQnBKQ2J3SExtQmo3aE5fd3JOSGtneWEtaGZWNmMyUUNldm4wSFFISERVM0FLTHRKNTVra21fRzNGUFk?oc=5",
+  "source": "Aju Press",
+  "time": "2026-12-27T01:03Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "6babb32a0a53",
+  "title": "Three Key Shifts Behind SK hynix’s HBM4E Mass Production",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93eWZNYXRSSjE5Y2RaNmRzekhodERUOUthazhsS0M0TmRIRzgyazZXajdDT3pWbzVXbHdvekVacmp0b3Q3SE1tbmcyU25EM3Z6Z3NCRG5mQkwtUEUzTUpQUVhB?oc=5",
+  "source": "재경일보",
+  "time": "2026-12-27T01:00Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "28c677e24525",
+  "title": "I never thought NVIDIA would make so much sense in a mini PC",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Zkw1ak5hek50a19KbWs1MkpYaklxU2hOazhTZngwRnhNX1JkQVptWEtmVURCblEwb20xTklOT0tQTmFTSjZ1Y1AzNkZWOW5YRUxTNmpZOUZpN1FpNEt3?oc=5",
+  "source": "How-To Geek",
+  "time": "2026-12-27T01:00Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "76843e0eb977",
+  "title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcld4TkZRcl9SN2lKSlFHWV8wU3BrR1JaMXNhb2Z2eEUweFV6aWxNVk5RUDdnREJjNnhIc3FGUS1QTlIxdzNSS3JzWTNQSzN5OHBaV0E2anp0N2tOb2J3andiVFZkT0E0NE9UdGFIMkh6UXFjS0NzaWM3NFc1enRyZzh3R0xvSURHYi1XMXZodkxjVzNKU2I1TGIxOUdwWTJt0gGmAUFVX3lxTE9YMDhoV20zMmxzV2IwRGhwZy1QQi16Y09zSWRPX0dXT3NpamtTZVBNY3ZmVUN3SVl2Si1ia2M1YVZBTkNGalF6OExiQTBhVkZUenpydC0zeTBqTl84RW9UQWZBdERfMWJ6Ykd6Nk95M01MVXdiZXl5U3hNUG15dFpQVmcxWEkxU0wtbzF1MkI2YUVtTW1wRmVLUTNMeDBXZVV0eHkzUHc?oc=5",
+  "source": "TechPowerUp",
+  "time": "2026-12-27T00:59Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "8d66a1d39147",
   "title": "Intel plans to introduce DDR6 with 17600 MT/s on new motherboards before AMD",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaW9QQW52ZmhyUWJVNFVsaUg0ai1vQjVHVWlmd2tidTg5bDUtU0djdU0td2w2WXE0Y2FVdDlLRE9xQTVwOTlqa01kNHM5SXQtQWRDT3pFeUExOE9PSGNBQmMyQlN3dlVLcjFlS0lRa0NFZkVHaDNmNUV1NEJ6OGU4VS1tcXpvY3pHVnpSTk9RZk1oVE1MNVZ3bUwwb1hveVZWU1kwc2FVZEE5Q1NfbGhNQU5meVg0b0lKaVJB?oc=5",
   "source": "GameGPU",
   "time": "2026-12-27T00:55Z",
   "companies": [
-   "Intel",
-   "AMD"
+   "AMD",
+   "Intel"
+  ]
+ },
+ {
+  "id": "07081d415522",
+  "title": "Microsoft Agentic Attacks Expose a Reliability Gap",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFhyYnl4YzVfdG9PdElWaEdrQUo4RDhFSkZWWTZhZWJBWjJ3VUJzcEJvcDhENDVKc0NTV3hfUmp4TEdSUGJxWXJXQzl6MlNYWWNOT2tYRTFLblV6MnZZVHlrSHZJT3ItYjktMFZYcENxSU4zODJLNE9aZmo2bzFmb1ZlbFlBWW8?oc=5",
+  "source": "remio",
+  "time": "2026-12-27T00:55Z",
+  "companies": [
+   "Microsoft"
   ]
  },
  {
@@ -67,9 +117,9 @@
   "source": "파이낸셜뉴스",
   "time": "2026-12-27T00:38Z",
   "companies": [
-   "Samsung",
+   "NVIDIA",
    "SK hynix",
-   "NVIDIA"
+   "Samsung"
   ]
  },
  {
@@ -445,6 +495,16 @@
   "time": "2026-12-26T23:30Z",
   "companies": [
    "Amazon"
+  ]
+ },
+ {
+  "id": "d9e5b7bf9c64",
+  "title": "Phone 20 Pro: Quadrical Dreams, the Magic of AI and the Philosophy of Apple 2027 · EIA",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTkwMlE5Ym1ILUo1MnRmNlZVc2g1MVlkTVRJM0t3S0dOdVViUmxyd3kxLWVVYmpjYjM0SzdQZzJVNnRDQUE5bklkakxKeHRyS1pNZm9XaGxGUnZwNV9sLTlYSmNxQm1lNWRuT2UyN3RoR2Z6V0ZHQW5YS2VSMjhvZmhLajM3QkZVMkhWb2dNZ1p1RWR3bHlBcVdGTTd3WklhUEE?oc=5",
+  "source": "eia.media",
+  "time": "2026-12-26T23:29Z",
+  "companies": [
+   "Apple"
   ]
  },
  {
@@ -832,6 +892,16 @@
   ]
  },
  {
+  "id": "fd7fc7a36d42",
+  "title": "ASML Dec 2026 1130.000 call (ASML261231C01130000) Seasonal Returns Chart - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BQ3NWaE5zVVYzaFpBTEdaSWR2VFB2ckxrSFJsQ01iOTRibFEwMWs4YnhWNng1UjN6RDVnUzB6a292Qm45WkRNUWR2VmY1Mkl5eVhOdGFpcTdVUG9FRXRIcTRodmpnc0ZKUTVXQmFMdHU3dDMtV0E?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-26T21:19Z",
+  "companies": [
+   "ASML"
+  ]
+ },
+ {
   "id": "6d329afef28c",
   "title": "'Could we have more time together?': OpenAI resumes use of experimental AI model after agent says 'will ne",
   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOV0lGdkJTTmlBajJiVHBJNkJwUFZXTUxMeHM5TmpsQ2VpdXUwSzR6V21uSnR2VVVYNHo2V2djZFE4VkdRTDBQanhkLVZCdnFWWEs0eHFLQWZub2VaZFlYSDFtc25tRFQ0Y1BzRmRnaTQ0VnltU3I1UEJLb1NCWTdoRmx1Nk1raXFNVzVlUVdzQ0JwaVhxdHBfVGdoWU5QT29YdWhaMU1KbkRabUpDY0dkLVRjV2FVLVk5Rk9KUnAwTnljT0tITThzYlhFb2UxQXQxUWVvLXhRRGhPRmZxUGo5aXAxcjlSNkx6R2N1czB5Y1FSd01nTUxWd2FYNjZqcWNRVWF5RjVVNjdqQkVuYndUYUF1Nld2MjV50gGeAkFVX3lxTFBMUG9JZzBWN0tCR0x5eHNnLXJEZ2FLdnY1ZWE4U2VlUTVqREJSQnE4bXJKa1kzeUZYMi1QREw4T0ZPelp1RjR5dlBLRm5EaVFtSGVCM05HWU5hTWdMR0U1WFZIYUZpcXc3czlnRFh2R19SbmtkUVAyQXZOY042YUprTEFGeVgtWlJ2X2k5b3JTelJnbGliN1ZYQy1xb1l2OUdzUUxGaldrR0l2a1d0NDFOTzNUcTJzUU5jVlJoOU5tTUlpNXFmUkI2UlhVMEdjd3Vjb1FIaWg0b3prR1dyT21DSTlnb25vVlg0VDRFa250UjNEWGt3YUpOQVl0Sk9lOXBpOXFEX2tOdjE3d0FpMHFYWVlZUUpiaG1mYlRfdGc?oc=5",
@@ -1051,6 +1121,16 @@
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWjUwWEtJem1uUjg5RGwwMzgxZTVIZVRFbXdQOHFWVGd2NXZFUEFXS2lIc1lSM0hONkJaa0g1YWhlczdNcG5DbEQwNU13ZF85SjFGX3docFRub0ZNWF91YTlqVnFqckdmQkhn?oc=5",
   "source": "cwibc.co.id",
   "time": "2026-12-26T20:09Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "cf7a0b478bf3",
+  "title": "Anthropic: Model 7 Solves Problems Without Explaining Itself",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVgwc3JDeVJtNjA4WVE3cElkWmcxZU13OXlsVTZWSjlleVkzV2Jmdjc0ZExEZWw2ckd5UVhSVFhLRFV4bHRkMDNlNTFPcWU2U2JJajdjTUk2UTFQaExNNTFDZkVBSE5FUU9DeGdxdnVyWXhEOGRkeERLSjlJTjVmWS1pdnpBd3haa0JCcG1IbGEtWlU?oc=5",
+  "source": "Brief IA",
+  "time": "2026-12-26T20:04Z",
   "companies": [
    "Anthropic"
   ]
@@ -2192,6 +2272,16 @@
   ]
  },
  {
+  "id": "0fbc9e7877cf",
+  "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-26T15:13Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "bece3eb196d3",
   "title": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGx3Y2wxbDVNSWhIY09SSHRYTThSX1VsY2ZKeklSTkwtZGJjRGZyd0NDUDlGeUJXLXpJcFJlWFpSQklra1pfaWpaM1ptTUx3em1FQURZdU5rZldvR3FjZXhYb0dDRXhZdGlkTzhfVkxVTnVzOHdEZE1QZ3NjQXVNTHJGUWRJajJLUEZiTHd5bnNTLUVyeEt3STQ4Z0tKV2hRVENTSnljdjh5Q0hoMlhiQVN5bHJLU1o1U0xfTkpoWmRxVkptWktySQ?oc=5",
@@ -2338,16 +2428,6 @@
   "time": "2026-12-26T14:45Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "4a78f1b903ee",
-  "title": "Anthropic Joins Nasdaq 100 as Valuation Draws Scrutiny",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pWkp2YnhHVE8wU1VwUnBaLWxDQy16UXhBTUgxNGl3cnBYZU96eWxPM3lYUVV0VmNSdHQzUUdpSGJvSU9TM1VYbG1xOC1nM1VfRE9sYWhaX0cxZ1VLNGhWRDdob1FyTC1J?oc=5",
-  "source": "bsinews.id",
-  "time": "2026-12-26T14:45Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -2574,16 +2654,6 @@
   ]
  },
  {
-  "id": "df3c094b5035",
-  "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-  "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
-  "source": "Tom's Hardware",
-  "time": "2026-12-26T14:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "0ff58ca5c89d",
   "title": "Windows Central readers: Did Microsoft do enough for Windows 11 PC gamers in 2026?",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFdHYXZqcXZyUUd0WmI0MFdlSzJtZE1ZdG1rLUtOSGc3cUxhT0R6Q1BrMXo3WVkyLTlmOG1PbHl5c3VnbW5DU3ctR3NraHZPVERBOXlNRUVURE9TNGpySDJyaGtuUkJGbkp5aXQydnZab1pTeldLNFZoQk1jOGdhWXVRSUNjVXZBRzV0QTBUQzFqd3h1dTRNVFdfMXd3ZVh2WklR?oc=5",
@@ -2670,16 +2740,6 @@
   "title": "Satya Nadella, CEO of Microsoft: “Success can cause people to unlearn the habits that made them successful in the first place”",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTzFIOFpzREdIN01KeXJtUjNhOUI2Qmw5bXJjeF9iNFBXUVJNdkg1dlJ0LTJHcTJod1pDbDFMeS1nMFFuVC1rN19GWHVuNzR2d201cWUxN2FoN28zenVPb1NRU1JRYjd0NE5jT1pDMlFxNUFHNHV0RE03MVZyU282NFBXX1VFdlNYUWxLT19xcmZVc1E4bVRLRGo1d0NKUjFjRVIzYlBDNk51RW5IVndVZnliVm1IMWJPdjhaSjVYQUJtUHBfaWZLT3hGX3VJdTREOFVneGVxdUJXc0ZQM0NRRmM1cTJJa1pTMzVkeUxWRng3N2hkZjV1enJGQjRpSjZ0eEdka2pnNGEweTRkYjZLVmNGUQ?oc=5",
   "source": "MARCA",
-  "time": "2026-12-26T13:26Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "fc3dfeb94482",
-  "title": "Microsoft Paid Ireland $6.5B in Tax, Washington $6.2B",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXeVRIOTRCTU84bnJJVXc1bEY4NVN6QXdqYlUtMlN4U0R4ZEJ1eWFoUU5rYlZIOGljMmVTV3pjZXNSMjQyRzZ4YWdRaWs0azZ1b0o1RFFISVdjOWx4b0M0Vmxn?oc=5",
-  "source": "FourWeekMBA",
   "time": "2026-12-26T13:26Z",
   "companies": [
    "Microsoft"
@@ -2817,16 +2877,6 @@
   "companies": [
    "Anthropic",
    "Intel"
-  ]
- },
- {
-  "id": "ed86273af86c",
-  "title": "Why George Yan gave up a cushy Microsoft job for the rigours of startup life and prefers ‘Little Yan’ to ‘Boss Yan’",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDNiRkxRdE1Zb19vdGt5NUZyc2c5TlJrYWNmMHNESWhXMU1PNUJyak1haDdFSEFndmowMGQ4ME5IdnpRaTRwbTNlM2l0UC05bVVzQm40anlqSC1OOHRJZ0ItVkJxaFhvejRMNDd4TWdrYi01Y18xaVJ3VGFyeXVWbV8yc05RR21uQ2FpeDVSMXVRdGdLTFRvNUZqOGRNVHh0WHp3TDlZNGdWMHJRZ1ZOZkdvNGRPclk2QXNrYy1HUU9RbUpaRVhQcktWRjdWOWNxSDR0Nlln?oc=5",
-  "source": "联合早报",
-  "time": "2026-12-26T13:00Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -3900,26 +3950,6 @@
   ]
  },
  {
-  "id": "e9faec3e686d",
-  "title": "SK Hynix $10 billion AI semiconductor fund",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5naG1GR2dCRklvNkVSUjFzNUo2UDJuY1pyU3VwaVN2cW5uUGdNUThtV01KYVQ2UERZYnZiWFlIOXB2UjdHNmhhUm9pSWFNczVqXzVvOE9lRzFNWENSN3N0UzB3ZzhtRmlVTkdqdDkzdHpfLUNTZHJLRUZmbEI2QQ?oc=5",
-  "source": "Startup Fortune",
-  "time": "2026-12-26T04:09Z",
-  "companies": [
-   "SK hynix"
-  ]
- },
- {
-  "id": "3e953be7d475",
-  "title": "SK Hynix AI semiconductor fund manager",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QdC1hLTYyWEVoN01zVk9mRzN4bzEyQUY4MTJ1ZzhLNGhVeGM0MGplVG9Yc1FXcDU5WEdGcTlrelh0S1F0RGtsY1Zjc1lpMndHd0lULU5COFQybXNubmN5bnBqbksyNkxXNU11R3hPUVJKeVNaREViMGZR?oc=5",
-  "source": "Startup Fortune",
-  "time": "2026-12-26T04:09Z",
-  "companies": [
-   "SK hynix"
-  ]
- },
- {
   "id": "391ad58f6ae1",
   "title": "Don't just talk about Gemini: Google announced 70 hidden uses of Gemini",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MENyQzhlT1N3NDZDeGVabnRVYUV4ekg2cjFmSDBLS1N0a3I2bEVpT01kWFNNbDRReXBRUnJwaF9nVkZIM2VadDEyaER5Y1ZUTkwzMGIzLUZ0UVE?oc=5",
@@ -4684,16 +4714,6 @@
   "companies": [
    "Dell",
    "NVIDIA"
-  ]
- },
- {
-  "id": "66f8cdc26857",
-  "title": "7 iPhone settings that will transform the way you use your Apple device",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ042a1F6R3k3dVJMelFkMnUxVU9EbmNMSzZ2RHlQMXVDNnZ2cWh6S2RZWGtTejlWYTV1NHFEOFg5dDNLLURhcUpZalQ5Qm5rdlpNNFBhUjkyWmdGVmdZWXl6dGdxZ2hneXdFdnNiWVktNVVjRjdFbTNTc19sNVd0djhXNWM?oc=5",
-  "source": "www.dukagjini.com",
-  "time": "2026-12-25T18:46Z",
-  "companies": [
-   "Apple"
   ]
  },
  {
@@ -8432,16 +8452,6 @@
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVEhZdkNJU2lCcDVMc0g4NVJGT3FiaGpYcmhLX1BqRFk1QU04bW1WN2lRbHlPM1VYQkRoMlZKb0RPSDdqdVM2QXNfQ2luby1zeGNhQ0FEN2JsRXRpZ2RnbDN0MXZzYzdhdENhTDlKTmVwQTN4Rmo4UzU3VlR3MGZuaDZLdw?oc=5",
   "source": "Pluang",
   "time": "2026-12-24T09:27Z",
-  "companies": [
-   "ASML"
-  ]
- },
- {
-  "id": "b83dea5c0a24",
-  "title": "Why Is ASML Stock Falling Today?",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ2dKNjQ1NUFXS3VoWGpYaFlmRWZDZEM4MlhONE02OHNTVWRmVmtJWUp0cGE5UkRtaDlwQVN1V3dwV252bmxISlBiOXZkR1AwZnNCeDNvcWl1cUxILTZBN0NuWW1yQWlOdmY4SDI0V0t0anduMmh5TkJwWHRRcmt2VHk0amUyUG9CeTR4YUtGc2E5Vk9wNVR5ZzY0TE9UMTM2UGxhSGdlQ2NmcmhvOW1CUnU5WlhMQjFsZGxVSi1rTlhHb2tnVWJUMHVQYnBJQ0k4aFRtRkJRMktFVENKdTlOSENR?oc=5",
-  "source": "Stocktwits",
-  "time": "2026-12-24T09:23Z",
   "companies": [
    "ASML"
   ]
