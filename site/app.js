@@ -423,11 +423,12 @@ async function viewPricing() {
 }
 function viewLegal(kind) {
   const T = {
-    terms: ['Terms of use', `<p>Last updated December 9, 2026. SupplyMap has a free plan and paid Pro and Team plans.</p>
+    terms: ['Terms of use', `<p>Last updated December 28, 2026. SupplyMap has a free plan and paid Pro and Team plans.</p>
       <h2>Not investment advice</h2><p>SupplyMap shows public information: who supplies whom, taken from company filings and public reporting, plus share prices, results and news from free public sources. Nothing here is a recommendation to buy, sell or hold anything. Do your own research and, if you need advice, ask a licensed adviser.</p>
       <h2>Accuracy</h2><p>We check every connection and show its source, but filings and news can be incomplete, out of date or wrong, and prices can be delayed. We don't promise the data is complete or correct, and we aren't liable for decisions made with it.</p>
       <h2>Fair use</h2><p>Use the site and its data for your own research. Don't overload it with automated requests or resell it as your own. Our code and data are on GitHub under their stated terms; prices, charts and news belong to their providers.</p>
-      <h2>Paid plans</h2><p>When Pro opens, these terms will add billing, renewals and refunds before anyone is charged.</p>
+      <h2>Paid plans</h2><p>Pro and Team are subscriptions sold through Polar, which takes the payment and adds any tax. New Pro subscriptions start with a 14-day free trial. After it, the plan renews every month or year at the price you signed up for until you cancel.</p>
+      <h2>Cancelling and refunds</h2><p>You can cancel at any time, and you keep your plan until the end of the period you paid for. If you ask within 14 days of your first payment, we refund it in full: email <a href="mailto:hello@supplymap.app">hello@supplymap.app</a> from the address you signed up with. Any rights the law in your country gives you still apply.</p>
       <h2>Contact</h2><p><a href="mailto:hello@supplymap.app">hello@supplymap.app</a></p>`],
     privacy: ['Privacy', `<p>Last updated December 27, 2026.</p>
       <h2>If you only visit</h2><p>You don't need an account, and we show no ads and use no tracking cookies. We count visits with Cloudflare Web Analytics, which uses no cookies and does not identify you.</p>

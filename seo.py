@@ -80,6 +80,30 @@ def _day(iso):
     return f"{d:%b} {d.day}, {d.year}"
 
 
+def _fit(options, width=60):
+    """The first title that Google shows in full, with the brand added when there is room."""
+    t = next((o for o in options if len(o) <= width), options[-1])
+    return t + " | SupplyMap" if len(t) + 12 <= width else t
+
+
+def company_title(name, tick, sup, cus, linked, industry):
+    """Lead with the answer (real names), not with the topic: that is what earns the click."""
+    more = lambda names, n: f" + {len(names) - n} more" if len(names) > n else ""
+    if sup and cus:
+        n = f" + {len(sup) + len(cus) - 2} more" if len(sup) + len(cus) > 2 else ""
+        return _fit([f"{name} suppliers and customers: {sup[0]}, {cus[0]}{n}", f"{name} suppliers and customers{tick}", f"{name} suppliers and customers"])
+    if sup:
+        return _fit([f"{name} suppliers: {', '.join(sup[:k])}{more(sup, k)}" for k in (3, 2, 1)] + [f"{name} suppliers"])
+    if cus:
+        return _fit([f"{name} customers: {', '.join(cus[:k])}{more(cus, k)}" for k in (3, 2, 1)] + [f"{name} customers"])
+    return _fit([f"{name}{tick} competitors and results" if linked else f"{name}{tick} in the {industry} supply chain", f"{name}{tick}"])
+
+
+# the words people search for, and the same words in the page's heading
+INDUSTRY_NAMES = {"ai-chips": "AI chip supply chain", "energy": "Energy supply chain", "medicines": "Pharmaceutical supply chain",
+                  "ev-batteries": "EV battery supply chain", "oil-gas-shipping": "Oil and gas supply chain", "space": "Space industry supply chain"}
+
+
 def summary(name, c, I, g):
     """Plain sentences about where a company sits in one industry, built only from the map's own data."""
     cols, i = I["columns"], c.get("col", 0)
@@ -124,6 +148,12 @@ def write(out: Path, base: str, industries: list):
             d = comp.setdefault(c["name"], {"c": c, "inds": []})
             d["inds"].append(I)
 
+    deg = {}
+    for I in industries:
+        for e in I["edges"]:
+            for o in e[:2]:
+                deg[o] = deg.get(o, 0) + 1
+
     for name, d in comp.items():
         c, s = d["c"], slug(name)
         groups = []
@@ -136,17 +166,20 @@ def write(out: Path, base: str, industries: list):
                 ("Ownership ties", [(e[1] if e[0] == name else e[0], e) for e in E_ if e[2] == "stake" and name in e[:2]]),
             ]
             groups.append((I, g))
-        sup = sorted({o for _, g in groups for o, _ in g[0][1]})
-        cus = sorted({o for _, g in groups for o, _ in g[1][1]})
+        # best-connected names first: they are the ones people recognise
+        rank = lambda o: (-deg.get(o, 0), o)
+        sup = sorted({o for _, g in groups for o, _ in g[0][1]}, key=rank)
+        cus = sorted({o for _, g in groups for o, _ in g[1][1]}, key=rank)
         tick = f" ({c['ticker']})" if c.get("ticker") else ""
-        title = f"{name}{tick} suppliers, customers and competitors | SupplyMap"
-        if not any(items for _, g in groups for _, items in g):   # don't promise links the page doesn't have
-            title = f"{name}{tick} in the {d['inds'][0]['title']} supply chain | SupplyMap"
+        linked = any(items for _, g in groups for _, items in g)
+        title = company_title(name, tick, sup, cus, linked, d["inds"][0]["title"])
         bits = []
-        if sup: bits.append("suppliers include " + ", ".join(sup[:4]))
-        if cus: bits.append("customers include " + ", ".join(cus[:4]))
-        desc = f"Who supplies {name} and who buys from it: " + ("; ".join(bits) if bits else c.get("role", "").rstrip(".")) + ". Every link sourced from filings. Free."
-        body = [f"<h1>{E(name)}{E(tick)}</h1>", f"<p class=\"muted\">{E(c.get('role', ''))}</p>"]
+        if sup: bits.append("buys from " + _join(sup, 3))
+        if cus: bits.append("sells to " + _join(cus, 3))
+        desc = (f"{name} " + " and ".join(bits) if bits else f"{name}: {c.get('role', '').rstrip('.')}") + ". " + (
+            "See the source for each link, plus share price, results and news." if linked else "See its share price, results and latest news.")
+        heading = f"{name}{tick}" + (" suppliers and customers" if sup and cus else " suppliers" if sup else " customers" if cus else "")
+        body = [f"<h1>{E(heading)}</h1>", f"<p class=\"muted\">{E(c.get('role', ''))}</p>"]
         for I, g in groups:
             me = next(x for x in I["companies"] if x["name"] == name)
             body.append(f'<p>{E(summary(name, me, I, g))} <a href="../../industry/{E(I["id"])}/">See the whole {E(I["title"])} supply chain</a>.</p>')
@@ -189,7 +222,7 @@ def write(out: Path, base: str, industries: list):
         urls.append((url, changed))
 
     for I in industries:
-        body = [f"<h1>{E(I['title'])} supply chain</h1>",
+        body = [f"<h1>{E(INDUSTRY_NAMES.get(I['id'], I['title'] + ' supply chain'))}</h1>",
                 f'<p><a class="btn" href="../../#{E(I["id"])}">Open the interactive {E(I["title"])} map</a></p>']
         cols = I["columns"]
         for i, col in enumerate(cols):
@@ -199,8 +232,8 @@ def write(out: Path, base: str, industries: list):
             body.append(f"<h2>{E(col or I['title'])}</h2><ul>" + "".join(
                 f'<li><a href="../../company/{slug(c["name"])}/">{E(c["name"])}</a>{" (" + E(c["ticker"]) + ")" if c.get("ticker") else ""}: {E(c.get("role", ""))}</li>' for c in cs) + "</ul>")
         url = f"{base}industry/{I['id']}/"
-        title = f"{I['title']} supply chain: who supplies whom | SupplyMap"
-        desc = f"Free map of the {I['title'].lower()} supply chain: {len(I['companies'])} companies across {len(cols)} stages, {len(I['edges'])} sourced links between suppliers, customers and competitors."
+        title = _fit([f"{INDUSTRY_NAMES.get(I['id'], I['title'] + ' supply chain')}: {len(I['companies'])} companies, stage by stage"])
+        desc = f"The companies behind each stage: {', '.join(x if x[:2].isupper() else x[:1].lower() + x[1:] for x in cols)}. {len(I['edges'])} links between them, each with its source."
         p = out / "industry" / I["id"]
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(page(title, desc, url, "\n".join(body)))
