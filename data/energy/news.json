@@ -1,5 +1,15 @@
 [
  {
+  "id": "1db915a0c6dd",
+  "title": "A securities class action alleges Caterpillar e...",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRHA3LXN5eWxCZTZMb0U0NHF5dDJTcXJSUTI5ZGJZVDJPdklIUVg5dHl1dDJvSmZVajZIREVoUmNCelhSYUs3T0RnV2RMbmpXbWxTYVNOclp2MkY0UUFxTFFadkd3Skk1U1prUFJiQzQzNkdqNF8yTFlndkJ6TmdaT2lmYmZHUnNuZVQwanNzWEc?oc=5",
+  "source": "Pluang",
+  "time": "2026-12-29T15:37Z",
+  "companies": [
+   "Caterpillar"
+  ]
+ },
+ {
   "id": "169d862323ed",
   "title": "Vestas reports new supply orders for 358 MW in Europe, Korea",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0pXMjc0WGt5RktqQVRhNENoWVN6akowUUhjcS00X3ltdmQ0b3dUcHVzZWxVS2NIeERMb1lhb2pKTXkyM0V1bFJxWllIUUhob0U4ejYydllhbGJ1dDUzOS0xRW54bGdHc2lYdTlrZjVUakhIbWluQUhlZzdIZUFsTHI0dzZJSGVVNjloVS1Rczk4UzJiWS0zQ0stYy0tQ1pP?oc=5",
@@ -20,14 +30,34 @@
   ]
  },
  {
+  "id": "39b39ad1b94e",
+  "title": "AI Hacking Agent Refused Stolen Password Test, Then Approved Microsoft Exchange Hack",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVkVwOTJXQlpxM3c2eHdtaTQwMXRhQ0tSY1hsLUF3NnNMTWw2UE54N045YldWNE10SUVVenkxRTBaUEdZWG1LWVg4bGZHT0FyeFpGTlRydVpBbldJV0Y5eW1MUWhtZkJiSjhMQXhIa1lEZHQtMXBQMHBZaXBDV2JxM3QzdUNhV1hJSElYdjNUS3VpRlVncE8tZXpIQ1ZtUE1nT2gtTlJzYzJ0N2twWF9HQklndmtxSVFfQzJkdm94dHRHMmt3eFlkZ3B2bnhSUDdldFRWSw?oc=5",
+  "source": "Tech Times",
+  "time": "2026-12-29T15:12Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "c29934318764",
   "title": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030?",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWZwSm05bUpGU3BQSnR3T3RBYXYxY0o5b2puWHNIYzdwYVhmSjBHOUktRkp4QzNjVE1DSUpKdXhySU5VZXE2cEV3cWdjaWpPZ19oZm5XQ2ZWV09zODJpMGM3MUFsdVJ1bm9ndnd1akFKQzl3NWhvdVdvZGNvQ2oxRGV0bkpjNDZLMEFJTkZKRnVCWWFKeHllUVFVNTN6ZE9QejFlNjA0WngtOWxFeXhkUUJRcG1nZG1nRVFaRFhR?oc=5",
   "source": "24/7 Wall St.",
   "time": "2026-12-29T15:03Z",
   "companies": [
-   "Microsoft",
-   "Amazon"
+   "Amazon",
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "0f897dfcff6f",
+  "title": "Duke Energy Corporation (DUK) Florida Customers See $33 Lower January Bills",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWRXMzFhN0FCbkVIVHEyelprejdTSlMyb1h4cHBHMXdINUFyQ2kteEdPUmtQdUg4SktWMzZUQU1tdzdneEtJSURsOG5CbEpSZVlLNk1rT1g0RTBGYlVNeFNFQ0Fybm9mbEVGM0NiNXhqU2JZR1UyN1VZakhYWVJudDdSdmhhcXBTM0lSR1RTbEpqUWFDVDJJY0UwX3ZZbjdsOGlveTA5U2ZtVm56WTZPZ3V6a3hUN0xxMVAxVGhBdGFaNVJBRnQ4YW5rM3F2bnM?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-29T15:02Z",
+  "companies": [
+   "Duke Energy"
   ]
  },
  {
@@ -518,9 +548,9 @@
   "source": "Nasdaq",
   "time": "2026-12-29T12:51Z",
   "companies": [
-   "Microsoft",
    "Google",
-   "Meta"
+   "Meta",
+   "Microsoft"
   ]
  },
  {
@@ -989,16 +1019,6 @@
   "title": "Microsoft CEO questions whether AI boom is leaving people better off",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3dXN0swc0FfVWZtYUhfa25RWTdSUE1lc2dtV0JHSVhTTGNLaW54U0RNejJtOWZERm01a3ZfUmtzVTRuTVlLT0hGM3I1X21ISkFlYV9fUEJ5YVhMemd3cmtNckJiMUs0NGxCbnBSV2V6QUJPN1BFNlZkTjY4UzI3UEJ1Q0k4RzdHQzdpNXVPb0IzTnlYZDQxRFZpUE5PaTFiR3lKQ3dmR3Njc0lFaFlr?oc=5",
   "source": "Anadolu Ajansı",
-  "time": "2026-12-29T09:48Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "ffe432c65559",
-  "title": "Microsoft details how it rebuilt the Windows 11 Photos app using AI agents — are vibecoded apps the future of Windows?",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaDRvc3BFWjBpd0RVTmVVaGhDYWZxb3FMSWxiREFNUE5sSzBkMTFEd1RwUW5QTlVYWk92N0NBZHdMNDg2eXJSakVIMnJmYVBONFdhZ2FtcDBhSEFER0hBN0dtNzdPWFJFN1FRTDc4bUY1bUNtLVJYRjE4eXRrTkIzS2RSOWV5TnFCeEpSZm40SEV3eFRvTThJY256cXRhYTJEY2dQTGhQQjVrOWpjRjBySHhTcDZVN0RyWE9TeFhFMnRMUVFaYjBOeW80S1BHbl9zd2VmbnpLTmExQ3NfS3VRdmc4VWZFQkNDTHpENEVIaXczNjdZa2xScmlmbw?oc=5",
-  "source": "Windows Central",
   "time": "2026-12-29T09:48Z",
   "companies": [
    "Microsoft"
@@ -10245,16 +10265,6 @@
   ]
  },
  {
-  "id": "ad849ddc8a8f",
-  "title": "Caterpillar Invests in Georgia's Manufacturing Workforce",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1EwNXpXeDVjbUs3MVBxNFRuYzYwdEhrcHA0YnhUeTNtcnF2MFdGQnVBVzdRU3R5YnhabUVDWld0M1F1bUxQM3VTdldEOG1vaTFvUG5hdWRQYVhTUXM4dTEzTkdfcU5WLUZ1ZW9YSlFwLWdkd3FoM2tUbzlJc3pIQThyQ2t1YTlMMjhhbTg5ZmZwdXJ1d2VYZkstTWI0Zw?oc=5",
-  "source": "Associated Construction Publications",
-  "time": "2026-12-23T07:48Z",
-  "companies": [
-   "Caterpillar"
-  ]
- },
- {
   "id": "6f0aa62434cd",
   "title": "CS Wind Secures KRW66.9 Billion Wind Turbine Structures Supply Contract from Vestas American Wind Technology",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZGpBUlhDX0YteGhEcnpuWGxUcGpab2c0QlpSam85dVdYc3YyU1pQamp0S3JzTVlkQVk1d2k1SmE4YkVzUXB3eTB5czJBT0E2YkFQVk1zUERwSTlPdEZLMHNVakFsQ3BSRUhOZ2tuQk9XN3RRWnVFd2k3ZnFmOUIzQ2F0bk9GLU50TFhIMnUzbE93X0tMWVVYWjM5TTZjQ20wd1RhaktiNXRveC1DY2t5RmFiSUFQR0VMNFB4NVFiTlNiUWNmeHIzVFY2ZGdyblNiY0J0NWVFY05xTWpWUHBnbnE4MUNDYS1B?oc=5",
@@ -11162,16 +11172,6 @@
   "time": "2026-12-22T20:10Z",
   "companies": [
    "Dominion"
-  ]
- },
- {
-  "id": "31d5ccb2b6dc",
-  "title": "Duke Energy",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55M0FlYk53UXN2UWpLOFVPODhRR3lDVE9BWTVwWERtb2ZKbUxLWEo0aExqZEt0LUM3RjdYR2dkQl91dUpVVjBLM2ZnVG53TmxJQ2R6Wg?oc=5",
-  "source": "energynews.pro",
-  "time": "2026-12-22T20:10Z",
-  "companies": [
-   "Duke Energy"
   ]
  },
  {
