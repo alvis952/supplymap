@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29 00:05 UTC",
+ "updated": "2026-12-29 00:16 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 84,
-   "likely_loaded": 9,
+   "tankers": 82,
+   "likely_loaded": 8,
    "moving": 32
   }
  ],
@@ -17,7 +17,7 @@
   "St Petersburg": 4,
   "Primorsk": 6
  },
- "no_declared_destination": 14,
+ "no_declared_destination": 13,
  "tracked_ships": [],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
 }
