@@ -1575,12 +1575,44 @@
   ],
   "news": [
     [
+      "2026-12-29T18:55Z",
+      "Qualcomm's $43B Year: Phone Slump Overshadows Data Center, Auto Bets",
+      [
+        "Qualcomm"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLVFhZ2l0dGdteFhhQjVjaEdTa25KcWFBUGkxQkRkdHlZMVhzTFFkaW1HaE5wR1V0SEZURVNBZUpGdTZfZDdfVGtETlhMaDd2VV9uNWFINnZEZVBoODlLNmVNN2NIUUZmdFktMEJ1bnR4Sk1xUFE?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T18:53Z",
+      "Amazon’s $60B at Qualcomm (QCOM) Is 1.4 Years of Its Sales",
+      [
+        "Qualcomm",
+        "Amazon"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTMzeWNmUnpxVWN4aWJFc2R1QW5ValhySjFhUnpVQk9Va0xGekNKRWd3dnFsWE40U0p1dTQ5NnByNGtkQkhCcmpCcDVfU21Hc1ZUTEIxVXJCdlpvRDIzOHVSdWFNcVN5RTROUmNpeW1hYTVjM0tIN21BWjM1dWhWWGV6TXo3dHpSUERVY0JLUE4yTHQ5WTNxeXlDYw?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T18:49Z",
+      "US summons the heads of OpenAI, Google, Meta and SpaceX: \"AI needs robust, mandatory rules\"",
+      [
+        "Google",
+        "OpenAI"
+      ],
+      "El Constitucional",
+      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWURwdGN4dXdVQnBLaGpUMmFZelRuMGVJVGhaclhPNkpaRDZ1LXNQVDduR05BcXpsaFAtR25qQmZ6TUhlX1cwU3lOS1BQZW1lRHlVejFxbGRTT1F4YVp0WFVld2VLVWM2T1FWeUd5eEVKTE5hM2ppVzd6WFBvSG9BZ2dhZFNSb1lmbWlSaHduTTVfVmNrLUtQRWpSczFMbFZsZlpoektSX2ppd1dTX1Y0THJTZUkzWHhpT3BneUdmUlpfa1hfT1NsNUlVMFc5WDM0YmNxTTJLdVQ1cFVhSjBVWkNn?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T18:48Z",
       "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
       [
-        "SK hynix",
+        "CXMT",
         "Micron",
-        "CXMT"
+        "SK hynix"
       ],
       "24/7 Wall St.",
       "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
@@ -1590,9 +1622,9 @@
       "2026-12-29T18:47Z",
       "Nvidia's AI dominance faces growing challenge from Google and AMD",
       [
-        "NVIDIA",
         "AMD",
-        "Google"
+        "Google",
+        "NVIDIA"
       ],
       "Latest news from Azerbaijan",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVBhTXdRTTYwQXVOdV9JS0tjQ2xJVXE1NWtCNGZoaGZ4MnpZRjNFb3phSUxjU2k2SFVnZkVKV2F1dmdTbFdyM1FSdldMZUNDXzVNZHZJODcxMGF1TDRVQzFCaGx3bm5jeEhhNzJMekk4UmFkNlJqNDBzRWEtNTV3MGU4THN3WUlqd05TWnVmMA?oc=5",
@@ -1602,8 +1634,8 @@
       "2026-12-29T18:47Z",
       "Nvidia vs Anthropic: Which AI Stock Will Perform Best in 2027?",
       [
-        "NVIDIA",
-        "Anthropic"
+        "Anthropic",
+        "NVIDIA"
       ],
       "CoinGape",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTk5mQUdrRGxUVnphYmNMd3RFTHMzYVFSWmVnbU9FVFZwVHBXQk03MmRpOFU3dDlnX3VKZXFfVVBJdTNnejExNWdtNVFEZGlBTDFGRGs4X18wd1RSWC01REhocVk4RklJd0FJdEFOUE00ZUctY1YtNFk3ckNvcXNtMVlsMXpTRzBBdkJuTGFZalRFankx?oc=5",
@@ -1650,6 +1682,16 @@
       ""
     ],
     [
+      "2026-12-29T18:43Z",
+      "From the Microsoft outage to shocking corporate scandals: The top business stories of 2026",
+      [
+        "Microsoft"
+      ],
+      "CNN",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T18:40Z",
       "Advanced Micro (NASDAQ:AMD) Wobbles As A Tough Chip Export Law Clouds Overseas Demand",
       [
@@ -1683,8 +1725,8 @@
       "2026-12-29T18:37Z",
       "iPhone 20 Could Get a More Vivid Display as Apple Approves Samsung's Next-Gen M17 OLED Materials",
       [
-        "Samsung",
-        "Apple"
+        "Apple",
+        "Samsung"
       ],
       "Beebom Gadgets",
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlVSNTVnNS01NlhhRkpnWENUb3M2am11LUZZSjVJNGRQcEtORTZ0MzVlNUhneEhWSTJSWWEyLWp1YkVEd1pOWmlkTjdtM2xrMVlKTlc2UjNZOTlDUFdSVllZWjFPUDFiM1R0Z1JvVlJRYl8xdUI0WDhoM1RWVTY3TFk4XzMybHR5b2NZZDdpejJaNU5VMHlTb0l3?oc=5",
@@ -1818,11 +1860,21 @@
       "2026-12-29T18:22Z",
       "How Did CoreWeave (NASDAQ:CRWV) Recover From a Slide Sparked by Word of OpenAI's Q4 Shortfall and 13.5 Billion USD Outlay?",
       [
-        "OpenAI",
-        "CoreWeave"
+        "CoreWeave",
+        "OpenAI"
       ],
       "Kalkine",
       "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGRsQlhxTEx4TEQ1YWpELU9Ud2Vid3NzT1ZyOHVsV2tYM0dlUWsxZ3FReEg3YlNra3ZpbVcxcTh4UlJlZnRHeTFSOUc0NXlDSUVuQlAxNWFGOVZrbm9HU1BfcUpRbkNGRUlKZmVEWjRQaGtqb2dFanRmc3V4VVZlNWFtZkNNLUpWLTN5eTBmU0EyN0plRk9GUTJfbzBlVWxBaDF2X2MxRVB2emwyUC1VZDVtWV9JT01WTXJZWEticUN4dEtjem12dk0wV2dGOWZhaGYtUEM3WWxXM3RTT0JZc2VNWTdIWE9FLVdYZ3BHTkR4eEU2QkFMUy1lZ3E?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T18:22Z",
+      "Is Debt Now Costing CoreWeave (NASDAQ:CRWV) More Each Quarter Than Its Operations Make?",
+      [
+        "CoreWeave"
+      ],
+      "Kalkine",
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdjNXeldCRkdlWV9yZzF5ZVV1OXVBbi1mSzFxNkFUYzZUdUR5VGFqclhiZl93UDgwcmtVNXY5UFdBQ1F3OTVJZkctSWlrTWIxOFlENGN3THB0SzFYRXZxSnExcTczMXBGLWpIWEhaTnU5M3lJMldrUjlESEJtNHVlTWNnOVJJVVpEM1I2UUZhSllhSWFYbHBKSXoxN2lDV2Y5ZTR6SjRENXFHSFBXUXpiSDZHNlFjMkdTdGxiNkcwcFhZMmxYZDlIYWViODZJSnpC?oc=5",
       ""
     ],
     [
@@ -2141,6 +2193,16 @@
       ""
     ],
     [
+      "2026-12-29T17:54Z",
+      "Google faces cyberattack, hacker steals software code from two Gemini AI models",
+      [
+        "Google"
+      ],
+      "WION",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWRvR0lsUHBIMVVvQUt4VzRVckV2Q092WlBPb2MtczBkanBmZVhKY1FTcWxlSGI3VHRyekpWSDE4Nkc5bkQtVU9GU2pYaE9MZlUxaEkyZFpiRDc4UTJXYkxsdzlfNHN6cEdINEFpZXZRcGowakdSY3NrYTh6OTN0X3NyTUkyZ1lGSWxnYzRtZ3F3V1ZHaDZ3T05qTnhic2hrTC1BOFFQUV9YLTdteHg2T1dwX2tOQlNsT3FpNDBTb9IBxAFBVV95cUxPUlViN0x4T01QeHFOaWJyMXV3SWg1b0R3QzdTNkVNWGxTZURhb0RfakRvZTNBRW00bDZxZ3V5M05Na1E2R1l0ZW50YmZobEF1VHkzWEpMWFgwa0gydzhJOUp3VEVzTmtLWC1malotdGZ4eWV6UWZJS0VtckJUaUJaUXc0UHFJbkI4Z1FOVFN6eFdBWGxFa3ktYTJqdUVyWnJHZUxpU0pDUkphSVA0YnpUZ19uc1FJWUF1cDZKekp4aDc5WW9i?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T17:52Z",
       "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
       [
@@ -2261,6 +2323,16 @@
       ],
       "FourWeekMBA",
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sZTlucktPZk54cE55MjBVQVZueHAwUVlZTEduZi1lSEdTYVk5eWdKLXJzeElCSGdNelFwMHc2bDVid2tLSWU2NWtDTm15WGJITkhCcHBES2phckJad2pyV2gyVElLeFJnZGtZeVRIaThXeE9Uc19PdlZqbGFjU00?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T17:42Z",
+      "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+      [
+        "Google"
+      ],
+      "Bloomberg.com",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
       ""
     ],
     [
@@ -2402,6 +2474,17 @@
       ],
       "BigGo Finance",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UVTdPSTdOa0haUUtJUDdMWmpFa1J1c1VmQi1uVjFfRDNadHhzZHNCdnA0aTB6Z0lINXpqM3U2bzFkN0V5am5ibnlaMndyVFRkMHgtUWFxZllGdUUxXy1PSmp1TG5tMXFtcGJjTDE5MFc2SGxZeWc?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T17:35Z",
+      "Apple's 20th-Anniversary iPhone to Debut Samsung's M17 OLED With 3,000-Nit Peak Brightness",
+      [
+        "Samsung",
+        "Apple"
+      ],
+      "finance.biggo.com",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SLXV6eFZIeE1wZFNrR2ZoeHhYUWZWTjhJT1RtWGlOamwxUXlUVjRSeUhXWW02d0h3c242bWlFUG40WEtaOGxnd09YWnNkeTJaMEE0aWMxby14ZGQtbmJZVXVWN2Ztb0tHVjNuV1ZEZFNmaTc3Q3c?oc=5",
       ""
     ],
     [
@@ -3058,6 +3141,16 @@
       ""
     ],
     [
+      "2026-12-29T16:48Z",
+      "Frore LiquidJet Coldplate Is Custom-Built for Broadcom’s 3,000W-Plus 3.5D XDSiP AI Accelerator",
+      [
+        "Broadcom"
+      ],
+      "StorageReview.com",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUZwOUhnanRMbTRxWDlGa0llbE5jSDhmUTlucnI4T0VJMWx0RnU1V2FOX1FTdUFtbTE0QjdaZWdoYnZaaVBnbWQyNmxrenNYTjE2Sk5MWkNqTzFNUURHM0lQbFN4azk2bncxYlV5NFhLbmxFckhxbGlVZDhobmNHMmZmVXZrdUlOTGFvemFRWEZEZmpPd1ZETEpnUnEzM2RORkJr0gGoAUFVX3lxTFB3YzJRcl9VX2pvZVhLNnhPUXRkbFpFM2FDOXcxdEJONTlZdmtEcUhmQU1kQ24yQU5XZlFRaEl1dXFEenpRbTNQYjZwSTFPYUVOTy1GNm5PQWIybGtONjVIQ2FYYWY2aW9iTzdGTzVHMlk5R1JJUk40S3g3QmRnREpGZnBYb1REeFVyUjVBNFUzYTZhdXV6ZS1iM3NoYW1naWxycEZISzVoSg?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T16:47Z",
       "Google said a hacker stole the code for two AI models during the Christmas holidays",
       [
@@ -3158,26 +3251,6 @@
       ""
     ],
     [
-      "2026-12-29T16:39Z",
-      "Google suffers cyberattack, hackers steal code of Gemini 4 Hydrogen and Carbon AI models",
-      [
-        "Google"
-      ],
-      "The Statesman",
-      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmdmTWFGQTYyRXBzOU1GLUdZZVdnWjFvck96cU43eWlEUlEyVEJoYkJsN1ZDTUplVnFpLVRDNXdybzZBRF9leURhX1BBcVVwVEZuX0lVWVRxQTd4VV9CZGtOYWZmTFU1VUduNGdKel81eWFULWdqTmo3dEpBVE13WlF1MUdtb0dWRVAzZmJvRU5FQjlQSnZ5M09UMmVTZ0pSc19XMl9PR1BnVlZXaVVPaWtHSS10VnYzR2N3WXBvejMtTU9XVkRCQ1NySl84VlpwaElCaNIB2gFBVV95cUxOVzVSSmZ6eHo3Vk1uZ1pzVTljbDJ5Nk9DTkR4b05WSFl2R1Z2aUk1ZExLQ2ktSk5ZWTVBdjRBc2o2d05yZGJOaGNaeGkwU0RnNERDQ1FiZVAwYTktbVJ4YmFaNmJldXJ5SWU5T290N1c0R1M1REVjZS1rYU5kVWxoLVNrTXI5VDhlMWtseldRYlhlbjZGT05OeFVZMHUzd1VTQ0otTG5qdFFiZ3ZMbmI5SDJIQXVHUmItYVBHblVZanREbHRQTHJ0Qm9renllUi1rWG1NYVJDZnY3Zw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T16:39Z",
-      "'They Get What [U]18 Gets': Google Used Teen Gemini Rules for Under-13s, FTC Filing Alleges",
-      [
-        "Google"
-      ],
-      "www.techtimes.co.uk",
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sdC1TZUNWT0FDSG5RcHoxdkZpOFFFNnRNeUNzSnVHMFpKTjA0aGhIa2pUQUVKMGlneGwyYV9Wd2xOdU1Edm9vMEV1QUNLZlFUNWNfbF9JOEtCNWRRUXpUUWNVSXdFNVRUemt3bENLeXlFQXZidmJzZWlUSzE?oc=5",
-      ""
-    ],
-    [
       "2026-12-29T16:38Z",
       "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
       [
@@ -3185,16 +3258,6 @@
       ],
       "Smithsonian Magazine",
       "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T16:37Z",
-      "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack",
-      [
-        "Google"
-      ],
-      "Investor's Business Daily",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
       ""
     ],
     [
@@ -4384,16 +4447,6 @@
       ""
     ],
     [
-      "2026-12-29T14:22Z",
-      "Microsoft gives employers one shot a year to cut staff email logs to 7 days",
-      [
-        "Microsoft"
-      ],
-      "PPC Land",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXlnbnlJb0ZMTVRFbTk0c0dDWGV3aGhJSGxwMG42QTBQc3pob01INWJ5RXBTM3FfcnR6bWpQTlg2V1lpaHRUZUdSQTVvWlZlTGdsTWdqZUhTWDRXamcxVzFsMTByTXgxZDZ4Q0o4SGxMYlQxdHVTVjRHcC0ybTdWSjY1NFAwejJmWnBJQTlWcTYzd3VtSEt4VQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-29T14:16Z",
       "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
       [
@@ -4733,8 +4786,8 @@
       "2026-12-29T13:36Z",
       "Watch Nvidia and CXMT As AI Boom Deflates",
       [
-        "NVIDIA",
-        "CXMT"
+        "CXMT",
+        "NVIDIA"
       ],
       "Baystreet.ca",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0h0bndjb193RGRjNjdxcXltTEJiNElxYndtM0ExQWFBMXA0bFN2WnlVYzNGeWtyZGtnMFpfT1paQXJpT19XME5nRjlzQ0dWQ1FFd1pfNS14Vmp5MEZGLXRhRWhWQVhEbnBtLUFFYjBoc1JVUHZibVc5M09fVUxoLWtJb0NCSDdzdnfSAXhBVV95cUxNdGphZnZQQWpDdHpCZjlfTU16RVV5SEFWWjg4N2pvbkp6OVFiRm9SNTkxdTdGN0FXRTYtVmRBeGxZczR1SzRvYklBWmJlcC0zOFRqbVFySGpRWDRBQ3oyVTVINE0tdWdSWG5XWWZaa0hBWnN2N1BxNWg?oc=5",
@@ -6160,16 +6213,6 @@
     ],
     [
       "2026-12-29T09:36Z",
-      "iPhone 20 Pro Leak Shows Glass Curving on All 4 Sides as Apple Plans Its Biggest Redesign Since iPhone X",
-      [
-        "Apple"
-      ],
-      "International Business Times Australia",
-      "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sVDZ4Wmp3UTRlSkpvV1NMNk5lQzdrZ2ptRkVLTWZzUVhTRFVOSlE3UktIanJEbXg2MVNqMkNrdVk4cVlkbjNjU2QydHZRS3JlTkFfVXR0ZkhXLW9wZURfb2ZpbkQyTFBGVi0ycHB0V0dmQkdlZ2xhMzhfVEEwUQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T09:36Z",
       "South Korea's stock market has retreated more than 40% after leading global gains, with the share prices of Samsung Electronics and SK Hynix both halving.",
       [
         "SK hynix",
@@ -6177,16 +6220,6 @@
       ],
       "富途牛牛",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUVKNHFaektQcGg2ZkRFV0hoY0t4V1B0dHVyczlEN1o0UDRMSktVcVc0NUUzaXdwRlAtSkVTVXNMWjlVLTUtdUhDZ2gyUnZ3QTY1ekxSaDAzMWhDVEttbVdXaFI4WGtCcld0TGNlWTZocVZUNkJ0UGJnS1Z4M2JuRWs5c0stZUlONHVOdGl4dFNpQUQyNnVUbkVpaEk?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T09:35Z",
-      "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      [
-        "OpenAI"
-      ],
-      "The Decoder",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU21zZHNWTXEtajktYjVmY0ZpVzJXd2ZqdksxRlBLZER2SGhjdjk5SlIzVnVEOWNlb2IzdEFodWxWelFBRGZwMGdpVkJoUFh4NEFFaWYwX05pcjBGdnEzYnB1VlV5Z0xOeUJ6TlQ0Y29wYVRhLXV0d0dLT29FZm1xMV9ZbFFJaUNTMzllRllFaEpvbHRDdDVlU0F4dmhPU2llLWRRQVVfX0s?oc=5",
       ""
     ],
     [
@@ -7690,17 +7723,6 @@
       ""
     ],
     [
-      "2026-12-29T00:26Z",
-      "Samsung Electronics and SK hynix Rebound Despite Ex-Dividend Date; KOSPI Reclaims 5,200 Level Intraday",
-      [
-        "SK hynix",
-        "Samsung"
-      ],
-      "매일경제",
-      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VUmtsNmNtRzNsd2ptNF94ZmRZSWE3QTdVeTktN2dkZ05QbG9DOXQ2cnk5OENPRzM4clFMUmNjbG8zc1hrOV8zaHZheTRIQkU?oc=5",
-      ""
-    ],
-    [
       "2026-12-29T00:19Z",
       "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
       [
@@ -7936,6 +7958,16 @@
       ""
     ],
     [
+      "2026-12-28T22:26Z",
+      "Gas Pipeline for Proposed Oracle Data Center Delayed to 2027",
+      [
+        "Oracle"
+      ],
+      "EnergyNow.com",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXpnVFk4Z0tyY2NKSlNfNWxxSEJqdExwWjlYSWdDZmVBaEd0RzQ1ZEtzRVd1ZXlsc3EwWUo4VERLZTVmMGJSbGNENmVwZTloM2dQdWI3MEVHSi1kWEFSVnFMZExtd3ZGb3FnNGZVcDk3ZTlWZmg0UGw5Tmp1RGl3NmN3YWZOYWV1bUJTWmZGbk9JNUEtOXc?oc=5",
+      ""
+    ],
+    [
       "2026-12-28T22:21Z",
       "Super Micro Computer Options Spot-On: On December 28th, 86,677 Contracts Were Traded, With 2.5 Million Open Interest",
       [
@@ -8166,6 +8198,18 @@
       ],
       "French Breaches",
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNEdsTW00TE5qTkpJdERVMGg1U1l1Z3BQNGlpLXg1VVFPUEdxdm5EVGE5WkVFbUVmUTVQdTcxZlFzN2dQellGRzRkT1VKdXJ2UV8wT0prWGRJZFUtWU5sM2NXYnhQeEVEM3JqSzctVXFEQmREN1VIak54U0JuRVFRbQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-28T21:25Z",
+      "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
+      [
+        "Broadcom",
+        "Micron",
+        "NVIDIA"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3JPWEZLMmFCTGxlVm95eloyLWFZbEdlWnU1OXpZSEItTjloWE1JSnpsblY4VzEwVmY2N3QzVl9TWDJjUVVhV1BpWFd5VXU4aUVJX2NRbzZCV1QyR3l5QVhkYWFmZ1JCOVdWMHNXUmdCbmNpMkV4VXhMMDM2NG5pOWZOdzItQmpIdDA1NjhyOUxtYWk4N1VjY2ZRVUtNck5CREdsQ0tmQ0Y0T2JxYjBaSnFNcVdSMGQ4ZUdyZ2NrUlB0UQ?oc=5",
       ""
     ],
     [
@@ -8435,16 +8479,6 @@
       ""
     ],
     [
-      "2026-12-28T19:17Z",
-      "Broadcom Stock Is Soaring. Here’s How High It Can Go in 2027.",
-      [
-        "Broadcom"
-      ],
-      "Barchart.com",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkZjekstOXNLTUd6VGtCTEJucTRZWDRiNUhvYklaYjkxQXpWRmJfelJiTGU4Zk1WOEZyT2h3aU0zb0hkQ3RJTEtlbVRySHhLcVFjS0M0NWxsVVRBVlJHRkVDeWxwUU1scGJwMUdvU1hLeUtITTlFMTd0X0xRa2czUnVJMWswTXZfd0NCUmdWeXBSeXk2Y3htTHNtVktKeXhnZlJrNQ?oc=5",
-      ""
-    ],
-    [
       "2026-12-28T19:09Z",
       "Woman challenging tax break for Oracle, OpenAI data center near Saline in court",
       [
@@ -8453,18 +8487,6 @@
       ],
       "MLive.com",
       "https://news.google.com/rss/articles/CBMixwFBVV95cUxOblNWX1lHSmR0ZFFCWnpIcnJramRyZlBLS0VOd3d6MXZ4ZTA0bWJVanowenFFZHhNZWtYVjFmVDNTdlphNGhWaGRNWXhBYXpzMklCQ0VKMDE1S1ZPcUFKVmxfdjRaSzRteDhQOVA5YVdVQnVCUHpnWVdjdTI5d2xpVDNrV0dLcnBUOHVRUHZuejM5cFNSSEdjZGdqeHU4aEFoRUltRzlLM014d1R2Z0ZuYng1MTFGZWFnczMySUlpaUVZdFBweVFF?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T19:05Z",
-      "Nvidia's Cash Engine Outpaces Micron, Broadcom as Custom-Chip Bet Gains Steam",
-      [
-        "Broadcom",
-        "Micron",
-        "NVIDIA"
-      ],
-      "BigGo Finance",
-      "https://news.google.com/rss/articles/CBMidkFVX3lxTE02dm0yZExkdlhNbUdOT0pTM1dIb2ducUdua2lmWk1UYWlzclVuaVl1TlBHcFAwTG9IaGdJUVVKLWZxTkJxT1U3ODhTaHViQ0JzWnFybDlWQk5HTmtOUnhUaTI1VndLcWNjSVE2Y2FTcVg5ZkJBYWc?oc=5",
       ""
     ],
     [
@@ -9485,16 +9507,6 @@
       ""
     ],
     [
-      "2026-12-28T14:46Z",
-      "CoreWeave Slips as AI Infrastructure Stocks Face Renewed Pressure",
-      [
-        "CoreWeave"
-      ],
-      "Moomoo",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGlxUndtSlVZMTZBX3FLUWxIZWhubXlmTFEtQVE4OUd2cGo2YUcxbnZEZkc0WG5YNmlHUWd4STNROHZVY2lBakk0ZlNKLUN3ZVZFVFZUbjU5bmwtOFUyUzZQdmVpRFJkTW00RThoN0hTN1pVQXpyb0lYX3I4TDZvUFZKOFM2Z2Z4c3BzdjhOdGZZaEtOOGRSbXp3S1VvdENucTUwQUt0cWR0bGZPT1E?oc=5",
-      ""
-    ],
-    [
       "2026-12-28T14:41Z",
       "Dell Technologies Is More Than An AI Server Bet",
       [
@@ -9522,16 +9534,6 @@
       ],
       "BigGo Finance",
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTTZuWUlKTnlacERWTGg1SmVIaEhRYzRrbDhBYmRGak94U2EwQU1Jd3V5bkdSNk1FLUlFbnFaZkpCN09oVmZVMXZvb0dCT0o3c2Z3c1RPczNxSGktdXQ2SWt5N01CMVExZzByZk5FTWY2cFJpYmc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T14:32Z",
-      "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
-      [
-        "Amazon"
-      ],
-      "24/7 Wall St.",
-      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdU0wU281dnBER2FRczlsTDdqNlJDM0dGMDVWRGNqR1M0UXRCUUpXcGM1R3hrdld1NVNTM0F6dDNxWXIxR1kyLUlJdkxGWUF3QWI2bms2dlBxOFJ2TUFCRGkzLTZKYUEtM253ZzhTeHhFNmRKYnhtMTFmZDJJa3FyQnRNQUI2dlBleGFSNGJGc19iQ2YyUnhnWkliSFJFbFM2aG5jNnVtOHFWQlBubVFVc3dyVEt4ZGVfWF9ZcVNQZ2toOWxON2x1TWxBRERhZFBk?oc=5",
       ""
     ],
     [
@@ -10601,17 +10603,6 @@
       ""
     ],
     [
-      "2026-12-27T22:58Z",
-      "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold",
-      [
-        "NVIDIA",
-        "Oracle"
-      ],
-      "AI Weekly",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
-      ""
-    ],
-    [
       "2026-12-27T22:00Z",
       "Synopsys to showcase AI-powered engineering advancements at CES 2027",
       [
@@ -11222,16 +11213,6 @@
       ""
     ],
     [
-      "2026-12-26T16:14Z",
-      "Qualcomm’s Snapdragon 7 Gen 6 Could Jump Two Numbers Without Changing Its CPU Cores",
-      [
-        "Qualcomm"
-      ],
-      "Android Headlines",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3dhYXBHWWVmZnhPRlJDMnJhSl9RX2x5MlNZY1RoT1JDYzlZNFNZQVlfck05ay1xT1pyVjBMaUFLRWIxMkJEQjdLZUQ2UGpEeVJqNDd0LUJyc3NIaG41X0ZVRkZTYWZLb2JlYmppYXBXVXhNUXlNb0dGY0VFLUlWdVFITWtCZHFobEJtaVA4ZURETnQ0cUE?oc=5",
-      ""
-    ],
-    [
       "2026-12-26T16:00Z",
       "Arm Holdings plc (ARM) Latest Stock News & Headlines",
       [
@@ -11269,16 +11250,6 @@
       ],
       "24/7 Wall St.",
       "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQVh2QU5TTUphUHREV3BTa2JES1N5LW8teERtQVhGa0R5MWQzLWRlRm80S3kxZGdYRkpmVlFjSWFmYXIxZmNXc1NUNWFWeDBKWEU2eXZsaTJxZkVTbWUyeUQ0b1ZCX1ZWbGdzemZoOWhBN0Ytb3ZRZW5sNXI5SmlVVVFNbWhROFEtS1g4VlNmQm94WmFBQjJwT19UVFMyMkE0bXVtaUFGeTJuamcxOFRvUG5venhsWEJBOC1ETGZtZEhzUQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-26T14:40Z",
-      "A Seven-Person Team Ties Qualcomm for CES's Top XR Prize With a Body Tracker You Don't Wear",
-      [
-        "Qualcomm"
-      ],
-      "https://vr.org/",
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVzYwc0FvOUJlOWxCYmVxRWwydDBXNnUxWWlMLUdJYWJRZEd3anNvNDJDZFNTTHZvSEdIUDBuMHlCX1ZIWnRVbjZyQWpqbXBZMGFUNTVEclE3RzVFaGxRQlpWaXhpa1ZrSS1iZGw4ZTZ1eWx4MDFoNG1BR2U1Nk1jN1R1bWtqQ1dsY2xaN1c0NnBFaVg5YWtlQjduTDg1WUs3Ulpjdg?oc=5",
       ""
     ],
     [
