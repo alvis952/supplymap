@@ -1,5 +1,26 @@
 [
  {
+  "id": "2f3898c591ef",
+  "title": "Singapore charges tech company over alleged illegal Nvidia chip transfers",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSThpQVg2WENnQUprdF9tTFhzMVI0WnkxY1RXcTVyV0VpSnh3U1ozTEJHYTNYZFRhMURmRU5JcXJzR1p0SWhjd2NyNXBuZkpGdEFjTF9mVHlnYWstQldZR3J0VDVwVEZhSG9wVXZORXVmLWdGMnlpbXExWWt5c0tPREtRdS1BSWdnUmJGQXFOY2I5S3ZlUFY3YmdyaEN5NkhtZ1lRM09wdnlabHI1Z1ZqT29adzFPMkdKS0htVXpmRUFjQXNTaUVuNGRaV2ZSVTBudXB3ZnhCclhQZTdyZ3ZzWExnNFVOdw?oc=5",
+  "source": "KGW",
+  "time": "2026-12-29T01:34Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "878ca7525cda",
+  "title": "OpenAI Unveils New iPhone-Crafted App: Is Apple’s Ecosystem Defense Collapsing?",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FTlBTVUI1REZvbU9oMjBSNDJJbWEycHY4WE4yWm1objV6Z0RXRWdQSUl0LXpOR21jenMyNmEtTXFNWU0yNmdKNjJpSFlYUDI0Y2dR?oc=5",
+  "source": "36Kr",
+  "time": "2026-12-29T01:33Z",
+  "companies": [
+   "Apple",
+   "OpenAI"
+  ]
+ },
+ {
   "id": "1b08113c13b0",
   "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON0J0bnhNLUUxUmtmdk84QXl5dGpRUnhYT1A0Q0wzY0xpUDB4S3JHVVlUeTNtallfSmJLaUhiVXdvZDJjT1hDZ0J2Q2tOQUEwWmpvS0tsWjNKVzk4Ukg2NGlGa2REcEh1RXdBM2lsVkVsU1dDdm4xSWFyRHYxeTY5bGNQajktN2lvZWpCeHR3UU4xQVQteEU3VWJFWXVfNVpKY0NBemp3Nm9kak5qNF8xMWZfUFV1eWs3NUU1YWRTY21fYnZ6RHVjZGZ3RGZVOEhVaTE0bVRfSWxyNnBrNmNlQ3VLUEtGb0FFVUxUb0cxSGxGUkN1dDM5N1pBTFlWcTdwQzREY3F3MmFYYkZ2?oc=5",
@@ -56,8 +77,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-29T01:05Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -1102,6 +1123,16 @@
   "time": "2026-12-28T22:15Z",
   "companies": [
    "Apple"
+  ]
+ },
+ {
+  "id": "3cc845f067fd",
+  "title": "OpenAI Tests Advertising in ChatGPT",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6M05KR2Q5azh5ZmZsM3QtX1BaQjBoQUYzOEd2WXN1ZVB1RmdHMUgxQkJBclRJWk9PNHM4bE1QZEpIMnRjcGhTZDVUSmhBSW5ZLVItTHlPWm9pVkVzazFUcGxLUVdkSTd0QzFMYnZsWWluekVSQ1JQNHNKNG8?oc=5",
+  "source": "Brief IA",
+  "time": "2026-12-28T22:11Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -2494,16 +2525,6 @@
   ]
  },
  {
-  "id": "256fc5d0648a",
-  "title": "OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud [Video]",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX0lLM09kWEJ6ZTVnbmhYX0x0YUFTbnI1cFNzb3dkb0JmZ21PQXZVNkVieDBxOGlabTMyUkZMNTF0NkM2UGVncG5PQ3RVSmk0bGY1UlN5ejBrZ2xGdkl6RVU2X3lNSHJ6Z2E0WDNFaWdDZ2V3TzBXVkN0OU5qV0pOb3cxNGlHekdJTDVVd1FxdURZMnRxR2VIclZ5NF9RaFNsOXc?oc=5",
-  "source": "iClarified",
-  "time": "2026-12-28T19:24Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "51e631405cf3",
   "title": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5",
@@ -2980,16 +3001,6 @@
   "companies": [
    "OpenAI",
    "Oracle"
-  ]
- },
- {
-  "id": "bbfb7913ecf8",
-  "title": "Prediction: Here's What a $10,000 Investment in Nvidia Made Now Will Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzZaREFkdmp4ZmE3MEtObXhrRG93bXN5R0ItN2pmSmlSVUZIYVVQUldxbGhrWEtkM0FwV19DTmRsV0FPekV6cmdaM3IwWTlJTUIwTG9KczJFc0dsMVJ0LWdUNktfZ1B2MkRZR01iekhZZlNyaHIwYVlXbzJRUEpYcFVpQ1J0ZGdTVG5DVjVRWG9jc0lnYjN1Z3U1cGVXb3du?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-28T18:20Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -5452,6 +5463,18 @@
   ]
  },
  {
+  "id": "36e68f0bd798",
+  "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
+  "source": "TradingKey",
+  "time": "2026-12-28T13:42Z",
+  "companies": [
+   "Google",
+   "Microsoft",
+   "Oracle"
+  ]
+ },
+ {
   "id": "6f288f1b74c3",
   "title": "INTC: Intel Pitches D270 AI Chips to China Tech Giants",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjhRUUZJX0NYNmVRSVRQMWlfdWY4MEpKa0xWQmxmWGpOVG5IYVdKR002VjdLZkkzNUhWS2o5b2lSZVdScXNyZi1kVzFmM2VYcUdycVRrZkktaGh3ajJyamdWOTZESzZyTHRhQVVyZ1M5c0VhdnJPNXZUclFndTNGRk14VlpEeURuNnJYcUZqRG40ZWlXVHpB?oc=5",
@@ -6707,16 +6730,6 @@
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm5hWE5jOEhMMzFGeHE4WUhSM1g5VHBmWWRhY0lsZldkbzVxNW5kY2Y2S09nNWVockQ1aVFHejA3ZlJlcHF5RWd0M29CaTBTdlczZVB1MDA0QUg5Rld0NVBGSzJYODQxbWlrTjhFYWhkVnZWckxBVlpOZXkyRFVSeUdONnNwR3dhUGFqQUptM3RPUmlGSzlJdFl4ZWFvc3M?oc=5",
   "source": "Pasquale Pillitteri",
   "time": "2026-12-28T09:00Z",
-  "companies": [
-   "Apple"
-  ]
- },
- {
-  "id": "3d32739d1b1d",
-  "title": "Apple iPhone Duo review: You lose more than you gain",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MQUlrZjN3b0E0RjBqMVVrSWNNTGRpcTctM2U0LTdobWczSk5XMUhJaHQydlRTNlFCOUEzWWc1SlVPUERMYlBJZDcyN0tPTDd3RHBPMmRtTzZuTHBqVG14UzlkZmFIcS0zNml6bVh4aVllbjhQbXVla0YwdzVydw?oc=5",
-  "source": "Expert Reviews",
-  "time": "2026-12-28T08:59Z",
   "companies": [
    "Apple"
   ]
@@ -9213,16 +9226,6 @@
   "time": "2026-12-25T18:29Z",
   "companies": [
    "Synopsys"
-  ]
- },
- {
-  "id": "553d7fa7dc33",
-  "title": "Oracle Faces $95 Billion AI Spending but Strong Cloud Earnings Help ORCL Recover",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGNHZk95eEF3NWRPYnVFdkhTVlFvWG9nUDdSMGktM2lOTm5CSmM2VDZzNjRJRnVXLVhaVldYTXUxQ2FoQkdBVTZGdlg3Ny1RWjRGd3MzaGFBaHhZcjhhcTZLY0NubXZHamFuQWlNb2RLQnQ4OTR0cWlfVk44cHVERnoycXRWMTl3X2xyNnYzTFB1V1FJZWZZYUlybkxPekZKTl9KWkFwQ1RqMVNQTHAxOHNLbGowbUdxOER4UWVodw?oc=5",
-  "source": "FXLeaders",
-  "time": "2026-12-25T18:27Z",
-  "companies": [
-   "Oracle"
   ]
  },
  {
