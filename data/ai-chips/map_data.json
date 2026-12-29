@@ -1575,6 +1575,36 @@
   ],
   "news": [
     [
+      "2026-12-29T01:13Z",
+      "AlphaFold2 Co-Author Publicly Criticizes Anthropic Again – Lab Officially Discontinues Claude Usage",
+      [
+        "Anthropic"
+      ],
+      "36Kr",
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcGpWOGtkaE9acEJ4WmFTZXh2dDVPbk5HREZyVGRVbnIwMExjak11ZlVjRFlXMXBjaEVudkUwN3kwUm1qVDhlSmlQUk42Z0hZdTFj?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T01:13Z",
+      "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+      [
+        "Microsoft"
+      ],
+      "36Kr",
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZOWZXc0lrM0JFaTgyR2oyOGdRVzJYNTh0bVluQVoxaG9FTFNmNDlOdm1UTjVidWRMV0dubTJEdDFZUHRyXzhudEtyLUlodTk4ZFlv?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T01:11Z",
+      "US removes Chinese chip giant CXMT from list of firms with military ties",
+      [
+        "CXMT"
+      ],
+      "联合早报",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2Z4MDZaTmZpNlNHMVRmYy11aG9NNVAzTzkzZUl5d21LcjJiUV9XZXdvU1ZLZUJ0RndkcXBKMmEyNXhNWG9HcG1Fc2E1VDUyY0stejRrQzJ1QWhZSnQ0M3NoZElfeDJ6ZU96eURfQ2ljbDMwN3NUNzYwaHNfTnE1d2pJZ1lUUWV5LVpocllRWlZ5dVZxNnhibzkxcVhDakFv?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T01:02Z",
       "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
       [
@@ -1608,8 +1638,8 @@
       "2026-12-29T00:58Z",
       "Amazon Bedrock Managed Agents for OpenAI Enters Preview",
       [
-        "OpenAI",
-        "Amazon"
+        "Amazon",
+        "OpenAI"
       ],
       "Emergent",
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zQ28wNmYwcG1UWnJIck5XWmpCb05FTl9TWU9fWDhucHNUa3FqUU5iYm9BUDRiTjJnLWtEVkhOZDhMYVRfcnphbVYyMTBTbFpoaVZxVlZmanhKM09keDdGOUZod2YyUVNWOXBnWDlTQjlBRmZwMkFHNQ?oc=5",
@@ -1786,6 +1816,17 @@
       ],
       "매일경제",
       "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VUmtsNmNtRzNsd2ptNF94ZmRZSWE3QTdVeTktN2dkZ05QbG9DOXQ2cnk5OENPRzM4clFMUmNjbG8zc1hrOV8zaHZheTRIQkU?oc=5",
+      ""
+    ],
+    [
+      "2026-12-29T00:25Z",
+      "Former OpenAI, Anthropic Researchers Testify in Court That AI Safety Reviews Were Cut Short",
+      [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "BigGo Finance",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UeTR5UzNaSDhDak5RVnk5QTJ3OXpjejdzVWVmQ3JVVDhnWUtmSm5fMTMwaU9VQnU5VUJCQ0pCejBCX1Jwc2YwamRMRDZqNkx3LXFBUXdpMU0zU3ZDTEpjMmdrTXJNODYtR1BwRDZaeXZBX1QtSnc?oc=5",
       ""
     ],
     [
@@ -3665,6 +3706,16 @@
       ""
     ],
     [
+      "2026-12-28T19:48Z",
+      "OpenAI’s Codex Cloud Adds iPhone and iPad App Previews",
+      [
+        "OpenAI"
+      ],
+      "The Defiant",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmpuRzdjbUhYMlZ1aU1UR0U0c0sxaU9SWlZXTEJ4SjlWVTV0UlZBV2QtT2pwNk85NDRiNEdOZE1mUkFCQi04MFZYU0YtbnNUWFpIZTM2bE5fUmUtaVR5ZDBhazZuSVd1RmZMb1N1aFBpU1NmRGE3RkNkWVM1MURfeG9qY1B3emVMLVpQMS1CMGpOZw?oc=5",
+      ""
+    ],
+    [
       "2026-12-28T19:47Z",
       "Intel Stock (NASDAQ:INTC) Gains amid new Chip Export Law",
       [
@@ -4171,32 +4222,12 @@
     ],
     [
       "2026-12-28T19:02Z",
-      "Court filings reveal claims of rushed AI safety reviews at OpenAI",
-      [
-        "OpenAI"
-      ],
-      "Latest news from Azerbaijan",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk5TZU1RbGxGZDVwUG85YW9UdU5BNzJqNVNSU1NmckdiUGs3cFRkbG5tbW9sdTFlSlh3LUw4Y2gyZndmNFhfdGIxNTNoZFN3am9JdUJveGNZQ3ZvNDk4Yy1wR0Rsb25YbVpONWQ5WG1kZEs5LS13TEhraHF2b3ROWGl0RHFNZV9sdk1ZSThJNA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T19:02Z",
       "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
       [
         "Anthropic"
       ],
       "Stocktwits",
       "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T19:00Z",
-      "‼️ Researchers Discover Anthropic’s Claude Desktop App Secretly Scans User Computers For Hardware and Security Information",
-      [
-        "Anthropic"
-      ],
-      "LinkedIn",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlR1SF9HQnZoQnpBcEZ1Wm5scExJV3U1U1FoM0RiV0piZUdJUVFuaFVyU0p1ck9nWHhSSm9vbEpmZGUyTldYLU1NM0hFcU9JSWJ1allMaklZVnliVE9XRjQwV1hubkY5TzdLNTJQV0ZfRk5YLTZSVVlpazIwSlprS2RvOFpBNnFhbVA4?oc=5",
       ""
     ],
     [
@@ -4227,16 +4258,6 @@
       ],
       "The Times of India",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNXlXM1FsS3ZFNzIyeDJRalRxYUNFcHNteXRDRk9tS19GYURzN0w2WC1kS2htTnlER1FCblBTZ2hVXzkzV29oSWI5a09NUG82N20wSGNWTUZFN0dnazQyYlJsOUZIaE16NHFrTDhGbVJjMzFiM09UcHM1ZGtxWGNiankwWUVuUG9UUEMydGw1bkZQaHZ0UzVZY3JaU1JNRWNEdnhMZzdSb29lTXVaOW52YXRrbVJVWHE4MzhUdUtpWHVIMHdfbURnWk5nZmV0V2xRcEZESGM5TdIB3AFBVV95cUxQRDZGelpkZl8wWjE3NlhiRTBUYjNSaW1zVDFxS3I2a3RuZWRjNld1c2RNMFljc1p1b0ZDeTZPczJIbUp6bTYtMk9nWG1RVkgtN1NGMm1QNmhVY2U4a0FFVGp3ZWlQUWdTOHIzTkhza19GYnlsTGNnSjdYcDRxbk0yZ3ZBa3N1MnJNNUpIdHZCVkpqQkg2aWh3eWVrOWE5ZVJ1b01QeDVSMGxSR05odHF5X2t0MHZMczFSQ2JfNlgtYzRaOHFNbVJhZEhIemhpU2ZLeHJjZFBFNHJyUzJu?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T18:56Z",
-      "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      [
-        "Anthropic"
-      ],
-      "Decrypt",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ?oc=5",
       ""
     ],
     [
@@ -6328,16 +6349,6 @@
       ],
       "shattered.io",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWx6QW0zeUlEV2FDUEZsb1pKRGVCYjVnUXBDbUxEdlU1R01kYTRiZE03cUNaaEFkVHl3RkZrV3M0SWVzcFpNWWFjYXJBQ3FIVjdTSTJMUjEtNkJZZnJ5aUthZ0QtdG9lY2IxWEV2Q1FkY056bER0bWoyT2JMdktramhVVkNOUTBhdGJVaEFWVQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-28T14:48Z",
-      "NemesIIS Attacks Hit More Than 3,700 IIS Servers, Microsoft and Huntress Warn",
-      [
-        "Microsoft"
-      ],
-      "Latin Times",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnQtQ3pJUTc5ZFJucTdBeF9KRUlaNVVPSl9aVmdXd0UzM1FQZU1kMEtvMG5SLWo1SU5RVjNCMXFjemxVN08tU2pNVnlwdWN3VEprdFlodVI2NHdXbFVPNERiNlZoVUVDZE8yWEpfSmhVNnpRTWw4VndxSnNHbjJ4dzBR?oc=5",
       ""
     ],
     [
