@@ -1,5 +1,46 @@
 [
  {
+  "id": "7a417330244e",
+  "title": "Anthropic says a hidden Claude app check scanned more user-device data than necessary",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMy00MkhRTUVwLV9ibmV1bmxKd195c3dTR1ZpR0gxNVhGUjg0cDBNOU5SQ3Zoc1JXQTZOd3J4VUR5emJTSUhIaHJkVmNKSm92a0IxLWl4YXRQd1VfaE5sUW02dFNkU0ZFMHF2T0NWR1VyamZYcmRYaVhfMGpWLVZvc0JtX0FVNGNB?oc=5",
+  "source": "Latin Times",
+  "time": "2026-12-30T14:23Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "d3fe55a800ba",
+  "title": "ASML secures €6.5 billion order from South Korean chipmaker SK Hynix",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5",
+  "source": "NL Times",
+  "time": "2026-12-30T14:20Z",
+  "companies": [
+   "ASML",
+   "SK hynix"
+  ]
+ },
+ {
+  "id": "df796487b37b",
+  "title": "'You Can't Put the Genie Back in the Bottle,' Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeXNDbk9rM1ROLWI5S18tTlhDb0NhWG5uSWQtY00xTl9qTlhGLUhOeFRnRHcyT0VheFZqLVZTYk1qNFdnWmdnSlEzVk5icmNxb3ZjSHBCSkJ1alhyZm9EQWxNLW5FaE5vd0piMW1yLVluTmN6WjhQT0JqbzM1Ni0zNzY4eEh6LUVKT2Y0Q2tPVzI3SGp6UzVhY2EwMk5kNllYRG44WEhaZ2t5UFRZcm43WFNGM1N5dmRNYWJXWEx2b3B3WXhWVnRDb2ZKNzRuVHpEVkhpaDQ1Zmk4SmlVMlUzbXFWOXlSRnhDVldNa0hZQjFnMG9iZTBFdzNqNFc?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-30T14:17Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "2ab082e65393",
+  "title": "'That Could Be Very Bad for Anthropic,' Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here's the New Threat He Sees",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa0FvZVNvcUVxdE54MDMtZ3ZRXzRpUlhSSUdkR25QdjdVM0dNZ2VPdHNUVmMxSXBKaTV1cFVsRnotMTJFRzc4b1Q4UEp6YURwai01bS0xdl8wWkFxVGZmTzVHcHB2TlRQLXlvQmZoLXZuUFpJQ3AxZnZzSVU1SXNXMHB2Yk12b1lpaGlRSlE5bTVwTEQ3VUFmcndLS1JqSVJjNmpweDJsTTJoZ3NhSFEtcWVsSzVVTUZ6RXVodTNoejRRaHVBb1BTMmc5MGlESXpLbGNJZUpKRURtTnVha1FWd0tUM3B5UjI0alh2eVJkUkV6Zw?oc=5",
+  "source": "24/7 Wall St.",
+  "time": "2026-12-30T14:17Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "01c214dd7c5a",
   "title": "Intel CEO Eyes 1 Startup Deal to End CPU Slump",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUFzYXZkamF5anJFNW5aQnI0UmxDalZUTzVIeFJPVW02R0lSVkdEa2tFMVdfOUw1bWZyTnBnYm91R0ZKd3BTTHJNYThNX3o3dUgwRWZXQVE3Z2JfQWhiaDZVbWE4QVlCVW9JM3FMdTBiWDJQQ2R1M1dtOFg3blA3MzFIOERZLURjZkFOaExkcXdJNW55TVRoTw?oc=5",
@@ -18,6 +59,26 @@
   "companies": [
    "Broadcom",
    "Oracle"
+  ]
+ },
+ {
+  "id": "339c6dca2c4f",
+  "title": "Microsoft AI Chief Urges Ban on Self-Funding Agents",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0tMQkZfQkk0eU9fc21YQWJNYlhMTUpuX2ZncFh1V25SNnMyRnBfTUFsaFBmSUhzZTluMzlsWG9TcjQwaXMxVklOV1AzQ2VpZjVDcXYyVHR2aGp1T3ByVjlDUGpDUmlvdVRzaXBEUmRyOHh2WEl6dFIxV25BWmllVmpGNFZhUzJX?oc=5",
+  "source": "Briefs Finance",
+  "time": "2026-12-30T14:15Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "bf4def749105",
+  "title": "Intel may skip Xe4 \"Druid\" gaming cards and jump to Xe5 for 2028 data center GPUs",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1lkMG1MUDJONGFZd0ZzbVhPbzEyaWxkUU5wdWVDMzdYaVJ1eXQ0ZkU1VXBpV1JlenBpeGtMMGhVcmhPaFlOZVlpYjNfeWY3d0dNdkJ4aHNqZkRENmpkdWlmalpXMm9PMTlDMmZxVVBXNnBGdDlxWUNoMURuRjZicDEtMUk5d1ZQRzdWag?oc=5",
+  "source": "TechSpot",
+  "time": "2026-12-30T14:13Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -61,6 +122,16 @@
   ]
  },
  {
+  "id": "977f8ec5372c",
+  "title": "Oracle's BBB- Rating Leaves No Cushion as $90 Billion AI Capex Looms; Meta's AA- Can Absorb a Cut",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VMllwa0c1ZUZkT05BcWFXa1pSQ1hweTdKNWZIM0FHeGNfcjA4R2ZaNnNGczV1NFZvZEhtU25BeGs3bTl2WVZQUUI5MmhsWEprQTFhSWlqb1FxOXBKV2VOQVBZX0pOWE4yV1NxaWgtdGROZDdkU0E?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-30T14:05Z",
+  "companies": [
+   "Oracle"
+  ]
+ },
+ {
   "id": "03cd05c17be5",
   "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXJIQmtMdVlxZGxLa25NRU1HSmc4NlhqbWhsQ3BNRTVORWtfc2xFZ0VUX2RoYTFCVFJpZ1JPOG1jQ1B6eEEzU0FENUNEMVN1akJTMWpzeTd2S20wejZXNXFhaHc3VGJKNTJ2UFVjTGtBY2FnbFdXYkdRdUJfMnZLblBmV2Q0Nk5GYzJ4LVhFd0Z2UW9yYXAwZjM2UkxzNHdTZVc4UFNma2hYYVcwYUx2S0Y0TjRTd2dfR3c?oc=5",
@@ -78,6 +149,17 @@
   "time": "2026-12-30T14:04Z",
   "companies": [
    "SK hynix"
+  ]
+ },
+ {
+  "id": "8af701eed0b5",
+  "title": "New AI Breakthrough Could Threaten Google and Apple Passkeys",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uYlhEelJMLTRVaXF1NTZKR21HY21iRDNCSUQwR2pxcmFrUWExalhncHNQU1d1WmsyOTN0Q0lGM3dVcXNNT2M0RW9KY2ZtZkZMWjZCQzI3Q1gxMEl1RDZmSUVLeS1ueklKYmtKZDBXTlhvMmpEcFE?oc=5",
+  "source": "BeInCrypto",
+  "time": "2026-12-30T14:03Z",
+  "companies": [
+   "Google",
+   "Apple"
   ]
  },
  {
@@ -99,6 +181,16 @@
   "companies": [
    "Micron",
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "5eb419d588aa",
+  "title": "Tech Bytes: Anthropic finds possible weakness in advanced encryption",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzMxNEJqQU1YSlN5czNSaDZMR191czRXUVg0VXlvN1M1RjV0TnlmU2RfQXVhak00SFNDUkRicnZjU0VLVzdnNEFrZjRuQk44SHo1ak9ub0pWTGhkbEFzbHlXR20tMERkSU5laHo5b3IxUDhUbVdEa2R2bjl1MUlRZDZtV2pic2k1SVpIU1JMaXo2U1VoU2VfTWxWWWVxS0htNUExd2F3NGgtTnJoeW9Cb1dn?oc=5",
+  "source": "WDIO News",
+  "time": "2026-12-30T14:02Z",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -702,6 +794,16 @@
   "companies": [
    "ASML",
    "SK hynix"
+  ]
+ },
+ {
+  "id": "6e0caf9e3655",
+  "title": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027?",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUJIUzd2RzJMaDJtZ1FLTWpST09LWk9PQ1QwcTRROE5TUnZNNERGcExrUnNQTkJ4UEotSDg0NTFTZnZQSWhGYkVLN01XUHN0R1lBaTRxMGVqRF9ONFZrU2Via241OUs4TlAwT1J3U3RBUkhlN19PQ2tvTXl1UDE5M245dXczNVJP?oc=5",
+  "source": "Yahoo Finance UK",
+  "time": "2026-12-30T13:01Z",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -2190,16 +2292,6 @@
   ]
  },
  {
-  "id": "4dbb502790d6",
-  "title": "AM Markets: Nvidia's China channel, Naver deal blocked, and more (SPX)",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkZDclZzd1ExQlhRb0lvbTEzLXhiQnpobEdyOWtVdnZHNXl2XzRTMjRtZzE3SmtKdDM1b2cwYjFqSFk1bS0yOXVaMWVCUzQyMnVDeEZwYmFKc2JtVjJURlh5Znk2MmVUVklGak5ianZ1b2xkcDFxdWdSbF94NTRCLTFDaWNURHBEcnNVeTYzbnZtcVp3TWprVTRnWTR1dk0?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-30T11:05Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "774a607320a3",
   "title": "South Korea's SK Hynix Spends Another 53.5 Billion Yuan on DUV Lithography Tools as Memory Giants' Capacity Race Heats Up",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15YXM2bGxoN0FPQlZLejRNMFBXMDVfYUozOVVQU3hmYjAtVUxLSkdqMktjR01oeG5zWlJEbWgtRGpNVDVfYmdualppM3k4WHpjb3NNcmhBWUhEblBpLXlVRGlXZVpNbzZ3azlYTzlFdlhBWlZUalE?oc=5",
@@ -2711,16 +2803,6 @@
   ]
  },
  {
-  "id": "8d83faf8c241",
-  "title": "Google Gemini AI Code Stolen: What Was Taken, Is It Safe?",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IZjdiNXFXUlVza083RXE1S0VJRk5tQVpfbl9ieHlfcU0xaHB4akctcVd1V19fR1dlNlVfU3B3bUloaFhVYlhaRmpwTzlUU1E5V3o3UzRLbHNBNUtPcHI3Q2hyQQ?oc=5",
-  "source": "Techloy",
-  "time": "2026-12-30T10:31Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "fb2839105416",
   "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpuMy1YZ3UzR1ZnVW5BM05OUmJFY3NPRTBhNVlOQkRnb1JxeDVYTm40blFKUEtKYWlleVRmYmMtOHZMd1lPb0duRzhxOTVHb0JKYVpxSmtmLXlDR2o2S1FfdHd6eWFRVklIbWVXc1FBZnlTS0UxOXlzbDFEaVNyOGRsSVZoVnBMdHRLeUpGX0ZhdVJjZTZCUGZuaFoxSktOTDdHdDN1S29QS2tMZUZ4RTVWSWQtb3lpU0s4X2NMZkVZU0pLOUVHdzM4ekNrX0lhUmNXaFVndFpiZjVzY3ZGeF9qRUJ4ZFJmS3JYejlxWjE?oc=5",
@@ -2736,16 +2818,6 @@
   "title": "Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IVGc1REZCUm42VTBqazBNU2VTZ1dyTHpkZHJxZXYzTE9VOXB4dGk3NmJ4Q0ZzUk1kQzFYUUcxZ1ZmSF9nWjE5SjNITDFvd1gwQnpSeTdIWFpYRlh0TDNzcmxQNlQ3QVZTMHVTWlc2c9IBdEFVX3lxTE51cHpXNkNOVFV1MGFHWERkOThUSjJvaXYzV0JOQU5XWThJZmc1a0tZcmJPdHhpSDdXcDBFRUhyZjBmcC1jblpDbG9QcjRMY0NGUUsyYm40R0NHNVdXUG1xUHRmNC1XX1Y1dEFtaGh4SmFLUEJh?oc=5",
   "source": "CyberSecurityNews",
-  "time": "2026-12-30T10:30Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
-  "id": "ed179806ba42",
-  "title": "Microsoft AI chief warns of potential AI disaster in 2027, outlines 15 predictions",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYm0xN3pqQnBseDRfeGZnVzZBcTFBeDBpQkZIVlNVWGRoc2FHbGVtcmNQSmE2cTU0a2NXa1FTU3pCVl94RHFTOGR3UE1td2g1NjZhLTNDREIxQmpIbU1neXZRdWpfUU01R3FmeXBpN3h2Q1o2MmdqZ21LU0w2S1gtLWJRdjlhcWY4WWNDVDJPcTZLRmhHQkFqZHZmWVJMY3lKRTZfYkJYdDZldUVUQmVEcFFuN0t4WWFrd21IVy1tLVnSAcYBQVVfeXFMTjhoRWNvRU1URktPVWRsMlpsRkY0MUVuNXhEdXZoczVFQXdxSWVLVWl6RUN4U0RoczVVTC1zTlZqaTNmM2NORzhJR3ZaWVRCVnVWbEJLMG9MLVJjaXpWQ0g3ZnF5UmE0eHdhX3JvZGZYSGJwLXJfZ1g1WjJFZkJGVktvMXBCYW1sZG5jZFpyNTRJWTRFWTUtNnVvNDlYWVZHOW5yd3pNdnJoV2k4X1NLakRwUUNhZlBkSlVzTVFIeVFQdmxLMHlB?oc=5",
-  "source": "Free Press Kashmir",
   "time": "2026-12-30T10:30Z",
   "companies": [
    "Microsoft"
@@ -2801,6 +2873,16 @@
   "time": "2026-12-30T10:18Z",
   "companies": [
    "AMD"
+  ]
+ },
+ {
+  "id": "c5fd09b66f9d",
+  "title": "Carl Zeiss Meditec AG (GEM) Cash Flow – EURONEXT:1AFX",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mM3dpelF5dkxUUWc2LURfeDJEMUhFT1p1dmtSUkRyRzhzdTdQbmJ2dENjQ2NMY1FtUmhkU1RQNFNtMmJXcGg5bWVac2hsWkFEZm1HaTJkNG1xdThJWS10eHgwbjBEMkZSWlhSMkhHaEdRNmFmdENaMGlwWQ?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-30T10:16Z",
+  "companies": [
+   "Zeiss"
   ]
  },
  {
@@ -3123,6 +3205,17 @@
   ]
  },
  {
+  "id": "702afa3acdec",
+  "title": "SK Hynix splurges $6.9 billion to secure ASML lithography machines! The memory supercycle reaches a turning point—DRAM on the rise, NAND on the decline?",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFBfOEFNb2tYekhiYnIzcDV3ZVl3am15MmJWakdEMkhaX296czFKNjNJbmd4R2tSZWhDTkZwck9EMUdnM0ktSnY3ZmptOFhqUnBDRWhGWUV1bWFIcFBsQnhZWkhXY1pRR1RzQ3Y3ekdBRzlVQU1BQ25QUEcwaHp2cURqeXBkdWZ1UXJlaEszMXFTREY2LUhaYzB2cHh2aVpu?oc=5",
+  "source": "富途牛牛",
+  "time": "2026-12-30T09:48Z",
+  "companies": [
+   "ASML",
+   "SK hynix"
+  ]
+ },
+ {
   "id": "f9fec2015261",
   "title": "SK Hynix to spend $7B on ASML equipment to boost AI chip output (SKHY)",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0ZmeWpGaldpTlZ5YVBOYU1RV2V2U0NabWZodnM2bGRyWnFfREJNRDBYWEI2UFJKRGdYTnE1R3BseEt2YUZSZUxtRzBENEU2aHlQOUFKbzFHcldNVF80cmgyWWs4MU10dFNDclFmcTRlUXpvczV5ZENja1pDeEZzS1VfejN3NEQ4TlFkV1JRMHJSbUVyNmlySTlGZzdxV1gyWkE?oc=5",
@@ -3193,16 +3286,6 @@
   "time": "2026-12-30T09:39Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "5892c82ff138",
-  "title": "Dongbu Corp wins 321.3 billion won SK hynix Yongin substation contract",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakZnMmU0aUVnS0g4dFBVb3MwTFgxME5ibkJpTnRWbEprbEtwaXRhai1vMFlJOUc0UUl5VWdsc2xWaWRqMWlsR0JkZzZqNUpVeW9jSE1pOXFKbXU2b0txM0xCTjBqQVByaExPSC1vUXpJRWFLNEZ2N2o2MTZRYWhxTnVCamVRZmVNOHBxdEZjbFBiME1N?oc=5",
-  "source": "MLQ.ai",
-  "time": "2026-12-30T09:36Z",
-  "companies": [
-   "SK hynix"
   ]
  },
  {
@@ -3468,17 +3551,6 @@
   ]
  },
  {
-  "id": "a73287f9b09f",
-  "title": "SK Hynix Plans to Buy USD7B of DUV Lithography Machines from ASML",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSi1xNjRFZk8tVHJSZW9lNG1oU1FwSUdJNlB4cmVsTUU2RkFhUXZ0aUN5WkpLd3RoZG9CQWY1amJoUTZPZzhUVktLd1pjMzhKcmRnTGtlN2xaNF9EZEtqaWMxUjhPa3E2YkhqYkRJU1lhWUYwUk1DV3Awb1Zlbi1sclJuOWZHdw?oc=5",
-  "source": "AASTOCKS.com",
-  "time": "2026-12-30T09:06Z",
-  "companies": [
-   "ASML",
-   "SK hynix"
-  ]
- },
- {
   "id": "4bff9545758f",
   "title": "Nexus Ventures, BVP India & Qualcomm backed MoveInSync Technology Solutions files DRHP for IPO",
   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnRoUDhIeWFwc210MEc0SVpIQW9XSUtYaTVGODYtQnFYY05Oc0k0MWFPenF4ck1mUC1KWGxBdDhEeU10N3E4eGVTdk5admNuYnBBc3FndmRSVVlVOVd6WnBmci1sSUVnbFpQcHZHUnZFTmcwQWI3LWpvbTFkZW9xNEpER1p6UFh5WFExellTMnJBbDdYN18xU2tCS0VsRUdLWFBlcFNJdDh4c1VOMTl2eXVPeUtINmxPTm1seEhCOTd0VjU1SGpJN3RWWUl6VG5OTEQ0MVBqNGJESEI5MjRKZk51YnE0MWtNNWRxcjFxcjZYSGpCQXfSAfsBQVVfeXFMT2cxcXN0S1lpUGhKU0g1bEpRLUlsZ08yZXFpcHM4MmpLVDJhSDFfM0FVaVo0czdrWVZaWXZGQUFxRTVpRlhlem14Zk9tdWoyLWFvbnFSTlZqTkdKa0g1MUNTTWhwT3FuMDB3ZXlYcGlscHc0VHJ1OXFjQllNUVNXejRtX1pMV0lPT0M3WFpVQ016Z2xqRUdlTjQ4NTMwUXBpVjhxSmJZbGh2amp6bHZKZjlEc2pQWmJ4WkV6empuTGhwa0hrOGlTQlNvOGplQ0lpRGl0Zzc4VGYyQ0ZrWEg1Rk0wbTM0MGNUWU1uazctSmQ0My1EVndqbGZLZWM?oc=5",
@@ -3486,17 +3558,6 @@
   "time": "2026-12-30T09:06Z",
   "companies": [
    "Qualcomm"
-  ]
- },
- {
-  "id": "6c3da9491612",
-  "title": "SK Hynix plans $6.9 billion ASML DUV scanner purchase through 2028",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2RUTGF6eDkyTUNvaUxvR2RvbHhyRDBXS0JETnNhMVQwdVhQQ2dYNk9palNEdkhIRW1EQXU1Smd4dF83ZXd1NjJpMkxySzg1cHFyY2w0S3A2dnBwS2pDM0JSRjFPMGdDcnpKLVRQa0NLME9qNFZZUFhYa1FrSXBHRk9Wbm9CQ0ZUSDdkZW52Mm5FaGJQNjNz?oc=5",
-  "source": "PrimeXBT",
-  "time": "2026-12-30T09:03Z",
-  "companies": [
-   "ASML",
-   "SK hynix"
   ]
  },
  {
@@ -3943,17 +4004,6 @@
   "time": "2026-12-30T07:41Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "20d8b77adec8",
-  "title": "Oracle Secures $15.7B Loan to Fund OpenAI Chip Purchases",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSUM0MzJGTTJlWHhrZzhRVldDVDdKNTlHYnZZR01zVEY0RUdQQXBMRlNVNERwVVppbzFpM2xNeDZLSWlnT2V1QnZmLTNNX0hDN0h0M1JLVXdIbVYzWkVaV2ItMGt3NVpZYnFNTGswRWJ1amJxZDBpVlJFVFEzcVpZWTFFakFPbG9Fem96RXNR?oc=5",
-  "source": "TipRanks",
-  "time": "2026-12-30T07:40Z",
-  "companies": [
-   "OpenAI",
-   "Oracle"
   ]
  },
  {
@@ -4462,16 +4512,6 @@
   ]
  },
  {
-  "id": "1bd9de79d73c",
-  "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
-  "source": "Stocktwits",
-  "time": "2026-12-30T05:08Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "4896a4bcd9fe",
   "title": "Huawei Says Sales Hit 1 Trillion Yuan, Ascend 950 at Scale",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMEQ0SnRJRGZwbXkwclNrNHo5VlV2Tm1sUTVFRzdYREpMVmNUbTZhWWx4R1BGRWh5OHJodkUyeDByMTZZaDN4Y241d0g2cnhFeDEyLVdSQVI4YUNlemRscVNPZTRlams3VS1Uc2pmV2E?oc=5",
@@ -4554,16 +4594,6 @@
   ]
  },
  {
-  "id": "34be6223108f",
-  "title": "Anthropic disables hidden Claude device-monitoring test after spyware accusations",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObEM4NTdmZTUxaEJvRU5uUXFUU0dfcExfeG42bll5SHV2ZjhJeUxrQWNfRFM1enJUdmtzOEhIaV9QMGU1cTlOTEg2VHB4Q1NHN1ZSbHBLbHFrdnVxMk5YdUMwYkVSWXg0NlVQa1J2TjIwV3JLQ2RVbTJ0LWNNNDl0OHRGbTVNSTM4amxQbUYyM0ozbDNDaXpVVHhLbEhMUm55aXVBWFVtdkMyTlF6VVY4R0o1R0xfUF9sY2hid2pMdGpocUlVZjh3eVp0N0hqbFhzczZVVlcyYXVuT2ZRRWsyVmtKYw?oc=5",
-  "source": "People Matters Global",
-  "time": "2026-12-30T04:44Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "79252008e2a8",
   "title": "Huawei expects record 2026 revenue above 1 trillion yuan as Ascend 950 AI chips scale up",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQm1jY1dMR2VWT3g5b05rMWdEUmxjcjJTUzVXT2hpcHlqSmFGTmpLb2d5MElPQ09jUEN2WVhKTUJ3NGF5WnNGX1NISWdZclBHTno3bUFQekVuQTlGRm9MNXBHWXBPU1ZUWVo2VFlIdENKNlZEQXc1MlNUUzI5Y3ZjQk40V3A3ZVlFWmItWDNVbVRmeGluYzRiNl9kemdHMmpwamluWGJmcUwzRjdvUXc?oc=5",
@@ -4602,26 +4632,6 @@
   "companies": [
    "Apple",
    "Samsung"
-  ]
- },
- {
-  "id": "41181693bae8",
-  "title": "Anthropic removes Claude device data test after privacy backlash",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlJiWkVCdWFRTXZOV2g2LVc1ckNoMmRTZEc1YW5KaTlhdlh1MDVIUmkwNVBhMDItNDlfcDE2Vk5MVXFxYThaRFhBLVFQWEhiT1RkeGtRcHRfdXlPNjhCZzZxQ3g5NGYwN0RMVnNYMmNlb2k1MXg5b3Q2NURoWXFjcGlfMlA?oc=5",
-  "source": "PRESS Insider",
-  "time": "2026-12-30T04:30Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
-  "id": "9b78878f6900",
-  "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
-  "source": "BeInCrypto",
-  "time": "2026-12-30T04:28Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -5308,16 +5318,6 @@
   ]
  },
  {
-  "id": "5423eb7e7381",
-  "title": "Penn State Bowl Intel: Kentucky faces late QB uncertainty as Kenny Minchey eyes transfer portal",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3BvNWxIT20ycTZHTkxCN1hITjlZN0tDVE9INVdwN0QtYy1iOHNPaG5OTjVsU2pVbkZGSmVOdkxfckk5dG9lM0pJbjYtX0owcWpxaVBJNVVSLW1rSFdHNEJCVzNLVzY4N1JPNm9OWkZTbC1wZW9UQjU0NEdaQUJOREx6Y2VTQ0JHQktqamlXT05vM2h1YXYtQ0ZmMjdpTndpc3ZadDlHdW5nMkMxcmRF?oc=5",
-  "source": "247Sports",
-  "time": "2026-12-30T00:16Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "1e65b2d4a53e",
   "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNTN2NU0xNFRzbnV3TzFZUDVuZlZzQmZjS0ZZQjM0eGF3bXRZb0NkbXhOQkNQQ3BQY04zRkFsS1hqaU9aYnQ1SzdFSDZUZWhxUGhKUnF2RHB1djNSTi1JbzZqYlZvYjBIX3ZkRW5uRFZZeHRZbHNsNjVKSVQ0d0ktWlNXRmZzdGgwdGotc1RIbDlZWGdpWjVSRldjOVJFMXducUdKaVY2a3haVWpvazktaWRDZjRDckFWVWJMbl9WaG9qLWtQcWhCWGlTdmdYTTRIV1F1SWFaYUE1SjJiZzBkNmtKRzdFTHByd0NIVWxfX0FmRU5wRVIwZ3hBYw?oc=5",
@@ -5574,16 +5574,6 @@
   "time": "2026-12-29T22:36Z",
   "companies": [
    "Shin-Etsu"
-  ]
- },
- {
-  "id": "e207968bb534",
-  "title": "Apple iPhone Duo: The Camera Experience ⭐",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWpuajVTdHl5dG1ReTJJN3lHRl9OaFRWYVVMQTZTNmNxckJyMG5IbHVuOG9wOU9vMEFjTEFvd2p0V3JqZkJkVG1DeEZSS1BxSjFhLVpzNl9FcDNvaEJNQ2JIYlRPSWo4MDNoRTJEQkROeXZZeTRrWjRFU1B2RUFJY193OGlrTk8z?oc=5",
-  "source": "Thurrott.com",
-  "time": "2026-12-29T22:30Z",
-  "companies": [
-   "Apple"
   ]
  },
  {
@@ -14791,16 +14781,6 @@
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkJ5V1p6T2FWdXlfcU8zUWE5aTJLVjVCdU9uVjM3ZDZ2QTR2Zl9BM1UxSUVMcU1CbVZGeVV5aks2WW5YQm40V3UzZTl5b29qNURRTXAyMFRwWFFjQy02U2NWRHA1ZV9VclI0TGFrREhZalUtX1A1M3liNU9NMXNEMUcxUngyRGRsQnVDcTJvN1ludGlxdkZxbUo0UUZiT0w0TGVScmx1Z3h1a3FMaFhDWjMtbkZ2dXfSAbwBQVVfeXFMUFByODZsUENmZDB0NF81Vk81MnF2RU8yLXBfS2dWSTVzZHc5WjNBVXMtSW9ZQVlVeTVhQTVKNGRGdFhEUk5mZGlwMk9GSkVwNnBMLUtOWXE3UURiR0dVMVhwYmVTaklLby0xVmgyQWtOY24tVGpCX1h5MVRKZnFKWkZXRzlZS2ZuQlpZTkZvUUE5Nkpsa3F5VVRrOUQyTjNUb2ZoWWpkMkJ0WkJhdjFhaTNrYnJTTk5nTElvQTg?oc=5",
   "source": "Gadgets 360",
   "time": "2026-12-17T07:18Z",
-  "companies": [
-   "Zeiss"
-  ]
- },
- {
-  "id": "5e834cfcc8e8",
-  "title": "Vivo V80 FE launched in India with Zeiss cameras, 7,000mAh battery",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRkozRHpSOElCcWZSOUMxa1dROXBLX2VsbW1TRlBBc2tzQlM2ZTJsNWg2V1dkVGJ5VFZIUXJUNndKZFlNX2phN0hJcmZwN2MwaFhDTl93UHRIRHpTZVA3U3Y4ZXRBQ0M5eVNZcmtYMU5xMWViT29vbGxzUEpkRDYwWkZsVE1sc05QUmJwRVhmbldaeUZtWU5SQlYtVmNtU01fN1owWllnVUN1MTBIQjdnLW5DenhMX1ExeWppUWVwZmVFUnhKRUtkbFhYMNIB0AFBVV95cUxQa05GbDVUOWlvQVZONUlEb3U0NU9YcDJReXhxRThLeE16Sk52dVVwdnpsYmhjRHg4MFlaZ1hJc3VjeG55RjZKYTl5MDdZY1FrakRqQzZWbW42anRzSmNqRXotM1Vfc2Y4Y3dDTUxxb3VwTHVZNnNtdkRFR3V2MlBVVXRyTEg0ZWdoY1dCbW01Rm05aW5xRHBORFJsUlZUcUJ5b3VRZS1uWlpxTVNYemZpUW1LbjZQTUZPRjNZN1gyOE1nVkI1NXN1MlpKWmRSWW5W?oc=5",
-  "source": "India Today",
-  "time": "2026-12-17T07:11Z",
   "companies": [
    "Zeiss"
   ]
