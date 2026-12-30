@@ -1,13 +1,46 @@
 [
  {
+  "id": "63e9e238e355",
+  "title": "NYT: SpaceX trained Grok using Anthropic models",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM2JLNWVqdnhtLVlCc25TX3ZKc185b2VOV2FpMXdlRUI1S1c2WU52S19oTlFtN3NHNWdvaW01cVN4MWxfRXNRa2U4N2dNY0prMjhXUGp1Slg4SWI0aWg4a1lqLS1QOGFsVTZZeVNMZHdVdXVOUzNsRlFsQVBUMFdMV0ZQaFlDR3FkbGtiYzVQRkV1V1hSbDZBNnUzWWN5VU05dmZteTJhR3d1VTNSdFY4b2pZWUdmRHZyNzFGcVNic1BqVF83R3M4QWVZNjY4OWNlaDJGTmdtbVQ?oc=5",
+  "source": "UA.NEWS",
+  "time": "2026-12-30T17:14Z",
+  "companies": [
+   "SpaceX",
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "85db5a73471f",
+  "title": "SpaceX Engineers Used Anthropic's Claude to Train Grok, Then Lost Access",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzZEcG56YUtTM3ZhMi1mMWE0MGR3Z014cG4xYzZnWmR3SW11dVg2QUgyMEpyRjRRdEVfa29PS0d2UlZqZ29BMGlmbDZyMlUtaWo3NmMyOUx1U3d5RG1rVWlXVDZEWWJGbl9QQ29CSFAzVUdIWi1FYWNDV0tLc3BaZmZNNjBIZUVldHlSZC1IOElfdGEyRzQ3UlFQaTVzNFV0c28zLU04ZDg?oc=5",
+  "source": "BASENOR",
+  "time": "2026-12-30T17:09Z",
+  "companies": [
+   "Anthropic",
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "0ee365ecd49f",
+  "title": "SPCX: SpaceX Allegedly Trained Grok Using Anthropic AI",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVxSWhBdE5Bbi1Ndl9uVG5FTDdqeTk3eGdDdGZyaTVDSEVVc0dLZXd2STV4aEE4SklwM2tEZUtoQ0FfbFlxOE5MelZPTGFWS19mblgtSFZ4NVZ0MFVOejJoczNuM0Z5bmppUjZyaUlhcS1KX3NWb2gxR1VWZVJMOVBrSlNDa0tRYTUxTFAtSmg3Q2xlbEw4?oc=5",
+  "source": "GuruFocus",
+  "time": "2026-12-30T17:09Z",
+  "companies": [
+   "SpaceX",
+   "Anthropic"
+  ]
+ },
+ {
   "id": "01aa366103ab",
   "title": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1pjdVBXNkFuR0Y4QzVWT3FSU1ZUSk0zdm9Bb2JodzcyT25NM2xVNUZneVhQTWVKeGswb2Z3V0duRXB6UWs1eXVpQzd6YkFjSVVNazBFNzREWC02YWJtaEFYQi1VU2N1Q3NRekZfZWlCTjQzY0d6REc0ZDdNRllidGMtN2JpdklMdHVEbllqcDM1OTdsUWRDWVMtNFl2bkgxcE9ROQ?oc=5",
   "source": "Invezz",
   "time": "2026-12-30T17:05Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -27,8 +60,18 @@
   "source": "FourWeekMBA",
   "time": "2026-12-30T17:02Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "c05722cc8920",
+  "title": "Rocket Lab Ends 2026 With New Record of 26 Electron Launches",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbktNUkg5ZlZxcGNGZi0xUEd6RFhDbWhHb3hzcnVmbzZFUjBkRHhlWEV2bzk5YlYwTzAwUlc5Q3BMTVZ1RUtfSzQ1WDdVS1Z1Ukl3ZDk2d0lxRnVqVi1TSDFxUVNaYVZITTRkQ1FBM3J2MTlrdGxNekpGR196LWYtT05aMEFITy1yRXQ2cnpyRi1uYmcwcmkyOXl2SnJ2ZFFVUTVoVFVpaERiWDRFbVRB?oc=5",
+  "source": "Via Satellite",
+  "time": "2026-12-30T17:02Z",
+  "companies": [
+   "Rocket Lab"
   ]
  },
  {
@@ -36,6 +79,17 @@
   "title": "SpaceX Engineers Used Anthropic Models To Train Grok",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeE9PbXhRSlRhWWdTLUlqM01TeGJnSHdDc3NpSk1KQk03RmY1TWNJcTVrU3EzMUgxdkFxYWNTT3RKdVZIMUVMUDE2OV9yYXpMOVRiVlhVV1l3dnQ0UFNXZ3RYYm52R2Nkamw3RE1tSGVrMmFDMHZoUWRaUXljcUhjc05Ba2xyMUdi?oc=5",
   "source": "Finimize",
+  "time": "2026-12-30T16:58Z",
+  "companies": [
+   "Anthropic",
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "43a204da7876",
+  "title": "Anthropic Cuts Off SpaceX After Year of Covert Grok Distillation",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdENyVHB3NnVrSW5TVWFJUmtIRGtGYWRIUnBLNHdTdTZwOWtvMjhCc2MzMS1Wc0NLUE5oQ05FZVVMNE52VVdxdE5PSjJJQm9KQThZZDVBc0NpMTl4UTU2VV93N2hVVXdPQUYwdmRvWmZXUEE5NVhnWWRLdjRYMXk2WlZ4aEZZN1p1TW9TSGRRc1JCQ0ZYcHc?oc=5",
+  "source": "AI Weekly",
   "time": "2026-12-30T16:58Z",
   "companies": [
    "Anthropic",
@@ -61,6 +115,17 @@
   "time": "2026-12-30T16:57Z",
   "companies": [
    "Lockheed Martin"
+  ]
+ },
+ {
+  "id": "dc39df02338b",
+  "title": "Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa05fYm83YVcxYldXUUw4N21hUElyZXgxRG9qX0w3QjZObVZpMk9qOU4yU2NRaVpQNERNdEI5TFctc1VLRnl2WndKNk83N0tFcGk4NjdfY1pLTmFUdzJQZl9ldWZsSHhyQjNPTUpSb0tHMkRUYUg1REdlTHdhY1lFM2Rn?oc=5",
+  "source": "AOL.com",
+  "time": "2026-12-30T16:57Z",
+  "companies": [
+   "SpaceX",
+   "Intuitive Machines"
   ]
  },
  {
@@ -183,8 +248,8 @@
   "source": "Pluang",
   "time": "2026-12-30T16:45Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -241,6 +306,16 @@
   ]
  },
  {
+  "id": "55b0aaa722c1",
+  "title": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMTlfOFhCUWpPazhqbUpWQ0xyR1czTG9lOTlKZmYzcVJRcGp5SXZXRGkwZ1hLTlpYRTR3WkFTUXNjVVgxQjVrOTZvS0trOWZ6Qm1LdXV3Z1BjTnpXejdkNnQ1cFdiUUg2ejhRRzFNMmsydU80SzE4THR5LUdFcm5ZZElseXFjcFI1Rm9SU1Y3OU1nUFUxMzZLY05JdzhkSlFhblRjOWR1OVhJXzdpSmFDbFFFMEJmZXRDcy1YUG5wak9KUWdEQVcyRGM4eFFmTHpoQW9INjRuUlJnQVJuNnZOMFhvb0xWLWRBcHhtUEY2V0RZRUxueVBkUEVFNjNDTjl5VnY3X0tzU1dNWVJhVmNWTXdZTkllRGZsSDRCLQ?oc=5",
+  "source": "Stocktwits",
+  "time": "2026-12-30T16:35Z",
+  "companies": [
+   "SpaceX"
+  ]
+ },
+ {
   "id": "27b37fd716f5",
   "title": "SpaceX Shares Are Due in 4 Million More Trump Accounts as a Teen Deadline Nears",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalZ0VHM5VHFwOUJDTldaaEt4dU0yOWpMSjRoMm1tbHFKaVhEVDl4LXg0YUhNeElLMThLc0VCQ2NDOWZ0MzkzV0Z5R3lYcl9laWk5MlA3bmZXdWk1M3JKSWFyb0ZLbTRVYjVROXpVT09BOTZzcVNUb3dGOERNS29QT0R5NDBHbEJlNXR2bmsyaDdxblhudWg0amxZUVVmX1lkT0xSWmR5N0IzVm1HSTNhR2J3?oc=5",
@@ -278,8 +353,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-30T16:25Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -425,8 +500,8 @@
   "source": "marketscreener.com",
   "time": "2026-12-30T15:56Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -435,16 +510,6 @@
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGlsUzk5SFVKOGNiR1NsU3F0SjhDeEw0WWdjMjNUd0xkR1RfNU5ZWjkwdHZ6ZTFZTVBwb3p4cGlreGI0Qm1OZmY0YnpXNGxoRTJaYnI1NnFpTy1TaHpfQlNyLU54bGZUMHNSdTd0VkktQjNReVVxYkZaaXpONG0wZXh1OGRQc0RNSHN0RDdsYzJ3Zi1La2FxOXZYeFlmZEdFb2IwdlZQbw?oc=5",
   "source": "SatNews Publishers",
   "time": "2026-12-30T15:55Z",
-  "companies": [
-   "SpaceX"
-  ]
- },
- {
-  "id": "3ed003a1c2d4",
-  "title": "SpaceX Wants to Put Satellites on the Moon. What Lunarlink Really Means for SPCX Stock.",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekJHYkFxUU05YU5HQzFSQkk3dHZTLWc2UmRmWVBtRW9XOWc1a3M1M2dUeTJuUWcwMndoeTU2SFdaZDJMaGNqOG5xSEsxTmJkYmwwX1EyLTVYYWZCWkVQSE9jMFhwRzZXay1JYXNHVFQ2SGJkd2VmTG05UmdJTFpUSm8xY09zaUVVSU1ZODZPQlJxZDdIaGwwYi1jV2Vua3hQQVVFaE1GeXpveWVFWnpCcnhLRmIzbk5CM0U5eE5DX3h6ajg0NVdqTw?oc=5",
-  "source": "Barchart.com",
-  "time": "2026-12-30T15:54Z",
   "companies": [
    "SpaceX"
   ]
@@ -501,16 +566,6 @@
   "time": "2026-12-30T15:44Z",
   "companies": [
    "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "159d3eb83eed",
-  "title": "SpaceX Plans to Extend Starlink’s Reach to the Moon With Lunarlink",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdE5CRHpCUlRnZ0h3TlMtamlWd181ZXdJRmY5M1JDa2R3SmRHR2JGYnE4ZkNqM0cwbDVib0tlQlp5cFEzZndFY0JzRTcxOVZJZWxVbFMxaGxCUWNUakg5RUJqMWZPbF9DMWk3ZmNfb0lVamIwQWtONDdYMWZjdUhYU2pXOUNhUjNldjlWVmV2eDNsb2pfQWdB?oc=5",
-  "source": "CircleID",
-  "time": "2026-12-30T15:43Z",
-  "companies": [
    "SpaceX"
   ]
  },
@@ -940,6 +995,16 @@
   "companies": [
    "Eutelsat",
    "SpaceX"
+  ]
+ },
+ {
+  "id": "408fe130ec87",
+  "title": "Verizon CEO Dan Schulman: “Speed Is the Moat” — and He Thinks Any Keyboard Job Will Be Done by AI by End-2027",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MUDRvYTI5WjZ3bWJURVl4VjJiNHFCbmNMUU9WSXBIMTdSVTM4b055cEdnRnpqWFFKZm0yWmlTUnc5Znlsall4NU5zT0FCcnVXRG93U2tBVGVOV2c?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-30T11:08Z",
+  "companies": [
+   "Verizon"
   ]
  },
  {
@@ -1667,17 +1732,6 @@
   ]
  },
  {
-  "id": "ad4f4b0f23c7",
-  "title": "Top 20 by Trading Volume | CEOs of Anthropic and four other major AI companies will testify before the U.S. Congress; IONQ surges 8% against the trend after being added to the S&P MidCap 400 Index; SpaceX applies to deploy 605 satellites",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjQ2SEFSTkNHdHUtMkptcGdDMHlTVlUxQnFqb2hmaHhacEl0MDZSd0V0QWNRLWRUWFhCUHpMSmJXZm5URXg0T2pSYUV1OElBYVFkNDJQVkNWSHp5SU1XbmZia3BFTk55VV9iWmxvQ296cC1Da3VodzZicVZPcWZfYVFzNktNVFVrOVhCc2ZPOXNmazFtZTh1U1lR?oc=5",
-  "source": "富途牛牛",
-  "time": "2026-12-29T21:50Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
   "id": "4dc8931cb68d",
   "title": "Northrop Grumman tests on-chip quantum controller to cut cryogenic wiring",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFZNMHVVOS16TU10VTJSLUpSMWU3bloyNmlIa25zalRhM0lDMEtLMXl4eGlqQ1JTNW42d3JrVTdnM2hlQWMxV2dsUU8zR1R1RU9pTDlQS2QxcjhpWlFXOUlYQlk0YTRLYWFUWUFPMFZnQk5TR2kyZUxPaXhmS1lLQmNubzdYajN4THJYM05wRTZMaW1sSFBrbGVPRnpUajJKMmI3UUZycw?oc=5",
@@ -1775,39 +1829,6 @@
   "time": "2026-12-29T20:56Z",
   "companies": [
    "Rocket Lab"
-  ]
- },
- {
-  "id": "9a1aea594448",
-  "title": "Jim Cramer Bets on SpaceX and Anthropic: 4 ETFs to Watch - Anthropic (NASDAQ:ANT)",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVE5TVmdoM0ZBVzIyN21xb0tvbDd1TENKc3JEX1VVSkhGRldVY2RZYU8ycFpwZV9aOUJtZFNneDhkYzlZTTRhc3AwYnhfbmMtbzdQX3NWelFWV1ZzX0xlSkRxWURLa2NJMmdRaDI2U2l5a0pPbjR1bjlMZUN4aFNmVEhFYVpoSG56U2FiQkZOLXFnc2x6cGg1QWNGQ2FvR1pKMVhjdXlsYV9iUW1oWmxjSEI4Wk5fOVM1ZEIwaWJCT1FzM2g3UHpHRVJlblRpbnNKZHE2M05lbU9XVk1jUk1HTTJQenN4RVI5dnlnUWJ4OEV6dm9LWGc?oc=5",
-  "source": "Benzinga",
-  "time": "2026-12-29T20:52Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "0c7eb2a2ae3b",
-  "title": "SpaceX and Anthropic Are Cramer’s Latest Bets: 4 ETFs to Ride the AI and Space Boom",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSmVLVkZ6MmxHS1p4NmpaLXducEV2VG5IRmI1ekt0SVI2RXdkS2QxOWVIdXdNS0ZiTkhUWW1pSW9xcFNpdjNqNURlM0gyQmNqcEdhMzdvb1Y3d05pRlRQMjNjWndrYUNEejQ3a2FNMWlmbTZSbHZZX3Z3V1FJS0llREVYREpGYk53UFNPV3lwZTFYT2dXbmk1VlppR3pNNENIdVNsQXExR3BFSmdQOVFPbWZ4bnRUODlLQlBtSHhNZmUyQWpORmMyYXdyYThqSVJNbWRQQg?oc=5",
-  "source": "Benzinga",
-  "time": "2026-12-29T20:52Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "eb40317f3c66",
-  "title": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWDBXZmFIQVFSVXlrWC1NdWtNYk1HTk9tSjE0U1dzZFEtSldyMWFheVUzOG9VVzBpdk9EZHBCRThxOUNQVDlGOHBnZVdkVjQzMzBOTlduZkdLY19kLTk1QmZEUy1sN3BjdlE3LU5lZ0s2R0ZZMWZseUpUSDh0SkRzQU5SS3BxdnVKSERDbFFOUzEweWltMlhXbS1Vc3h0R3pnRTlqb1kyaDhhNDdOZkRwRURnSWxWbFFrRmdMdHdPZjhtU1Y1NkFHeEpLQjh3QW5xNWVRQXdYenNqVlBSbjExWWxad19pUDdldm8zU29YZUc2V1pKd2tJcld0ZGVlSUU0S2xneHZrcw?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-29T20:51Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
   ]
  },
  {
@@ -3242,16 +3263,6 @@
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVUJsMENzNEdFU2RzYUdJeE9Bd1BFOWd5SXZwaG1Ob2pZNFhmdE5NcTZIV1hPN25SNkZCeUNOMUF0eGs0dS12SWpfRG9PZTlSUzdiSHRZVFFWVG9IaEFDdjJZSG1nWnFhYkh6RHFwdjFZVHIyNmpGanhYYTU5ZVlYdlp6VndRT1NwOVRiVWoxRFE5elNQb1ZaQkhYVQ?oc=5",
   "source": "Yahoo Finance",
   "time": "2026-12-29T00:06Z",
-  "companies": [
-   "Rocket Lab"
-  ]
- },
- {
-  "id": "675b4a44b2d5",
-  "title": "Rocket Lab completed 26 successful Electron and HASTE missions in 2026, but its shares fell about 22%.",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN05ROEprSjNkazdZSGI2RmUyMDA4YzNMQVFvSXlJZEIzRzJINndCSWRNVy14WjRXY0pIZDRBRkdWeUlxMnRZb1l4TmpRUkRSeVNJU00wTGVwdUhoTHB1TWNxakNmQkRSc2gzNlBIejJ6RFpCdEJDWFhOT2VDc2VZYnZ5aXJZM19zQVd3?oc=5",
-  "source": "Pluang",
-  "time": "2026-12-29T00:04Z",
   "companies": [
    "Rocket Lab"
   ]
