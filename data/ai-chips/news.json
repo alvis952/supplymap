@@ -1,5 +1,26 @@
 [
  {
+  "id": "79a4ff3771c1",
+  "title": "Microsoft AI chief warns AI could surpass humans by 2027 — NordoVista",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81YXFla1BYRWtjbVJpRTZpTWdBT1RMeHNOMWF0d1B1ZTBJZmNLX0xyVWZ2ZWN4Q1d3Zjlr?oc=5",
+  "source": "Howl.Link",
+  "time": "2026-12-30T03:39Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "4b97dc5b470c",
+  "title": "Oracle Lines Up $16 Billion Loan to Buy OpenAI's Jalapeño AI Chips",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iOEdtTzVQQ2o0UkVrb09xRXF2Ri1MSlZjRFZEQjdSOVEyYmFVY0VCSGp2VDY5bU5zQjFOOTZFN2dQbHBMbW1nc2tvM2pjbFE5b1p2cnRZMGt4aHR3Q25aZkg2VjlOZGt6VDU1OG5ScHd6eTlkZmc?oc=5",
+  "source": "finance.biggo.com",
+  "time": "2026-12-30T03:35Z",
+  "companies": [
+   "OpenAI",
+   "Oracle"
+  ]
+ },
+ {
   "id": "39184dcfd35a",
   "title": "ORCL: Oracle Secures $16B Financing for OpenAI Chips",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2E0YlFUZU85VXM4MUlLT0NYZjItd2VUYjAzb2V3eDRoRzhTc3QyUU9XOGdGai1JbUkwQ3ZxY1lrZ00tMERreVdSV1FyazJHMHMxWVY2LXlueUZSbFdBZHhZSGV5Z3NZM2ZSSFRHbzZfNTdIeHpweFJXM0V2QW1NT2ljcE9ZbGIyY1M0YXY3Y0pST0E?oc=5",
@@ -8,6 +29,16 @@
   "companies": [
    "OpenAI",
    "Oracle"
+  ]
+ },
+ {
+  "id": "23f47ab95224",
+  "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure in 2027",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JJald5aFBNU2ZFbGo4X1Y3S0NRemVEVmVlY0M2NzZZU3NHY3A4QTM0RXVGQVRiOFN3N194XzZqdGdCT3ZiZlJDYkFzbWRndXJnNzVZaW9NTy1RRllIUG1hSlJNdFYzV2NhckYwenp2NGpVRFdjT09GTEtsc2IwTGJDMVBPTXJnakRIYVgwTTZjWVpFdHJTNmFmSnVOUjduMkg0bDU2cGtOUTV4emNSREtYWdIBswFBVV95cUxObUVxeUVpYWdLd1dDSVlyUG81UUw0RVR2OFJYbWNqbHU2N2g5UWlfcTFqclBmWDIyeVU3cmtpSFJzd2VaOXFKTDZiZ2ZtVUZCdU9IdHpjWjBfQjZndjZORmZjMWtoLW41bE1PTmRRV0NjZXFkUjhVNUxaUjExT0t2LTBEY0g4SU5meFNmblh5c3JueFl6M0FQbS1XNHpJeWV1TVlLWDlnX1UtZmY2SmNZYUJKNA?oc=5",
+  "source": "South China Morning Post",
+  "time": "2026-12-30T03:30Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -142,8 +173,8 @@
   "source": "scanx.trade",
   "time": "2026-12-30T03:05Z",
   "companies": [
-   "Micron",
-   "CXMT"
+   "CXMT",
+   "Micron"
   ]
  },
  {
@@ -309,6 +340,17 @@
    "Broadcom",
    "OpenAI",
    "Oracle"
+  ]
+ },
+ {
+  "id": "922d2a96ee1e",
+  "title": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQllRc2M2bWtBSTZydGZBZGF5NXZPZU5OdzJXVUVaWkI1YU43aTVrLUtpZ0wyRTdXVjVjbHRYeTdiTWtqNXg0cm1JVi0wM0ZkU285ZGFvb2dVaW8xLTgwdXF1ZXA5ck8ybjhJdW05cVJxYm1oSFpyc0RqSXdSSHRXWHphOUw1Y1c4ZDMybU9IaWJMZzQxTEc0dTFfUTFGMjhpMWc?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-30T02:42Z",
+  "companies": [
+   "Anthropic",
+   "OpenAI"
   ]
  },
  {
@@ -1632,8 +1674,8 @@
   "source": "Seoul Economic Daily",
   "time": "2026-12-29T23:23Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -3124,16 +3166,6 @@
   ]
  },
  {
-  "id": "023a0c04985b",
-  "title": "Anthropic faces a third 2026 privacy nightmare over hidden Claude spyware",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXpuSnJTMklpNUlaQTQ1OXBxeVdzWnlNUnUycnVmeER1My1Hb3JtNHFraHRROTFoaVhITnd2QWVwdFNZT21WXzNEeEtkeUZLY1JmWGZWMHBMWWI1NFJLQkNRTGFZNHA3dmhHYXhrTWRnR0FRdTRnV0xLcDh0bTdjNlFGUy05c2oycWhmZ3FXSGZaT1lKYWFndFA0M0dBNGh2bGpNWVpCSVhSbjE5Zm13T250QkdEdmlxd2c?oc=5",
-  "source": "Notebookcheck",
-  "time": "2026-12-29T19:25Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "d479bf88134c",
   "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlNJRnlzV2hOdXlHVHcwLVRJZWN6TEJtQXlkZjA2ZGVkd19LQ0g1bnBIM3VpV1BLYVJtV3E1RzBERFA3cjVaazJhRmY1YjVDRktOZEZMbk9wb1RJYTlMN0ZOdkFfNmhQdzVPdGkyQlRRbThUdjhWOFBpMVpYUE9PN2hyVzZ0RVdFSHQ3X3N2OHlDekdueFFqUEVGaUg2OExWV21mR2ZNNHZsYVZjRkhCc2RWTjZmY3VtV01vYWR4Qkl0dXotaHk4T19B?oc=5",
@@ -3438,16 +3470,6 @@
   ]
  },
  {
-  "id": "01b85dd3f7ae",
-  "title": "From the Microsoft outage to shocking corporate scandals: The top business stories of 2026",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5",
-  "source": "CNN",
-  "time": "2026-12-29T18:43Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "b4b49d16b832",
   "title": "Can Oracle survive its massive AI bet?",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEZLeVRac0tqRXZkYm5jbzJZTHMxaDBlTkVjZG9RMFJkNXhCRi1wZDBNc1FwWmc3dEtCQTJLQlowX0lDM095aEZWZVJBeDUtLUdLQXYtX19MWUxEWFdRM2FnbF9yeEgxZndqVHdyNVlhRzhBNXVpaEhiRW12M090MDRFZWk2bHpDbnJHZQ?oc=5",
@@ -3535,16 +3557,6 @@
   ]
  },
  {
-  "id": "774edaf79629",
-  "title": "AcroMeta Announces Minimum 12-Month Azure OpenAI Customer Commitment",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZkdwWF9pM3FyalF2NnpnQ01DNmZ0aFl6NGJnYjlkVy1ONzVpNWhfZ2RuVmo1c2lCb3F0ZzJSTFNLQkRUVFV0WDBxVU5wS0FGQXpZS015SFMycXlELU1DYmlGUU05TjJWWG1WMjdkb2d1bDZQMXp1TXVmaTZRakZjVXNUMUZoYnh0TWo0cWNEYjd1dEd2ZURhNnZwWDg2dHZDMzNHbkJ2aF80VVVpVkpVWTN1TThrLVVTN1NTbWxxUVB4SVJGUUhvR2UwN0RmUVNMVmw4ZFRxd3hXVWQ1cTlTMDBsRQ?oc=5",
-  "source": "The Globe and Mail",
-  "time": "2026-12-29T18:34Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "715934906400",
   "title": "Advanced Micro Devices, Inc. (GEM) Cash Flow – EURONEXT:1AMD",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yVk5TYVZQdlV6ZG1FRE9VaktMVEgzSzRFYmtUWk5QNGZSLUtRb0Z4T0RrWm9BVmNPWDdiTnJhZV9oOV9PMjlfTG5WbEVSSE9Ra0hrM2lWZFI0QXZJQ0dFTE1TM3RpNnZia2poeTFHMHVWWTNCZTNrbDhvQQ?oc=5",
@@ -3552,16 +3564,6 @@
   "time": "2026-12-29T18:34Z",
   "companies": [
    "AMD"
-  ]
- },
- {
-  "id": "b7258987e3b8",
-  "title": "How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDF6aV9TZE5yZnZlbGFBVWlubGhGX1lpMURPQXhHQzNyenBjSDl6T1U3NTVMaWtWWXZfLU9NSTI5aWxBZVNOR3dfNWtodU9NQnotRmpadHMtMk5tUG54RmlFWlFWc29WZFd4N1oyYlhJYkZ1QU5FaUI5dDZ5TmNZT2pPa1VNY0dHaFBYR1phOXkxazN2S2ZzWXNKb09UcWVJUkZ5SjllNmVXM2c?oc=5",
-  "source": "IndieWire",
-  "time": "2026-12-29T18:30Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -5792,6 +5794,16 @@
   ]
  },
  {
+  "id": "72c53f49f8a0",
+  "title": "Samsung Galaxy S Phones May Soon Run Exclusively on Exynos",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUjNCZktaMVBtdnVfa0V6allVeFRHQk56Mkd5UGhfR0M4V2tXbzBvNDd4TjlRX051VGRRdWNUdzhteVA0Z2d0a01oVHJJdUNZVTE0UExNT084MkJFZzRYU1F1Yl9RV3NnaHo3cGRR?oc=5",
+  "source": "Geeky Gadgets",
+  "time": "2026-12-29T12:05Z",
+  "companies": [
+   "Samsung"
+  ]
+ },
+ {
   "id": "b2810790e340",
   "title": "Samsung to supply OLED material for the 20th anniversary iPhone",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHJscmV6c1l5THdVeEd4bmt1YkZHODd3MS1UVEdmRG9INkc5b2p1cWVqSDR2YUd1c0NGXzRaWUF6RDN0N1gzYXNMYVpMRXEwa2JPc21pYkFIQm1TeTduWFZIX2sxeXpnVE8xanhrcXp0bHUzUGVWVGtaSVJKZ01VWTZLWGRDNlB6QlJ1VFRQdHc2NE13RmYwYjVnUUVvUQ?oc=5",
@@ -7196,16 +7208,6 @@
   "time": "2026-12-29T01:25Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "ae00ccd61646",
-  "title": "Huawei MatePad Air Z launches in Indonesia on 8 January",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMkdydEJaWmpYTk1VRHBITzJrdXdSSkItclBmS1JWaHpQUUFlN3BYQnlIeWVCUFYxWmhBSWxxNlUxZUVyUFQzZDB4VGo1SjlVcWMxTjVySlNQMDRTQnBqNE05T0ZDWjAySlpYOGw5b0d6dEl5SnB2LWNLTk9jSU5FZ2cwcGR6ckc5bXBnWGFNcHZqZ0h4OVJ5UXZ3bzM0WV90?oc=5",
-  "source": "The Tech Revolutionist",
-  "time": "2026-12-29T01:17Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
@@ -8668,16 +8670,6 @@
   "time": "2026-12-28T14:08Z",
   "companies": [
    "Super Micro"
-  ]
- },
- {
-  "id": "0b56a47506c9",
-  "title": "Oracle Default Protection Cost Tops 420 Basis Points as AI Debt Grows",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PYjAtM0k2a1JsWjJYM2ljMF9RNkJCa2lXRXEzT2hpTXNQVlhuOE5FaElvaE1QQ1Y4eHQ5MlJhRV9nOXZnUWhtbGFERU1SUGltWUxGZmZhWGdZQQ?oc=5",
-  "source": "TOKENPOST",
-  "time": "2026-12-28T14:00Z",
-  "companies": [
-   "Oracle"
   ]
  },
  {
