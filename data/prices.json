@@ -1,19 +1,19 @@
 {
-"checked": 1798638238,
+"checked": 1798639470,
 "fx": {
 "AUD": 0.64813014,
-"CHF": 1.15207373,
+"CHF": 1.15287065,
 "CNY": 0.15033073,
-"DKK": 0.14193658,
-"EUR": 1.06112054,
-"GBP": 1.27177922,
-"GBp": 0.0127177922,
-"HKD": 0.12753313,
+"DKK": 0.14199301,
+"EUR": 1.06157113,
+"GBP": 1.27194098,
+"GBp": 0.012719409800000001,
+"HKD": 0.12752662,
 "INR": 0.01067521,
-"JPY": 0.0061554,
-"KRW": 0.00075033,
+"JPY": 0.00615631,
+"KRW": 0.00075021,
 "SAR": 0.26641801,
-"TWD": 0.03022883,
+"TWD": 0.03022335,
 "USD": 1.0
 },
 "quotes": {
@@ -189,7 +189,7 @@
 "change_pct": -0.45,
 "currency": "CHF",
 "price": 70.44,
-"time": 1798637267
+"time": 1798638545
 },
 "ABBV": {
 "change_pct": 0.62,
@@ -204,10 +204,10 @@
 "time": 1798578001
 },
 "AIR.PA": {
-"change_pct": -0.21,
+"change_pct": -0.1,
 "currency": "EUR",
-"price": 208.5,
-"time": 1798637209
+"price": 208.75,
+"time": 1798638504
 },
 "ALB": {
 "change_pct": -1.21,
@@ -264,10 +264,10 @@
 "time": 1798578001
 },
 "ASM.AS": {
-"change_pct": 0.29,
+"change_pct": 0.13,
 "currency": "EUR",
-"price": 626.0,
-"time": 1798637280
+"price": 625.0,
+"time": 1798638509
 },
 "ASML": {
 "change_pct": -1.91,
@@ -486,10 +486,10 @@
 "time": 1798578002
 },
 "ENEL.MI": {
-"change_pct": 0.38,
+"change_pct": 0.34,
 "currency": "EUR",
-"price": 10.072,
-"time": 1798637252
+"price": 10.068,
+"time": 1798638494
 },
 "ENPH": {
 "change_pct": -1.47,
@@ -528,10 +528,10 @@
 "time": 1798578000
 },
 "ETL.PA": {
-"change_pct": 0.22,
+"change_pct": 1.11,
 "currency": "EUR",
-"price": 1.804,
-"time": 1798637176
+"price": 1.82,
+"time": 1798638563
 },
 "ETN": {
 "change_pct": -0.87,
@@ -612,10 +612,10 @@
 "time": 1798578001
 },
 "GLEN.L": {
-"change_pct": 0.51,
+"change_pct": 0.42,
 "currency": "GBp",
-"price": 488.55,
-"time": 1798637331
+"price": 488.1,
+"time": 1798638545
 },
 "GLNG": {
 "change_pct": -1.12,
@@ -660,10 +660,10 @@
 "time": 1798578002
 },
 "HO.PA": {
-"change_pct": -0.31,
+"change_pct": -0.35,
 "currency": "EUR",
-"price": 286.0,
-"time": 1798637331
+"price": 285.9,
+"time": 1798638529
 },
 "HON": {
 "change_pct": 0.55,
@@ -696,10 +696,10 @@
 "time": 1798578002
 },
 "IBE.MC": {
-"change_pct": 0.04,
+"change_pct": 0.08,
 "currency": "EUR",
-"price": 23.83,
-"time": 1798637043
+"price": 23.84,
+"time": 1798638443
 },
 "IFX.DE": {
 "change_pct": 0.54,
@@ -783,7 +783,7 @@
 "change_pct": 0.11,
 "currency": "CHF",
 "price": 722.6,
-"time": 1798637158
+"time": 1798638378
 },
 "LRCX": {
 "change_pct": -2.53,
@@ -936,10 +936,10 @@
 "time": 1798578231
 },
 "ORSTED.CO": {
-"change_pct": 0.29,
+"change_pct": 0.35,
 "currency": "DKK",
-"price": 157.45,
-"time": 1798638210
+"price": 157.55,
+"time": 1798639451
 },
 "OXY": {
 "change_pct": 0.53,
@@ -978,10 +978,10 @@
 "time": 1798578000
 },
 "PRY.MI": {
-"change_pct": -0.61,
+"change_pct": -0.56,
 "currency": "EUR",
-"price": 105.7,
-"time": 1798637331
+"price": 105.75,
+"time": 1798638552
 },
 "PSX": {
 "change_pct": 3.11,
@@ -1050,16 +1050,16 @@
 "time": 1798578000
 },
 "RO.SW": {
-"change_pct": 0.24,
+"change_pct": 0.19,
 "currency": "CHF",
-"price": 418.0,
-"time": 1798635387
+"price": 417.8,
+"time": 1798638525
 },
 "SESG.PA": {
-"change_pct": 1.93,
+"change_pct": 2.32,
 "currency": "EUR",
-"price": 5.28,
-"time": 1798637280
+"price": 5.3,
+"time": 1798638278
 },
 "SHEL": {
 "change_pct": 0.74,
@@ -1146,10 +1146,10 @@
 "time": 1798578002
 },
 "SU.PA": {
-"change_pct": -0.42,
+"change_pct": -0.38,
 "currency": "EUR",
-"price": 237.5,
-"time": 1798637303
+"price": 237.6,
+"time": 1798638524
 },
 "T": {
 "change_pct": -0.29,
@@ -1218,10 +1218,10 @@
 "time": 1798578002
 },
 "UMI.BR": {
-"change_pct": -1.52,
+"change_pct": -1.63,
 "currency": "EUR",
-"price": 18.12,
-"time": 1798637195
+"price": 18.1,
+"time": 1798638084
 },
 "UNH": {
 "change_pct": -0.38,
@@ -1278,10 +1278,10 @@
 "time": 1798578002
 },
 "VWS.CO": {
-"change_pct": -0.38,
+"change_pct": -0.14,
 "currency": "DKK",
-"price": 172.7,
-"time": 1798638208
+"price": 173.1,
+"time": 1798639460
 },
 "VZ": {
 "change_pct": 0.23,
@@ -1332,5 +1332,5 @@
 "time": 1798578002
 }
 },
-"updated": "2026-12-30 13:43 UTC"
+"updated": "2026-12-30 14:04 UTC"
 }
