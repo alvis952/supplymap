@@ -1,5 +1,46 @@
 [
  {
+  "id": "2347bb704708",
+  "title": "Starlink Finally Gets Licence To Operate In India, Government Responds To Elon Musk's Monopoly Claims",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUFYZmx5TnBNZmJHb2FJMWNHZTM5QTZDTUQ2c2psTXEtbENrbExsYnk3QjROcGhmWUJWNmgxbF9qeFVwT2xsY2NYb0NVeTFQNExzbldpTDNIcUVpcjJ2WXZaY1RFby0xUDJWWEhSam0xcXlGVXR1VWhiWDNSMHNycXh1NDdEa0w5QmlyMVlwTllqY19LaG8wM0RHc1BiVkJaSC0wZ1hxSXFGYS1QekwtUllUUTlKc2czeDJEZ1pOYnlJeGgtOUduYU9VQURkZGZFaFFNME1YTmR5WW5KczNMY1E5dGo?oc=5",
+  "source": "Oneindia",
+  "time": "2026-12-30T17:47Z",
+  "companies": [
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "cf6df05a1201",
+  "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3ZRVjlzSVVFTXFRM2lFNl9vUXJJQ2dwMWpaYjRqWVJuaEJjLU4tTUc0bEJMeUFackhiMHVHUzdiZmVVUklOOVprSmVLemU2NGgwZTRzS3pDNzhEZWJIaUZ3cXZVelhiam9MODEyQ0hNYXdPcGtkY2hON0NjZnpkVG16VkNKNHFjd3pfSWc1a1ZpTUFEeTN3?oc=5",
+  "source": "Decrypt",
+  "time": "2026-12-30T17:46Z",
+  "companies": [
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "7da5382a1451",
+  "title": "SpaceX secretly trained Grok for over a year on responses from Anthropic AI models",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0h3UjFGWTFQNFJmbTk4UExMa19SZlptazl0aWlKNDJLb2xVWmJXRWp1LU9md1FSX21NX1F5MExnd1ZVVFZPeVg4VFFZOGJkZGp0amtaWGI2UHl5ZnpOdi1jeEF0MEZRNllzY2E2UjFLVDVTWTgzel9md09hT05wOWpCNkFBdw?oc=5",
+  "source": "dev.ua",
+  "time": "2026-12-30T17:46Z",
+  "companies": [
+   "SpaceX",
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "42c4ec5ba6a6",
+  "title": "SpaceX Has 1.2 Million Nvidia Blackwell Chips Running: Musk",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTgwVnVLMm9sLUltVGZscmFaRGNVcTlZZHQ2aDF2Uldhb09zOHMwUTdTdndxTzhQbk91U2RfaWUwbXFwSzFCWVQ1TUVpNnAtd0Y2SGx3TnJwbmw1Q2FsMmE3RTZsRUFxazlzRTRqU1RYQ3d2UVdocWpGeVFwNk11Q25LVS1RbUt2?oc=5",
+  "source": "Tesla North",
+  "time": "2026-12-30T17:45Z",
+  "companies": [
+   "SpaceX"
+  ]
+ },
+ {
   "id": "ce12a5426c0d",
   "title": "SpaceX Stock Falls on Report Engineers Trained Grok with Anthropic's AI",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmYtYTJnMHN6bzhkcmdtOGNoMkMyaVprUExhbDYwMllycHJjcjVWM0ZwTHoxdnRtd0QtZzd0UFZrSkNiTlBleGlJbWFZelZ2M0MwNXBPWkppbkRCWUg4WFZVMFo5a2NxN21hWnFFR3pOS1ROSk5YeGdMTVVSbVVBZEx6emItV08zRkFscWxWdFpEQzZPdGU3STVodm00SEU0SnNqdXFKd1JEZ2ROYkdPRTMwd0Vtc1FuZjRodU9Wd3ZYNEtGRTZVX01kWQ?oc=5",
@@ -17,8 +58,8 @@
   "source": "Nacionale",
   "time": "2026-12-30T17:44Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -28,8 +69,8 @@
   "source": "Android Headlines",
   "time": "2026-12-30T17:44Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -64,14 +105,25 @@
   ]
  },
  {
+  "id": "cf3275b8753e",
+  "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T",
+  "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaXI5OG96MlpyTzkydUtRSFNlLUlTVE5nVXNJNjM3aFlWZHRLQjBEVm5oT3pvZkxUbWJGWC10d1JHMW5kYUgxNHlsSzE3RHIyMmlNOTZYTnZnMHpjQ2lSaFZkV09MY0JoYmxjM1hKYlFRc1U0OWdCN3A0LXl0QXNLMFlwU3JUSlJBS1FNMHR5aDA5NFVTYnpzeGE3bl9MYUhVZ25nTE5mTWVLbmxRcHhOZUxKSzVOOUZ2YlJTNEpqNXUtN3ZLUzBHTVh3ZDlFcEpVQndJcFZZQ0tPTmp4YlVaaktIYUZGcU82Vzl0Tk1LSjlOTFJObC1yTlZSRC14eWplZDNWRGI3dlhiVWxTa2dfYnpUTG5sSlZkMzJ6Q2M5YWF5WGFnYzhKUWtMZ2hhX25ncW43cmplZnVwZ2N1UXpqdHlJTjfSAcoCQVVfeXFMTWo1LWs3OWpsZlR2LXJzQ0wxUW42bWNfTjlPTnJFT2E0VWx0OS1pQUk1NW01MVBVOGYteUZMdzVPcFpieFRhMHVHQnRob2E4OWc3S3NRS2t3X1U5Wk9LRkd2UEVzZG5DWGR0ZXNLOVdzTnhjSjl2dnhVZ0EtZU9sRzZRMW1HV2o0VFZ0Q3ZPSzBFNGdEUUs1YzUxUnNUSDVVZXdXdUowZU84bXFpbWJlUTBISzNNek4xSXJCZ1ZqTnNBWVJsZHhMdkdIbk53b3VSLU5WVmZIdzFFdUNQMjFyeEtZT0dMaGJGTjZ2TDNYT3FzZXdTQkx5NU5XOThzMzRPU05HdFhpeFBMbURhMGpJM0lab2g0QzM3Zmp2VDNtNk9talZRQWJPcjJsQlRCQmFHY3NQMW5KVXZEdC1zRXhfVnhET1dBZ1k3U0xB?oc=5",
+  "source": "The Times of India",
+  "time": "2026-12-30T17:36Z",
+  "companies": [
+   "Anthropic",
+   "SpaceX"
+  ]
+ },
+ {
   "id": "a705efefba82",
   "title": "SpaceX Shares Drop 3% After Report Engineers Used Anthropic AI to Train Grok",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTdGxBdHd0VlR6UzVtUE83Wk9EdVhEb2hKZHZoT3hmU2NwY3B1eGZzQUxQSXRlcTh4YXZKZC1XdjZZNEhSV2ExUGcxNDNJTjNYQ3JzOTlvTlZOeURRWU1sa2VvLWRLakhpMlhVN0NWU2J1b2g5emc?oc=5",
   "source": "BigGo Finance",
   "time": "2026-12-30T17:35Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -150,6 +202,16 @@
  {
   "id": "e86192b415d9",
   "title": "SpaceX Secretly Trained Grok on Rival AI—a Little Too Much",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkktc3JyT2pEN0dFTVZFSVdybWhLNnhjT0p1TllQSjdvbHJhT0VjSDByYzlxSkpEbDRvSmFPenBqb20tOWJNMXNJZnVfZWhNckpHUks3Q1Axd1BnUVNGVlJMRlJIc29lYzA1UnlIS3FqTkNPdExOZFY2a3ZfdVlVOHF2dHRFdjhjd0lnS0hhb0piYXc0VG9DczJDdE1YZzN0?oc=5",
+  "source": "Newser",
+  "time": "2026-12-30T17:18Z",
+  "companies": [
+   "SpaceX"
+  ]
+ },
+ {
+  "id": "3f3e1058b37f",
+  "title": "SpaceX Leaned Hard on Claude to Train Grok. Too Hard",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkktc3JyT2pEN0dFTVZFSVdybWhLNnhjT0p1TllQSjdvbHJhT0VjSDByYzlxSkpEbDRvSmFPenBqb20tOWJNMXNJZnVfZWhNckpHUks3Q1Axd1BnUVNGVlJMRlJIc29lYzA1UnlIS3FqTkNPdExOZFY2a3ZfdVlVOHF2dHRFdjhjd0lnS0hhb0piYXc0VG9DczJDdE1YZzN0?oc=5",
   "source": "Newser",
   "time": "2026-12-30T17:18Z",
@@ -454,26 +516,6 @@
   ]
  },
  {
-  "id": "062e8d876632",
-  "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTFZcWpoajBUcWx6azBIQm1WX3J4X1RXRTFrbHpqN0Uzb3BrbS1SWFZMSDFjTzcyN1B6N3BYY0FxdXM0NjdOUHZDQTNUZF9iM09nWExRV201VGZqTlJaVE9DOU15U1JYZDdnTlBkb0pMMmZCRHBlNHI1S0dLRi1IckxWWnNuSXFwN3ltQUdpLVZ0VHRyRE42c2JkUk0yUjQ?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-30T16:47Z",
-  "companies": [
-   "SpaceX"
-  ]
- },
- {
-  "id": "af8fbfa2277b",
-  "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
-  "source": "The Next Web",
-  "time": "2026-12-30T16:47Z",
-  "companies": [
-   "SpaceX"
-  ]
- },
- {
   "id": "63f348a392f9",
   "title": "Anthropic restricted some SpaceX access after e...",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUhNRlpmMVRHNFd0MkpsNFVudGcxaG82QUNwMk1PS3N1aTBZUzE0OHFvWG50OTFhb2tRUk5Kc0otZVV1c183Y0lzTTY2Qk9CcmlFb01qOGNpM3lybEkzZFlCR2dtS1pDQ2RSNkJuUnNOdjFZWWVxNFhEOGo4eFVNWnFiVFFudy1U?oc=5",
@@ -481,16 +523,6 @@
   "time": "2026-12-30T16:45Z",
   "companies": [
    "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "859109efdb3b",
-  "title": "Starlink Gets India Satellite Internet Licence: Can Musk Win 1.4 Billion Customers?",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR0ZSazVvaE1jZW1QNXptU0RvaXFWNUV4RHZpb2Nwal8xNWFSaEVFbEh4OFhSbTFGVmNZcEM0clpIci1zLTJOejNnbzM0alRIUFp5b0YzVlpWR19vQ1FBQVdSR1MyclhwZ1lld2c3VWFBbTk1Y0lEVXFtUUxJdng0ajV5dVBSSzY5ZnViWFcyZVlGMi1rZTBsS29iZVRQaGc?oc=5",
-  "source": "Benzinga",
-  "time": "2026-12-30T16:43Z",
-  "companies": [
    "SpaceX"
   ]
  },
@@ -545,8 +577,8 @@
   "source": "BigGo Finance",
   "time": "2026-12-30T16:35Z",
   "companies": [
-   "SpaceX",
-   "Anthropic"
+   "Anthropic",
+   "SpaceX"
   ]
  },
  {
@@ -614,6 +646,16 @@
   ]
  },
  {
+  "id": "6a98ad2657ff",
+  "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+  "source": "The New York Times",
+  "time": "2026-12-30T16:14Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "5c5a62248a77",
   "title": "Lockheed Martin (NYSE:LMT) Lands Fresh Navy Work To Upgrade Its Stealth Fighters",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHJSUXlOYjlMRFdab19FREpnVlFEamNGVktOS2VvUEJ2OXRSYjdaLTNXQVR6S2NpUTdMRmpIMDF2R0hLOXJoNE9fdHpaNFQ4VGtlOEgzcVRYMjlGbV9CRjR6UFRUMnUyVndrQUU1TWJzQlZpM29lT0toZm1Scm12bHEwWWFraTI0OGJhdDVRVDJOenVoYkhKZmkyaW1Bdk9NcUF6QS0yZGxfdzYyMUtUVDIwc3gyM25SVWM2djUzNGo?oc=5",
@@ -651,39 +693,6 @@
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
   "source": "Bloomberg.com",
   "time": "2026-12-30T15:58Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "04857135982b",
-  "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5",
-  "source": "Investing.com",
-  "time": "2026-12-30T15:56Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "37747fc07a9b",
-  "title": "SpaceX Covertly Used Anthropic AI Models to Train Grok",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGNZUTZMRjNXNU1CUUMtRnhrdU8zWU5jbjdHZ1lvanRQQ3BNOFY3WU1QR3lTLXNEWHNuUTl2MW0tOXMwcnpaYVZkaEUtTV91TnRnNkJ6ZHhMbVBqc3JFRkZCQU9JeTdkb2t3eU01ejYwR2JNcVdMd2g5THhLZWV0Nl9Ob3NRLXFtYjM0cGVHUE9HNFBMTklTNDZ2bGk2YUVzWERIYS1jMjdLSGc?oc=5",
-  "source": "marketscreener.com",
-  "time": "2026-12-30T15:56Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
-  "id": "1d4b7bc85652",
-  "title": "Anthropic cuts off SpaceX, Tesla access to AI models over alleged misuse: report (ANT)",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1ZXVlBPSU04VGxkXzVILWZKSTFjMVpBd0xMbndITEpfWVdnZjg1cU0wRjFsVFY0aktoeHFXNTZJcnphQTMyank5SUxERFl6Si00YXQwak1CUlNOSFZMWk1Cc3hPYWhJLTRabUxnN1VhdFN1Vl9ZSWZUdVNDZ0x3VVpMQVVlM212b2JHRUhZNmhaSk1qR2dqd2NuOGNsejF6S2IycHBMa0JjdEpYSFBfZkpoRy05ajA?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-30T15:53Z",
   "companies": [
    "Anthropic",
    "SpaceX"
@@ -4227,6 +4236,16 @@
   ]
  },
  {
+  "id": "acd17a3896ee",
+  "title": "Vietnam Airlines Plans to Acquire Five Airbus A350-900s to Strengthen Long-Haul Fleet",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Ym84b0FiTmlOUEZNTWdWQXhMWnM2QmNYWHFja3YyTnl3bzEtYzQ0SURkOXlaZUJxeXBsMzNLMEJING9VOWpvMi1xTFhGeWZSdWhUTWtXYXpiZnRqZTZRaTY1TkpsQVVJVjlmc3F0cThtWTVoMkE?oc=5",
+  "source": "BigGo Finance",
+  "time": "2026-12-28T11:15Z",
+  "companies": [
+   "Airbus"
+  ]
+ },
+ {
   "id": "6c2e578ff477",
   "title": "Weekly Recap: Rocket Lab's Iridium deal cleared by FCC and $591 million Viasat order won",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeHpuNkVaakdKM2dOSE9La2FNcWMtVDJkZGpPU1k2N0hMTGtZYWJ0M0ZtTnpZUW9RczBxeWpMbURNR0hJUGFfVXI5dUxhUXB1UXliV2g1ZlpnU1k1QjhhNWJHb1VRR2Nja0N4eU9tRmFSWmZqV3ZRajNMdk1qSDZRVWFBbnBJOWVVbzloWG5iVC0tQUNSeVlFVktjTzR4cm1QWjQxRTB2ajhrQ19GNFVzTWNtakFiWkxwZU9iVG5UaUh0VU9veTZMQVNZRkRERkIzVXE0T21uM2duRGsydGFhQVRB?oc=5",
@@ -5166,16 +5185,6 @@
   "companies": [
    "Amazon",
    "SpaceX"
-  ]
- },
- {
-  "id": "dba234e450bc",
-  "title": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanE1RGZMYzZZV1JfT0trazRwZWpTLTlOQmdtTlhWVjl4aUJPTnNEanpyQ0ZYZUxIc2R5Q1NqeUotYWRuN1F0azMtWlBQOUFCTm5hWVJ1dVRadVFqd01MaXRGakQwcU1TZzFvTjdNTVNNU3JwMFp1elNDcmxTYXJuX3dmanBzenVUNWNYbTFTMFVuX09ZZkNGQTFDY0VsRDA?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-26T08:06Z",
-  "companies": [
-   "Airbus"
   ]
  },
  {
