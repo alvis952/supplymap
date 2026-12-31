@@ -899,6 +899,37 @@
   ],
   "news": [
     [
+      "2026-12-31T13:47Z",
+      "SpaceX Reportedly Used Anthropic’s Claude to Train Grok. Now a $3 Billion-a-Month Lease Is in Doubt",
+      [
+        "SpaceX",
+        "Anthropic"
+      ],
+      "TIKR.com",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWU1RDRBcExwQlhuX01wRURlYUxlbWE1dnUwcHRYSDVqcFg1Z2pkOHJIMUY4S05wYUc1VnB1UU9nTk9LSWZQd25iZnZZdmszNDhpZ1V1S0t5U3BRazdrNnN5VjNBbTllUlZrOVpqZmJvRWtidGtqbHhlamNYT3RoUkhSWEp3d1A2ODN6ZldCOHppZF9DSmxSVGNqdlNtZHVjZDlBNEpybmlLS09kaXR1enhhczBnUXREM25zdF9WOA?oc=5",
+      ""
+    ],
+    [
+      "2026-12-31T13:45Z",
+      "Rocket Lab Absorbed 2.62 Million Active Subscribers and Still Bled Under $56—I Can’t Stop Buying",
+      [
+        "Rocket Lab"
+      ],
+      "24/7 Wall St.",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdEd6bERGX3FZTGROQU0yMnJ6cHd6cHJnV0sxOTJ5ZHo1UDF1OWxqbDVrUF91Y01pUW0zaTdlQXNQTFFCV1EyT0s4NGNic2VlNEc0bFk5endHalplSTM0dG4taGpCOHVrZkxXU3ZURmZ2Rnd2YW1zc2RiRm5LZjFMLWtyNjNNUTcyNS1EOS1YVXY4MEVWUDlnaHJ6U2pnY3k4NTFZNl9HeGU1dWRQc01iUE1fOFladzhoR0tXQ0VlcUVybnQxZTNMR3dMNVpvZi0tYm94Mg?oc=5",
+      ""
+    ],
+    [
+      "2026-12-31T13:44Z",
+      "SpaceX Reportedly Used Claude To Train Grok",
+      [
+        "SpaceX"
+      ],
+      "WeRSM",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McDB2bmVhSGlUQ0JFYkxqVVRUUFhrVjgtdzJqQUF5VTNMMWtJZkZFY09pUmkxaDhHWkJkVHlqdlRlUG8xRThaZUhIOURBckVHSTRnUUNSdDh5ZUNoajlsRGV6eDRUSDF6N2phZFU1bDA?oc=5",
+      ""
+    ],
+    [
       "2026-12-31T13:34Z",
       "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?",
       [
@@ -1465,6 +1496,17 @@
       ""
     ],
     [
+      "2026-12-31T07:47Z",
+      "Starlink, Jio Satellite and OneWeb Get Satcom Licences in India, but Spectrum Is Still to Be Assigned",
+      [
+        "Eutelsat",
+        "SpaceX"
+      ],
+      "IT Voice Media",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTV9YRkJTZ0lMeUlla0pmWmxGbk1icFQxLXBONGZQTzVMbE9YdEl5cS12Qzl0bjduVnlEaldYZFNPU0NYQkNxOWZfNl9NMFNOVDFjYUJXR2lvYTgxVzVYMVVraGl2aUFqNF9RbENndF9yUGtKajgzVXJ5UHM2cm9iYnA2aFFFbTFMMXFERE9qRWFoN0NGYW43RWY5LXpfMFlyZUVvVk9xWm51a1VYeDdUOVhvRjl4TGRmLU51STFUSQ?oc=5",
+      ""
+    ],
+    [
       "2026-12-31T07:40Z",
       "Why Anthropic restricted claude access for Elon Musk's employees",
       [
@@ -1531,16 +1573,6 @@
       "NYT: SpaceX Used Anthropic’s Claude for Over a Year to Train Chatbot Grok",
       [
         "Anthropic",
-        "SpaceX"
-      ],
-      "ForkLog",
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3N3Z3JMWnhaYUJrRzBEM0d6WUtkOEN4Vk04LTZCYW5ESFBkSjExYjJLYmhkOURmSFdaRVd6Mnhta01zOWhtbjNuWktZaF9CVVJMVEhyei1CMmR3MDN4RVdiV1pfRUZ1ejBDMWVNR3NDWUl3SjBubzlXN0xXNDFJQV9LcXM2elRNX0FSMFFjeW8wZXhCLWVWMjdjVQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-31T07:18Z",
-      "SpaceX used Claude to train Grok for over a year, New York Times reports",
-      [
         "SpaceX"
       ],
       "ForkLog",
@@ -2202,17 +2234,6 @@
       ],
       "Mezha",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDh0TGh2Vmotb2hObG1NdHE0dlhuLTBjVzVHOV9henRQS0RWNU4xR3VGa3otR0xSQURFOTFMYmU2XzBKTDlQREJyT3U2VmNTOVJhZ0wwbXV0UkR3WG9JYjNSMjZVclZ6dWZFTWo3cy1ad1VYRzZyOXZpdFNVaTVuLWp1Y0jSAYoBQVVfeXFMUEUwT254anVMbTVDanJoTVVvT2VVNF8tNS1zcGJvUzBQaWNaWWNMWUdXWk9ZWWxMZVd3VF9YOWJKWHBpSjk4SlhWZHhDTjJ6bzluMWE5RUhldHdFSkRpVDd3ZkN6V2hrUVIwcUp0ZGx0RE1DSjRiMGdfeXNzR1J6V3VpaTgtZjV1QVpB?oc=5",
-      ""
-    ],
-    [
-      "2026-12-30T23:05Z",
-      "SpaceX Engineer's Unauthorized Use of Anthropic Model Leads to Suspension; AI Sustainability Concerns Mount as All Four Major US Indices Fall",
-      [
-        "Anthropic",
-        "SpaceX"
-      ],
-      "BigGo Finance",
-      "https://news.google.com/rss/articles/CBMidkFVX3lxTE50WEJoVzFoOV9UV1ZjR0phMDFHa21qNnlqZlZaaGdIaHVXZFZFMmlfdThuSDZBSlFRenpvMEtMMkdPRl9pMElETU9BNm5GcVV4T3pkYloyNDVUcGtJTXd3cGNOalRmQVNFalptUjc5dU9QQ05SQ0E?oc=5",
       ""
     ],
     [
@@ -4174,16 +4195,6 @@
       ],
       "TradingView",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXFKdGlKdHV6TGRZLXFUOHk2dWNMbnpyNDgtSF8xLWNPOUd2V1BaOFNzTkpxVnBPVmlhLUVyaHlIdkFpVHZfcGJCSkU1c0NBWVIySEFQVXZUNEcxQWx0cUpZbDJ0cmZzR3BWTmlBUmdEMUtCeFFCYjJTTUtpWHFUTFRLM2tlQWJkNVdF?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T18:00Z",
-      "Moderately bullish activity in Rocket Lab with shares up 0.18%",
-      [
-        "Rocket Lab"
-      ],
-      "TipRanks",
-      "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkk5aF9JTW5fVXFxOE1TNHdaVUxuYzlDd1R2NVRQd2tZX0JYUmtCcV9FNlFmcVV5MGRIcmNQZWFjR3k2NjB0a0ZMVXVwNVR1RzJFU0dTZkdCVDZPX0x0RmFTZ2ZMMDl4b1d0S3lJLXIxdHFid0ltZHVzUnhvSE1TeDFXZHBUNmpyd2pQOGtFb05uUkdxRkF6cHcyT213RkFiZHlzdG92UURtQ0dBWF92Vw?oc=5",
       ""
     ],
     [
