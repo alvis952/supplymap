@@ -899,11 +899,21 @@
   ],
   "news": [
     [
+      "2026-12-31T18:37Z",
+      "Amazon to add 24 more Leo satellites on January 7",
+      [
+        "Amazon"
+      ],
+      "Breakingthenews.net",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkc0QVdkMWRfeTRMVExrcVVlM1A3dFdsMUxNNktuVmRrcURxeGh2aEdFUnI2SVlXOGxVeWxnTTdvRUpCUmVnbEtjNTZvczhINGdMUkpjSkJ6OVk3MVlNRzdRajdFOTRFWHN2MWZfSUxSdVByYXBsLUpHS1h4bWRNQW9Xcl9abVIyYkVxbVNXV0IycWRKYWxJWlNB?oc=5",
+      ""
+    ],
+    [
       "2026-12-31T18:14Z",
       "Intuitive Machines shares fell 20% in a month as investors weighed SpaceX’s expansion into lunar markets.",
       [
-        "SpaceX",
-        "Intuitive Machines"
+        "Intuitive Machines",
+        "SpaceX"
       ],
       "Pluang",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUHBxeWZHc1VUS0Q4bURpbE1mbEw3cWUxYTEzLVM1S01DMEhER21LY3JkVldTYllpX1NQd1lyaVExam9aQVNzVG1FYU1JcklYdGdNaWVGYXlkSjJuRGY5MXJIRmI2THU5N0hvRzJrZVNobm5HS1d2X09wTzN0VlFPXzFoeU1KNlY2c0puVWFnRFliNVYzZncw?oc=5",
@@ -1015,8 +1025,8 @@
       "2026-12-31T17:40Z",
       "Amazon Leo To Launch 24 Satellites On Falcon 9 With SpaceX On Jan 7",
       [
-        "SpaceX",
-        "Amazon"
+        "Amazon",
+        "SpaceX"
       ],
       "TradingView",
       "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWVOZ0cxUEFWSU5HM0o0Zm1ScXc0UGNGYzZ6RjN4cGZpMlRJNDRqNkFITFR0MmY2LVJ2Y0ZPMHozR0x2dF9fM1gteWVrT1FreEs4T3k3NTRNV25EcnFWUmVfTjVidGpEbFRiU2FRRXNwYW42LV9qVEFFUzRpd1psaEdwaWpHTFprN2tTZnBEY0lqaGVRb2t0bFNiR1RiSGdkU040WWpZWC1kNFFsRXRnMUpiYktudEp2d20tTkdGVFBlZmRkNFM1SHRFc3NCMHJnQmVN?oc=5",
@@ -1138,8 +1148,8 @@
       "2026-12-31T17:00Z",
       "Anthropic and SpaceX are AI rivals with 120 billion reasons to get along",
       [
-        "SpaceX",
-        "Anthropic"
+        "Anthropic",
+        "SpaceX"
       ],
       "Digital Trends",
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzk1S2QzeUU2dW83OTNTQUgyQ2RPYVhmM0tzeU9OeGU5b2w4QTVpRTdXcFhLcWZpdDhSMmJ2akQyT3ZjRDM3QlFUZTlvMnJ5LWRfRnpiYjAyaHdVdTdnYlVaZGRNRFNTMnZER2dfa0tnaE5oUjN3a3g1elIwS2FaNEc1c2F1OTVjQU8xcA?oc=5",
@@ -1177,6 +1187,16 @@
       ""
     ],
     [
+      "2026-12-31T16:48Z",
+      "Lunarlink: SpaceX wants to ring the moon with 605 satellites",
+      [
+        "SpaceX"
+      ],
+      "Mashable",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEenRCRlJLVmRZNGo5TjVseURGbmRXcTFyazdoSVF3UHR6dUFkWW95NzVubGRBd0JsaEJnS0NjRmdnUW43UDgyeXgzalA5VHZqbTREeU1fR3dFXzJRcXdlX0tDOTlJQ2lGaVhtX3FLQkpzeU0?oc=5",
+      ""
+    ],
+    [
       "2026-12-31T16:36Z",
       "Why Is AST SpaceMobile Stock Falling on Thursday?",
       [
@@ -1190,8 +1210,8 @@
       "2026-12-31T16:33Z",
       "SpaceX Reportedly Used Anthropic's Claude AI to Train Grok",
       [
-        "SpaceX",
-        "Anthropic"
+        "Anthropic",
+        "SpaceX"
       ],
       "Tempo.co English",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczgycmJ1b0xocEhDX1NxUVM1UWZpQ3pxOHptRG90a3BvckZrY1ZZZ05PblpDeXN1cW5nT01WcEVqbEJoN3VwLVlxc2xCMGY0MENpb0RQLXgySTY2UmVjaW9abHF6bGN1Y2ltS1M2azJkQ1dLZW51Z2w3em5KaU9qcTIxcEVLeG5iZVJJbG5WTV90NVZG?oc=5",
@@ -1576,16 +1596,6 @@
       ],
       "Nasdaq",
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUM3cE5wa1plQjJnVWMxS0xyX09fWXAzeVgzTDFxbXpLME93aEpHM016eGdDYkpETWhxZ0Z2SWNRcFU5VHB0T1E3d1ZvU2lWdmFFUUo2dVlHNWgxX3B4dHcwdmktemgxeDBoNUFZbDM4RlIxS2hIdExDNWZNOEVkYkF3LW53dw?oc=5",
-      ""
-    ],
-    [
-      "2026-12-31T14:16Z",
-      "Nearly 5 million more Trump Accounts received free SpaceX stock",
-      [
-        "SpaceX"
-      ],
-      "Yahoo Finance",
-      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFRsd3JLQnNmZ04xdHBmZTRJWGNndUx1cVdhVmxVTTV4MThfUjh6cW5XRExZZUdHU243QzVBMlFLUGpDcFNRUDU3VWM3QkNuRllUd0NLWjlMa2Jkdmo4S25SQnhfazFuNDFQYVFoSHNOYVZxbFdNczZsQ2VaWS1jVzVNeHNjSHdZNDJjLVdPUm9sMG94Wko5Tk81N0RmZ1dibXAxZVJkd3M0UFhoVUM5VGdDNFJ6Z3ZkRmd4N3hKYnE?oc=5",
       ""
     ],
     [
@@ -4340,6 +4350,16 @@
       ""
     ],
     [
+      "2026-12-29T19:41Z",
+      "AST SpaceMobile Stock Has Plunged 80% From Its 2026 High —…",
+      [
+        "AST SpaceMobile"
+      ],
+      "Longbridge",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wa1RWLTgyRFBqVjR5OXVuQ0pqMUNHaUdNRHZjVE5TZHFRNk1wb3hpTUFabEFCNjVUVUhWMEo5VThubkNNUmpWbkhNS0FCRkxxUHc?oc=5",
+      ""
+    ],
+    [
       "2026-12-29T19:31Z",
       "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins",
       [
@@ -4794,16 +4814,6 @@
       ],
       "ExecutiveBiz",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0tkc252ZjlkUGZBaWlLajhMUVQwZnZxc0c4b2ZLVVRKdjlYalBSaG8xLXhNR1VkU3VYNV9JTWJzS3M2LU1hM01Lc1gtS21uMjJ4N1o0a0U3NnN0WGoyUnFUeVRXSzlYWUlXVGxWemF3T29iYUdrN3E2RHgtVFRST0pGODYtVzJUODM1My1jaE5OUi0w?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T15:27Z",
-      "Why is AST SpaceMobile stock climbing today?",
-      [
-        "AST SpaceMobile"
-      ],
-      "Investing.com",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWdsZGNiWnR3a2szalVHRTh0NmlyMk9NaU4yY0h6dGVGZUhsU3N6R2tDb2t6MzZiaDZwbGJIT25pM3RQTTVaNVZfaVZ0MDJQcFB6VlI0UjdDTEo4SDF3REY3WE44bF9mdHJpXzBrcXpxdGdsSHFnYW5oNU94cmQ5dzhrUXh1QkNFYkxndXdDSncyZF9pXy1SYzhfQlVTSlY3RmRxZU9EaGE?oc=5",
       ""
     ],
     [
@@ -6775,17 +6785,6 @@
       ],
       "Webull",
       "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54S1hxSTVCZkVBY3BfSW9pRjFwNTZXY1hKYXllUV9ZMVVISlg5ZkVZanFTcU1JalBid3dqYWxha0xRU2hnbmFma2R3ZnJ5bTJsbXFKVzVQSXc?oc=5",
-      ""
-    ],
-    [
-      "2026-12-26T18:52Z",
-      "Amazon Leo falls short of its 2026 launch plan as Starlink keeps adding satellites",
-      [
-        "Amazon",
-        "SpaceX"
-      ],
-      "Howl.link",
-      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Zek51MG5RcXB4TUJpdTBxWXJiQVQ2NXJ4QkxPX3M4OS01dDluNHBITlJjSEdSdHVuOVc0?oc=5",
       ""
     ],
     [
