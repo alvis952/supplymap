@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31 05:12 UTC",
+ "updated": "2026-12-31 05:23 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 91,
+   "tankers": 90,
    "likely_loaded": 9,
-   "moving": 43
+   "moving": 42
   }
  ],
  "heading_to_russian_oil_ports": 23,
