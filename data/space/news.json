@@ -1,5 +1,15 @@
 [
  {
+  "id": "241982595c88",
+  "title": "NASA's $1.5 billion plan to bring down the ISS",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2FkRnJjSXd4TEFFOW1tVk1VdVl6akxHb0t5dnpGSTdOclRBX3RDLUV5SDNfUEgzOVAta0JmTzFKX1JEZENUblAxbkh1UnpFd094Z19jLUprRmRqWDRuUnFuZE5iZkJHMlFlUXMyTDZoalpnZG9sWFZfbzFkUk93c2NXcy0?oc=5",
+  "source": "Bol News",
+  "time": "2026-12-31T05:35Z",
+  "companies": [
+   "NASA"
+  ]
+ },
+ {
   "id": "7fe29a9100fe",
   "title": "Starlink Secures Indian Operating Licence Amid Telecom Rivalry",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanFvTjZvQ2YxV3RWYVZzbmRUeTVoRDJuTU1hMnk5Ui1FYkc1TmhQZ1JZb3IwbTlNc2ZkVktMNWtlMlQzNzk4TFp6WTZVQm9pRTEwcHhCbnV5UGpxYk5yRkNuOURVX0UtczFlUzJsb1BuMWNkQ2toRmhnZ3NEUEJ6WmFqVkxrdHZPSFdfZWF5Y1JBcGJjeTg3dUhBMEo2WHBmTWc4eU8zMDhTdjA?oc=5",
@@ -16,8 +26,8 @@
   "source": "CXO Digitalpulse",
   "time": "2026-12-31T05:17Z",
   "companies": [
-   "SpaceX",
-   "Eutelsat"
+   "Eutelsat",
+   "SpaceX"
   ]
  },
  {
@@ -144,6 +154,16 @@
   "time": "2026-12-31T04:01Z",
   "companies": [
    "SpaceX"
+  ]
+ },
+ {
+  "id": "748ed1a14cd9",
+  "title": "Grok copied from Claude until Anthropic cut it off",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2g3RmRObDl4SUFpVzdzZ2J2S3E1QkRDbUlVa19yZUhyNEJYcThIRGpIMVcwV2RiUUx1VEJlZzdyWlBBa04xNE0wVThIZnBnamxiNXh2MkpQVHlzNzIwRE95dVgwZGcyVENXRTFsX2FJekNKVkM4UVBvdVBfYTZzbzhfQlRHUlJkVVVhaE80S2VmM2s?oc=5",
+  "source": "Boing Boing",
+  "time": "2026-12-31T03:44Z",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -1029,17 +1049,6 @@
   ]
  },
  {
-  "id": "acbe10afefa7",
-  "title": "SpaceX reportedly used Anthropic’s models to train Grok for more than a year",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjlGVFhTTk1DLVZIenowRTN4a083U3NTRnVnbFdzSDIxek5nbGFNdW1HMGpEbUhzd1ZET2hBblJVcWx4MTZ1ODNXV2FFdUNVMjNUNTV3VDBuREkycUZEYkxWaW82WjIxZktzczNOcVpSTnk4SEVQYUhnMDJnemJqamRrQnNOa1I2dzBWVg?oc=5",
-  "source": "www.dukagjini.com",
-  "time": "2026-12-30T20:14Z",
-  "companies": [
-   "Anthropic",
-   "SpaceX"
-  ]
- },
- {
   "id": "16e16a1ffc8b",
   "title": "Why is Rocket Lab stock down 2.8% today?",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU5JTVpqaXZUNnJ0ZE5XU2N4UU54akc0ck9HX0pJYWF1UXJYcEUxWFNvOTlmM0tiQnVxUnNVLWd6TXdNVjNZWDJfX1BXRFNaR0tvSVVkTEtNbkZvOWFPdHhjWkN1cTd5WFR3UjJtMzdCRXJHUWdUYUNpX3AwZDVPUnF2dWo4blFyUXU4?oc=5",
@@ -1168,6 +1177,16 @@
   "time": "2026-12-30T17:34Z",
   "companies": [
    "Northrop Grumman"
+  ]
+ },
+ {
+  "id": "40eacc2d395b",
+  "title": "Option traders moderately bearish in AT&T with shares down 0.72%",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWFGcUQxX2Z0RjU1VjlJczk3OGljWFF1V2o2Zlo4Y0c4cjRLSmxxR1BYaWppQWtxYzZIaUhUZllVRDhtSFpaWXU0TW83dEZlVFQ4eC1tMldFM2kzNVhJVkUtenhYbVVhVWZ3SzlCd080dmlKcG1pNllDUE8yRzVISVdHUnUyQjNkZ0lQbENJYkxlWUl1MmE5Mlh5WGFYT0tkRHJoTkN6Y3ZiOVh0T0tWbnFB?oc=5",
+  "source": "TipRanks",
+  "time": "2026-12-30T17:25Z",
+  "companies": [
+   "AT&T"
   ]
  },
  {
@@ -3930,16 +3949,6 @@
   "time": "2026-12-28T23:34Z",
   "companies": [
    "Globalstar"
-  ]
- },
- {
-  "id": "c5b05c622396",
-  "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDNOWG5hbThfSDFubDN4MkJ5Q1hZQjF5NnVPNnlaZTdjUWw4aE1kYnppWHFJYVJHQ1VWVVUxbngzc1FaWHkybFFHcW9ncFpsSHNTZnctVzhSU0tvdGtLLVU2eGFJVFA4TlRteXEwSlhGVFQ2WkR1dWYwdmtmTUxRdUU3UTBnMWc3LXdTcUxodVN4Z19taUhyWGUyM1ViVmNHaXJjQndVMzJjTmJsVkxjWnZhNl9BS3NXOHdoQUNScFIxZw?oc=5",
-  "source": "Universe Today",
-  "time": "2026-12-28T23:28Z",
-  "companies": [
-   "NASA"
   ]
  },
  {
