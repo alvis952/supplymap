@@ -1,19 +1,19 @@
 {
-"checked": 1798718467,
+"checked": 1798719704,
 "fx": {
-"AUD": 0.64909775,
-"CHF": 1.14836932,
+"AUD": 0.64905562,
+"CHF": 1.14876508,
 "CNY": 0.15031491,
-"DKK": 0.14162099,
+"DKK": 0.14163704,
 "EUR": 1.05898549,
-"GBP": 1.27097102,
-"GBp": 0.0127097102,
-"HKD": 0.12751524,
+"GBP": 1.27177922,
+"GBp": 0.0127177922,
+"HKD": 0.12752012,
 "INR": 0.01069976,
-"JPY": 0.00615324,
-"KRW": 0.00075183,
+"JPY": 0.00615233,
+"KRW": 0.00075184,
 "SAR": 0.26641801,
-"TWD": 0.03020236,
+"TWD": 0.03020418,
 "USD": 1.0
 },
 "quotes": {
@@ -84,10 +84,10 @@
 "time": 1798612227
 },
 "2222.SR": {
-"change_pct": 0.0,
+"change_pct": 0.15,
 "currency": "SAR",
-"price": 26.28,
-"time": 1798717560
+"price": 26.32,
+"time": 1798718374
 },
 "2269.HK": {
 "change_pct": 4.0,
@@ -204,10 +204,10 @@
 "time": 1798664400
 },
 "AIR.PA": {
-"change_pct": -0.31,
+"change_pct": -0.38,
 "currency": "EUR",
-"price": 208.9,
-"time": 1798717489
+"price": 208.75,
+"time": 1798718717
 },
 "ALB": {
 "change_pct": -2.51,
@@ -267,7 +267,7 @@
 "change_pct": -0.64,
 "currency": "EUR",
 "price": 619.2,
-"time": 1798717439
+"time": 1798718756
 },
 "ASML": {
 "change_pct": -0.55,
@@ -528,10 +528,10 @@
 "time": 1798664400
 },
 "ETL.PA": {
-"change_pct": -0.06,
+"change_pct": 0.17,
 "currency": "EUR",
-"price": 1.7645,
-"time": 1798717556
+"price": 1.7685,
+"time": 1798718671
 },
 "ETN": {
 "change_pct": -0.61,
@@ -612,10 +612,10 @@
 "time": 1798664401
 },
 "GLEN.L": {
-"change_pct": 5.46,
+"change_pct": 5.63,
 "currency": "GBp",
-"price": 518.095,
-"time": 1798717563
+"price": 518.9,
+"time": 1798718782
 },
 "GLNG": {
 "change_pct": -1.82,
@@ -660,10 +660,10 @@
 "time": 1798664402
 },
 "HO.PA": {
-"change_pct": -0.07,
+"change_pct": 0.0,
 "currency": "EUR",
-"price": 287.9,
-"time": 1798717502
+"price": 288.1,
+"time": 1798718723
 },
 "HON": {
 "change_pct": -1.26,
@@ -699,7 +699,7 @@
 "change_pct": -0.38,
 "currency": "EUR",
 "price": 23.73,
-"time": 1798717552
+"time": 1798718729
 },
 "IFX.DE": {
 "change_pct": 0.54,
@@ -1056,10 +1056,10 @@
 "time": 1798648229
 },
 "SESG.PA": {
-"change_pct": -0.77,
+"change_pct": -0.67,
 "currency": "EUR",
-"price": 5.19,
-"time": 1798717367
+"price": 5.195,
+"time": 1798718483
 },
 "SHEL": {
 "change_pct": -0.45,
@@ -1149,7 +1149,7 @@
 "change_pct": -0.27,
 "currency": "EUR",
 "price": 236.9,
-"time": 1798717483
+"time": 1798718686
 },
 "T": {
 "change_pct": -0.82,
@@ -1218,10 +1218,10 @@
 "time": 1798664402
 },
 "UMI.BR": {
-"change_pct": 1.22,
+"change_pct": 0.99,
 "currency": "EUR",
-"price": 18.33,
-"time": 1798717526
+"price": 18.29,
+"time": 1798718751
 },
 "UNH": {
 "change_pct": -1.23,
@@ -1332,5 +1332,5 @@
 "time": 1798664402
 }
 },
-"updated": "2026-12-31 12:01 UTC"
+"updated": "2026-12-31 12:21 UTC"
 }
