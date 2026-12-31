@@ -586,5 +586,19 @@
     "accession": "0001104659-26-141102",
     "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926141102/tm2632812d1_6k.htm",
     "company": "Li Auto"
+  },
+  "Li_Auto_0001104659-26-141802.txt": {
+    "form": "6-K",
+    "date": "2026-12-31",
+    "accession": "0001104659-26-141802",
+    "url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926141802/tm2633015d1_6k.htm",
+    "company": "Li Auto"
+  },
+  "Stellantis_0001605484-26-000114.txt": {
+    "form": "6-K",
+    "date": "2026-12-31",
+    "accession": "0001605484-26-000114",
+    "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000114/a6k12302026_stla.htm",
+    "company": "Stellantis"
   }
 }
