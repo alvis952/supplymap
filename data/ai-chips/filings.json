@@ -768,5 +768,12 @@
     "accession": "0001652044-26-000091",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
     "company": "Google"
+  },
+  "Intel_0000050863-26-000199.txt": {
+    "form": "8-K",
+    "date": "2026-12-31",
+    "accession": "0000050863-26-000199",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm",
+    "company": "Intel"
   }
 }
