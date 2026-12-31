@@ -1,5 +1,28 @@
 [
  {
+  "id": "f0ed2ddaeb6d",
+  "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWZIaFRBQm42aW1wOEdqdUNuY2pzSXFJV2pFSldoMXQzaXhwZVJaZG1YempmOGJCaGtfR2RwN0tmODRJUE5zVmJ1RjBtNG9hRHh3ZkhmdDYzejdCcGg4NnpDeTlfWjNhWWMxX19UQl9XNkVRYWtwV0NrSUZCaHJRU3dNbnV3dzFtRnMzOTl6VWYyMV9TUUpYZ0JWRXZRNmR4M0tLRUdkZEpGR3BodEE?oc=5",
+  "source": "PYMNTS.com",
+  "time": "2026-12-31T21:04Z",
+  "companies": [
+   "Anthropic",
+   "Google"
+  ]
+ },
+ {
+  "id": "825a12135792",
+  "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnNWWWNBNGdMaWR3RmxTUkIzQ0xBbE5JU0F0TUhmRTlPSzcwWW5fVEtOSTFjUW53eHNabWlrMF9zRjZieGF3Wmp4emhTWTFlTU9qS3FTejF5R2plNEctcTdodUJRX0RqVkVXcHNmUWtQaVFMX2FtLTIwX21XWUtSZmxVTFk5NjYzWGFBcWZSR2RfU25tM24tQjhTbGFocTJuU2lCRkVCS083MjNFMURvNV9KSWlLeGE5bm1uWWI4TnYyakNSUVZOLVM5a1N5bU03VF9GR2c1LVRNckNrRTJtWjA1SzE?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-31T21:00Z",
+  "companies": [
+   "AMD",
+   "Broadcom",
+   "OpenAI"
+  ]
+ },
+ {
   "id": "c08b1cc8de84",
   "title": "OpenAI seeks a week's delay on Apple documents, citing holiday shutdown",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUkV3VDdrVnFTbTQyTjg0UzdkR1U1bjg4ZG9iVmJ4bFVXUE1HUlpKZEo1QVI3MEtFLUdWUy1ucVhOQk5hckJZeWphdi1LcnNhMXFBckpReXBlNndyVEppeFhyOHV1QkhBNzVicGV1X0x4V3NUTkxYWjA4TXBlYXNEY2JwWUNIY191WTNOeEdzX2V1M3JB?oc=5",
@@ -17,6 +40,17 @@
   "time": "2026-12-31T20:50Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "8c9de8f2d259",
+  "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVnJJanktdi1TcXZtWU9nYnJEbFdOU2FQWmtoUDJNYXdnLUlCOGUxLUhNTktEREYwa2NRRHJyejk4YlFocXlKR2dlNGZodjVjaGNlWkNITnpHWWZLT3JIUkR0MUFtMHZ3cTlSZ3dHOFhud0JERWZSSGFiRWhiQ2JScFVVNWE5aS1ST2JRVkppQ3pPdi1NYi1EaXB5TEtXaUtNam45OHZ2RVI1ckRKR0lIblc0Zk9oZFhSd1JQTXF3dks3WG1EOHJPejBaZ2tFYjdOZWc?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2026-12-31T20:49Z",
+  "companies": [
+   "Intel",
+   "AMD"
   ]
  },
  {
@@ -231,6 +265,16 @@
   "time": "2026-12-31T19:43Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "a0752da944ae",
+  "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82LXJIRjBGM0VQSXF2a3Nuc2wxM0Ewa290U0k5bThuN2tnUGxhb1lrUUtobGt4RG9mekFncVdGZFczaDgtenNlemxGSTNUTWJCMkxYWEtYVTRPZW45RWZwbndld0ZVQmE2Wmc?oc=5",
+  "source": "BeInCrypto",
+  "time": "2026-12-31T19:42Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -2174,16 +2218,6 @@
   ]
  },
  {
-  "id": "0f62538a5ae5",
-  "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkJDYnlBNTlPMW1jNmRYSm1QNEZJdVVjZDFjaTNhdGZiTGpGd0FCN1dLeHBCUk9GaURWeW5lUncwMjNmYnFrWlNQMlZSVmVRTVVlT3NTakNFMkVoek95SmpwWmVRZ0plRE14UTB5dlZrQUQxd1dnb2gwX1RERUNIdDJfQWZrMHdOLUdod2YzckNtSVFycUczVWxwNjlUVGljemNTY1puYVFvSDk5X2FwOGhZMUtVc3M?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-31T15:49Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "9781fb3232df",
   "title": "Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXlyWjJZSnV1SGhnNmdUNV8wR0xvQUgzak5NRWd2bHFXMjllelpJbmdzY2VuMFZaZkRrbW9lb0JZZUt6Q0lza1FNa3o1X0xja254MGQ3OE5ZZHF3SGsyM29MYVZPclc0cTdnbWNwbno2eENfbktkaEZMQ3UwQVdqUElHcm9fRzA2SklUOFgtWTV1cVpOdV9UZnFwODlKOEc4NzJtR2hBdHlMUklRdnptcEU5SkNnemhMVTFCb0NR?oc=5",
@@ -3725,16 +3759,6 @@
   ]
  },
  {
-  "id": "be72d143ee1f",
-  "title": "ChatGPT's Edit button goes missing for some users after OpenAI merges Chat and Work modes",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTVTcEdBZ2FRTXRuTUthZ0hzQVEyNlk5V3VJQVVjb0VDd1JhUkJhZ09IMkJSRW1XaDRvRHFBNjJCTzA5cDJqUzE1dVZ5ZFAyeTdlemVaQVB5OUc2X05TU1hzNUx2U2E2cE9CQUZSbFFwTVFZMkY2UGFEZUEzNUozbzJlOTdGSjVwZXRTVnJmZFJSNnBFUGlNellZNnJiMk9xbTljV3RPQUYxT1p2LVhhWkFUVnF0UQ?oc=5",
-  "source": "Arageek",
-  "time": "2026-12-31T12:33Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "3d9c1b096295",
   "title": "Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5",
@@ -4135,16 +4159,6 @@
   "time": "2026-12-31T11:40Z",
   "companies": [
    "Amazon"
-  ]
- },
- {
-  "id": "90d8a5503bec",
-  "title": "HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnZ2MncydWhUMXBrQW1WcUNuTDFGQmtrYnBFN1lKOXNGMVJuLUFkWjFkZVZpTEUzU1NLQlJ6TkR6UF8zajFOQ0JZY2hPNU5RYnVBUkxzMDBkMnUwX0h2SlVxOEpiOG9QLVJfSkg3ZDRMRlBnZGtVZDlSTDd4RU5uWWkyRWZCbksyLVVsc3I0VVNzdjBfZERlMDlEVlZza1BpOFhjd2wxdGUtbG5kNzhiT0dkd0laY28?oc=5",
-  "source": "VideoCardz.com",
-  "time": "2026-12-31T11:37Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -4593,16 +4607,6 @@
   "companies": [
    "SK hynix",
    "Samsung"
-  ]
- },
- {
-  "id": "edde2deeb058",
-  "title": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRU12WG16a1NtRlFNSFoxYnpDRGJUSXpjRWtWQmxLNGpHYWxscVRhMm55RHdxa0F6R1l2NlgwODVJckxsZ1Q5aXNDakYyR3g5Q0dkVmxqOFdfZUh0dU9EVDl2TEVaYTgtR2pvdTlDOGItVjhocHBUNlgyOHNrSDFvTUIwb2FNb2pSU2R1cUN5TWJPUFlST1lDeUN4UFBmZ2djWTh2REVzN3Q?oc=5",
-  "source": "Nasdaq",
-  "time": "2026-12-31T10:05Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -6170,16 +6174,6 @@
   "time": "2026-12-30T22:08Z",
   "companies": [
    "Super Micro"
-  ]
- },
- {
-  "id": "7b0cccb234c0",
-  "title": "Broadcom (AVGO) Slips $4.56 as Options Traders Turn Cautious",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0ZmNVlvYXc5UDg1cGM2LS14bkhLUFU1aTRkU2poeHdiQm5Ea1JhVG5YQjdkd2drdVpsSGF0NktfSkRMczZtZDR6Rm5jV2VLSFAxbFNoNml5cG5tOGFWenROQlJORUlhNUI3UFFzUndXX0xGTDFNaFJSVFNZOEJBNW82VjJqSXRudnNDY25ITE9UOVRxOVp4NWdFMA?oc=5",
-  "source": "GuruFocus",
-  "time": "2026-12-30T22:04Z",
-  "companies": [
-   "Broadcom"
   ]
  },
  {
@@ -7885,27 +7879,6 @@
    "AMD",
    "Google",
    "NVIDIA"
-  ]
- },
- {
-  "id": "b007ebeb5988",
-  "title": "Nova Lake leak: Intel Core Ultra 9 4990X BFC 259% faster vs AMD Ryzen 9 9950X3D2 in multi-core benchmark",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWGRveUFmZWVWN1BBTzBDV3NTaC1jdS1EeUVGRERiQ2pGdlZkX1RwN24wN01wRFNsOUJuNDhMaTM1QVh2Q0t4MkM3d2d4cS1mc2Zzd21xc1h5QVRldV9jZnp3bFNIbm9ueG1BRXNRTFd0VWk5VnBEYnl4UEk3UW1KOGUyWHNrQWEzYXVQWHlOU09JSXFSdWpYUmlmcE9jekJaaUVKRGFKMmYyRkItb1RWMGxydnZnWTJ0ZkhGVjJWNzRqQUpDQkxHRHkxeW50azI1Wmc3WWNXNXJfUnNUdmI1Wg?oc=5",
-  "source": "Notebookcheck",
-  "time": "2026-12-30T11:02Z",
-  "companies": [
-   "AMD",
-   "Intel"
-  ]
- },
- {
-  "id": "19950024392e",
-  "title": "AMD Stock Quote Price and Forecast",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBndUxfbjJEeVZYMi1wd2lPajZ3LTVYZkF0NVZ2Q1RuNDBPWkhGN184UlFoQ09FdmNBdl8wNFYtMURTNUU0Qm14aWVwcXFuV28?oc=5",
-  "source": "CNN",
-  "time": "2026-12-30T11:00Z",
-  "companies": [
-   "AMD"
   ]
  },
  {
