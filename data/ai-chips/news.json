@@ -1,5 +1,15 @@
 [
  {
+  "id": "7fada9977b7c",
+  "title": "Is Anthropic Stock a Buy Below 170?",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcnpOemZVX3Y4NVhjMm94dDNXUHNSWHpPYjR2SkV4YzNtTUVfV2x4NVRkNVhuSDZhZWlNdXVPSi13N2lWaUF2alBSVHBIcnhtRGlaVjZmM0VLTlhoNEdYRWVYWi11RmI5SmJrX0xpb3hsd05KLUc0Y1RFRWwzVk5XbGpJeFg3WmwzeHE5aE96WXFuUlJCX2dDTmxtVVF2ZFN5Y0xrUmExY2VENEFvMWprRExsM1NFcFZ2em1rblNR?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2027-01-01T09:27Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "bad926c6ee99",
   "title": "Jeff Geerling's Windfall Driver Puts Nvidia GPUs to Work on a Mac Mini",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmk2dWVpN084UGJ0WW5JV0k5NDB0VGc3d0xXUnBZTWtlRkJHcS0wMDVaNmpwNGJfQ1hySmlVZWRNOG51THRWNzczU1lfRUR4Vmd0Z19UM1lxelVSQ00zd2dXSkZEMFBnZUthM1JUekVUVzNzbmZaekgyQ2hOWEY3TkxKcEhNM0dHdThTNU9WQTNMR3NjZU9FZmg2d09TUQ?oc=5",
@@ -1356,16 +1366,6 @@
   "companies": [
    "SK hynix",
    "Samsung"
-  ]
- },
- {
-  "id": "ae581e19cca8",
-  "title": "Hugging Face CEO Says Anthropic’s AI Guardrails Could Make The World Less Safe — ‘AI Virtue Signaling’",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVdUeDRTTlUtQVAzVUxiREFOX1owWTd0SlN6OWE0RnlIcnE1aTdWWXhqSzc1RFNxd1pLV2hDV2p4YmZXcXloTzdsa3NaQTJoMV9qdnhUQ19TOWdrcUVDMmEyZUJDdUZvWTAtVjVVeWJSTml3MTVVNU1LNXZpSWRhaTRnQUVfQlpqNElVcEhpQjBWUi1UajhmRXh1S2VrV2xCQWNJQ0RSQ1lXM0ZGUEdOUGNFRUp2WG5oNDVGX3VHM0o3R09W?oc=5",
-  "source": "Stocktwits",
-  "time": "2027-01-01T01:39Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -3377,8 +3377,8 @@
   "source": "KED Global",
   "time": "2026-12-31T18:55Z",
   "companies": [
-   "Samsung",
-   "NVIDIA"
+   "NVIDIA",
+   "Samsung"
   ]
  },
  {
@@ -3922,8 +3922,8 @@
   "source": "The Defiant",
   "time": "2026-12-31T17:13Z",
   "companies": [
-   "NVIDIA",
-   "Broadcom"
+   "Broadcom",
+   "NVIDIA"
   ]
  },
  {
@@ -8381,6 +8381,17 @@
   ]
  },
  {
+  "id": "41713505d3cd",
+  "title": "Why Is Micron Stock Down Today? Chip Bill, Then CXMT",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pOTVyaVd0alZwS29vMDA3S3VIT1hGT2taOXIxMnMzeUp2akRJcHdCbFRzbVJvWDN0SUVqTmVqNDFDRFlfLVpGbklUR0NGZml4YmtTNHlnaTF3RUI4LUZoQVJyUTdYUHVmTTVBekhZZw?oc=5",
+  "source": "FinanceFeeds",
+  "time": "2026-12-30T13:21Z",
+  "companies": [
+   "Micron",
+   "CXMT"
+  ]
+ },
+ {
   "id": "1508dfaab028",
   "title": "Super Micro: $0.15 a Share Paid in Stock; Stock Near $26",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmxJejVjZUtmajVaemhhZEF2anZvbGJTdFNIRW5wb0xlaEthY3JDeUNONVpNYVd6azJKalNfRWI2VGpCemFrcWxSV3h0eUYtbW5PSkFnZ0FuSWVvUHB2V0FfNlNHVWltX2tCbjRmMDJRTVVTR29LZDJhTHpKWnlCbkdVWQ?oc=5",
@@ -9711,16 +9722,6 @@
   "time": "2026-12-29T17:56Z",
   "companies": [
    "Dell"
-  ]
- },
- {
-  "id": "7a89632d1a11",
-  "title": "US Removes CXMT From Blacklist as Chip Margins Peak",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXdsY0haWlBveV9wLTZFOWp6YnltS2MwYjNRZktMN09KaEwxWXlsM0ZPbm5TYnBHOXc4NE9waWxKM3RRcWEtaW5DNmk1aWtiYWVianRiTGw0QjNHcjRwTUhTeEk5YUVLR1kwdHJnTVY5VXk3c2VfQXk3NTZFeXpiSlpORFp5dUtVVTNGUmdwVEZVWTJMYnlEejZpTnhNRFo1cm5CMlBVWmhLVkdqNWQ4b1J4REJ0U2t2a01HWEx3?oc=5",
-  "source": "JournalArta",
-  "time": "2026-12-29T17:56Z",
-  "companies": [
-   "CXMT"
   ]
  },
  {
