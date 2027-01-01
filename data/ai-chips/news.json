@@ -1,5 +1,15 @@
 [
  {
+  "id": "060af04bb6ae",
+  "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
+  "source": "Unite.AI",
+  "time": "2027-01-01T03:13Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "266464b74f2b",
   "title": "OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMW5UUHlMZFpMaFBCbU9rUTVieFBCa0xEOFFKMUVYOEJTZEVtcmlBUmVrdFJoUFhHRGZaT1FtQno3Nmd1U0pCMXd1V19uNEpiZXVaWEV3U0RrNERVcEk4M2tCVS1ZbTBPRkRfLWJRWTVKN09wU24tbjFxZk9IbzVOZjNZbEh4R1VPLVlJM2hiMXgwaU5oU2s5UmhuOVdXWTRhcGVQQ2s3MjRYYW8?oc=5",
@@ -38,6 +48,16 @@
   "companies": [
    "Anthropic",
    "Broadcom",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "e162b9222c87",
+  "title": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4TUs5UHgtQl8xTzBHeThLc0o2Z0RPeTNUMDlYemluaU9ocUMwMU4xdk5kXzdzNy1ucm54T05oQWUtXzZXTzlmY19ZMmNET0IyR1JiOQ?oc=5",
+  "source": "bloomingbit",
+  "time": "2027-01-01T02:21Z",
+  "companies": [
    "NVIDIA"
   ]
  },
@@ -326,8 +346,8 @@
   "source": "StorageReview.com",
   "time": "2027-01-01T00:18Z",
   "companies": [
-   "Intel",
-   "Dell"
+   "Dell",
+   "Intel"
   ]
  },
  {
@@ -502,6 +522,16 @@
   "companies": [
    "Anthropic",
    "OpenAI"
+  ]
+ },
+ {
+  "id": "d8cdce343756",
+  "title": "Compare Samsung Galaxy J2 Ace vs Vivo V80 FE",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0waFVuSmZoNjZWa1R3cmtFcnpMTE96b0x5VDZUUk0wTG9TanlTYldyNkg4QkxtLWU0RjhsYWRocVdrcU0xdFVlS1JlbWFaQU5RdjV3YzZmOFJCT25wTkNMY1gwR1BBN1pZanFFTFE3RnMxSmx3?oc=5",
+  "source": "WhatMobile",
+  "time": "2026-12-31T23:28Z",
+  "companies": [
+   "Samsung"
   ]
  },
  {
@@ -735,6 +765,16 @@
   "time": "2026-12-31T22:00Z",
   "companies": [
    "Google"
+  ]
+ },
+ {
+  "id": "d3352b8e647b",
+  "title": "Intel’s Arc B580 Got 55% Faster on Linux in a Year, and a New Compiler Gets Much of the Credit",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnBLbGQ3eFFHcmtMbTl4OE1UdDluVGRTU0VzUU5mT0w2RGRSblRZdUZ1aEtDQzBhdTBoM0VqNDJGR2RuRXJwTUViV0o2OVJQNkx4RWQ5RGpPdGNlbTk4TkVqWnB5QnhNOWhwZ3Y1UVFtdFdsd29LMFM4ajR4blNKaE8xQ2RNaWRRbkkxV0pVcFN4bk5PZkpCTk4wWW1FNWI3TF9iUmU0N2Q5M1pCcXNVRFl6SEUtUEtxTzNR?oc=5",
+  "source": "Hardware Busters",
+  "time": "2026-12-31T21:53Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -1527,6 +1567,16 @@
   "time": "2026-12-31T19:51Z",
   "companies": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "1bd9de79d73c",
+  "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+  "source": "Stocktwits",
+  "time": "2026-12-31T19:51Z",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -2466,6 +2516,17 @@
   ]
  },
  {
+  "id": "5b39c7964e80",
+  "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
+  "source": "Fox Business",
+  "time": "2026-12-31T17:54Z",
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ]
+ },
+ {
   "id": "9d9668123c67",
   "title": "Microsoft AI chief's 2027 predictions read like science fiction",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX081N1F6Mk9pQmlXSmcwXzVCM2czZThPTzFkT2hEVVprUGNMbU00X3N6ME9tOHJnV0RFNlhnRk8zRlY3bl9oVjV0WWxzQUtPeG5oS1U2d2x1YlJjY2ZKR1J6NElJMkgwc0lGd0tlTnRCcko4SWtOak1jOGh5X3NMWWpR?oc=5",
@@ -2555,16 +2616,6 @@
   "time": "2026-12-31T17:39Z",
   "companies": [
    "Intel"
-  ]
- },
- {
-  "id": "90c1f72071d9",
-  "title": "2027 Tech Preview: Xbox Project Helix, OpenAI Hardware and iPhone Redesign Rumors",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnlWVzA5MWhLNGp0UTVvb21TNThDQzlQcGl2MmMtYTNkQmZhWkdTQ0NmaWxPRnNsMWs4c1RmZXhaa1RfaFIxaGVKVk9LMVI1OVZmTzdaZUQzRUhneDVxT05RdVhyWWRhTzRFQlVlRnJKTFRvWDVVQWg2OVlDUjA3TjNZOTBoOWEyUkFjXzVfejB5b0lEaTFKTW5XdzYwdjQ1NFlqaHBQa0UtMWVuNGdxdmRsM3gxbWEt?oc=5",
-  "source": "Windows Forum",
-  "time": "2026-12-31T17:39Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -2702,26 +2753,6 @@
   ]
  },
  {
-  "id": "4f1d49cc6b01",
-  "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yenNzMnprcFFXbXBGWHBFRjF5Y0RVLXM3WDlaYUNrN0ZxR1hHVXltTWdyMW9xbEpXbE4ySHZHeDB2UDRZd2pDaHpRd2RZWlFmbThPQzRjZWZtR2hMaHBQdW95ZXk3MXdJYXd5a1FuRW82NU0?oc=5",
-  "source": "CBC",
-  "time": "2026-12-31T17:27Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
-  "id": "f2c78e2a42ce",
-  "title": "Anthropic’s Amodei urges slower AI development if needed to strengthen security",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdzA5dWtuZzFpcGdVSlBDREc1d0UtNllRVndwNlA4NTVXdFFfVzN1b3ZyM2xCRXBLcHBMZjRJWUdBYU4xZF9YQ1ZCMVV1TU5GV2o3Rk9yNTNLMktiMld2cVRmUUxTbUpkT3VJUzNxY3ZWVkdVemJjSlhFeFJPam4xY25ORFJTX3NaU0ZBdnJqSFE4dkYxRFFaVWtFS2dNamFvX1lwdUtUVjByWHpOc2xPekl3NA?oc=5",
-  "source": "Superpower Daily",
-  "time": "2026-12-31T17:25Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "009eb704cd77",
   "title": "Supermicro lawsuit over Nvidia AI chip smuggling to China: bribery allegations and billions in disputed sales",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlFHdFpXb2IwS2dObW5iZWFIQUoyS3VIWVJ2ckFERkgxcFQ5dDd5SWdzQU5vUDVJTmc5TzROSGpsdXZtWGVlRHVKMUJ2cVltYU1lZWhrTl93a1pHYjZrMmR1ZlVxWlUwZTZiVGFzX3UxazlhMjBiOFB3Ynk5Y1BjRjZWN2lESW42UGN4T1U1RGx6ZTd3NlpmZGFpay10STFncGhyeElQNTZwOFVHODlfV2FNTHRNSkVTMG5SOEdB?oc=5",
@@ -2751,17 +2782,6 @@
   "time": "2026-12-31T17:22Z",
   "companies": [
    "Microsoft"
-  ]
- },
- {
-  "id": "80934de2a199",
-  "title": "Anthropic Is Crushing OpenAI (NASDAQ:ANT)",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaODVDQXAwZnNld3JwX0hlX0JneXgySG9sWlNtdWgzcjFxWVIyZ1VWRnZCZl9FbzNjMkFOVDFBMDJ5UHZ4MEpwcUxaRldWa0ViS1BxemxSdWk5anc2Q3lTT0hzcVVGcml4aEZObWRRYlhGNzZVcFJHdA?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-31T17:22Z",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
   ]
  },
  {
@@ -10083,6 +10103,16 @@
   ]
  },
  {
+  "id": "4753cc122cab",
+  "title": "Why Dell Stock Took a Hit on Monday",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWlNRjhFTHpuWGgzWFZjc3NnWE1NdmhVckkyM2pWR082SW1zSXhlUW83Ylh4Ry1iYU11RlFpc3lma0lkUGE5alFqNTNwSFpjSHF6OWhwckRQbDVVb1pWT08xVUJZV1M2QnVhZGhtSGtoU1I1Mlc0d3R4MEV5MjRNMmswRVl3bXN6OUdvclFycnRNcnlneXBUdWFDUmRVcnluZjZQTXY0M2lXMVBSRHpWTmRhcmhBRXZmTDFycHln?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2026-12-29T06:31Z",
+  "companies": [
+   "Dell"
+  ]
+ },
+ {
   "id": "f4ff40419331",
   "title": "S&P 500's Third-Best Stock Dell Is Up 184%, Can It Repeat?",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jdEtvSWUtM2s5SDFUUXg0QTlLR2FBeFFhY0NZa2VJQUNuWmd4TWhkR25laWg0by1KVXBNb2JGNUw4V0huREU1Q2pWS25od3hpNmFBTllGM0lpbk5Fa1FjLXBNLVlsNTF2RU43V3p6bktLdw?oc=5",
@@ -10531,16 +10561,6 @@
   "time": "2026-12-28T20:47Z",
   "companies": [
    "GlobalFoundries"
-  ]
- },
- {
-  "id": "0fd6f319a0e8",
-  "title": "Dell Technologies (NYSE:DELL) Share Price, Forecast & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OOHhZSlA2VjNBdDFFcVZfTnRhWHdkSE5TbWJtYlI4d3NmdWdJZlVCZC0zMkhkenVKVFpPUl9TTnUzMGx0M3VxTS13a1hRVE8tTUxJRXhyeTUxX05XdzdheTZEYUQ?oc=5",
-  "source": "Stocks Down Under",
-  "time": "2026-12-28T20:46Z",
-  "companies": [
-   "Dell"
   ]
  },
  {
