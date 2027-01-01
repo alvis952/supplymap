@@ -899,14 +899,34 @@
   ],
   "news": [
     [
+      "2027-01-01T21:04Z",
+      "AST (ASTS) Sold 37M Shares at $3.10; Closed at $24.83",
+      [
+        "AST SpaceMobile"
+      ],
+      "FourWeekMBA",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlk5WjVlT0tQU0hwOFdZbmNBUHZZSFRvalZ1ZGFSMjhoNGJVSlhrdWhPTHBBcnhhTDZPWVgwblNFemNKREtIQWRGQzJaTUJ0TlhGdFlod1Y1blN4U1RGRldGNUY2Wk9tX0lQV1pCUmNiU0o3LXBHT3BxaWFuLWtCdWxn?oc=5",
+      ""
+    ],
+    [
       "2027-01-01T20:55Z",
       "All Nippon Airways to introduce Starlink inflight WiFi across Boeing 787 fleet from 2028",
       [
-        "SpaceX",
-        "Boeing"
+        "Boeing",
+        "SpaceX"
       ],
       "Apex Future Travel Experience",
       "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUpUWTU3TzF2ZE9EaUdTOS1heVA0Uk1FNVBFQlBuRXBOYjlpSk56cXJ4M3o2YmRSUk5NRlVnMFd6QnpoQURSbFBwNDczeHllczh5M1VkcnZvY2FzVG54SUxkYXBvS0wxMEZ1emtrTWlOU1E3ZjExUFVIRHBqcHJMNl96cHBaVXZ5ekwyOTJfNzNVMmNTNUxUZlNFeW85Tmpmc3J2X1dKSTlLQU1qR1pWMFV2SWZqYzhSbGRWX1hOS2xheThKMFNjMU4xSEVSU1RUNEE?oc=5",
+      ""
+    ],
+    [
+      "2027-01-01T20:21Z",
+      "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+      [
+        "SpaceX"
+      ],
+      "Payload Space",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
       ""
     ],
     [
@@ -1365,6 +1385,16 @@
       ""
     ],
     [
+      "2027-01-01T13:50Z",
+      "SpaceX Took Off, But 2 Of Its Proxies Tumbled",
+      [
+        "SpaceX"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGhzamNoNHRjeGswZWpLQm5qVnBzaGZfd3BpNWh3Z0F3aUJ3UjFFaEF5MkdTQnpaZ1ZzODdZMzVGeVF4ckE0U3FQUi1NaS0wekJ6VzlLTlVFdmF4OFVwbkNjN21uMVY2emRYMU9CSG8zVEJxd3VoMG5xUWF3M2RDZWlJVERNbE02RDhRR1N6cktsZHRwOUlxaTBwdVVKaXFXODA0SXM3d2xraU9nM2U4YVRpdTNFWTZaNm45dXdEOF9XajZ6TXR2UXc0S3JDVjUxVWVKRmg1b2VTcWhNdTlv?oc=5",
+      ""
+    ],
+    [
       "2027-01-01T13:35Z",
       "Trump signs bipartisan NASA Authorization Act, backing moon base, space station transition",
       [
@@ -1545,6 +1575,17 @@
       ""
     ],
     [
+      "2027-01-01T12:12Z",
+      "ASTS Stock Bounces Overnight: Vodafone Questions SpaceX’s Europe Push, AST Presses FCC On Spectrum",
+      [
+        "SpaceX",
+        "AST SpaceMobile"
+      ],
+      "Stocktwits",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNXzd1Qmxub2ZvdE5KYVFxaW92eXBiTnVVYktyUXR1Ny10eGdvZFhqMDlTbXhib0RJbXRoTk02WXh1VWpEY0lQeXpOV1lrUV95MzlWYlR5YjNpc3U3ek9wbVdwdnJqZ3dZazFVVHFKaWowOXhkZ25KTXpfQ2doVDdqTVdlMGljRVJoVVZHaEh3RVFGcnVxam9PaEZNWGk0SmhrcjdaaUhKQmVENXU2M2hvN01PU0wtQmxhM2xXMWdpZDctYVNXSVE?oc=5",
+      ""
+    ],
+    [
       "2027-01-01T12:08Z",
       "Boeing hisseleri 2026'da yüzde 26,8 değer kaybetti",
       [
@@ -1562,36 +1603,6 @@
       ],
       "Yahoo Finance",
       "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlpJWE1vS21uMmRWcEx0elNxZzJkVF9xbkw0YTVLNVNTLTJ4ZkRfN0U5ckl1RXEwamROTUV4QUZNRWpRZ3VnbmdqbGxrcnI1TjJMM0IwY19HV0NZRFgzelRUd2puRTVib09BS2YxakZ3YjhOLW5NMzM0YXpSWDU1U29Tc3ZXWDZuSnAyQnVURVh3dUlYTnctZERjc2RhZw?oc=5",
-      ""
-    ],
-    [
-      "2027-01-01T12:03Z",
-      "Why Iran Wants a UN Off-Switch for Starlink",
-      [
-        "SpaceX"
-      ],
-      "The National Interest",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjhvQThmYzlLWlFvalhEQ3hmWjZnMXdFV0hqUEdweEExTm02MkUwd1ozVU1USE53NGd2dFFqNXJJRFRKV3pfcHpaM0hCeVNsVE1tSkNlcUVXT3pzaEMyTGw2b3hncFdkeXVWSWxhclB0ckwtNF9NOFgxNG9Kb1psU3A1a29XNXE5NWdMekdXSQ?oc=5",
-      ""
-    ],
-    [
-      "2027-01-01T12:02Z",
-      "SpaceX has not limited Grok 5 for rival AI research, Musk says",
-      [
-        "SpaceX"
-      ],
-      "PrimeXBT",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0p6eUtZYXJBMVUxeTdBczEzRnZUTTQ2WmdsMTI4RGxkVDE0TDdBUHdmRThYVDN4Y1FxQ3RzUkR2UWFBSDJMYjNwcVgwdzRHdDJUcjZ2aW00SWh4NkJsUDl2WVJwZnBobFl3b255VTA2OFY0NllDUE9TZlRoWnFhSTRVMWVUZzFVakREVUd4T0g?oc=5",
-      ""
-    ],
-    [
-      "2027-01-01T11:54Z",
-      "Future Ventures Closes Oversubscribed $275 Million Fifth Fund as SpaceX Gains Lift Early Returns",
-      [
-        "SpaceX"
-      ],
-      "HedgeCo.Net",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmotVWNicXZyV0VxWG51RlNDSjliV2p2Q1NHczlIRDhLcERYbzhSVWd3NW12dFNWV3FjSkVYNjBvWXF1ekxtQnYyVWV6bUxuNk90YmpGZVRFbEQ4ZGxwTVhya1Q3ZG1oS2FXcEY0Z2s3dlVOWnNLWUthcDg5QjlPTjZHWjV2MnVDeGF4ejNiQlhueVdvZ1pCa0Z3SzdSc2VnOHdlaDd5VkpyeXIwZFNZdUxudm5LdkxuOTlFZA?oc=5",
       ""
     ],
     [
@@ -4812,16 +4823,6 @@
       ""
     ],
     [
-      "2026-12-30T10:41Z",
-      "AST SpaceMobile Stock (ASTS): $627,000 a Day in Stock Pay",
-      [
-        "AST SpaceMobile"
-      ],
-      "FourWeekMBA",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWdmTHd2R2FGM3lWS3ItU1JldFJWU3RiZk14Q2RxNFYyTk9CWHZ3STQ1cUs3Q1J6ZnkzV2xQOWlUc09rZnhGeFdtSGx6dEhOOUVmVlNaV1JJNUZ5NVRJUVpYN3h1TlZqd2pNQTg4NGxFaENtVmlRMWZJTDV4aWYwclJ5Zw?oc=5",
-      ""
-    ],
-    [
       "2026-12-30T10:37Z",
       "India Clears Starlink, Jio & OneWeb Satcom Licences",
       [
@@ -5233,16 +5234,6 @@
       ],
       "Yahoo Finance UK",
       "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ya2dEcTBTU2lPcWpYMHp3bnFWdm1iWVlNVWJnUDdodUR4Q0Z0ZS1hLS1NTU9uaDkxMTRZYmdDNVNSSFFRRGttVE9TV3ZkcDFTMm0xVF9pT1N0WGliWkpGVUJXMA?oc=5",
-      ""
-    ],
-    [
-      "2026-12-30T06:48Z",
-      "AST SpaceMobile Tokenized bStocks Price (ASTSB/USD) Today | Live Price, Market Cap & Chart",
-      [
-        "AST SpaceMobile"
-      ],
-      "Binance",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjcld1ajA1cHg2aDJtNDZPSlc4dHZXdm95a2J4ekRYU2FNUmxQX1RXNjlaTVVIUzhYbF91bUFnR2pHZEdOOFpoM0E2c1IycVYxS0hmU2ZrWjRtUm0yRlhDYm83QkE5TWs3SGFGSXZoR21DQ25P?oc=5",
       ""
     ],
     [
