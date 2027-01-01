@@ -1,11 +1,37 @@
 [
  {
+  "id": "d168a52919a3",
+  "title": "'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXZyYzhYZ0wtY3FwMmM5T2FjQUpNdmFkbDktZVNveUpreXlOMDhTRHp1cXNUcjdla2pIeDdXT0RzZUhieDZHVGJuWFFqdkxSNWNyR241VWpLSC1IWDRXX2JFUWlWcnVsWTZtQklSdGZHeEJ4N3Q4b0VuWldvc0xoNm5WWXUtR3JLMEhPdkdhaTFZY3cxcWZMWUFPakd1YXliN1ZvNWdZbnhja1ZkaTBHeS1KX3ZLQjBfMGJXZWJSVQ?oc=5",
+  "source": "TechRadar",
+  "time": "2027-01-01T02:11Z",
+  "companies": [
+   "Intel",
+   "AMD"
+  ]
+ },
+ {
   "id": "fda3f51db507",
   "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
   "source": "SiliconANGLE",
   "time": "2027-01-01T01:56Z",
   "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "62923bb03010",
+  "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+  "source": "AI Weekly",
+  "time": "2027-01-01T01:56Z",
+  "companies": [
+   "Amazon",
+   "Anthropic",
+   "Google",
+   "Microsoft",
+   "NVIDIA",
    "OpenAI"
   ]
  },
@@ -26,8 +52,8 @@
   "source": "아시아경제",
   "time": "2027-01-01T01:39Z",
   "companies": [
-   "Samsung",
-   "SK hynix"
+   "SK hynix",
+   "Samsung"
   ]
  },
  {
@@ -1316,6 +1342,16 @@
   "time": "2026-12-31T20:07Z",
   "companies": [
    "AMD"
+  ]
+ },
+ {
+  "id": "5c82b25a4de5",
+  "title": "Compare LG K42 vs Samsung Galaxy A08 6GB",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96OVc0QlJuVFpFVXhQUmVKV0Z5cHAyRTRaWUlfV0RNbkt3VW9wSGdkN1JUM1BiZHRxZkF5T29IVFRLTDN2bzVweGVXWVhSSWlrSkJ2dzB5bW1ZOWZtMXhkR0VxaVJHQzJQZ1M4Qi1ZNA?oc=5",
+  "source": "WhatMobile",
+  "time": "2026-12-31T20:04Z",
+  "companies": [
+   "Samsung"
   ]
  },
  {
@@ -3105,16 +3141,6 @@
   ]
  },
  {
-  "id": "914226545f5c",
-  "title": "\"Empower game devs, not replace them\": OpenAI employee shares Astra 6.3 flashlight game",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTW8tNVg1dTJrVF9EcWJmLWloQ2lPc05XR2ozYUlES094MGRvZi1nXzZyUW9yNDR6dk93YnJTenY0b25vT0t3eXV2cU9DQnBRM2g4b0ZpRmU1QnVnb1EwUGZkdEVBVTJFQm45d0tRS09uQVpLZERDOTh0MnJ6enc5V1k3NlRXZ1dDQ2dXRkF4bFh0MUlQN1pTcGUxWW5wLU5lVjlhNmR5S254TGQ1ZnVJSmZFS1d0UExOYjZ4QVMtYWVHMGc?oc=5",
-  "source": "Inven Global",
-  "time": "2026-12-31T16:36Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
   "id": "b10b8a355cb6",
   "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWJ4MDdxcGpoX0c3aV9nNEZib1NYYlZ5Y3RJdkNuRTJuQVZ5MXlLUmd1Q0dPTEgzOEtacllZQTgxQXgxUXVDM2hHOXJ3bXY3TktNQ2xDSnVKWE96Mm9RU0g3cXFQUzAzS3Zyc1VJeGtVVkFjemcyN2N4MmJETzcwMXJZWGRlT3RuQ3RZUmpZUmRvM0ctZFRnS1V6NjY0V1VsUlU3T2dsWlZGakNKTnFJ?oc=5",
@@ -3364,16 +3390,6 @@
   ]
  },
  {
-  "id": "8d107fbb11db",
-  "title": "Intel’s Legal Troubles Highlight a Bigger Problem: Its Manufacturing Strategy",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTEJPV21ETEw0MDE0WG5VY0FiNDJCekZySkVDSS0xd0JvbUFKMl9qYllFOGMtRXBldWVzckJLUjZxRVM4WXU0Ykt5VE1pNkFKUUNLa3hCbkJsd0VsbmFKbjhJY3Vjamt0RC1zM2x3QnN5YWpTZ2VGWWppLVh6ckdTdVd4cEdYLWxfNXVSVFJ2SU1tUHZ4VjBlZ05WX0I1SGtIbktNMGhER25yZmNhWlU2ZjNlTV8?oc=5",
-  "source": "Technology Org",
-  "time": "2026-12-31T16:06Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "100727d36dcc",
   "title": "Qualcomm's Cash Yield Draws Attention as Western Digital's Discount Lures 2027 Buyers",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LT2NFc1lNc3RQWERHbXhmSEVXaXhobTJFaWZGem1uSXNVV0pjaUdjeU1uTEgzWVBKci1tWm1EZ3oyMkFaT1dJV0dWMTJlZ2JFb1BHLVpURnJsRGM2VzV3VGRpd01hMDRRa2haUUhmXzRPWGlYYWc?oc=5",
@@ -3437,17 +3453,6 @@
   "id": "6b8f035ae72d",
   "title": "Titoli legati alle criptovalute, Microsoft, Anthropic",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoZmJoOF9kaUdFaGowdlEwY0JkQ21SbnNDTEU2WVZ0QVd3alRUc1Q2NENFWXAwUzRSZ2l2V29XNk1YT05GdGo1ZEtSc3hoMTU3Y1NfWEZ5RXcxenpzN25vVld2aUdTSEtKaVR1SFNFM0NXU0dGcUhPZw?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-31T16:00Z",
-  "companies": [
-   "Anthropic",
-   "Microsoft"
-  ]
- },
- {
-  "id": "9a585cc52680",
-  "title": "Valeurs des cryptomonnaies, Microsoft, Anthropic",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjQnN2YmpVMF95RE5CRU9GQjUxX3FuNmQ0RVhKZi1pZ1Q4ZVZrbldfZmh6UGRtOEVPaHFKa2JWN0NTNGRJTFZzdi1EOUF5aS1EaWx1U0J6WmFjTGZlekZFdlVWUGpiSV8tcGpZaXZkQ053TjFGQWxidg?oc=5",
   "source": "TradingView",
   "time": "2026-12-31T16:00Z",
   "companies": [
@@ -4764,16 +4769,6 @@
   "time": "2026-12-31T12:07Z",
   "companies": [
    "Qualcomm"
-  ]
- },
- {
-  "id": "eb1b2f3a27a9",
-  "title": "Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former Biden Official Says It Shows 'Urgent National Security Need'",
-  "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSkh3aFVsbFVyNlV0TXRtdzJ0M3FnMXhGd1VqT2xSZ2VBTzVtYXhQcW1YcnM3dURjVThjempSejlPWEVQdkVqNC1uNm9MLTJHTHBCcElzWW1MZGZUZ1VSNGFnV3h3YVFvdjZDd2dwUE5RcjJkcEhsa0VRRkgwLVREcHY3NUhkcWdsc0JFcDlJNHo2SzRyWVR4ci1XTnk5dnRsNGVCdUFxb3dDYms4Z0RGVm1UOG9aVHYtUXVfeG84MFp3eUFIV0hsNjBDanlGWGxlTUVjMFVENk9HdC1ka1lTbVJRTEZXd0xUeW1jUFQ3NTg3dEFjeTRFT19CQzQyck1IbzktdERIUTdGcXl3QWRiNjlJRDNwVDJILTBTdkdacVJySDl0emstR2U1TnZlT3ZfcG16SHEwalRpSWQ2enc?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "time": "2026-12-31T12:07Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -6405,17 +6400,6 @@
   ]
  },
  {
-  "id": "84b6960b61c7",
-  "title": "Samsung Electronics and SK hynix Employees Get 'Contract Bonuses' for Bulk-Buying Unsold Apartments",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNEwwb0x1ZFRwS1FEOXJMX1ZvS1dQT21zY3FGTHFZZFlWbzVYQWFtdU8tc0E3YVhPTUFiZXVtSjI2dklPUkdsU3ljVWs1cUhPcTRzYkd3?oc=5",
-  "source": "매일경제",
-  "time": "2026-12-31T02:16Z",
-  "companies": [
-   "SK hynix",
-   "Samsung"
-  ]
- },
- {
   "id": "0835f0d68d87",
   "title": "Aperçu Carl Zeiss Jena U19 vs Rot-Weiß Erfurt U19, DFB Youth League Journée 7",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0hzY1cxSXBnQVFUUVJNODBuaEhMc2RNZ1JLMzlSTlFVTkRWLVJDRExnMjR5dS1ZZEhEU2tWblFZME9IT2hWM0phR3JubGQ1SmZ3a05aajBaclA4ZEFQbUJVcUN6RUV6UWdLcGpWdjhOaWdyRXNqRnVJaUY5RzZZM2hsX2JYOEwta0ZMNDRR?oc=5",
@@ -7691,17 +7675,6 @@
   ]
  },
  {
-  "id": "314167355a03",
-  "title": "Nova Lake and Zen 6: Intel and AMD May Allow Users to Overclock Their NPUs",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnEwamdGbDNaQms0bFgtN0YyWUtsVE9MNHVEa3dMTWhnbk56NXB0dEQ0cVQwanBnY0FjUlEyYWs0bC1HOGNia01tanRHbXpxN1BfU2tXXzBPM1VjVGdiOG84Z2Qwd0VvcG1lOVRCZnBySmd2TkdMb1RzdjVibWp4WnhyOG9Zc2RRMGJreUVaamtuVFRHRF9IMHVUeWlsM3pvNUlmUg?oc=5",
-  "source": "overclocking.com",
-  "time": "2026-12-30T16:19Z",
-  "companies": [
-   "AMD",
-   "Intel"
-  ]
- },
- {
   "id": "3b3a8139ddee",
   "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGozbVluX0hoNDEwcVJfdHhOSzZsdVkyYU1BT0VMZTdGNGFPUXZscmU4VWxLbXY3VVVoSWJ1RkdHWUJ3WU8zY1NBanNqVDBNcmRIUUxaRlA4czF2cmdoSWViNXNESE1tLThqX0hIaFFWdGVEQURseTlGWW1zMlR2U1Q2RE9pRDhlM0kyc1FmeTloVFYzdGdCbklSZGtGVVZyX1hkTGdMMjF3aUlNcWhfa0c0ZVR1eGFDaGFQajVvcFhBYU1mcjlWY3ZyU0ZBcjI3WVgwdkZ3QzZfdUFucldXcHFnTElCYzBHYU5v?oc=5",
@@ -7886,17 +7859,6 @@
   "companies": [
    "CXMT",
    "Micron"
-  ]
- },
- {
-  "id": "4d676daad740",
-  "title": "Amazon, Intel Filings List Billions in Severance Without 'Layoff' as Only 2 of 40 Big US Firms' Reports Use It",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnUtSXhtWnFkOUp2TGJiRVlDNGdxTlNiMG4wYnpwQ2pINFcxR3BEbGJxbVF3aXE4aEliUXRTemZzQW5qeVV6bzZ3NWZIb2F1blJVVmNGNWcwOVFrNVBLYmtRSVlQMHYydEh4UkZJMU9fZWJoRjV6NW43YjBWUFJ0MkRjekt3ZldSZUFLWmpHSWxCaVZITFFtaE1IUWFiV2JXTDdLRVZxbEwwZVNoZmV4ZnlORFBEZm5CRjNxX3JEdWpGNlFYTTFwenZMb2Y?oc=5",
-  "source": "inkl",
-  "time": "2026-12-30T15:24Z",
-  "companies": [
-   "Amazon",
-   "Intel"
   ]
  },
  {
