@@ -1,5 +1,35 @@
 [
  {
+  "id": "7bb6e30381e4",
+  "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWHJueWIzQ003T1F0NmZrbDFQVC1FR0wyQ3FxUXh3VkNHdG5ZVUxNODRXSFBpQy0zTklncy1XWlBONjQxRWZlUjdLZDNZLWNVeUEzb0Z3ZENwQ19HOVdwQ01qN2UzMlVVT3lDNnNiRWZqSlJqcnNvMC11dGE2bFhGYXRQdDZOUGdkVDNTNEJXeFVwM1pKbmFVTzQzMkRZUjhGVW5KckFzN19FQnNuYUhMQ3FROHhHaXAwaC12bEhzRzJwaFlPTWpOT3hBUE43NUhXQWRHSk9Pb2g0VDAyQko2RjkxNGxibTVaRnBKaHFhb1ltcDVq?oc=5",
+  "source": "The Globe and Mail",
+  "time": "2027-01-01T17:52Z",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
+  "id": "14427413cec3",
+  "title": "Dania Akeel's hydrogen Toyota Hilux at Dakar 2027",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96a3AxaHA2RWxOUmpHMEZwR0dtdFdjaTlYTGI0SmVpaWtjYlNWOW1oSkJYRy1lWTVqektwdU42YXdaNkRJY3ZvOEdEWXNhZDlVaE1oSk1RQ3l0X0NyLXkzNDBrelRXVzRER1FTaWlheTBLdw?oc=5",
+  "source": "tbreak.com",
+  "time": "2027-01-01T17:47Z",
+  "companies": [
+   "Toyota"
+  ]
+ },
+ {
+  "id": "e5b42c5a4de2",
+  "title": "Volkswagen ID.4 UAE import rules, warranty and charging costs",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rM01IU014TlR1Z3ctdDM2aFhLMnZJZVFJMEV6ZjBXZ0xiYjhNQzZiMDZvVkx6VEJ6UE5oVTh2Q0lld05FdUcwUjZyOFFDeEo4MEowSjM1SQ?oc=5",
+  "source": "tbreak.com",
+  "time": "2027-01-01T17:43Z",
+  "companies": [
+   "Volkswagen"
+  ]
+ },
+ {
   "id": "49e087ac0123",
   "title": "Stellantis Shares Edge Lower as Consumer Stocks Lose Ground",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xLTRQQ2Nrd0tac2FxWnRUX1MtR2dkWExjVVBQcVdoR2hHMV9hY0hDamN3QVJ3WXo2S3NjWVZGamhzaFZQVWUtenNxWmVrTmtGTm5KNFZ0akF4RkZrX3FmcUlB?oc=5",
@@ -197,6 +227,17 @@
   "time": "2027-01-01T16:52Z",
   "companies": [
    "BYD"
+  ]
+ },
+ {
+  "id": "e28355bd5c6b",
+  "title": "Comparison: BYD Shark vs Toyota Hilux",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3FCS2dqQTJhd2haSXpldzlnRmdWNVNqNnNWOFFrOHo2V2N5VlJQSWtUc3BkbDR0b0ZoNTlOQmhFcTNURmtNamI0OWNqSFdKY2J5ZmNyZ1c5TFYxekMwbGtDQ0x2WllyV2J6NHlidkQzaGYtRDgtVnU3M2NaRWd5UXdOTQ?oc=5",
+  "source": "Autohled.cz",
+  "time": "2027-01-01T16:52Z",
+  "companies": [
+   "BYD",
+   "Toyota"
   ]
  },
  {
@@ -560,6 +601,16 @@
   "time": "2027-01-01T15:56Z",
   "companies": [
    "Tesla"
+  ]
+ },
+ {
+  "id": "325ff5900eb5",
+  "title": "Comparison: Volkswagen Tiguan vs Deepal S05",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMbzRuODNEQl95NmVaZHR1bk5BclpkV1NVRjRSaWR5R3Z5d2d1ODk2bTUwN3ZuWW1kejdBb2lWOXpaaXRMTk1KdE5pRWlVUW14RFRfbjNlNFExcl9QSTNhNUdLc1BaX1FNeXFkVV9qOEJDMVhFRGsxZA?oc=5",
+  "source": "Autohled.cz",
+  "time": "2027-01-01T15:56Z",
+  "companies": [
+   "Volkswagen"
   ]
  },
  {
@@ -1451,16 +1502,6 @@
   ]
  },
  {
-  "id": "ffa9c5fa1a06",
-  "title": "Tesla Optimus Price: $20K-$30K Estimate, Likely Rental",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVA4NWVMNzl4elpaY0lhNlI4OVltdG5pZ1dTVzNSMFpCSUxYeFEzQ2ozNUkxODJaS3lOSjFncGxJM3FmMF8yYl8yMjJHTU16UUozbGVoaVV2bHJSdXBSczJtblJ0MmhJeFU4WHlKR0dTS0lXOXk2WTdMUHVfajF1dTgtRWZTODFjVXc?oc=5",
-  "source": "shattered.io",
-  "time": "2027-01-01T13:18Z",
-  "companies": [
-   "Tesla"
-  ]
- },
- {
   "id": "4cfb987a2e9b",
   "title": "Modder connects desktop GTX 1650 to Xiaomi phone and runs PC games at 180 fps",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRmJHNHBrYmYybnhPQkZKQ1Q1eGkwZWRnM1RlcTlqWkNpNmVHeTBwZlFsTmMxaWJPdTUta2Etelp1Qzl5SWxqd2RTM0dIQlZpZTFmMUxkYk1rd0JRY29RY0dKbEVheTJZN1U3QlZUMTN6RmNmZ0p5UVJ2Z2xXMG1NS2lZRzdGRTRXTGVJMk5ycURFRlFwS2lMRU5RaGpPdzdHVGhyN1dVekl2QQ?oc=5",
@@ -2297,16 +2338,6 @@
   ]
  },
  {
-  "id": "6f3806f39c88",
-  "title": "2026 Toyota RAV4 Review: A Hybrid Masterclass That’s Better Than Ever",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yMEdiZS1yOTQ4c2szNUZrcGQzdEZ5LXhvY3dxVktEZEZGa0JSVk5GOThtaWNVZkxjVlcyZzZscG5SZVg2RzJxUUtjWk9lbERfeW51Q0FWeWo5R0NXZjh1OXJUM2dPMnZ1dVBIMExvYldFTlhaZ0hF?oc=5",
-  "source": "InsideEVs",
-  "time": "2027-01-01T10:59Z",
-  "companies": [
-   "Toyota"
-  ]
- },
- {
   "id": "9d8e943c429a",
   "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3F0anRGSmpMeW04MmQyWnczb01WLUQyaGRGakVBcUZ1eEYtVFJ1bDVSY0g4bV9kZ3k3RUZEY3l3S09DeW93cGRsZU1hOEc0VDlWYTlSY1Nqb2dtR1h2eGRzVkVaQXp2MlMxWEFnOXNCNDBHbVoyV0J1LXpMQ3pKWkhHeDRkb0VvLXEtMERFZzhpZEtVdndr0gGcAUFVX3lxTE9pTzE0a1dTbkE1clNOZ0dHbEZjbXlMQTA0elhJS1J5LXM4ZWdUNTNBTzdnanctSHhVa2I2SWJhMVdvRzl2bl9PNVRKenhoRWR6ZHRSUl9USXVwN25zZVRxMkp6SHJ1aVB0WFZuZTEycUVYTU8xQ1ZOa2hOMHJMdnlRQ184YmxzM2ZrZWVQTFlMZUxKQlQya2MxQncxWQ?oc=5",
@@ -2324,16 +2355,6 @@
   "time": "2027-01-01T10:48Z",
   "companies": [
    "Xiaomi"
-  ]
- },
- {
-  "id": "a7fdce490005",
-  "title": "BYD posts weakest sales growth in six years as competition intensifies | Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VQ2xybjM2UnV2TXI5aEVWQUJMTnJDVGRybm1qWENkSy0zcE1fVHJKTWl5cGJwSGpraHVR?oc=5",
-  "source": "Howl.Link",
-  "time": "2027-01-01T10:47Z",
-  "companies": [
-   "BYD"
   ]
  },
  {
@@ -2416,6 +2437,16 @@
   "time": "2027-01-01T10:21Z",
   "companies": [
    "Albemarle"
+  ]
+ },
+ {
+  "id": "820b75d401b1",
+  "title": "NIO Jan 2028 0.500 call (NIO280121C00000500) Seasonal Returns Chart - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UTltVUNJaGFNTnVaX3V3TDlSQ1lRMThLR0JvTHFTS0RiWUtmVWZ0ZGVBYTZDQnRCYk9ZQjdBMkQxWHJ5SHhWbjhiWDNtSXFLLWx4VjRhMzktenkxUGRWSjBadm5mZGp5LUpJbGUxYWM0RS1L?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2027-01-01T10:08Z",
+  "companies": [
+   "NIO"
   ]
  },
  {
@@ -2680,16 +2711,6 @@
   ]
  },
  {
-  "id": "bfd9ea4b2380",
-  "title": "Win a Volkswagen Golf with the Sydney Swans",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1dBYmIyQ0dqY2UzOHhPTUxfOXV5a0s2WkV2YkE0cU1HVmFMSlU3azVjeXVYTl83R0djaG5Lb0k4eUNfVGNaNGRfcjY3ZlpiMXFSTnJ3RTU4OHdFU29LTkpMLXBrRTdmQlRldU5lcmEwMUpkbGxsTmxxUmpnSWY1TzhqUGNZNW5mYmFLZXZWNjU?oc=5",
-  "source": "sydneyswans.com.au",
-  "time": "2027-01-01T08:13Z",
-  "companies": [
-   "Volkswagen"
-  ]
- },
- {
   "id": "17f9146c8ca9",
   "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tQnViXzQ0aXZPYzZ4SGpzUXJQb3lMZEFZQXJwYjJNNEM4MngzWk5SZk1VMGR6R2FMOGpubjJfMHVjTXdEVGJJQjBFMEFpbmZ0cUpfaFg0d3dxUV9pazZvS3RzTk56UklCdmFQSVNIdFA1UQ?oc=5",
@@ -2767,16 +2788,6 @@
   "time": "2027-01-01T08:00Z",
   "companies": [
    "STMicro"
-  ]
- },
- {
-  "id": "8b9f970ae140",
-  "title": "Vergleich: Volkswagen ID. Polo vs Škoda Epiq",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pdmdneTNhSXdkdHBleTdTdGJ0V3ZzY25HX0NUSXBiWXgwUXJqZ0tWUzFEUHVxb2ZPckl6SzdkRDc5YjRFblN1TldGX0h0TDdhbVI4NkZSQ1ktVDR0b096QXBMaDFqWk5UZy10bTNNQzF1N1VLNkVfbVBn?oc=5",
-  "source": "Autohled.cz",
-  "time": "2027-01-01T08:00Z",
-  "companies": [
-   "Volkswagen"
   ]
  },
  {
@@ -4879,16 +4890,6 @@
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUl5c1hHNTNHY052ZHZhbUpNS3pmWFpVZkRUVjU1VnNnNXY0MmN0Tk8ybmZZNE1iUHZMZFJsSWpTWURwd2l0ZFRRZDBaZ2dDSE9YdUFfQlhiVUtqNTlma09UUWZoY0VkanFVV2RRWmZiUXh0SG1KUlA0MjF1OE1lVW1GekxMMjhTU3l2ME53?oc=5",
   "source": "Autohled.cz",
   "time": "2026-12-31T15:54Z",
-  "companies": [
-   "NIO"
-  ]
- },
- {
-  "id": "410980fe7359",
-  "title": "Vergleich: CUPRA Raval vs NIO Firefly",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGV4bHZYWElJZThYTU5OQ0czM0Z6azN0ZDdNVjNtZHpCTEpiLTRZMzljT1JzVHlhVmhLbkZwRVF1Q1JZVC1PWFZ6TVJ3T19tN0ktcHdrcDgxazZnYUFydG53REFmR3A2MGhkbzluQ0NCU0M4bERxeHloTjF3RExHdUd5TmptaVZpSUJYdjJRaFpVR0N3RkE?oc=5",
-  "source": "Autohled.cz",
-  "time": "2026-12-31T15:50Z",
   "companies": [
    "NIO"
   ]
