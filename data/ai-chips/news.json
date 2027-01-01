@@ -30,6 +30,27 @@
   ]
  },
  {
+  "id": "846dc1458718",
+  "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcDRPRkRlb2E3WkU4NjRnZ2xzQTZnMWlIbXc0ZWtvSUNCLTJIdkpxdlVXbnR4d1RKTVVNMEM0Y2FfY2RRbnhfVHZheTJNcHBXSWFfZ3lwMXo2ckRvWlBOcncxNkV6eER3T2g3YlF4QmpmeVRFNW1nQTRaQTl4dHZZWUFrYlNzUnZ6UkJBYkEzY3BhcUpMSkdNcnltOGc5WTlHWnpZd3JzOUl5NDV6aUhlWWpNLVVQV1o4cmZpeGJjcw?oc=5",
+  "source": "Nasdaq",
+  "time": "2027-01-01T00:56Z",
+  "companies": [
+   "Intel",
+   "AMD"
+  ]
+ },
+ {
+  "id": "e2a19691481c",
+  "title": "Apple's Record $14.5 Billion Inventory Stockpile Could Pressure Micron's 2027 Memory Demand",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96eEtIMmVTLUJLUHhkREVUcUl1MW16S3VCd2FHLUJtaEZ3UTJNTmJaRnhMaW8zM1Vzamw5WkxzN3pSZGZqY0wwVjY2Tjd6aWkxcUZkeFpKZnQ1dFNtaU1mb2tIMUJUNTl4a2luZmZKTlR6QkxKeWc?oc=5",
+  "source": "BigGo Finance",
+  "time": "2027-01-01T00:55Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "c5c949f580f8",
   "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTc0tRRXRCby1UX0RHcmo1dHRmQ0E4QTl2VVlmV19qUEcxRjVBTHJVQVlvcHg0eFhrcFRXQ1VtWThnR3dEZlZsZkNpcGEzenA4T1Y2bWRQN3U4WUxGRXV5dGhpeU53U2gz?oc=5",
@@ -107,6 +128,16 @@
   "time": "2027-01-01T00:21Z",
   "companies": [
    "Broadcom"
+  ]
+ },
+ {
+  "id": "b58451228cbc",
+  "title": "OpenAI Acknowledges Codex Uploaded Local Code Despite Analytics Being Disabled",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRzBsZ3oxZGxDVGx5STI1eHVyLUdEczBWQ2hHbERhVEF1MVgxb01JbS1WM08yNFY0Z3hoOHREWkQzY1FIdGdlejQtVE9kR0szRC1lSUVDNVFsZzdVRnN1VjBmSEZWQU5kRmJhX2E5VkhKSGZGN05zbF9PTTBvUFdIS1hJdTNmV3VmN3p1M3UydDh5bVp4a1dLc3dZbUlDQ2t1ZXAxN3lRLVNrV3lLcElneXQxRkpkak9obVA1UW01LUZjYU9yZW03c0N6YjFabUR6THRVM1A1bUc?oc=5",
+  "source": "TradingView",
+  "time": "2027-01-01T00:20Z",
+  "companies": [
+   "OpenAI"
   ]
  },
  {
@@ -289,8 +320,8 @@
   "source": "Arageek",
   "time": "2026-12-31T23:30Z",
   "companies": [
-   "OpenAI",
-   "Anthropic"
+   "Anthropic",
+   "OpenAI"
   ]
  },
  {
@@ -787,6 +818,16 @@
   "time": "2026-12-31T21:12Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "ec6606f9aeff",
+  "title": "Nvidia Stock Ends Worst Year Since 2022 as Analyst Warns of $95",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlhxOS0yTVducHhialpEX0htV3cwQ0hfb1ZhZU5hVmRpbWx4bi04dEMxRDdzTzFGclJ0dTBOSUY2M0VNNlZBOXRnaXNOSTVZWXRHZ3hySkF0VVl2d0ZIWnJMREljN2V0Z29ka1hZNlRtczRQSkEwSTZZS0pKc05LOWdCVzkxTExfZHJjTmRGMGhxY24yY3Qzd0NSNVdWUkNoRl9aajBic3c4OFRpNmNrQ0VKX2RNS0Nia0JROHNqbHFkdXc?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-31T21:11Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -3425,16 +3466,6 @@
   ]
  },
  {
-  "id": "59a32ba4f908",
-  "title": "US Rights to Buy 5 Stocks: Intel at $20, Lithium at 1 Cent",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjIyNmRGT1JQcG56MWM5LVJWT3RpVElMcmFGNTd4bjA2YndKdGE0Y2pOYjVFQzRrTnZzaDFFVVl5WEJTempHQXpCSlhZQXpvQlpTcmdSOVFVRTZtXzNPa0NNQ3FEcmRJY3QxZDA5SzhWeDZKeHcxNURsdHh1dW5OcGM0TTJlLUU?oc=5",
-  "source": "FourWeekMBA",
-  "time": "2026-12-31T15:43Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "f556848bee7c",
   "title": "Huawei is putting a 12,100mAh battery in a phone, and rivals are already going bigger",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoZUptb2lYRnhBcmM1bDhJaEEybERmemZVWFh6Z1NSc3Vham5xOUw4TmN1emZoTTRYMHJ3MmsyM2FZQ05xQWQxdnBQV21scFk4QVkyMjByN2MydlNCNFhrUElJWUpPLUVvajhSVnVmQjZsS3llWWNMRW5jUnc?oc=5",
@@ -4846,6 +4877,16 @@
   "time": "2026-12-31T11:46Z",
   "companies": [
    "Apple"
+  ]
+ },
+ {
+  "id": "12f0d6f9789a",
+  "title": "CoreWeave Financing Pressure Eases as Credit Spread Falls to 928 Basis Points",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZjhENWhCZk45bGJxWHM1ZEVqQUI2LTQ4bTZlNUJ5Yk02R2VhUENBQy1RQ2JHRGlZaGJvVVFsbmRmeVlfVGVhdlhZSUgzVXVTX0pWbExLN3R4cl9lNGI0OXl4NnVZa25GM3ZqVEFGcFZneFlMTHdhd2pyMW1nOWFNWXJjdlg2OUJzcVN0N1VHWlllcnNiOU5RRVBVZjFtc0V5QXF3WUVCc1hqVU1lRzVUSmdxek1FS1pwVkFPanVrbnc2OE55V05WajYtei1oUHd2QnVRNDk3MA?oc=5",
+  "source": "TradingView",
+  "time": "2026-12-31T11:45Z",
+  "companies": [
+   "CoreWeave"
   ]
  },
  {
@@ -6980,18 +7021,6 @@
   ]
  },
  {
-  "id": "cbac9c6c662d",
-  "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV1N6LWFpYjRIcTY5bDlOMHczMnRLUE5QdGZDOTVwcEdfdXl0dDZJM09faVpCTWItekJEdFRJRGpkMGNWSEpLZmdLYXZ4RXl1QWl4a1NZUFRfbUtXVHNYd3cxUVhWWDlIUklibWNtMkRuWWcxV01hXzJVamxNZkVOQXN1RG5PYTBxbjBoQVZVc1lIcmdab1V3TFZ1LUQ3WDhjckNTZDBMQkRlU3RMRDd6OFNlcU9YMl9pQ3g0dEE3aHFJa1EtbkJuUHRVYm9KcTZ3Y3ZNN1dpbkJSNVpLVFJuR1lwMVR1bU83bmFZMG9tVHBSVnpxQWNoTkRtUE9VcElHdzZNeA?oc=5",
-  "source": "The Globe and Mail",
-  "time": "2026-12-30T20:01Z",
-  "companies": [
-   "ASML",
-   "Micron",
-   "SK hynix"
-  ]
- },
- {
   "id": "039a6121a6eb",
   "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNamhCYTRyYmdxVEx0ZEtmWnZjUnFXYWg1SDl2ZWlwb29sR2YyaFlQNmNKeUZqOXdrcHZXTzFQUm5UVlRybk9QdmRlb0ZodlhUaEMwUEhZOUF2cE54RmhKQ2lBQmlaeEFyRlRxZHhyOXRNd01jYWtIWm9PcHh3SFp4V2U3WjN2bGlVeFJIZkgwSFhublhoQUdoQjl1b2lRZ0JPVGl4Zk1JUjVjRncxYnpSdmFtZ0xOVXhiU0N2TTdiVGFCNFJFUHMweGZhVXBnRS0tMXc?oc=5",
@@ -7775,16 +7804,6 @@
   ]
  },
  {
-  "id": "8c1b1000ee48",
-  "title": "Why is CoreWeave stock sliding today?",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnNWQ0VBR2o5WHRRWXNMU3pycDQ3U0gyYUExcVBpSmRjRnFWcEdhSTdMVmNmZHZNcUs1eXN1M21ZQ3hIUXhKelZQaS1RRU5KZTZEdjNFeXV6QmVWS0w5bEpYVk4yOUUySWh1TWhwVGVQZ191Nm9DdUJCWHhCa2RUOV9VRVpDRV82RUQxZVJFaFZCMGRKbWR2dm8tWUIyUG8?oc=5",
-  "source": "Investing.com",
-  "time": "2026-12-30T15:47Z",
-  "companies": [
-   "CoreWeave"
-  ]
- },
- {
   "id": "395f0ce47ad9",
   "title": "Dear Lam Research Stock Fans, Mark Your Calendars for January 1",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1F0Ul9WakRmM3hqaUNTUmg2OERGcnZtMkxNUVB2SmoyekcycXR4M3pzTG9ySmFWVklqNE9qNTROcjA4bTdTNW01RkFTdkt4aGpWbnRjeHlHTzNyT0JxS0IxUE5EcU9NekNfVVRrbEgwMTYxb3dKa0dCM21NdEdIU3RlbWpoVjJfVTFMbXhMUW5jN1E1T2VOWG1Day1welhVSURQUEYzSG5jUQ?oc=5",
@@ -7930,16 +7949,6 @@
   "time": "2026-12-30T14:20Z",
   "companies": [
    "Applied Materials"
-  ]
- },
- {
-  "id": "a6727ccd2a8a",
-  "title": "Advanced Micro Devices, Inc. (AMD)",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGNVUFBzUjdqRHRITDNqUWZVcGY2bS12SmVpeW5uYTZrUmp6SlVsRm9CVk5TLTB1NFNaNVI2aUNjOTc0MkR3M1NiVHRjeExtQzZfWkxGdmFsSkNNbk9zSmZheWpUWHdvSjg2aTA1ZzA1Q2c4Q2JTY09KSVlqd2VTcGlQUDVHTkx6RWphQmxkbVU?oc=5",
-  "source": "Yahoo! Finance Canada",
-  "time": "2026-12-30T14:20Z",
-  "companies": [
-   "AMD"
   ]
  },
  {
