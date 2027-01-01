@@ -1,13 +1,23 @@
 [
  {
+  "id": "573f461d2668",
+  "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZ3LXB5TjhPSXFkcnVNaFpxQ2FoZUo0VGJpVlN1YmJ4bkVLUjdtMVlGd2F6US1WWXloaDZZeEN4Vmt0U1Y1RXZtcHoxVHhoMkJIcmhkSzRIRW05a21BU04wZVVSMXRUQVEzTC0xamRvMHF3X1FMX0dxNzdaUTBjZ1U3VTlSRXljUWNEcXp2cGxrTi1HRWNvbjVtZkN2Ny1qVXI5ZFZxMkRjWEw5aXd4dldfVDg3UQ?oc=5",
+  "source": "France 24",
+  "time": "2027-01-01T14:33Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
   "id": "2ca5fd51cfa1",
   "title": "Apple Reportedly Agreed to Samsung’s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron’s Phone Memory Pricing Holds",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa0U4Mk94ZHpRUjY0eUllbzB3azAxWG44TXo1MXVVcWRmZFRnUnlKYVRMcFpzOUtQYXp2VDhXZmVUVVZMX18tcUplMG94R21uc3lLejA4SWl3NkF5bkJySzRBd1hjdEpRVDYzUU9hejNnVEhuVzBhbVBGbUNEVEtNSXVQTTdtNkVIejBpeXdxUl9OZWsxN2pEVXN5NHRGYXBjS2hpVjJlTGRDa2FGbktuN1NZVHljRFZIMTNvUFBKLV9yRmlJT24zOUZaUGFlOWZQTVBibFJnS1RoWGRLb2R1YTQyb1JsTkFZUXhN?oc=5",
   "source": "TIKR.com",
   "time": "2027-01-01T14:24Z",
   "companies": [
-   "Samsung",
-   "Micron"
+   "Micron",
+   "Samsung"
   ]
  },
  {
@@ -58,8 +68,8 @@
   "source": "The Times of India",
   "time": "2027-01-01T14:15Z",
   "companies": [
-   "OpenAI",
-   "Anthropic"
+   "Anthropic",
+   "OpenAI"
   ]
  },
  {
@@ -131,9 +141,9 @@
   "source": "Tom's Hardware",
   "time": "2027-01-01T14:00Z",
   "companies": [
+   "AMD",
    "Intel",
-   "NVIDIA",
-   "AMD"
+   "NVIDIA"
   ]
  },
  {
@@ -235,6 +245,16 @@
   "time": "2027-01-01T13:35Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "4a6b6127ca92",
+  "title": "$1 Billion Google settlement gives schools, parents option to turn off AI search features",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcXRrcm9zR2V0YlRrTFBid0pvdGMzcmVWZmczSHNBZWhENFpwOGVNZ19iSlUzT3U2V2xudHU1UU12NVhzV3d0a0xUYjRGdnVDRU1FTUdiTWd0OGFJblRVSmFsZ3poYlFlU3RLNEdwZ1hUVU10Um55YVVoMEl0aU5fcmt2dWFrc3YtdjJLc2pmWkdzS0tpazU5VjNtRm5QVl9JU3dZSmh1bEJ5WVJ5eERzejVvem95MzN1N1lWWWR6U0o3cWZVaUhBMVNOVWE0T0E?oc=5",
+  "source": "KSNV",
+  "time": "2027-01-01T13:33Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -359,6 +379,16 @@
   "time": "2027-01-01T13:06Z",
   "companies": [
    "Apple"
+  ]
+ },
+ {
+  "id": "5c8ad796e74c",
+  "title": "Galaxy S27 and Exynos 2700: Samsung partners with Note AI to boost AI performance directly on the device.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWIwaEV0R2RkRndaZVlqUzBBSFhpYVZlQWdIUmJUVUNMbW1GZnV1b2F2NGwtV3V4SHBnNV9laUNZQWh5cmJNMXd3dDdHQXQ3YlZzTDhVaHJJaGY5UUxjbjNaV3VsdHlYbkxZc2lUZFV0Y3VBbDJJWUpadUJSRU02cDVrTDVzSmtpcG1OV2tLYWRybHlDbUNZWWZXVGtsWnBtc1g3R1dVQVpNQmpyV3dQdWZNVVFFRGl0aDdOWQ?oc=5",
+  "source": "Vietnam.vn",
+  "time": "2027-01-01T13:06Z",
+  "companies": [
+   "Samsung"
   ]
  },
  {
@@ -3163,9 +3193,9 @@
   "source": "GuruFocus",
   "time": "2027-01-01T00:28Z",
   "companies": [
+   "AMD",
    "Intel",
-   "NVIDIA",
-   "AMD"
+   "NVIDIA"
   ]
  },
  {
@@ -4343,16 +4373,6 @@
   ]
  },
  {
-  "id": "9870d9b7a783",
-  "title": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96eEI2OHdvRkY1SGUzNnI0dnhtNlJrb2NTZEJRbHk4VmJRX1o3R29tOExheS1aNDFrM2tuMkdwZWQtUUlvY1RrVlAxMWw3YjZQS2J4UWFhVGtjVXFDNzF6dVRCVTRnSFBkR3d1SVFKemtteGtqLUtXeWJ2cw?oc=5",
-  "source": "Mashable",
-  "time": "2026-12-31T19:07Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "98d51444881c",
   "title": "Micron Pins Next Leg of Growth on Humanoid Robots as Memory Stocks Slide Into Year-End",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBORXZxR1lVTUxmWjdzS2p3VWZmYlNidGh1ZlBuZXhGUWV1QnpOZVZvTGlIRG1kLWJ2UG9qbWtwa1ZMYWQtUzlrTXlrV3RjV1FHd1M3cjlpczU2WnQ4TGo3UU9SdmpIbkgtalpUSXprREJJelBWQXc?oc=5",
@@ -4422,16 +4442,6 @@
   "time": "2026-12-31T18:53Z",
   "companies": [
    "Huawei"
-  ]
- },
- {
-  "id": "0f1b8324d710",
-  "title": "Google Virtual Q&A with Alexis Bonnell: How AI Can Help Government Deliver Better Outcomes",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1JycFJib3JIVlRpdG5INmF3VjhleTBWOXgwcVV0bGVEdWJtR1JaZ2xqcGF6OGJZTkxTandGZ2VrazV0WW13Y3RKd1FhN0l3ZHVHeXQwTlZoM2lCcDV1YklISmREcGxWVk9vMEZ3QmxxakhOVUJQT1Y2ZU9SZWhFc2xJVzN5Zmw4NTNTSmhDLWtzbnlKc0E5RDFsT1pZNTFZS3h3QjBsTHh6U09yczdnNmpmaw?oc=5",
-  "source": "GovTech",
-  "time": "2026-12-31T18:53Z",
-  "companies": [
-   "Google"
   ]
  },
  {
@@ -6388,17 +6398,6 @@
   "time": "2026-12-31T11:45Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "a00e20c33e60",
-  "title": "Nvidia and Samsung Electro-Mechanics Partner on Chip Substrate Production Lines",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yaHowVXI3SmIyb2tUa283a0oxVXVQb1RBR2Q0NU4zaThqblZqd2lYazFWbW9LWWllWXkxNGFERDlid3RpVFF4eVctQmx5U1lnTkQzdHpzZEs?oc=5",
-  "source": "TOKENPOST",
-  "time": "2026-12-31T11:42Z",
-  "companies": [
-   "NVIDIA",
-   "Samsung"
   ]
  },
  {
@@ -8746,8 +8745,8 @@
   "source": "Kalkine Media",
   "time": "2026-12-30T11:32Z",
   "companies": [
-   "SK hynix",
-   "CXMT"
+   "CXMT",
+   "SK hynix"
   ]
  },
  {
