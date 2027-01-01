@@ -1,5 +1,45 @@
 [
  {
+  "id": "6a0a754253ac",
+  "title": "LeTourneau University president discusses ethics of AI development at Anthropic summit",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2lwaXpXSDFnY1N4RUE5WTNvc1RIV2dLLUZmUW53azROSnZTRE9sTEtTalF1djhTVDhPSlpkUEZVOFctSlVaSm16RTg5QlJRdTFuZFJwZlZfVTdjTnFrZGJZWXRhOXRGdGZYSzh1NmF5d0o3d3ZPMnJKVHdXWHktQ1hCV3l4ZHBFajN5Z0pZUE5OR09zdnhpbXA1MmJQMFJoTXY1dlhaYWcyTkhWbTlXX0pTc0lFZW9KVHZuOU9IX20?oc=5",
+  "source": "Longview News-Journal",
+  "time": "2027-01-01T11:47Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "1da18540a822",
+  "title": "SoftBank Raised $7.35B on Intel Shares It Bought for $2B",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZ2h6aHBUTjdZSnhYQWt5NkVvZWp3NS1rdFNydTEzYVFzbzhxTG91NG9iM21sOEtVN2wwQlA1U3UxQWRrLTI0Q1MtTGJDQzFaMW04dGY4aXNZYVNBYVdZYTZwNEQydmJZcldLd2JvSC16eE0?oc=5",
+  "source": "FourWeekMBA",
+  "time": "2027-01-01T11:39Z",
+  "companies": [
+   "Intel"
+  ]
+ },
+ {
+  "id": "a0568ffc65cd",
+  "title": "Forget ASML? Peking University’s New Electron Lithography Teases 4nm Chips For China At 532 Wafers Per Hour",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGRGVHZKbFltUUI5aE1iTmpYZjBzcllMTE5iVW1taURxWF9ndVNQVnhfa0hUczBHLWFUcXB5cDRueVk4UHNobjQ2YUJobl9pckpmV2VhTHhka05IcFhOT1FkYmZhZ0szSUJnejMwOGJaM3F2NUx4QlVwVUYwN1RpaElyQks4Ti16cm1wb0Rqelh6a3VjUmxSZlN3dURVV2w0SF83WXFudE8tRmJ1czFOODhwcU5pY0VaaFBWa0h4c0IxZ0k5OUHSAcsBQVVfeXFMUHZobTZpNFpRbkxMZU80RHhzQUl4LUpjMk1QX3JGSDNDdmFkc0VVUVoyRVoxanFZaldhUGZ6UWdlZGh0bXBNLUt2ek8xRENwSl9wS0VBZWVaUlREVHA1MU1vZzMyTm5odjM4S2N3WGJ3cDROeS0tTkw2SS1sTmVZdlB6OUNlR2RZdHo1Tl9TRUt0aUpZcGtOMk52Q2VMcXpKT0lTSFh2ZXFuVUhKakQ4ZTFna2FVZTBFQjA4ZVpCVThqZXd3dGZPZWVPVVU?oc=5",
+  "source": "Wccftech",
+  "time": "2027-01-01T11:34Z",
+  "companies": [
+   "ASML"
+  ]
+ },
+ {
+  "id": "4d68ecf09d54",
+  "title": "OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding”",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmVpRkN1QWtrbjMzZFhqdGNNanU0cnMyM3gxelF2SlN2ZFNrVzl0M1BKVXFTOW5LMmppMDdydkVZUjhEUC1zYldmMXRvWGRjX2FfMDVUVTFGMXVpaGFoLWl4bmhhTEZPZGJQOUhDZ3JwbkxyMTNMdlN3eW5UWlI1WEtDYTZiUVNRaEVJdkNZUmM2ZUFRc28wS01EdnhCYXpyMjZUWFBkaTl4Q0g5WW1FVmZOTFg?oc=5",
+  "source": "Technology Org",
+  "time": "2027-01-01T11:34Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "10606e55fd40",
   "title": "Apple silicon speed test: Every iPhone, iPad, and Mac processor compared",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxKSUdnRFNmWmxWNW1GcW9oT2FlZ1o3LWRTMFVVQXFwQkU1U3JzNmtPSlMtVWI1TTZHbW9vZkpKOVE1WXhNNFAwZTd4Q2xlOG1ZTEZMRFBKX2RsMDF2TnhPNXJsTEJXdC16LW05YmRyZ3ZuRmM5NkRIQmJZd21QWWk4TFZ3NFZfcmpKQkF1NjhNODJoOW5tWVZLSDJyUQ?oc=5",
@@ -16,9 +56,19 @@
   "source": "TIKR.com",
   "time": "2027-01-01T11:30Z",
   "companies": [
-   "NVIDIA",
    "Broadcom",
-   "Google"
+   "Google",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "ce51aa21c38b",
+  "title": "Intel Arc B580 Gains 44% In HITMAN 3 And Up To 40% In Cyberpunk 2077 At 4K With Intel’s New Jay Shader Compiler",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90QXNGQ3NMQWVfcFJudThYcjZJemNjVmlIdnJwZGJVSF9hVTI4Wjh3alJlUHY0djlENXNrUkw0RHF5clZqN2xTZmZlYmY5WEhQSjN4bUJib1dSOUFXNTBmMEd4T0FqN2Z5RW5KT2FnVGVfQzM2Qk1GY25R0gF_QVVfeXFMT05OcFF1VWdQdWRQVno2UnVLQWpIalBHdkVoYjBoeWR4RUU0dGlSTDNwLV9jX2EzeldndDJXblY2MHpHdV9iYlQ5S3l1Vmg3a2ZLbXhjR1FwZlJmLTlTeDJUSXdRb3lSMGtOaGNmY2FXSnp6dkRnRVlSRWZQU0hIRQ?oc=5",
+  "source": "Wccftech",
+  "time": "2027-01-01T11:29Z",
+  "companies": [
+   "Intel"
   ]
  },
  {
@@ -50,6 +100,17 @@
   "companies": [
    "Apple",
    "OpenAI"
+  ]
+ },
+ {
+  "id": "1f04e8713a60",
+  "title": "OpenAI’s screenless device with Jony Ive, Apple’s first smart glasses and Meta’s $299 Charm: AI gadgets t",
+  "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNmllU21tb09BODJ3c3VOY0hKN2lvWG8wMnI2aHdJMVR3aW1rd09Xc3JJSVE4cy1qT3Q5b2VfN3BSMTA3cThZWFlsVjBkQzNOTjRTSTJHdW1CVWFkR3BtOVg5TGRQZEh4NVFmMjBTMlZobTNKUGNMUS0tWTdxLVJxR0lOSkt0aDA1cXdiZ05PbkZ5Q2JpUmlTbkk1T2VfZGV5bXNVQS1QakxsZml6Mnd6T3BpRld4RmJ4dHBxVGRicEVmaE5OMFNwVFlIRF9MaEtHbnVTZVllN19xWldWWHBWSElUNFpRS0hPUWxwYlNqb2t6LWZDZVZyNDZlZmVCSlR1endsUWRKblVRWTlMS0tRcnBSMF9uNHJRWVRvaHh6N1pqbTBqdGFLVjdyZmzSAbICQVVfeXFMUEhBdGtMSmtORHM4QjNrVjhZMU5TRVdpU3o3QjhiY0NYejZENFdxZXJYU3JyTXdTcXJMamx4c2JEOVF0NHNtWTRpSjI5RlZHZ0FMdER0WlFYcGVmU1hrazh1U1MyYXpvTUFad0xnMmFsR2V0OHI4M0FNdDJRVkpUZFVDNzBfeXdZVHIwSVNYSXE1WkRhZHhKUEZvT0FLc2VSVnkwUDYtWW9QdDlsTE42ZndFdklaSnVLZl9Ld3FGZmtEUDN4d25sclhrUFltTXA3VU51Z21oX2FuaXUwY1J1R2p0eWFKM0l4TWhaUVl4Z09IdU16SVE1dE8taFVMZklfVm9ycWNqYk1uVm1Ec2ZaUldGMWZRanF4bGJZeHZOdDVZRlQ1OWZxaE55U3RtUHRDdUZn?oc=5",
+  "source": "The Times of India",
+  "time": "2027-01-01T11:17Z",
+  "companies": [
+   "OpenAI",
+   "Apple"
   ]
  },
  {
@@ -113,6 +174,16 @@
   ]
  },
  {
+  "id": "11e2a89d2ea1",
+  "title": "TrendForce sees memory prices cooling as Micron leans on HBM and long-term contracts",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXpnMGg3MVFVSTRqYkt0RzhVUVkzZkRMbUV1Q1hJWWhRRWFoaXdRYnBoaDZXVmQ4bWxBUnBUVzlQcGIwai1KTUhrTTFQeFhNTW5iRDJSc1IwTTc1cXVZd0xiMktfWFVJTk93dDIzVE5oZ0x0NVJtNW50S25ZdHJNcXBzSXpDNnpoY2FKMzhXRVVHenZaRmRSVWp5U1pLS21rUG1mMTBTUS05NnQ5VHdR?oc=5",
+  "source": "PrimeXBT",
+  "time": "2027-01-01T11:01Z",
+  "companies": [
+   "Micron"
+  ]
+ },
+ {
   "id": "5ee7a5a5840c",
   "title": "Cancel that Office subscription and own Microsoft’s 2021 Pro version for just $24.97",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWFpSXBxYVZsVm1jTHVJcFlRV2FBYVNCc0hSWWQyeHg2UzdDSkFEVUt4anp6a2M2SS1yLVFCc1VkY1dIVTluckpOZjZaNlFwaVRQY1ZiUUVDVzh6Q3JsR0wzNHZibmtZWlR2WFBXMnBEZHBwclVVemNBUU9kZXcteHN5SEt6SnZFRFV4SnF1THJmcEEtUDFMeENzQ3V4c3dQc0l5MjVNYnRWcTAtVHdvTVdJSC05U0NYZ3BPZjNwRFNlRmFoWmZFeDZyUTNsdw?oc=5",
@@ -138,6 +209,18 @@
   "id": "cb10a09a1d86",
   "title": "LG Electronics Unveils Onspire AI Mobility Brand for CES 2027 With Nvidia, Qualcomm and Google",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVpIMVV6S0NrLXphTEtWd080azhvbVlqYmtiRUl5V3lzVndNZm50dTVCWGpvTi11djE4akdGYnd4allkLWgyOVNkaTAzSXNweWx6aEF0QldKMFh0RmNrZm1KcUJEeDRORTFsSU5ZMmRNcm5RbXhQbmFILWItamNPUmNRdjYtbXdKLUFCSEQ1OUVGRkNRald4V2ZveUg3bXR3d1E?oc=5",
+  "source": "AI Weekly",
+  "time": "2027-01-01T10:58Z",
+  "companies": [
+   "Google",
+   "NVIDIA",
+   "Qualcomm"
+  ]
+ },
+ {
+  "id": "408514e3a480",
+  "title": "LG unveils Onspire AI-vehicle brand with Nvidia, Qualcomm, Google",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUy1zeGxvRGJ2QWZQeEJtajhTSDdpczFoR29SR19IYVcySVRvRGoxVkN0YXY2VThpcXdYYnk1ODhIQW9NNHZEZ3VXSGFVSTlWaHpSSTB6TlMwNzgxR3VneFZkZzZvcWdVNElRRDVZemJZRm8taXB4RDhlSTNYUWVWazhDYndmaDRBbEozRTlnNXJ4RVM1?oc=5",
   "source": "AI Weekly",
   "time": "2027-01-01T10:58Z",
   "companies": [
@@ -1334,6 +1417,16 @@
   ]
  },
  {
+  "id": "4d31be7aec6b",
+  "title": "Operating margin % of Dell Technologies, Inc. Class C (GEM) – EURONEXT:1DELL",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTM0TWsyTURlbmpWTWQ5Z2wzM09EU29MdGljSWEtdWFKTXFKSnJpWDFtekQyNjRzajlxZlNJY2pMYkVnWkhEQUozc2ZtVU9oUHNvOWJoY3ZLX2swTWlMY2pYMnJiNWZwMzBMRHJvd3ItM2IxaDg1XzlmWHU0QXVrWS10U0VReUVQN2tya0lNcTBnc0JsODBHVllUQXdnaTNBaUQw?oc=5",
+  "source": "TradingView",
+  "time": "2027-01-01T05:18Z",
+  "companies": [
+   "Dell"
+  ]
+ },
+ {
   "id": "82d546daa998",
   "title": "OpenAI Disables ChatGPT Desktop Feature After Git Diffs Sent Despite Opt-Outs; Windows Impact Unconfirmed",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmRKLUtYT2pWZ0pGZDdOYjk5Wk44b0hDOHNsa2tlXzc0QVRXaHg1ek9xMXZzS1ptWVFmdEFWQkY3UWJhaEpQTGs4R3BVZF9SMHBXNkZfallJWUhJYk9QRmJsT2E5b3B4YVZXd0NWQTh6bVlrMU5MbF9tai1XMUNnbmExQXFsa3BUMjZZR2djUTh5aGVWNzFQSUNPbFY5TC1VQ1dNaDZta2dpUXhObEJkcm1YQTNqTTdaRmRXamF1TGNhTDRPdzM3ZUpxX1Vvd3hidlhRdTFITUNWQQ?oc=5",
@@ -1526,16 +1619,6 @@
   "time": "2027-01-01T04:23Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "f74661d7d3e0",
-  "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
-  "source": "Investing.com",
-  "time": "2027-01-01T04:22Z",
-  "companies": [
-   "Anthropic"
   ]
  },
  {
@@ -2224,6 +2307,16 @@
   ]
  },
  {
+  "id": "cd3b4ad64c95",
+  "title": "AMKR Stock Gains After-Hours — Amkor Doubles Down On US Chip Manufacturing With $12B Arizona Campus Expansion",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX1FMUkZmd25kemVSdENTYWQ2MlFRMVlkZzhoS0hva21vdE9iaGtpc25rUE54enRWbzMxZnJRUWZWY01YXzlvQWVEMllneWxkTndaZ0Mwbi1udmJBblNZdUg0b1Bzdm5SSVZIMXJzMlBrVDVaNjBMWXdxcXdfMkJqUEJhSTJUUVpIRHZLQW9rYkNXWVZ1OTVYTVNjSlBpSFNXbUswSUNPN19hTEplUTd5TUQ5dEtaSTRxTFJaVEVsTzNxRzktUHhsa0Fqd1E?oc=5",
+  "source": "Stocktwits",
+  "time": "2027-01-01T00:07Z",
+  "companies": [
+   "Amkor"
+  ]
+ },
+ {
   "id": "119e9f1756c0",
   "title": "Hyperscale Data's Michigan Site Adds NVIDIA B300 Servers as Shares Slip",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MbVhOSTU0X2ZFdE56MVhlZk01R0FtUmt2Ui1YMTdsQ3Bhck5xeGxmbjJ4YUp5OVM1TEV5UjhWQ0pGMkU1Y3JyT09zR24zOS13d3YwX1VSay1zbHBPLTVsQjNqNHVkR0NmZEZKMERQSWZJbHZyZ1E?oc=5",
@@ -2303,26 +2396,6 @@
   "companies": [
    "Apple",
    "Samsung"
-  ]
- },
- {
-  "id": "cc889305e357",
-  "title": "OpenAI Cosmic Censorship Claim: What Is Verified (Dec 31)",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalN6V09aM040WS1xSkZ0NjdvNjZmSFNXbU9tTzlzMWl1WU0zbDd2azJMNENGd1U0eFFOUmJzYzk3Tm85WDhYZXVhTExaYkhrbzllempELTRfaXBZdlFFbmlRVHRKaTVKejNTUGVaNUFGaDZHU1AtTy1oSFBiUGRtcXEzUzJ2WFlaWTdEX1JvdVI0NkRyTFVFTm1IUFhBTkhGbTdCSWNpVnVMZDV3Rk5OaXBmQ3Etb3ZoWlBj?oc=5",
-  "source": "explainx.ai",
-  "time": "2027-01-01T00:00Z",
-  "companies": [
-   "OpenAI"
-  ]
- },
- {
-  "id": "d1866e1fe653",
-  "title": "OpenAI will fund 14 more Axios Local launches. Who pays to keep them going?",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1ZHd25XdnBWa3pyNnJZX1RiT1NaczlNaXpkd3RFVVRfdl96bXVjbHRPTk1WSGYyNHotb3FUNUNtX1lpR1d5MW9sTWU3azJLSTJXUEhCVFI4dzdmTlVlNEVyTUlsQ0RJN1ZWTlVPMjdhRFhKRVVzOFZ2ZnM4NUsyYmVGRXQxd2xLelJpTGpzNlVGZ2pNUHdIYWlYYlpYaGNnR193d1d0ZFljY0ZjTDNuZVlaMHMwUQ?oc=5",
-  "source": "Tomorrow's Publisher",
-  "time": "2027-01-01T00:00Z",
-  "companies": [
-   "OpenAI"
   ]
  },
  {
@@ -3153,16 +3226,6 @@
   ]
  },
  {
-  "id": "ec6606f9aeff",
-  "title": "Nvidia Stock Ends Worst Year Since 2022 as Analyst Warns of $95",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlhxOS0yTVducHhialpEX0htV3cwQ0hfb1ZhZU5hVmRpbWx4bi04dEMxRDdzTzFGclJ0dTBOSUY2M0VNNlZBOXRnaXNOSTVZWXRHZ3hySkF0VVl2d0ZIWnJMREljN2V0Z29ka1hZNlRtczRQSkEwSTZZS0pKc05LOWdCVzkxTExfZHJjTmRGMGhxY24yY3Qzd0NSNVdWUkNoRl9aajBic3c4OFRpNmNrQ0VKX2RNS0Nia0JROHNqbHFkdXc?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-31T21:11Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "69c83ebd4703",
   "title": "Microsoft AI Chief Outlines Key Predictions For AI In 2027",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWJCX0RmdjBEa3FlRWdPbjNQQ0hMSVlUWEJMMXpIVkhEUTVJSlh0QzhXd1hEVmxNY0JoUjAtaVJhYkg0Rk03Qi1GZ21LcVZZOE9sdTZlT0p0cHZqdGdxdFB2ajJqNTZua0MzMWUyazNMTU0ycHk0aG1aX0U0b1FEY0MwWXZWMW5HVUJn?oc=5",
@@ -3625,16 +3688,6 @@
   ]
  },
  {
-  "id": "6fcce13b5c33",
-  "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTM3WGVLcVdtOGVrdWV2TFA2RkRLTHlRWWFPbkhrOWVhU3FvTUZrMVNVMHd3X244SW5DSmhQbjNiQ1puVDBfdGItTkpvb2VNUWJNWkk5bldYcVR3VFpoUkZVQlUtTWwyYkV4b3NVVWczdXhVZkNselUzSzRBRFkxNjJGU0hMNWpDX2gwZUR1TWo2Nmk5VnUwNVJxSGpNdw?oc=5",
-  "source": "Yahoo Finance",
-  "time": "2026-12-31T19:15Z",
-  "companies": [
-   "Intel"
-  ]
- },
- {
   "id": "14e161bcf752",
   "title": "Qualcomm To Reportedly Conduct Global Layoffs In Performance-Driven Overhaul",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUJGSDAxMVo4TWhycU96SW0yU2NuQVRWVVE4S2p3aWVVc1JBS0E0MzdIQ0s5OVk1bXR0SHQ2Um9zdHJKVnVDell4S3ZPbXdPN3BUVkg4a2F2bmN5RGZwTVlSSjBleERnQU1wZXY5R0Q2el82ZUxaWm1GT3pUbkc5RElxbldMMG43ek9RRHJ1T0lDWFJ3REhPTThnYVBQWW9uZkQzSXNNaUtEQ2RQUWd6cVYwOTVKaktUTmw5S3ZZaHd6SWF2UHlFRWxzSnNETmdqM1pLZWxobw?oc=5",
@@ -3715,16 +3768,6 @@
   "time": "2026-12-31T19:00Z",
   "companies": [
    "Apple"
-  ]
- },
- {
-  "id": "ead0c368c86d",
-  "title": "Intel Stock (INTC): $1,000 at the 2000 Peak Is Now $756",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vcWxNM2RhRG5ZT2wzZVEwSkplaGN5UV9fSkZjSmtTeU9nZGlJWHlJdmxNV1FKa1RWc0NzZzloMUZsY0EzRHBsMnlDUTlPZEV1bVhpZUp1UHdQN1ZLYmpWT3QycFFUOGh0UjFaZXk4V2hZUTB2T0U0VkxwUQ?oc=5",
-  "source": "FourWeekMBA",
-  "time": "2026-12-31T18:56Z",
-  "companies": [
-   "Intel"
   ]
  },
  {
@@ -3898,6 +3941,16 @@
   "time": "2026-12-31T18:13Z",
   "companies": [
    "Broadcom"
+  ]
+ },
+ {
+  "id": "b595bf4e6ef8",
+  "title": "Amkor Technology stock hits 52-week low at $28.94 By Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2hPbEg4Z0VHdWVuSTFweWx3RHRIOUhTQmJ6VDFZZFVtd0JiOE1QdjJtQ2NCeW9Xc3Awc0V5ZFhZOEdocVdYLXM2aXVGaWpRQmtLSlM2SWdBXzRuYnpVaGRVbFg5Znc3eEN4QmV2ZHZxeUlsZEFWRVJlUXlIbjNTR2VjdFNnYmhEdUtzVGhERU9QYkJ2d1BXWTFadkYwdWVYUk5oQ3h4cThwMVk?oc=5",
+  "source": "Investing.com Nigeria",
+  "time": "2026-12-31T18:12Z",
+  "companies": [
+   "Amkor"
   ]
  },
  {
@@ -4881,16 +4934,6 @@
   ]
  },
  {
-  "id": "27d747078c3c",
-  "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2tUQjlfSWc0Yl9RS0o3VnkzVDVDRVVMLXZ0NHhiYVFyNW13TnZjNlBGNHhKRE9ja19NdncxaDBidk81aXRMaXZFU0pzRFZja3F6LW84UmtyWF9tV3E5YmpMbEpfamxIT01GaHJuLTg0MnRQVXdZMllQeG5DYTZsc0x2c0Njcm14WERNX2Q2NmVHcWlLbThjZm0tblRRVVdLaVZJNjhibDVVNVBpQUpzUTFmbmxlNkUw?oc=5",
-  "source": "TIKR.com",
-  "time": "2026-12-31T15:47Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "8c1b1000ee48",
   "title": "Why is CoreWeave stock sliding today?",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUdUaGJ6T3BTXy1zZjI1eXlUY1MzQ1RJY0VZelU1Rkd2dzM5V2lCRHRjM3hfZlR5TWZ1SUlhTmNackRxWW9iaGZkN2x4QTJrQVpDWmdHd2VPeXVBRy1SLWluSUI5Sm53LWlLUmIwQWpKeVRhQWVZTFozT0JvbzhDSDFJR180LTczdV9yY05qVDNSSE1oZ0hPMEh3ZldJMmM?oc=5",
@@ -5087,16 +5130,6 @@
   "time": "2026-12-31T15:20Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "b7abcb48c388",
-  "title": "Apple’s iPhone Duo Hits 1.425 Million Folds as Test Rig Wire Snaps Again",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTJLb2MyTVZOMWx1Zy1pWGpDVXJ4bXNocnBSMHBrd0gxSW84ZFNjRzRaa2ZiLWxRRkw2THFSVVhrMWVvTERQZEZBZmJsakVUeXJVLXVMZG50UUhhNFB3Nmk4bnFMTE52cllNN0dNTGwzNlpxa2Q1ZVE1UUV3RG42MUNtTU5WSTkwZzF1cXVWSllDaGtNaXZfTGNOUmNwdEw2RWc?oc=5",
-  "source": "Gadget Review",
-  "time": "2026-12-31T15:16Z",
-  "companies": [
-   "Apple"
   ]
  },
  {
@@ -7309,16 +7342,6 @@
   ]
  },
  {
-  "id": "e3eb7ff03b05",
-  "title": "Micron stock has a 2027 pricing problem",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0JUSGtqZFFuaG1uZks1UlFqd09EWFFFR3JrQnpFeEd3V0E3dUg1ZVc0WkpfaGZ5NHNVUXFycGRSbkY5aWgtT0lIN2s4Nkcxc1diWFVnQlM0a0xYelRGS3BUd1dSVGJwSWgxRHhhanZqNTdpX29zODhlVWVqeGhsTXdnY3NIUi1kRVE?oc=5",
-  "source": "Yahoo Finance Singapore",
-  "time": "2026-12-30T22:33Z",
-  "companies": [
-   "Micron"
-  ]
- },
- {
   "id": "60a304fc4bcb",
   "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMWsweFkwcDJsZHdxZE42V2JzOVJEX3F1WVFZS0J5d1l0MmprSGtxMDJLQjJRRkJuelQ4NnUwUHN6NlNKX1RpVVdXSFRkQkNHY3dYd29kMklEZjFWcDRzSEhGaEpJcGMzdFU5b0ozWHFLdzhoOGt2bTNkWVFrQThmdy1WRWNhTjc1WkZ6cEpZLXdlZkdpWXh5ZXpOYUFBNE56XzhEa2JDc1pYWWpVUGNMeUJKTHBrSmYzeHd3VDhFSk5wUEg3cC1UT2pEWTRkT3E3X0ppNEluMWktdkIxTnJSTG5WRXB2TGx1cngxemRXYXo1ZHZoYXJFQjZHUTVEZGV6TzFNTktJYWRWQjB6bk9PcUxWakQ3RUpjUGhjOWFJcUlQOXVGd0pj?oc=5",
@@ -8482,6 +8505,16 @@
   ]
  },
  {
+  "id": "9a6897a17cf7",
+  "title": "Vertiv Holdings Co (49V.DE) Seasonal Returns Chart - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94eHdYaFdYVlJGMVdPa3JMSDYwbVgwUTVCVDA4RWJFcXl5ZXVTVVpXWHRidm1uUkR6b29QOVhmVUE2ZGlJRUdCbFotQzA4RWVKRG5RMDViZ19MdVFKMHVCbFd2c20?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2026-12-30T13:05Z",
+  "companies": [
+   "Vertiv"
+  ]
+ },
+ {
   "id": "0e1bc2b2dace",
   "title": "Qualcomm Faces a 24% Drop in Android Chip Revenue and 21% From Apple",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS04wZUFYX2RzQV9NbkFnS2RYS3E3WVBYZVEtVGZld3BYWjI1aFhJQXk2d0ktdU90V1YxUy1JcVVBOFBBamFkQW43aFlYbDFXeEd5bV9HTVRWdFhCNjBxc1dmZEZpcXlHTTN6Z0FfQm9lZ2FJcUxoNVJEZU5hWFlMUDZha3lZSlNQSmp3XzZKNmF1QkE5Mmc?oc=5",
@@ -9476,16 +9509,6 @@
   "time": "2026-12-29T21:45Z",
   "companies": [
    "Vertiv"
-  ]
- },
- {
-  "id": "4ca2c5ffa417",
-  "title": "How to install Debian on Qualcomm GlymurCRD and PC",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDZPcktzOFFUVFFFSV9MWklETVlJN2diMWhISVp1TnJkUjdEN1djaldCSDFTTElua1hiY29FU0VJUnFXaFNLMVgycXQyd3l3N1RidHQ3U3oxYzlueW1WbE5Fa1Y2SHNoc2dVMENPdWFiTzE4SGhiU001VWpvM1dtVUtIRFN1S1VPcVpLaGp5R05uRFo2bEhYNQ?oc=5",
-  "source": "Desde Linux",
-  "time": "2026-12-29T21:45Z",
-  "companies": [
-   "Qualcomm"
   ]
  },
  {
@@ -10571,16 +10594,6 @@
   "time": "2026-12-29T00:37Z",
   "companies": [
    "Amkor"
-  ]
- },
- {
-  "id": "8f481dee5bfa",
-  "title": "Why Dell Technologies Stock Got Mashed on Monday",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXhLeERJeUZzVHRILUp2MUJMNmpkcTlLX0xLdHJBVUgtN1lFcWl1Ynp4dG9jSksxTDJUUlI2NmJLSUFPNkZGX1IycjVybkVrSUxpT2x4YW9kX0NGTzlHOFFPNGNVQlpOYURSNThqRzBxU3RBWlF2Q05jOXhublJuY2c1T1lwMFVaQ08wdThsZXJsM1ExS2ZfMW5WUGFCRlhza3N4STFzTkpQeloxM3Z1RUdPWDBmTE1pVlNkQWJYSmJkN2R4RUFSVkhxOFZmSXc?oc=5",
-  "source": "The Globe and Mail",
-  "time": "2026-12-29T00:16Z",
-  "companies": [
-   "Dell"
   ]
  },
  {
@@ -12206,16 +12219,6 @@
   ]
  },
  {
-  "id": "ca7fffab9b36",
-  "title": "Vertiv: Powering The AI Boom Without Getting Burned (NYSE:VRT)",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXlYOVE3SmpLU0FLNzFRU0lxOTlxN00wUGhJWlV2dndQZG05NzNiWk1TZDJvSW1uV3U3UmtUOGZjcl9vNDI4QTBMTlpFc3BxSUJkWFdXWUtNam1tMWdQVVpHSHlqLXZNZnpnSXBtUUJLQXNfN1M0dmlZSWZ3dkkwX2NRMEpxWFFuNXA2MmlWbjRacGNXNEE?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-24T14:24Z",
-  "companies": [
-   "Vertiv"
-  ]
- },
- {
   "id": "b7515318f843",
   "title": "GlobalFoundries Signs 20-Year Deal for US Chip Fab",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUR6ekx1RlU1bzlOME9tNlBYZzBTXzFmYVRrV3NrelhOME5EcHdVQ25CekdHSm5xOUlCTV8yRlVvcW01WXJnYTRvQTZKUkdlSnVzLXpBdjVGNzg5ZXhYOG9MNjdnTTBxSU54YXJvYzd3Wklza1JNcy0xcHdadWtKd3hFSVdJS3NfdnVtTlNIR1h0Z3FaTWU5eTJ4d1VRXzhJR2tIQmlpdlpHalVYb25oSVh0eFE0Yk9keWdhQU0xaUVydw?oc=5",
@@ -13517,26 +13520,6 @@
   "time": "2026-12-22T21:26Z",
   "companies": [
    "Zeiss"
-  ]
- },
- {
-  "id": "4e25927db1ce",
-  "title": "Amkor Technology, Inc. Market Cap – HAN:AMK",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNmR1ci1GQm8yZzlzUHNFZVNnSE5sQjgyRlNVSUVvNEhTTXRMQmJCLTNiaXg1UzZXWGVwcmxMbDh3QmpCQjJPQ2dQemd4RWtYYXhqUlNBSk5fYS1lbjFlXzRqWUNPQWRYbThSQ09WXzFiNG5Z?oc=5",
-  "source": "TradingView",
-  "time": "2026-12-22T21:22Z",
-  "companies": [
-   "Amkor"
-  ]
- },
- {
-  "id": "ddafb8dade94",
-  "title": "Amkor Technology Director Carolin Exercises 20,000 Options",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmlFZ0dkS0trTGNPOHJoNjNQbVNqeGdCVVpyTVM3aWd0d2NYZjh1Yzd2Y1VvZ2tpY1RfYXR5ZlVrcVVCeWFlMHNoVXFkaDFMQUsxdGQ2RGRrMVNKX3B3SEtnd1BpX0FBTFNoVUk5Q1VDVDFwdDV2akdnMDhld2ZMMWd2Y09PWEx4bWx0QnBJVGhsb2ZCY24tVEpobmY3ZWlNNjN2Q2JOME01cW5KV1ppeVhSMmE?oc=5",
-  "source": "StockTitan",
-  "time": "2026-12-22T21:15Z",
-  "companies": [
-   "Amkor"
   ]
  },
  {
