@@ -1,5 +1,15 @@
 [
  {
+  "id": "31cf4fab4011",
+  "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWk4N280NHlva3lkQjFxZHRzR3BCVFU5amN1V2psX1ViZnY0aTRBWXJnd3B0WTlvQ1dLd2lmVDhyWW9ZLW14YlN4a2U5ZUxKaFcxS2Q0QmxXZFJkeHpGVHpLQUxkQWFHSmFFSWNBeHdmbW5UdmdlVUdtWkN1c1VyQjBsSVlmbnlWeVhOb19n?oc=5",
+  "source": "digitimes",
+  "time": "2027-01-01T08:40Z",
+  "companies": [
+   "SK hynix"
+  ]
+ },
+ {
   "id": "1c32e6707997",
   "title": "OpenAI Says Codex Uploaded Code Changes Even With Analytics Turned Off",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDVudVl1UWdiMEdaLXNEbzRVT3NXdkdlOHlTSFdwX21YSWIyQi1GWTMzR2hnVmVQakx0WjFWbFRBaGFQRmVVZTVOTTFILXlaQXVHRWZyQTBnWHpiX1BMOW5hMDRSY0kzeENwVlAtdmdNNVp4QXFYWTJzcWJrbkJNdVZJUmtzMllDMVhuc20wVUE3RnNzakw0ZzZRRkJsUlE?oc=5",
@@ -807,6 +817,16 @@
   "time": "2027-01-01T03:34Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "7b1544844c24",
+  "title": "Form 4 Amkor Technology Inc: Robert Randolph Morse (Director) For: 29 December",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWdERkFOcThobUNJdE1NOUNCd3hLWmFUclZBNmJFMlNfQ2RUT2Uxb2hGWFlQVjMyUHg1NnR5VG9mZDZnNlFDTms3VmY1NmZncXFrUVM0Q25pMnEyLURnRVNMUFJocGVabllPV2U3YlNmT1pMajQ4bEt0Q0lNYm1CU19fNVdoRTdoM3Z2UzlYbU9VZnpvSWkxWjV5U0J0cFVES1BBMWVNdmxiT0tzaFhaRE9aYUtRNlBSY0ZEelpYR0lNajZoUXk0SXUwaG40UFVJ?oc=5",
+  "source": "Investing.com Nigeria",
+  "time": "2027-01-01T03:33Z",
+  "companies": [
+   "Amkor"
   ]
  },
  {
@@ -2076,9 +2096,9 @@
   "source": "Stocktwits",
   "time": "2026-12-31T21:56Z",
   "companies": [
+   "Anthropic",
    "Broadcom",
-   "OpenAI",
-   "Anthropic"
+   "OpenAI"
   ]
  },
  {
@@ -5835,6 +5855,16 @@
   ]
  },
  {
+  "id": "99755e014bcc",
+  "title": "AWS and Azure get EU gatekeeper status; Amazon plans to appeal, The Register reports",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wNVpfeEduTDZnVUFMb0doQ3EtMlpLdW4yX0hoY2hUTHBYbU1FUVJNdkkwRDNQZTdjRVlYRG1jb0hjY3J6?oc=5",
+  "source": "Digg",
+  "time": "2026-12-31T11:03Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
   "id": "55bdab6574da",
   "title": "SK hynix ASML order adds €6.5bn of DUV lithography scanners",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTZ3hRRE9qMEYzbDU1YkF3Wm1VX0N3QldfaFhIZC1pVm1xdzJkdFhaRkQ1Rllncjh0dGstdXY0X0E0T2JuVnlCOV8xS2hoNGYyRk5oVlFxSzJ3Q3p4aGVLWXpHZFE2Qnc?oc=5",
@@ -8060,16 +8090,6 @@
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rMFQ5bWZGTjJKdVdCV2ZGSktEMlFkLWQ3YVhsVHppbjdKZThPdGpHVGVlUHQxaWxLUTFRYXZfajIwaXk4d3V1N2dqb2M5b0tFcTlrc1RDbmxWUXZhc1dUemJidTMta0VhMXdmdi1mSkVGc004OWFKWFBQWk9NUQ?oc=5",
   "source": "Amazon Web Services",
   "time": "2026-12-30T16:09Z",
-  "companies": [
-   "Amazon"
-  ]
- },
- {
-  "id": "fc683bdecdc3",
-  "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONlhLMGViSG1JMmxoS0RVYUxTcTZ2ZWRYYl9NRFZiM1p2ZWdJSWUybk0zQzdvQmF2RjkySTlQOHJqRTFPZTNRVTJ6RG1DN0pEMV9pclRJN25pVHgtNmc4MmV0aXNzekFBVE12eUFPNktnTVM2S1MwbGhlZk91Z3N4ZVNrbmNOTENGTEpQY20tQ29zUXlQaGFZbE5HZzZwckFhdlE?oc=5",
-  "source": "Amazon Web Services",
-  "time": "2026-12-30T16:08Z",
   "companies": [
    "Amazon"
   ]
@@ -13730,16 +13750,6 @@
   "time": "2026-12-22T15:35Z",
   "companies": [
    "Zeiss"
-  ]
- },
- {
-  "id": "a1bb2ecd91a7",
-  "title": "Amkor Technology declines 7% amid weakness in chip-related shares (AMKR)",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFE3bkpSNjNKRXl1eFRReHNMY1l3UTZtT05vUm9VdlA1V2liQUdoVGJIU0dubFZUTllEQjJJYVNHbTk2aExHdFhpUlRxRjRvVlota05NOHIyRHJYTDVSS1YxdHhFWHBLTmM3RGpFOTdJeno0OWpkRjdJcDNDcWExRk4ydGU1OXRPeUlSVElNM3BrcHBjTURKQ0k2a010Zl95QzQ5LThxQ3VMdnA4cEpN?oc=5",
-  "source": "Seeking Alpha",
-  "time": "2026-12-22T15:34Z",
-  "companies": [
-   "Amkor"
   ]
  },
  {
