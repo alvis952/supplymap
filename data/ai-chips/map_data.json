@@ -1575,6 +1575,27 @@
   ],
   "news": [
     [
+      "2027-01-01T10:01Z",
+      "Anthropic's Economic Index finds AI lifting productivity, but not yet jobs or pay",
+      [
+        "Anthropic"
+      ],
+      "CEO Economy",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1Myak9QSWR1eDdyNjZqQnNjcXprTG5mWjFzbHJ5NEROMGt4RTRhTE9yUEQ2LWUxbEZScUxPQ2Q4d0htWkl6MmVCY2JIUWZQQTExdURQbzV0azBUb3I3a2gtNUwxTmxhQ1NYYWVqUlREMUFZWl9qSWxmVmhBemVwS3ZEOXQxRWNnNENWMDFsand0WVRlczJvZ19uRURLc1hR?oc=5",
+      ""
+    ],
+    [
+      "2027-01-01T10:00Z",
+      "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices",
+      [
+        "Google",
+        "NVIDIA"
+      ],
+      "shattered.io",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
+      ""
+    ],
+    [
       "2027-01-01T09:53Z",
       "Honor Play 80A with MediaTek Dimensity 6300 SoC and 5300 mAh battery unveiled in China",
       [
@@ -1588,8 +1609,8 @@
       "2027-01-01T09:51Z",
       "Explosive New Year's Eve Revelation: Massive Privacy Scandals Erupt at OpenAI & Anthropic – Tibo’s Claims Proven Dead Wrong, Forced to Eat His Words",
       [
-        "OpenAI",
-        "Anthropic"
+        "Anthropic",
+        "OpenAI"
       ],
       "36Kr",
       "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5faDdHYlJ3bmlwcWlQM0FpeDh0RW5pSTg3cXVjRkI1Y0NPVmNQblhrZ2VSODdpREJrVDc1MWhkRHNjalF2b3BGazFDa0J6SzYzdWhJ?oc=5",
@@ -2742,16 +2763,6 @@
       ""
     ],
     [
-      "2027-01-01T03:07Z",
-      "Anthropic's Patil: Will Publish a Set of Prin",
-      [
-        "Anthropic"
-      ],
-      "Moomoo",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0VUXzVITllLRjRmQkcxTHpTNzJIZUJfdFNLNk9GejRub0RGaGNpWkN6THQxY042R3NvTnVIOE05M2RmakRLUTN5Mi1NSEo5NkpXNVR3ZTBmRHhsWXdlWjd0MGxpamQ5dEotNU03cWNnbkUxVThMVmJZcTFaS1AzU21UVDNNNmJYRE4zT2dBS0kzc29YMzVNejh2N0UwTDg?oc=5",
-      ""
-    ],
-    [
       "2027-01-01T03:00Z",
       "Rockets Get New Intel on Potential Kevin Durant-Draymond Green Reunion",
       [
@@ -2954,10 +2965,10 @@
       "2027-01-01T01:55Z",
       "Samsung Reportedly Hikes Chip Prices Amid TSMC Capacity Crunch: Nvidia, Apple, Tesla Fuel Demand",
       [
-        "TSMC",
-        "Samsung",
+        "Apple",
         "NVIDIA",
-        "Apple"
+        "Samsung",
+        "TSMC"
       ],
       "Stocktwits",
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXlpYVphMzNFdnZ0b3loTTJncFplVGhfd2xST09WcTRjTEJvU2FSbU5hZjlReFJ5LTd4XzZ1Qks3MUUxNTI5MUI3eDRBR1Z4SGtpaEpEMjVkUW1zOTd5QTJORjhaTE1Ta1FyMU1XYjdNZVZmWjhHV1ktbVFoRDhacGp6TTE0bGJYQk1BdENkLVd5LWdMdHVDYU5hNjEzcjdXYkNnODhSblV4N1d6a2xlOEwxM3E3cExIUzdJRjhhdDhfZk5rX0E5Rk9vWGdfbk0?oc=5",
@@ -3183,8 +3194,8 @@
       "2027-01-01T00:31Z",
       "Broadcom Reportedly Lines Up $60B AI Chip Financing As Anthropic Expands Compute",
       [
-        "Broadcom",
-        "Anthropic"
+        "Anthropic",
+        "Broadcom"
       ],
       "Stocktwits",
       "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXJYWDNRNHVtVmVaNWpvS2pWbGgxVmdwT25wc3Zra3N3Z3pVOGxUNVZEN0oweUp6Y0pGRlhWanMzWm5jUDZqOEYtN2xrY3V3MVIwS0VEbUlXMGVsaUJ0UXdYMGtTS19OWWpEaFFTSG5kdDFGeXBMYlFQM0lpREVudTZuYjZ0ei02UFhmMDVsdmJaZlg4U25POFFnVTRudHJRaF9ITjU1bFhGcHJIWFl2aHRkR21xWkFaMldKMDdFbExna3dsY2VFVmtmMjZwMDFUUVZOOXN5Q3d1ZlBE?oc=5",
@@ -3587,6 +3598,17 @@
       ],
       "TIKR.com",
       "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYUYyZXBYRWFMd2xodzVYZkJNZWxrcS1BOG9UZE5FYlRRVm1QZ2FBRWNXWDd1Mllvci1GaXZnRDl3RUdmTmZDa0JySzljS05YUkV5UkR6NHhnRkNMYTBIRUNjdHk5d1ozYTJuSmRiQlpPS2JjRmtNV2VYbWRpYld0bm05UTZVNHIwNjlSZTJkTFk1Ym9WZEw1aThoaVhHU2tYSWNiTEMzTE02Tk5lUTJkeVc3amZBWTAydlVLajdzUDFEYTJNLUh0S2szTWVrS1FNMGNMSEEtWHQ2UUFRQjVGQ0RsUkx0aHd5QXE0SnVld2tUclpFVTdYWXN4VW4?oc=5",
+      ""
+    ],
+    [
+      "2026-12-31T23:18Z",
+      "Huawei warns of prolonged shortages in advanced semiconductor manufacturing equipment and materials. Supply constraints in China's semiconductor supply chain become clear following SMIC",
+      [
+        "SMIC",
+        "Huawei"
+      ],
+      "note",
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUlJQLXN4Uk8tLWpYWmVNNUhUbjFpMjJvVGY4NFhRa0w4anoxRzh3MWtOXzdJOXlpRld6aHV1eUhCd1FFVWJQSEdkaXRDQUZWMlZzRlhZYnJ2Y2Y5VkdNeWw5S3NNZw?oc=5",
       ""
     ],
     [
@@ -4396,6 +4418,16 @@
       ""
     ],
     [
+      "2026-12-31T21:00Z",
+      "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+      [
+        "NVIDIA"
+      ],
+      "Yahoo Finance",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1YV3BCMmxoZjA2a243eG41MDcyckVPZ1RJQmRFd0RucTFSMzBxRWp5WXRZZ3dNVVJuYVpCWUhjRmxZS1lmM0dvQ0tzZW1yLVFHMWlEb1J0QW9DUUdaQlRuaWN2bVlOVnhRdnNZNFRkZm5rMHVlRC0zYnFPd0VuQmZtMFVJNi1raERCTnFISVlGRXN3Q0gzRnJR?oc=5",
+      ""
+    ],
+    [
       "2026-12-31T20:58Z",
       "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
       [
@@ -4650,16 +4682,6 @@
       ""
     ],
     [
-      "2026-12-31T20:00Z",
-      "Nvidia Congress",
-      [
-        "NVIDIA"
-      ],
-      "yoursun.com",
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXJfWXhOb3ZPNndubVJRTE1ndl9PUGk4UHRjQmRZSEVpYndHZmJSTmNCdXlWVmJCLUlPR1dhZ1V1SEhDTzBIdFRIVXM3V0ExWHZNdkFJc2hfbjB2OUIwak05VXBRdGZLMDJlU2ZteHVRcG82RTlyaDhGT1EzbkpZNG5Ud0ZWVTJxd1oyTV9XNERrc2tpX1ZmRVAyYVY?oc=5",
-      ""
-    ],
-    [
       "2026-12-31T19:56Z",
       "Cadence Design Systems, Inc. (CDNS) options chain",
       [
@@ -4678,16 +4700,6 @@
       ],
       "SammyGuru",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmk5bVhuNlR5anFzRzFZVUhVZ0M0MERKekNmU21SQXRLQldsNWtoeXFEVTNKb0VUVXFwcGNnQ2xwTVVRaWYySkgzbVNGU3lRZGM4NG5UTUpad2FvbkZwaWhoY0hOM3djWTlPWDltTi13T3NtdDd5LWp2Ql84OWkteHk0SQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-31T19:51Z",
-      "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-      [
-        "NVIDIA"
-      ],
-      "Trefis",
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdnNzQyUnVPT0NfSS1CQnRVbzRuZ1VJZkNqUklVcHRyUDVkYUZfbUNWQlpKMDFKX2FXMk5BU3pNejNBRVo3ekhPQm80Z2l4Vk5QS1JMYVNCc3FIeHBYMk1LakkxMzRUV2VYYmRtRDF3ZExHVEh1QlBhd0Yyd3RiQUZuSFNEMlEtVHhDLUk3RlVUazFqYThWTXR1N2w5Tkt0endQaVVrZEpJOG1LbFE?oc=5",
       ""
     ],
     [
@@ -6624,16 +6636,6 @@
       ""
     ],
     [
-      "2026-12-31T14:31Z",
-      "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
-      [
-        "Google"
-      ],
-      "qz.com",
-      "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5",
-      ""
-    ],
-    [
       "2026-12-31T14:30Z",
       "SK hynix HBM4E 32 GB Enters Early Mass Production Early",
       [
@@ -7298,16 +7300,6 @@
       ""
     ],
     [
-      "2026-12-31T12:21Z",
-      "Huawei Mate 40 Pro installs HarmonyOS 7 using AI, per leak",
-      [
-        "Huawei"
-      ],
-      "Huawei Central",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXFwVm5DbGJmb3dPSGRqOXdhWUJNMm80SEMxWFJqc2hDX0p6aHczbmI1TExseHJ5M21JVmhtcVVTdHNHNVpFVUk2M1pVUmVFdnFFNDVOem5uMkhQeFB3U3I3bFdzak5ISEUxazZSWUEtVWNkNlNsenE3N09GakM3aHJTdXN2YlF4aF96VkRyQWZuZ9IBlwFBVV95cUxPbDJWMFJiOE5EanNSbklJZVNBR0tCSHhlVTV0MjNnaVdRT2FIZlBYdHhJbkdZZ0wzUTMwOHAyQW11RUpaSElKdW5uMWdKSzhpbW9tMVozMmo5RFNNc1hpc0dBaUh5WEVUVHpFSWRicFM5dW9haXZlTGFsZ2Nob1VQSmpKcWJta0xtYm9Lc3Y3OGVuaE9IalUw?oc=5",
-      ""
-    ],
-    [
       "2026-12-31T12:17Z",
       "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date",
       [
@@ -7893,6 +7885,16 @@
       ],
       "MLQ.ai",
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0x2a1daTW1YdXRwcEZYRTBNX01vYWpDNm5sWHl5VVJpMGpnelhiZ2I4M05hYll6bnNwNURxVzFjWmtzZWpGMmF3RTRLQmt0TDV4bWNNOURVd09LLTlENGp3aUM4YUs3VkR4czFlQkQ2V091eUI5WXVVWFVfZGJ5Y1RhVVZXeTBVQjd2NGJMa0R5UQ?oc=5",
+      ""
+    ],
+    [
+      "2026-12-31T08:31Z",
+      "Qualcomm Stock Outlook in 2027: 3 Key Catalysts Investors Should Watch Starting January 1",
+      [
+        "Qualcomm"
+      ],
+      "KuCoin",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVDcxTl9hQVZLOFBzUGhWcFFGdVYyajFwYy11RjZHaUxpZllVUkxmQ1prRmxBNmdwQUowdTdtdkRJeEtpd1lVLUt3clRDTXJVSFRvNS0xYzRJTldmLXpYWE9Sd0ZyYTlkbl9lLXMza2RiZmdXVkVaZEFvSWJwLUhLeU1nUzBWa3JJdUl4dktLX1FWRGpNQk1ybw?oc=5",
       ""
     ],
     [
@@ -11232,16 +11234,6 @@
       ],
       "www.marketscreener.com",
       "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOHRBNTdyX21jV1BsNFBuc1lFNVRHQ09samhHVG9BUWhWV2dMOVMySWpxcktkSmlGajZUcmZQVE10a05yYzdDelBYZy0ycXg1T1RNRkpNVHZQN1M3ZzdoSVJaSjhPaURZS3c1YTBxbHFBckZNZ2xiVDNGcHdPWEk5WVVZX0liUUJUWXFHMEtmYmNFWkRGNkdGcHBxWEVlN1NKVV9JbzJOdXY2QQ?oc=5",
-      ""
-    ],
-    [
-      "2026-12-29T18:55Z",
-      "Qualcomm's $43B Year: Phone Slump Overshadows Data Center, Auto Bets",
-      [
-        "Qualcomm"
-      ],
-      "BigGo Finance",
-      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLVFhZ2l0dGdteFhhQjVjaEdTa25KcWFBUGkxQkRkdHlZMVhzTFFkaW1HaE5wR1V0SEZURVNBZUpGdTZfZDdfVGtETlhMaDd2VV9uNWFINnZEZVBoODlLNmVNN2NIUUZmdFktMEJ1bnR4Sk1xUFE?oc=5",
       ""
     ],
     [
@@ -15779,16 +15771,6 @@
       ],
       "재경일보",
       "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kOTNETFZTTWY0OVBGSDlfOUl6eW43dUwyMnNZN25kQzlycDcxRl84VEdyWFl5MllkNFBKTXZEZ3BOZEdfVU9GN3B2RmlLZnpWOG1RRkF4ZkFsWjZ3MWIyM3Vn?oc=5",
-      ""
-    ],
-    [
-      "2026-12-22T00:36Z",
-      "US expands EDA export controls, clouding SMIC's backside power plans",
-      [
-        "SMIC"
-      ],
-      "digitimes",
-      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDcwN1ZCNFZHcXN6S2tPVXB1Z09ndWNqWTlNY2F1V2xFbDFSV3lQUmczclhlMXB4WlhSRUJSLUd2TERHUWhoeTNyZXVPUGNDVWNkcTVHeDlJTDhHNW5TeFFEdG1lNHI1aFp5UXhqNlYweUZvWXM2WTRvOTc2aERkX2xTUi1IMFBEZHc?oc=5",
       ""
     ],
     [

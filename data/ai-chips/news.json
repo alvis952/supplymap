@@ -1,5 +1,26 @@
 [
  {
+  "id": "014a61f2fe23",
+  "title": "Anthropic's Economic Index finds AI lifting productivity, but not yet jobs or pay",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1Myak9QSWR1eDdyNjZqQnNjcXprTG5mWjFzbHJ5NEROMGt4RTRhTE9yUEQ2LWUxbEZScUxPQ2Q4d0htWkl6MmVCY2JIUWZQQTExdURQbzV0azBUb3I3a2gtNUwxTmxhQ1NYYWVqUlREMUFZWl9qSWxmVmhBemVwS3ZEOXQxRWNnNENWMDFsand0WVRlczJvZ19uRURLc1hR?oc=5",
+  "source": "CEO Economy",
+  "time": "2027-01-01T10:01Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "fd2591a5d11d",
+  "title": "Google TPUs to Match Nvidia in 2027: 4 Systems, 0 Prices",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUjFjVkZjaWFtbTd1X05Xci1HRU9XMjFFZ180ejVlU2pPOEh4Yi14cVlYRjFuWWkyM0NMeVdfdkMzMHM1VjFSMWNqTVlxWXZlRERtYXBEZUxxbWY5VUVOdVA0Z0FiTWRDSnd4aHpwSFhfRkZCVnkzY0w1YzN5MzRmMThSeHI5TFdRak5BNEJpankwaHZFZ2h3X1RIMEo4QQ?oc=5",
+  "source": "shattered.io",
+  "time": "2027-01-01T10:00Z",
+  "companies": [
+   "Google",
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "fcde6225b60b",
   "title": "Honor Play 80A with MediaTek Dimensity 6300 SoC and 5300 mAh battery unveiled in China",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVEg5NkN6SHYySnhzY1FfLXZGRGVMWGYtYjRRQWlVVlQ1RnQySFZIdjEyTWxyaHNDeG9uQ1NPUmplMWY2U0lQNUwwOWhkLTNEdWs4M1dKem40WWx5RnhOTXdxNlF1TzJKRE9ZSVNFc0hJQXdUS3ctQ0pFTk5KT2pWZWZ3X1dnRFpaRTZqa0hmV3dYT20wbUg3T2RzaVBFdVNPZUEyY2V4cDg0ZnJ3VWNpMzVRd2VJc3pmXzNvcmxYSDVFckRuSlhkdlRMTHV4enVHYVdORXVjdFpLQnZPeTlfS3hqOXpsd3hK?oc=5",
@@ -16,8 +37,8 @@
   "source": "36Kr",
   "time": "2027-01-01T09:51Z",
   "companies": [
-   "OpenAI",
-   "Anthropic"
+   "Anthropic",
+   "OpenAI"
   ]
  },
  {
@@ -1167,16 +1188,6 @@
   ]
  },
  {
-  "id": "7cf5c83fd40d",
-  "title": "Anthropic's Patil: Will Publish a Set of Prin",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0VUXzVITllLRjRmQkcxTHpTNzJIZUJfdFNLNk9GejRub0RGaGNpWkN6THQxY042R3NvTnVIOE05M2RmakRLUTN5Mi1NSEo5NkpXNVR3ZTBmRHhsWXdlWjd0MGxpamQ5dEotNU03cWNnbkUxVThMVmJZcTFaS1AzU21UVDNNNmJYRE4zT2dBS0kzc29YMzVNejh2N0UwTDg?oc=5",
-  "source": "Moomoo",
-  "time": "2027-01-01T03:07Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "36f3a338a1c0",
   "title": "Rockets Get New Intel on Potential Kevin Durant-Draymond Green Reunion",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmh5MVhwUWhzX0VUeDU5X0FCVjFzQTd3LTEtbENkV3hwYmdSMC1UdnNZWHRUcDg2emtBXzNjREtNbG85TlhHYUdSTmFYN3l5YjEzSDcwQUF5Q0VUZmRSRXJfWW1wRk5tSk1MdWdMbFZ6eXRrMzEtVDFfZnl1NHVfUXMtV28xWjQwRUVPRnJ6VGQ1Nk0?oc=5",
@@ -1382,10 +1393,10 @@
   "source": "Stocktwits",
   "time": "2027-01-01T01:55Z",
   "companies": [
-   "TSMC",
-   "Samsung",
+   "Apple",
    "NVIDIA",
-   "Apple"
+   "Samsung",
+   "TSMC"
   ]
  },
  {
@@ -1611,8 +1622,8 @@
   "source": "Stocktwits",
   "time": "2027-01-01T00:31Z",
   "companies": [
-   "Broadcom",
-   "Anthropic"
+   "Anthropic",
+   "Broadcom"
   ]
  },
  {
@@ -2012,6 +2023,17 @@
   "time": "2026-12-31T23:23Z",
   "companies": [
    "Micron"
+  ]
+ },
+ {
+  "id": "5f3535c52959",
+  "title": "Huawei warns of prolonged shortages in advanced semiconductor manufacturing equipment and materials. Supply constraints in China's semiconductor supply chain become clear following SMIC",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUlJQLXN4Uk8tLWpYWmVNNUhUbjFpMjJvVGY4NFhRa0w4anoxRzh3MWtOXzdJOXlpRld6aHV1eUhCd1FFVWJQSEdkaXRDQUZWMlZzRlhZYnJ2Y2Y5VkdNeWw5S3NNZw?oc=5",
+  "source": "note",
+  "time": "2026-12-31T23:18Z",
+  "companies": [
+   "SMIC",
+   "Huawei"
   ]
  },
  {
@@ -2821,6 +2843,16 @@
   ]
  },
  {
+  "id": "a0752da944ae",
+  "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1YV3BCMmxoZjA2a243eG41MDcyckVPZ1RJQmRFd0RucTFSMzBxRWp5WXRZZ3dNVVJuYVpCWUhjRmxZS1lmM0dvQ0tzZW1yLVFHMWlEb1J0QW9DUUdaQlRuaWN2bVlOVnhRdnNZNFRkZm5rMHVlRC0zYnFPd0VuQmZtMFVJNi1raERCTnFISVlGRXN3Q0gzRnJR?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2026-12-31T21:00Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "99797b0b8759",
   "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96VFlacDIzQlZXQnhjV3Y3MDItQmNhcXRVQzAtczRvOWJEeE5MeEx2SWU3WlVRMVdveUNqMTd4QVR1Zkp6eXEzLTRqUQ?oc=5",
@@ -3075,16 +3107,6 @@
   ]
  },
  {
-  "id": "9b05d9d0cb28",
-  "title": "Nvidia Congress",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXJfWXhOb3ZPNndubVJRTE1ndl9PUGk4UHRjQmRZSEVpYndHZmJSTmNCdXlWVmJCLUlPR1dhZ1V1SEhDTzBIdFRIVXM3V0ExWHZNdkFJc2hfbjB2OUIwak05VXBRdGZLMDJlU2ZteHVRcG82RTlyaDhGT1EzbkpZNG5Ud0ZWVTJxd1oyTV9XNERrc2tpX1ZmRVAyYVY?oc=5",
-  "source": "yoursun.com",
-  "time": "2026-12-31T20:00Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "bf49494770b1",
   "title": "Cadence Design Systems, Inc. (CDNS) options chain",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQllSUXZVc3VCcnZmVlN5bllLWTFIX1oybnFWSlRZbjZ4Z1NOTW9ZSjhCVkpMNHdVZkNNZGc2Y2xfU0M5YTFwU042UE9Zbjk0Vmlnc2tBbzlPOTVkT1hVdjA2MmJxZy1FOVVzSWFXVjFoZ0pXeXVwVmY4R3h3Zl9tU01hOVc3TE9uVmFYZV9aekM1UQ?oc=5",
@@ -3103,16 +3125,6 @@
   "companies": [
    "Apple",
    "Samsung"
-  ]
- },
- {
-  "id": "c925a8d4fcb5",
-  "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdnNzQyUnVPT0NfSS1CQnRVbzRuZ1VJZkNqUklVcHRyUDVkYUZfbUNWQlpKMDFKX2FXMk5BU3pNejNBRVo3ekhPQm80Z2l4Vk5QS1JMYVNCc3FIeHBYMk1LakkxMzRUV2VYYmRtRDF3ZExHVEh1QlBhd0Yyd3RiQUZuSFNEMlEtVHhDLUk3RlVUazFqYThWTXR1N2w5Tkt0endQaVVrZEpJOG1LbFE?oc=5",
-  "source": "Trefis",
-  "time": "2026-12-31T19:51Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -5049,16 +5061,6 @@
   ]
  },
  {
-  "id": "317f58c49972",
-  "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5",
-  "source": "qz.com",
-  "time": "2026-12-31T14:31Z",
-  "companies": [
-   "Google"
-  ]
- },
- {
   "id": "afc844375b92",
   "title": "SK hynix HBM4E 32 GB Enters Early Mass Production Early",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4U0NFT1Q0RjN3RGhCbXJLeHcwOFNrSUg3Y0NtVXVfVlFKOTNvY1prYlVmMHRlS1VRNGJnbmhEaUYyTnc5NFVGaE52VHhoSHRMSnRmN3RrcXpWdnl6RHkyb1JvdHdmaTFZak1wVmQ4X0ZHMDRCNS1UTQ?oc=5",
@@ -5723,16 +5725,6 @@
   ]
  },
  {
-  "id": "bfedd3bf8e94",
-  "title": "Huawei Mate 40 Pro installs HarmonyOS 7 using AI, per leak",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXFwVm5DbGJmb3dPSGRqOXdhWUJNMm80SEMxWFJqc2hDX0p6aHczbmI1TExseHJ5M21JVmhtcVVTdHNHNVpFVUk2M1pVUmVFdnFFNDVOem5uMkhQeFB3U3I3bFdzak5ISEUxazZSWUEtVWNkNlNsenE3N09GakM3aHJTdXN2YlF4aF96VkRyQWZuZ9IBlwFBVV95cUxPbDJWMFJiOE5EanNSbklJZVNBR0tCSHhlVTV0MjNnaVdRT2FIZlBYdHhJbkdZZ0wzUTMwOHAyQW11RUpaSElKdW5uMWdKSzhpbW9tMVozMmo5RFNNc1hpc0dBaUh5WEVUVHpFSWRicFM5dW9haXZlTGFsZ2Nob1VQSmpKcWJta0xtYm9Lc3Y3OGVuaE9IalUw?oc=5",
-  "source": "Huawei Central",
-  "time": "2026-12-31T12:21Z",
-  "companies": [
-   "Huawei"
-  ]
- },
- {
   "id": "9acc5c1e32c7",
   "title": "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcVlVcEZJaWgzcE5GQXJNVUV5TEN6UzBXSVg2dFRySzF3NXlsUHlkTDBwSEFWcmF1dEdxeVBxTGtjUUxFMlRIX0hMT1daSERmaXhjZlZZMDhHT2JlSmtHMWQwSDF3YUgtcXBfOF9NMzM3bGhuNV9FQmdVLVRvYzZTMmZoZWlUbFNiVFRfaWFZUGVrLThuc1dZOXBFSlVLdmtCQU1HOUkyNmcxbkVCcmQ0OHJyQXNLQQ?oc=5",
@@ -6318,6 +6310,16 @@
   "companies": [
    "NVIDIA",
    "Samsung"
+  ]
+ },
+ {
+  "id": "a79bc4a88fbc",
+  "title": "Qualcomm Stock Outlook in 2027: 3 Key Catalysts Investors Should Watch Starting January 1",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVDcxTl9hQVZLOFBzUGhWcFFGdVYyajFwYy11RjZHaUxpZllVUkxmQ1prRmxBNmdwQUowdTdtdkRJeEtpd1lVLUt3clRDTXJVSFRvNS0xYzRJTldmLXpYWE9Sd0ZyYTlkbl9lLXMza2RiZmdXVkVaZEFvSWJwLUhLeU1nUzBWa3JJdUl4dktLX1FWRGpNQk1ybw?oc=5",
+  "source": "KuCoin",
+  "time": "2026-12-31T08:31Z",
+  "companies": [
+   "Qualcomm"
   ]
  },
  {
@@ -9657,16 +9659,6 @@
   "companies": [
    "Broadcom",
    "Marvell"
-  ]
- },
- {
-  "id": "293aa305ceaa",
-  "title": "Qualcomm's $43B Year: Phone Slump Overshadows Data Center, Auto Bets",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLVFhZ2l0dGdteFhhQjVjaEdTa25KcWFBUGkxQkRkdHlZMVhzTFFkaW1HaE5wR1V0SEZURVNBZUpGdTZfZDdfVGtETlhMaDd2VV9uNWFINnZEZVBoODlLNmVNN2NIUUZmdFktMEJ1bnR4Sk1xUFE?oc=5",
-  "source": "BigGo Finance",
-  "time": "2026-12-29T18:55Z",
-  "companies": [
-   "Qualcomm"
   ]
  },
  {
@@ -14204,16 +14196,6 @@
   "time": "2026-12-22T00:45Z",
   "companies": [
    "Foxconn"
-  ]
- },
- {
-  "id": "ac6288afdaf8",
-  "title": "US expands EDA export controls, clouding SMIC's backside power plans",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDcwN1ZCNFZHcXN6S2tPVXB1Z09ndWNqWTlNY2F1V2xFbDFSV3lQUmczclhlMXB4WlhSRUJSLUd2TERHUWhoeTNyZXVPUGNDVWNkcTVHeDlJTDhHNW5TeFFEdG1lNHI1aFp5UXhqNlYweUZvWXM2WTRvOTc2aERkX2xTUi1IMFBEZHc?oc=5",
-  "source": "digitimes",
-  "time": "2026-12-22T00:36Z",
-  "companies": [
-   "SMIC"
   ]
  },
  {
