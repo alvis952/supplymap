@@ -1,5 +1,15 @@
 [
  {
+  "id": "529b7cdea6fc",
+  "title": "Anthropic admits sharing Claude chat titles and users' location data with a third party",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEI3eUZTbW1PTk1UemJ4QksxbFlld1Vka1YzTlphNmh2c2ZieDJWU1VPNXZqSmdFSkEzM25DQ2V4SmJzTWFKTmtXcjZKbEJMWFJWZDVITjcwemt0OS1tYU9mbERDQl9CazJmakIyZ18wWHUwZ1E4MHcxLVNTbmRxT1JYcTlpM29NYXdKV29OMVdETTFwajg1NFhSWGRvNkdKcjBFRGR4TEw1RjR3bEpRYnoxN0I1Zw?oc=5",
+  "source": "Neowin",
+  "time": "2027-01-02T04:34Z",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
   "id": "3011e5c8463b",
   "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXdxZmh5N2JQemFPcTVMMVJUVjMxM0NPLWxaMDVvRG4wdk1Nb1BQZ1NZd1dmZUhiQTkxRURuTHFYZTJzLVM2MzktYjJxODNTRVlMOXB4cDdmZ2MzZGVDVml4Qm84WXItX3lia0ZMcnJsLW14TmNDcjhOLVIzZnlaQUJmVU5JOG11azk2anZLc2hVVlR0OF84ZmM2Sml4X2hXS05PbjI2VTl4ajJzYkE?oc=5",
@@ -17,8 +27,8 @@
   "time": "2027-01-02T04:24Z",
   "companies": [
    "Intel",
-   "NVIDIA",
-   "Microsoft"
+   "Microsoft",
+   "NVIDIA"
   ]
  },
  {
@@ -79,6 +89,16 @@
   "time": "2027-01-02T03:51Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "924671b50c0c",
+  "title": "Who Is Sundar Pichai? Google Says Attacker Stole Gemini 4 Code",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aFRUVGNmWUxTNnVkOGREdC1Vb0hfNnFpNmpQS2V3c1NEenIzTTBrQzFJTmFPYWRubi14WlZqOXJrNHFiLWEtYmQ1NFNyM2NHTC1Dd1hreVlsOTkyNnMySnZ6QQ?oc=5",
+  "source": "The Profile | Polina Pompliano",
+  "time": "2027-01-02T03:42Z",
+  "companies": [
+   "Google"
   ]
  },
  {
@@ -169,6 +189,16 @@
   "time": "2027-01-02T03:05Z",
   "companies": [
    "Anthropic"
+  ]
+ },
+ {
+  "id": "45a0517708f3",
+  "title": "Huawei Ascend Releases DeepEP v1.1.0 With W4A8 and W4A4 Low-Latency MoE Inference",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0RRVWtIWVpRV3hoMTFjWm9IZjBwMnEzLUZadmhNQUpaeDFFblFfQktZTHV4WmZpbTRyUl9wZ3VpLUJ2WUJVUzRMYnFSc1Q1T19KSXlfeHB5YXdFRmYwSEFUM0pMMy1mb2hIemhpdE5wWm5pUUs4V003UVQxc2l6a0tfTGVTaERXY1hnRG9WaWQ4ZzVBeWg2Rg?oc=5",
+  "source": "Pandaily",
+  "time": "2027-01-02T03:04Z",
+  "companies": [
+   "Huawei"
   ]
  },
  {
@@ -652,6 +682,16 @@
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1hvWGJ2cnd3YkU3WDJLNmM4MjRZc185S01sSDBGQzZpWGh6NFNYZjNpX0dEOFNielE3UXRadlB6WjY5OWpEaUs3NHpvdVBsWTgxaEIzZWJoLVNXNEZfMFpZYzBBVmFaanVydThrQktvZjhBNVo2MnFKOEZWY1lkTXZ0V2hsM1lLMGVjQzRSZGhDX1JoVU5Vc1VURW5lVmdzQ0ZGajdlQVFTaWxRbS1wWWFfMk52azFWeWotVjA5S2ViOFU?oc=5",
   "source": "Windows Forum",
   "time": "2027-01-01T23:23Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "55676665469a",
+  "title": "Steam Closed by Microsoft Defender: How to Check Win32/WebBrowserCredAccess.E2 Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEptWFhoY2hpTEdJNzNtSkU4bURrbkctYW55d3BoX3RZMG51TVZWNmZOUnZlbXRqcUpRYXRxLTRNTTR3b0xFQTJIa21KTkZLVVJzUG1GejI0bFZCdDRRV2plb0I5R2l5WU12R3g2cDdEakduQzRCYURDbUU4MWJEU2NJcTlNWE43TUU2QTZqMUM4aG0zM1ZjTDZJZlZFNG9INFRQNGlabnA0MkFzdlIzWjVaNlJhbWpZRXI1Z204dw?oc=5",
+  "source": "Windows Forum",
+  "time": "2027-01-01T23:22Z",
   "companies": [
    "Microsoft"
   ]
@@ -3142,16 +3182,6 @@
   "time": "2027-01-01T15:02Z",
   "companies": [
    "Micron"
-  ]
- },
- {
-  "id": "b3588db60597",
-  "title": "Microsoft Drops March 2027 Switch to New Outlook for Windows",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXhJZmU2QWNCMnp0TFI2aG1WWmo1cWMxWU1fZlhLOU9sNjRjSXlMcDFSdlFtYjhBY0V6NnZqNjdsTVB2c2dDZDF5eHpKNHZMWVNHUVR0RXBSOFZnbFZickJ3NnhxTnJtU0ZTTDJwVVhycFZuZEUzMmREaV9xaFRGWFVyM2k3VG1DeW5NOWhtbw?oc=5",
-  "source": "UC Today",
-  "time": "2027-01-01T15:01Z",
-  "companies": [
-   "Microsoft"
   ]
  },
  {
@@ -6156,16 +6186,6 @@
   "time": "2026-12-31T20:16Z",
   "companies": [
    "Vertiv"
-  ]
- },
- {
-  "id": "bc7d7aab8c3f",
-  "title": "Huawei posts over fivefold rise in Q1 profits",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWFMtV1AzLWJuVXAtS0w3ZmdqcmVVTEg4c3FycTZiWUZ5aWxhN280RXNqTE85QWh0MDFScF9WSHZ2OHVRQmFpR2hIOG4xVTlGQjFCcHVQNHJfMDRQMGhObVY4Vml0dzVDa0thdXJld2NwMHc?oc=5",
-  "source": "New Age BD",
-  "time": "2026-12-31T20:12Z",
-  "companies": [
-   "Huawei"
   ]
  },
  {
