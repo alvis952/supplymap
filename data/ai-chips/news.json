@@ -1,5 +1,15 @@
 [
  {
+  "id": "5c46f07e08ac",
+  "title": "Sensitivity labels and DLP for Microsoft 365 Copilot: a configuration walkthrough",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1YzOUNxYXNROEFmWk0tTXgzejM4bWY1RzhScTNuWjBuTExGOS1aVWVWU2pVa3UzTUxqRXpjTFFCQWdNTmNoNUQwQl9VZXpRRTBzUmdaVUNNVVBuUTJ0MV9UNDN5cnpBU2hpUUExa2xHZWR3clFDbGtpbzJCNjl3YkZNa0ZhVVZscV8zWU5aVzNUMDB1RnVOSzg1N2tJNmVKY1pscGExdXhFLWpOUFBFbWE2Wk9aNlJLQXNF?oc=5",
+  "source": "Security Boulevard",
+  "time": "2027-01-02T10:13Z",
+  "companies": [
+   "Microsoft"
+  ]
+ },
+ {
   "id": "57540f1bf839",
   "title": "SK Hynix to consolidate key departments at Seorin Building… Moving in 2028",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0teHliV1drMjlpd2lzOTl5UmxDX3ZyUzRNbXR6SDY1M0VrOEFsMXFNaExlZ2pMQVU5dUR0SVczbTVoYnB0N3B0UFJVYUhneGRNWUpxZ1R3czNmV0FETm9YaDZB?oc=5",
@@ -7,6 +17,16 @@
   "time": "2027-01-02T10:05Z",
   "companies": [
    "SK hynix"
+  ]
+ },
+ {
+  "id": "cc7346e40f6c",
+  "title": "How much of your 401(k) is riding on Nvidia?",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkhNU1hnRnJYZGJiLWI3bkk3T2JmRTVudldsenBXYklkRFFpb3BObTJoY2IwdThFRVFhRmhrenR3T0toZHhfNzhIUGphZE1GQnhyZTJ1QUE0RlU0Tm93WVJ4OEdlZE15NGhMVjhYTVo3LUQ1N1lucHJCaGZLMHlmVk5qdkh1dFBfMFFrTVlfWlMyd3Zt?oc=5",
+  "source": "USA Today",
+  "time": "2027-01-02T10:02Z",
+  "companies": [
+   "NVIDIA"
   ]
  },
  {
@@ -67,6 +87,16 @@
   "time": "2027-01-02T09:26Z",
   "companies": [
    "OpenAI"
+  ]
+ },
+ {
+  "id": "5ca0f4429208",
+  "title": "Anthropic apologises after Claude chat titles were shared with fraud vendor Sift",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODBuamtyRGVLQVU1UzItLXZKcHc1WWxuNkhxdTltaGVpOXAxbFZrTk8wNVpza3hoVjZlTUNoWFEydXFfRi1ZeTBSRDZ3OTRXLThmczZBUmg0ejhyUXZUM1lPaXl1eTR5dDI4dzd0QkM5aHY1bEJLamIyb3ZkUDlMakdPWENGUl9jVWMzQUdvOHdDd01IUW0tejhCRmF0Y2E5WTZ2czR5SmRGSms?oc=5",
+  "source": "Arageek",
+  "time": "2027-01-02T09:16Z",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -1680,16 +1710,6 @@
   ]
  },
  {
-  "id": "748140be4e69",
-  "title": "Anthropic: Admits Sending Chat Titles to Fraud Vendor Sift for…",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2hkbkY0WFhFX1hQMTJBdmlEOU5BMXVxcW44YzZfa0Z5dDctbGJzMDJZSDIxT201YWpQZTVOWTJleDEtUHo1SnRlMnk4NXFreGNoZG53aGdHb1Q2VXM5bXo2LWZFN0hqZmNDd1hybnlZZWkzaWxZbUZPNkdJMTNCOUFuNl9SRTFpN0sxbWVVRDlwZFBpWE9oZw?oc=5",
-  "source": "Buttondown",
-  "time": "2027-01-01T23:20Z",
-  "companies": [
-   "Anthropic"
-  ]
- },
- {
   "id": "27fe3e98ae51",
   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1B4UkY4c01EckQ5N1B0MVoyM3Y2c0ZwZ3hVUmpRLXpuSnBSRkI1VDlNTEVEX0hGTFM3QjdrVldBak1WZ0M4Q3J5cTViSWdnYU9nTVR4TTNGeDF1STV6c0dTS3NESS1fY0dUczlvSmxFVVo5WUNDUXpPVTdUU3VMLXFHMWk0OS1MczAwSnBrZnVQbHZSY2tFTGxHT0tQSms?oc=5",
@@ -2649,16 +2669,6 @@
   ]
  },
  {
-  "id": "3a67be6d0792",
-  "title": "To Do is the last Microsoft app I'll rely on, and I'm replacing it with open-source",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3lFc3phdGIxTGlyaTk2MUEybkFtOGUtUDgxeUVLR3ZFRmw0NzNVVDZDVjFkeTk4X2Ruc3ZZcU15ZzB6THRieEFSblZxZ3B0c3VacXpfTFdicmFhRHViSFFuZFFKSk4wZVhlUm85R012bUlhblB4eE5ONldaTWpvT1FrbUl4YkxQcVQzdmpoTWZuZVNxVC1aa1BVSUNlMF9reWc?oc=5",
-  "source": "How-To Geek",
-  "time": "2027-01-01T18:30Z",
-  "companies": [
-   "Microsoft"
-  ]
- },
- {
   "id": "7b58c44bcc9f",
   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYkxUdlJSSHVsdGw1NGZBY21qdVdQUnR2R09XdGEwZ0lDQUZ6cmdqaGpWcXI2bGVjLVJkM1ZFdldnT0tyaGhFNVhWSS1HMmU3dXlXNGRNOUc5NjJnOEppMm1ITXdRNWRNTjZGSjVHdnhkV1Z3VFJGak5qNEdJMjktRVo0elluMlo0RldxanFQV003Y0xPSW5aenIxWTZjdldrZlFtek1QZ2hRMjNoN1d4R3pQODV5dWJuR1ctLW9mSVFKcGRPYkR5Y3NuSHNmLU1iY2fSAdcBQVVfeXFMUDI5MWFKbHdEOTNxT3hBb2ZkcTVfZW1hUHVpX0lpamVDMnMtZm93NHEwY0UzdGNhNEFDOEhMOGU4YlBuM2RmRTZtTGlOeWJZdkQxbGZLa3FuSTNLd2w0Y2k3SndwQ3c2bmRUb1AtRVhxYzdtMV9sQzQ4TXVhMWxqc1k4OVBXNUpZczFfMnlqb0dQMDJ1U1BhN3NvTkZaMHVzVEQ3OG9UdHBhWjBiZHQ0dzdsZkhkYjFLWVNhMUFQY0pjTG8yWFFHalV6bEY3dE5UbDUwRDFRQTQ?oc=5",
@@ -2869,16 +2879,6 @@
   "time": "2027-01-01T17:41Z",
   "companies": [
    "ASML"
-  ]
- },
- {
-  "id": "e5c3c3cb02a8",
-  "title": "NVIDIA GTX 1650 Gets 40% Performance Boost With GPU Unlock",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SRUdULUtwdVRPb2VEM1ZMOEdwRjgzVnhBMWZfdkx4VUI0cjlXd2s5eDl1SV9zQllaM1hLRmJGN2Y0bG9GbjFwOWU1a2pRSS1pYUdQQ1l4d1FmNHdFalFBNU1zMmQwWXBPN19ReU1lWm9pQQ?oc=5",
-  "source": "NoobFeed",
-  "time": "2027-01-01T17:36Z",
-  "companies": [
-   "NVIDIA"
   ]
  },
  {
@@ -4062,8 +4062,8 @@
   "source": "TradingKey",
   "time": "2027-01-01T13:13Z",
   "companies": [
-   "Oracle",
-   "CoreWeave"
+   "CoreWeave",
+   "Oracle"
   ]
  },
  {
@@ -6362,6 +6362,16 @@
   ]
  },
  {
+  "id": "a337fb0b684d",
+  "title": "CoreWeave shares fall on last trading day of 2026",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVJ4ZHU0X0ZuZldlMlM1TXN2a0ZYUUYtUHkzTFgyY2pnS1ptWG9QSktfNkpEWDVzRm9BM0h5R2ZLRER3ZWc4bENQMGw3R09MeDdPUEtJanAwYXUxYjRTQnpzaHdPRGc2ek1lVDlzVUJNSzlPaVRaZldWLW5pakdmQ0RzelNpOThsaklRZnlMVHBwSGtMRlRJVWFLRnA1S1RfREJYQ21B?oc=5",
+  "source": "StreetInsider",
+  "time": "2026-12-31T21:37Z",
+  "companies": [
+   "CoreWeave"
+  ]
+ },
+ {
   "id": "47f228479a5d",
   "title": "Amkor Director Watson Acquires Dividend Equivalent Units",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzZCMzU3M2dOZWFGWmtMRTRnQzdpdGFkWDJIeGVLQVVUZ2djblZCNkJyRkNmVE5TaDZqakw1anZ2N3A3aURrZ2xtd05tQjEyaVpJS1JwNC15VHE2cG5hWUptTzNZZDQwWlBEUXpGUHB0aW5Ud3E0UDlyU2pyS2QzTVMxWENmcDNUX01MMjdNNGJ4bnVCTGptaTMzeFlUV1lvd0VPT1R0S2c4WXBYSHFoSlV6el8?oc=5",
@@ -7161,16 +7171,6 @@
   "time": "2026-12-31T16:01Z",
   "companies": [
    "Qualcomm"
-  ]
- },
- {
-  "id": "72a5a49e3e42",
-  "title": "CoreWeave Tokenized Stock (Robinhood) Price Today in Türkiye | CRWV to TRY | CRWV/TRY Live Price",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91X0tmUWxNbDdERDF2NVBUd1owRzRSTzUwT2RMa2hHLUZLVG1lMG1OcUp4ZS1PYUtkdDFIb0diakFnLW9mSTRRd0NMcVAwcXQ5czdLYTBOVmZNZVNWMUZJT3pDclJoMXVwOWRFMmE0NExMLWlsMTk0TDl1aw?oc=5",
-  "source": "Binance",
-  "time": "2026-12-31T15:54Z",
-  "companies": [
-   "CoreWeave"
   ]
  },
  {
