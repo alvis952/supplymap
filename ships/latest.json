@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02 08:47 UTC",
+ "updated": "2027-01-02 08:57 UTC",
  "source": "Digitraffic (Finland), CC BY 4.0",
  "area": "Gulf of Finland and Finnish waters",
  "zones": [
   {
    "zone": "Gulf of Finland",
-   "tankers": 90,
+   "tankers": 91,
    "likely_loaded": 7,
    "moving": 43
   }
@@ -17,7 +17,7 @@
   "Ust-Luga": 9,
   "St Petersburg": 5
  },
- "no_declared_destination": 18,
+ "no_declared_destination": 19,
  "tracked_ships": [],
  "note": "A snapshot of tankers broadcasting in the area now. Draught is what the crew enters; 'for orders' means no destination was declared."
 }
