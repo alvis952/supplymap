@@ -1,13 +1,43 @@
 [
  {
+  "id": "724ef0ed2c32",
+  "title": "OpenAI Tensor Geometry: Autonomous Math Agents Explained",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRE1WTmdhOG4zNmczaUpPak55SXd3RjV4ZHNUZXVGNGdRbmxEdElVcnlreWoyRzFKZVBwbzJjOC1CRTB5ZWRHc0Z2OUVVbWg4LWF4eWtaVVpmVWhDVEd4M2lxVW45cnUwX3cyYkw0SHFMY1Zqc2RSeXdZTW5lb1JCY1hDSEdneWUxR0NnLXFTeXNLZVZtclJKVUc0bWVlakwzbzRv?oc=5",
+  "source": "explainx.ai",
+  "time": "2027-01-02T15:31Z",
+  "companies": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "57ea11642512",
+  "title": "Nvidia GTX 1080 Ti gains 256 CUDA cores from a free unlock, and a GTX 1070 gains 640",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3lfOUtGYlFaeHhRbng1UTdMRHgxSl9faTVYVWh3SmhQUmhRRUtRMktydjRMSzFzbHg5b0IyeU5ldTVpRzc3cUFqbG1wRzNRcHVFWjM3TmtRMDlidmpVMGxNZzlYVnNGZU5zWi1FckFSUnlzY0JPR1hKTkZtNXUtUGVsbFN4c0g1OW5KQ0U2TWJrM2dCeUhIai1NOW10YnlSU19PaXRkMWNRVUd5NHlBQTNzc0dTTUpjb05EU3BWWWxHUjZ5OXlj?oc=5",
+  "source": "Notebookcheck",
+  "time": "2027-01-02T15:20Z",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
   "id": "212a53f16482",
   "title": "Amazon and Nvidia Stock Both Came Back From Drops of About 90%. Can The Trade Desk Do It Too?",
   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTWN6bm9FbWZvSzF4aDdMeEFXUHdlaWNwR05nbjQ5cF9yTGNxcmhrSW4yX2pta2JGbm5XQ1lXWmhqZUUwY0FPVUg1R2xhdmFfQTlGR3IxWkJ2S1VWS3ZrWnlYbF9oZEVxVndKUmMzREhnS1J2SGVWYzVrRjlXb2lIRnRyUFBLWHdVb1F1NEp2NlduVzlFVmlSVE9iVWxfY192RTZvODM3eUw0WG4wYmZoaEVMZWt3c1BjR2tqTS1RTGNxOE1sc1J2eXMwZzZZQzhybEVVd19KVDNGbS1LVkRMOG9kT0JoQlNSbTkyTzZiQVJzdE5ZaWlhVldtY0RiS21zemF5TmFn?oc=5",
   "source": "The Globe and Mail",
   "time": "2027-01-02T15:13Z",
   "companies": [
-   "NVIDIA",
-   "Amazon"
+   "Amazon",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "0488fd8c0b9b",
+  "title": "TSMC Stock And 2 Asian AI Hardware Picks Backed By US Demand",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjhUZkJnX1JMc2MzSGtGQTN5MDVHeDNxRFcxbTlxZ0REajNCRlJXQUZmem9YWkdCSlRjT2N1amQwY0cwSkRYR2hzd1V3R1VTT0o0RHlnRTFnUzhKSXBDUXlvUmJ1XzZWUU1BR3F6MXdqQ0FKTGpBVGZDSFNWdzRLa0FwY0xkUmdhX0ltbzFn?oc=5",
+  "source": "Yahoo Finance",
+  "time": "2027-01-02T15:08Z",
+  "companies": [
+   "TSMC"
   ]
  },
  {
@@ -395,6 +425,16 @@
   ]
  },
  {
+  "id": "0c65d5e9506e",
+  "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTFHakFwMmdkcFhCWnNXaFV4ZzFIT2F2VXdBeGdSVjhHS2xKQkpISzZtYW9vcnBFMm5LLU1SYWcwTlZCZDJpdUxlemJVMG5jWExxVTNyUkVoZG1URXlROHJsWF9zekVmQ2lEVFlzN1J2elNNbHg3aDRIWTF0QXA3VVFqLUkzNDVSOFhIWW5feTZmd2RsR21vSjlSWFU5MVp3WDY0My14akhyRGJtbzhQNk1aeFlmdw?oc=5",
+  "source": "The Decoder",
+  "time": "2027-01-02T13:14Z",
+  "companies": [
+   "Google"
+  ]
+ },
+ {
   "id": "e29b467e2271",
   "title": "NVIDIA RTX 3060 Takes Back Number One Position On Steam Charts, Leaving RTX 5070 Behind As 8 GB VRAM Configurations Cross The 35% Mark",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2RlUU12NVJOdWgzYlRaT0dHNnNRZDFUSU1YXzF1VkxrSlV3cGFBS2NfdFpIbFhJcHh5ZjFPVDVqV3lTX0k5NlBpN01fN256TmlRZUJsQ2tTMHpMZHdSX1dtbjNkSWRqQ08yOTNmTWkzdTRvLVJacmZtQmRLaUpKZ3hEZUtUN2p1NVlqVNIBkgFBVV95cUxQLUo3OFZmUTZGdC1fTS1NLVJ6ZXAzVGR1WmVHX2RtRWdMcTdCSkw2Wmx0SERNalBMN1pFRFg0Q0FRdFZmWGNxY20yc1FPUlJmcVdfVWp6djdDVEk2MTJ0RDZiZ0hWNVNzZFMxZVFrX1RUMEJBUV9ESmJPQlNCZzNaRVNGYVdmeDhDMF9ZdDVpTC1Vdw?oc=5",
@@ -512,6 +552,16 @@
   "time": "2027-01-02T12:38Z",
   "companies": [
    "Microsoft"
+  ]
+ },
+ {
+  "id": "524f17aed174",
+  "title": "ASML Mar 2027 750.000 call (ASML270319C00750000) Seasonal Returns Chart - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbGc0ZnJ5U0kxeTMyRkdjMzJzVW91bTVWYXZlZFdqMDdJVm1zeXFwUFRyQ2ViRU5HN2prMWQzZWN6WmhqOW5Bd1NoNnVLZWRzbWJVOGVTdGNkeXRSTFdoWUVNRHdfOUtKT1lma1d1LWZEbU1fNWc?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "time": "2027-01-02T12:38Z",
+  "companies": [
+   "ASML"
   ]
  },
  {
@@ -2815,16 +2865,6 @@
   ]
  },
  {
-  "id": "98628c7198c2",
-  "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1M4Y1Jmem1ZZV9aWndYVzFzQnZ0NmMxVEtOaUhJQWNEakhWdXlSWkI4ZGZ1LVhMM1hBNmNrRHVCQ0xLc0tFMnhlTXUzUTlPT2kzcnVpdFJTQXpHM2czV056cy1Wd2Fod1ZoRFo4MkJxX1hBZXRITmVqSWE0YXRySGV6R0Zqa1RGN1E?oc=5",
-  "source": "AOL.com",
-  "time": "2027-01-01T22:53Z",
-  "companies": [
-   "NVIDIA"
-  ]
- },
- {
   "id": "ae3a586c6316",
   "title": "Samsung DDR5 P-die nears end of life as module makers switch to Q-die",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1N1Z2IxVjRPNXZJY3M4eG81QUQ4QlY5NExoaTNycGJiY2FJNk1jRTVkcFRoTWlIa3MtaFRpaXNvVXQ0MlFVeGFLb01zaVB6UWZfQkpiQUF5YUpna3Byb3lDbW4tSkpIdDdnd0VTeXFTeFJkdWJEa3B2ZkdOaGZFVW1XUUFQdXR0ekxxZkJMZUJCVXZj?oc=5",
@@ -2842,16 +2882,6 @@
   "time": "2027-01-01T22:37Z",
   "companies": [
    "Google",
-   "OpenAI"
-  ]
- },
- {
-  "id": "87192b1feecf",
-  "title": "OpenAI And Meta's Quiet Voice Agent Launches Pose A Direct Threat To SoundHound AI (NASDAQ: SOUN) Heading Into 2027",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOakRNdVB3UjU0d3lpR2hWaWpaNWlYcldqNGxfM0RpTGhhaVdJbmlGRDl4V202bnJRLURGRU5qMXJBa20za1RzS3E3dy1MSjdhRVBGd1d4alpWbmY5TXFaUDlTRzR6clY5Y0pxV0hrNzFBbEtEQkpEUWJ2Z3RUZ0NhYzZQQVRaUzB2YXhBNlRoTVBCbi1mV0xyaDJQMXdJVF93VEFXUEhCN2hzaGs5LVhDeEEyY1J0VEM3SmowTUx1b2J1T0ctV29oSU5jbFB5aUV6TTVaLTZuQUdwazFnc3p5Sko5QmJROTBfR0ZZZDBiSERQdw?oc=5",
-  "source": "www.foreignpolicyjournal.com",
-  "time": "2027-01-01T22:33Z",
-  "companies": [
    "OpenAI"
   ]
  },
@@ -3886,17 +3916,6 @@
   "time": "2027-01-01T16:27Z",
   "companies": [
    "Broadcom"
-  ]
- },
- {
-  "id": "ea5fe6445901",
-  "title": "New York AI law hits Google, Meta, OpenAI",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEQtUnFzZ0docFFwb2VaN0RkUkNvZ09kUFhaeFM0cUprbkpjWWJsV1VMbThDd01hYW1OdEUtdjZrVzRKRDZlcFdqbmp0YWtHd3RHcVl1clEwMm5OYTRfR1lYN3d0cnZnTDF6LUxGYlYxTnV3NnV1QXpHdFRhM1Vtb051YjNOdw?oc=5",
-  "source": "Investor Junkie",
-  "time": "2027-01-01T16:16Z",
-  "companies": [
-   "Google",
-   "OpenAI"
   ]
  },
  {
@@ -5801,16 +5820,6 @@
   "time": "2027-01-01T04:23Z",
   "companies": [
    "CoreWeave"
-  ]
- },
- {
-  "id": "e324da890c1e",
-  "title": "ASML Dec 2026 1810.000 call (ASML261231C01810000) Seasonal Returns Chart - Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44SjQ0ckRMa3NwRE1DTDBsZHkxOU12SmtaZTQ2WnBCRUwzcHR1Z3o4YjY1Q0ZJWXdVNUxnQ1JWekZTVjlZQ1dFU1M3Q2V5ek10bDUyczZKYTRmWl94ZXI3VXF5UktFY0ZjUGFCbnVuRGVxM3Q1alE?oc=5",
-  "source": "Yahoo! Finance Canada",
-  "time": "2027-01-01T04:16Z",
-  "companies": [
-   "ASML"
   ]
  },
  {
@@ -8741,6 +8750,16 @@
   ]
  },
  {
+  "id": "49a148c60d5b",
+  "title": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDV3bVRwbzE0RGdnOE9SZm55Z3Z4Y2Z1amREMkZERmVRNzZOWWE2dnBiUF9BVGpEYy1kYUU1eEZBVHJwVUY2VVJGRDc5RlNBb3RWcFZGUDc0NXl5VFpTZ0J4c09PZEJVNmpjdThJUHd0LTJORmtTWjF1M3NrcDV3dEUySEZDVFd3SFAtbkY3WmluQjRNTWRFdTBnQXdoQTFoOWdRamViQUg4T2VTUm0tUE41QXN0aGd5bVhtOGxRd2lnR21ycXZ2NQ?oc=5",
+  "source": "TIKR.com",
+  "time": "2026-12-30T22:52Z",
+  "companies": [
+   "Amazon"
+  ]
+ },
+ {
   "id": "856d7835fa2b",
   "title": "ASM International Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YUFpUS2VXUFktTVdYMG1sNnRnc1BQTC1JSFRYQV9La3U0dFdsVFF1QU05UUxPYjFiYWdROGVqOGdSQm5aWDJpemM2QmRaNXFNd1FQMk5BXzVCMlpLbnJiakVtMTNQODlhV1JNak1yUmlKNXlNTnZR?oc=5",
@@ -8819,16 +8838,6 @@
   "time": "2026-12-30T21:58Z",
   "companies": [
    "Vertiv"
-  ]
- },
- {
-  "id": "bb4948947a6a",
-  "title": "Goldman Sachs Projects Amazon AI Revenue at $137B by 2028, Surpassing Entire AWS Business of 2025",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kSXRHZnRabm1mVjU5ZTZOQlgweHRGbnN2UFFDemt3NkVYUkE1N3dfS2luSWI5TzM1amhRMXJOOU9QN011eTVfU1ZleWNoakVZZFJnLTY4aFZjVTFkLWNOc1BJV3BRNXFlRE9aRkF0NTktSEpSSWc?oc=5",
-  "source": "BigGo Finance",
-  "time": "2026-12-30T21:55Z",
-  "companies": [
-   "Amazon"
   ]
  },
  {
